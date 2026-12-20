@@ -1,0 +1,251 @@
+/* Plasma Studio (love.nicco.plasmastudio, ~/Projects/plasma-studio, master 2026-12-11).
+ * A Kirigami.ApplicationWindow whose panels are mostly drawn by the app itself: hard-coded pixel sizes,
+ * its own frames and separators (Kirigami.ColorUtils.linearInterpolation(background, text, t), an HSV lerp,
+ * at several different t), its own segmented buttons, chips and cards. Only some controls are the
+ * org.kde.desktop (Breeze) ones. Kept as it is, inconsistencies included.
+ * Measured on reference/apps/plasma-studio-*.png (kdetest2, 1440x928 window). */
+
+/* HSV lerps of a color set's background toward its text (Kirigami ColorUtils), per t, computed like
+   kit.js does for separators (same values as the references). */
+:root, [data-scheme="light"] {
+  --ps-view-10: rgb(230,232,234); --ps-view-16: rgb(216,218,221); --ps-view-28: rgb(187,191,195);
+  --ps-win-10: rgb(216,219,221); --ps-win-16: rgb(203,206,209); --ps-win-28: rgb(176,181,185);
+  --ps-btn-20: rgb(204,207,210);
+}
+[data-scheme="dark"] {
+  --ps-view-10: rgb(40,43,47); --ps-view-16: rgb(52,56,60); --ps-view-28: rgb(77,83,88);
+  --ps-win-10: rgb(51,55,59); --ps-win-16: rgb(63,67,72); --ps-win-28: rgb(87,92,98);
+  --ps-btn-20: rgb(78,83,89);
+}
+
+.ps { font-size: 13px; }
+.ps .k-window-body { flex-direction: row; }
+
+/* ======================= Welcome screen (views/Welcome) ======================= */
+.ps .welcome { flex: 1; display: flex; min-width: 0; background: var(--window-background-normal); }
+
+/* WelcomeRail: 268 wide, View colors, margins 26/14/15, its own 1px edge at t=0.16 */
+.ps .rail { flex: none; width: 268px; box-sizing: border-box; display: flex; flex-direction: column;
+  padding: 26px 15px 26px 14px; background: var(--bg); color: var(--fg); position: relative; }
+.ps .rail::after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 1px; background: var(--ps-view-16); }
+.ps .rail .brand { display: flex; align-items: center; gap: 12px; margin: 0 0 26px 8px; height: 42px; }
+.ps .rail .brand img { width: 40px; height: 40px; }
+.ps .rail .brand .name { font-size: 18px; font-weight: 600; line-height: 25px; padding-top: 1px; }
+.ps .rail .brand .ver { font-size: 12px; line-height: 17px; color: var(--fg-inactive); }
+/* RailItem: qqc2-desktop-style ItemDelegate, implicitHeight 34, font 10.2pt, 16px icons */
+.ps .rail .ri { height: 34px; display: flex; align-items: flex-start; padding: 0 4px; }  /* font 10.2pt: drawn at 13px like 10pt */
+.ps .rail .ri > span { flex: 1; height: 26px; display: flex; align-items: center; gap: 6px; padding-left: 6px; margin-top: 6px; }
+.ps .rail .gap { flex: 1; }
+
+/* WelcomePageFrame: column 44px in, 34px down */
+.ps .page { flex: 1; min-width: 0; padding: 34px 44px; }
+.ps .page .titlerow { display: flex; align-items: flex-end; gap: 12px; }
+.ps .page .titlerow h1 { flex: 1; margin: 0; font-size: 24px; font-weight: 600; line-height: 33px; }
+.ps .page .k-button { height: 32px; }  /* QQC2 Button with an icon: 32 tall here */
+
+/* TemplateCard / RecentProjectCard (WelcomeCard): View colors, radius 5, 1px frame at t=0.16 */
+.ps .wcard { background: var(--view-background-normal); color: var(--view-foreground-normal); border: 1px solid var(--ps-view-16);
+  border-radius: var(--k-corner-radius); position: relative; overflow: hidden; --fg-inactive: var(--view-foreground-inactive); }
+.ps .templates { display: grid; grid-template-columns: repeat(10, 1fr); gap: 12px; margin-top: 22px; }
+.ps .templates .art { height: 111px; background: var(--view-background-alternate); border-bottom: 1px solid var(--ps-view-10);
+  display: flex; padding: 4px 0; box-sizing: border-box; }
+.ps .templates .art svg { width: 100%; height: 100%; }
+.ps .templates .texts { padding: 9px 10px 11px; }
+.ps .templates .tname { font-weight: 600; line-height: 18px; }
+.ps .templates .tline { margin-top: 2px; font-size: 11px; line-height: 16.5px; color: var(--fg-inactive); }
+
+/* MediaDropZone: 64 tall, radius 10, 1.5px dashes [3,2] at t=0.28 */
+.ps .dropzone { margin-top: 18px; height: 64px; display: flex; align-items: center; justify-content: center; gap: 10px;
+  color: var(--fg-inactive); position: relative; }
+.ps .dropzone svg.dash { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+
+/* RecentProjects: heading 13pt DemiBold, search 240 wide, JoinedButtons (compact), 5 columns 16 apart */
+.ps .recent { margin-top: 34px; }
+.ps .recent .head { display: flex; align-items: center; gap: 10px; height: 31px; }
+.ps .recent .head h2 { margin: 0; font-size: 17px; font-weight: 600; flex: 1; }
+.ps .recent .head .k-textfield { width: 240px; box-sizing: border-box; height: 31px; padding-left: 9px; gap: 2px; margin-right: 1px; }
+/* Kirigami.SearchField: its magnifier in the placeholder color */
+.ps .recent .head .k-textfield k-icon { --icon-fg: var(--view-foreground-inactive); color: var(--view-foreground-inactive); }
+.ps .recent .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 14px; }
+.ps .recent .pic { height: 169px; background: var(--view-background-alternate); display: flex; align-items: center; justify-content: center;
+  border-radius: 4px 4px 0 0; overflow: hidden; position: relative; }
+.ps .recent .pic img.thumb { width: 100%; height: 100%; object-fit: cover; }
+.ps .recent .pic > k-icon { opacity: .35; }
+.ps .recent .rtexts { padding: 10px 11px 11px; }
+.ps .recent .rname { font-weight: 600; line-height: 18px; }
+.ps .recent .redit { margin-top: 2px; font-size: 12px; line-height: 17px; color: var(--fg-inactive); }
+.ps .recent .rdir { font-size: 11px; line-height: 15px; padding-top: 1px; color: var(--fg-inactive); opacity: .7; }
+/* Pill with RecentProjectCard's own background: View bg, neutral border at 55% */
+.ps .pill { position: absolute; left: 8px; top: 8px; display: inline-flex; align-items: center; gap: 2px; padding: 1px 6px 1px 6px;
+  border-radius: 99px; background: var(--view-background-normal); border: 1px solid color-mix(in srgb, var(--view-foreground-neutral) 55%, transparent);
+  color: var(--view-foreground-neutral); --icon-fg: var(--view-foreground-neutral); font-size: 11px; line-height: 15px; }
+
+/* JoinedButtons: Button colors, 1px outline at t=0.2, a shadow 1px down, the checked option's own tinted box */
+.ps .joined { display: inline-flex; padding: 1px; height: 27px; box-sizing: border-box; border-radius: var(--k-corner-radius);
+  background: var(--button-background-normal); color: var(--button-foreground-normal); border: 1px solid var(--ps-btn-20);
+  box-shadow: 0 1px 0 rgba(0,0,0,.08); position: relative; }
+.ps .joined > span { display: flex; align-items: center; justify-content: center; padding: 0 6px; position: relative; }
+.ps .joined > span.on::before { content: ""; position: absolute; inset: 1px; border-radius: 3px;
+  background: color-mix(in srgb, var(--selection-background-normal) 20%, transparent); border: 1px solid color-mix(in srgb, var(--selection-background-normal) 65%, transparent); }
+.ps .joined > span > * { position: relative; }
+
+/* ======================= Editor (Main.qml: EditorHeader, PreviewView, TimelineView, Inspector, footer bar) ======================= */
+:root, [data-scheme="light"] {
+  --ps-hdiv: rgb(181,185,189);           /* header bottom line and ToolSeparators, t=0.28 on Header */
+  --ps-dis-text: rgb(160,161,163); --ps-dis-icon: rgb(191,192,193);
+  --ps-desk: rgb(228,229,230); --ps-mid: rgb(196,200,204);
+  --ps-rbg: rgb(245,245,246); --ps-redge: rgb(212,212,213); --ps-rtick: rgb(187,188,189);
+  --ps-chip-border: rgb(196,200,202); --ps-chip-check: rgb(213,215,216); --ps-chip-check-b: rgb(198,200,201); --ps-chip-sep: rgb(207,207,209);
+  --ps-hcheck: rgb(198,201,203); --ps-hcheck-b: rgb(185,187,189);
+  --ps-tlsep: rgb(206,209,212); --ps-ttick: rgb(194,195,195); --ps-tedge: rgb(220,220,221);
+  --ps-lane-even: rgb(249,249,250); --ps-lane-odd: rgb(243,243,244); --ps-lsep-even: rgb(228,228,229); --ps-lsep-odd: rgb(222,222,223);
+  --ps-cellsep: rgb(233,233,233);
+  --ps-tcheck: rgb(227,228,228); --ps-tcheck-b: rgb(211,212,212); --ps-tjb: rgb(204,207,210);
+  --ps-zfill: rgb(119,198,239); --ps-zfill-b: rgb(139,194,223); --ps-zrest: rgb(224,224,225); --ps-zrest-b: rgb(199,200,200);
+  --ps-scroll-line: rgb(211,212,212); --ps-scroll-h: rgb(216,217,217);
+  --ps-rsep: rgb(233,233,233); --ps-bfill: rgb(246,247,247); --ps-exp: rgb(247,247,247); --ps-exp-sep: rgb(226,226,226);
+  --ps-numb: rgb(220,220,221); --ps-dash: rgb(193,194,195); --ps-muted: rgb(112,114,116);
+  --ps-pill: rgb(166,207,229); --ps-pill-b: rgb(126,194,230);
+  --ps-dtc: rgb(112,125,138);           /* Kirigami.Theme.disabledTextColor (BreezeLight #707d8a) */
+  --ps-clip-b: rgb(202,204,205);
+}
+[data-scheme="dark"] {
+  --ps-hdiv: rgb(78,83,89);
+  --ps-dis-text: rgb(105,108,111); --ps-dis-icon: rgb(80,83,86);
+  --ps-desk: rgb(18,19,21); --ps-mid: rgb(28,31,33);
+  --ps-rbg: rgb(26,29,31); --ps-redge: rgb(62,64,66); --ps-rtick: rgb(90,92,93);
+  --ps-chip-border: rgb(74,79,82); --ps-chip-check: rgb(60,63,65); --ps-chip-check-b: rgb(73,76,78); --ps-chip-sep: rgb(67,69,72);
+  --ps-hcheck: rgb(68,70,74); --ps-hcheck-b: rgb(83,86,89);
+  --ps-tlsep: rgb(60,65,70); --ps-ttick: rgb(85,87,88); --ps-tedge: rgb(57,58,60);
+  --ps-lane-even: rgb(25,27,30); --ps-lane-odd: rgb(30,33,35); --ps-lsep-even: rgb(41,43,46); --ps-lsep-odd: rgb(46,49,51);
+  --ps-cellsep: rgb(37,38,40);
+  --ps-tcheck: rgb(49,51,53); --ps-tcheck-b: rgb(66,68,70); --ps-tjb: rgb(78,83,89);
+  --ps-zfill: rgb(49,129,170); --ps-zfill-b: rgb(54,128,168); --ps-zrest: rgb(52,54,56); --ps-zrest-b: rgb(79,81,82);
+  --ps-scroll-line: rgb(66,68,69); --ps-scroll-h: rgb(60,62,64);
+  --ps-rsep: rgb(43,45,47); --ps-bfill: rgb(29,31,33); --ps-exp: rgb(29,31,34); --ps-exp-sep: rgb(51,53,56);
+  --ps-numb: rgb(57,58,60); --ps-dash: rgb(85,86,88); --ps-muted: rgb(160,162,164);
+  --ps-pill: rgb(48,90,113); --ps-pill-b: rgb(53,122,159);
+  --ps-dtc: rgb(161,169,177);
+  --ps-clip-b: rgb(22,25,27);
+}
+.ps .ed { position: absolute; left: 0; top: -28px; width: 1440px; height: 928px; }
+.ps .ed .a { position: absolute; box-sizing: border-box; }
+.ps .ed .it { display: flex; align-items: center; white-space: nowrap; }
+.ps .ed .ic { display: flex; }
+.ps .ed .ic.center { align-items: center; justify-content: center; }
+.ps .ed .dis { color: var(--ps-dis-text); --icon-fg: var(--ps-dis-icon); }
+.ps .ed .faint { opacity: .7; }
+.ps .ed .muted { color: var(--ps-muted); --icon-fg: var(--ps-muted); }
+
+/* EditorHeader: Header colors, 52 tall, its own bottom line and 1x32 dividers */
+.ps .ed .hdr { background: var(--bg); border-bottom: 1px solid var(--ps-hdiv); }
+.ps .ed .hdiv { background: var(--ps-hdiv); }
+.ps .ed .curves { --icon-fg: #f67400; }
+.ps .ed .transform { --icon-fg: #16a085; }
+.ps .ed .addnode { padding: 0; }
+.ps .ed .hchecked { background: var(--ps-hcheck); border: 1px solid var(--ps-hcheck-b); border-radius: 5px; }
+
+/* PreviewView: desk, 20px rulers, the page with its shadow, selection handles, floating chips */
+.ps .ed .desk { background: var(--ps-desk); }
+.ps .ed .rulers .rbg { fill: var(--ps-rbg); }
+.ps .ed .rulers .redge { fill: var(--ps-redge); }
+.ps .ed .rulers .rtick { fill: var(--ps-rtick); }
+.ps .ed .rulers .rlabel { fill: var(--ps-dtc); font-size: 9px; }
+.ps .ed .pspage { box-shadow: 0 8px 30px rgba(0,0,0,.12), 0 1px 3px rgba(0,0,0,.15), 0 0 0 1px rgba(0,0,0,.35); }
+.ps .ed .pspage img { display: block; width: 100%; height: 100%; }
+.ps .ed .selbox { border: 1.5px solid #3daee9; }
+.ps .ed .hnd { background: #fff; border: 2px solid #3daee9; border-radius: 2px; }
+.ps .ed .chip { background: var(--window-background-normal); border: 1px solid var(--ps-chip-border); border-radius: 5px;
+  box-shadow: 0 3px 15px rgba(0,0,0,.2); }
+.ps .ed .chiplabel { color: var(--ps-dtc); font-size: 12px; }
+.ps .ed .cchecked { background: var(--ps-chip-check); border: 1px solid var(--ps-chip-check-b); border-radius: 5px; }
+.ps .ed .chipsep { background: var(--ps-chip-sep); }
+.ps .ed .split { background: var(--ps-mid); }
+
+/* TimelineView: View colors */
+.ps .ed .tl { background: var(--bg); }
+.ps .ed .tlsep { background: var(--ps-tlsep); }
+.ps .ed .clock { font-family: "Hack", monospace; font-size: 15px; font-weight: 500; }
+.ps .ed .clock .dim { color: var(--ps-dtc); }
+.ps .ed .playbtn { padding: 0; min-width: 0; }
+.ps .ed .tjoined { display: flex; padding: 0 1px; background: var(--button-background-normal); border: 1px solid var(--ps-tjb);
+  border-radius: 5px; box-shadow: 0 1px 0 rgba(0,0,0,.08); }
+.ps .ed .tjoined > span { width: 28px; display: flex; align-items: center; justify-content: center; position: relative; }
+.ps .ed .tjoined > span.on::before { content: ""; position: absolute; left: 2px; right: 2px; top: 2px; bottom: 2px; border-radius: 3px;
+  background: color-mix(in srgb, var(--selection-background-normal) 20%, transparent); border: 1px solid color-mix(in srgb, var(--selection-background-normal) 65%, transparent); }
+.ps .ed .tjoined > span > k-icon { position: relative; }
+.ps .ed .tjdiv { background: var(--ps-tjb); }
+.ps .ed .tchecked { background: var(--ps-tcheck); border: 1px solid var(--ps-tcheck-b); border-radius: 5px; }
+.ps .ed .zgroove { background: var(--ps-zrest); border: 1px solid var(--ps-zrest-b); border-radius: 3px; overflow: hidden; }
+.ps .ed .zgroove > i { position: absolute; left: -1px; top: -1px; bottom: -1px; background: var(--ps-zfill); border: 1px solid var(--ps-zfill-b); border-radius: 3px; }
+.ps .ed .zhandle { border-radius: 50%; background: var(--button-background-normal); border: 1px solid color-mix(in srgb, var(--button-background-normal), var(--button-foreground-normal) 20%);
+  box-shadow: 0 1px 0 rgba(0,0,0,.08); }
+.ps .ed .laneshdr { color: var(--ps-dtc); font-size: 12px; }
+.ps .ed .truler rect { fill: var(--ps-ttick); }
+.ps .ed .truler .tredge { fill: var(--ps-tedge); }
+.ps .ed .truler text { fill: var(--ps-dtc); font-size: 11px; }
+.ps .ed .lane.even { background: var(--ps-lane-even); border-bottom: 1px solid var(--ps-lsep-even); }
+.ps .ed .lane.odd { background: var(--ps-lane-odd); border-bottom: 1px solid var(--ps-lsep-odd); }
+.ps .ed .lanecell { border-bottom: 1px solid var(--ps-cellsep); border-left: 3px solid #3daee9; }
+.ps .ed .lanecell.aud { border-left-color: #27ae60; }
+.ps .ed .lname { font-size: 13px; }
+.ps .ed .tog { opacity: .85; }
+.ps .ed .tog.tlock { opacity: .6; }
+.ps .ed .lvol { position: absolute; }
+.ps .ed .db { justify-content: flex-end; font-size: 11px; color: var(--ps-dtc); }
+.ps .ed .clip { border-radius: 5px; border: 1px solid var(--ps-clip-b); overflow: hidden; }
+.ps .ed .clip.audio { background: #358b59; }
+.ps .ed .clip.video { background: #4e8cac; }
+.ps .ed .clip .cname { position: absolute; left: 6px; top: 1px; height: 17px; display: flex; align-items: center; color: #fff;
+  font-size: 11px; font-weight: 500; text-shadow: 0 1px 0 rgba(0,0,0,.35); white-space: nowrap; }
+.ps .ed .clip img { position: absolute; left: 0; top: 17px; display: block; }
+.ps .ed .clip.sel { overflow: visible; }
+.ps .ed .clip.sel::before { content: ""; position: absolute; inset: -4px; border: 1px solid #fff; border-radius: 8px; }
+.ps .ed .clip.sel::after { content: ""; position: absolute; inset: -3px; border: 2px solid #3daee9; border-radius: 7px; }
+.ps .ed .vscroll { background: var(--view-background-normal); border-left: 1px solid var(--ps-scroll-line); }
+.ps .ed .vscroll > i { position: absolute; left: 6px; width: 8px; top: 3px; height: 172px; border-radius: 4px; background: var(--ps-scroll-h); }
+.ps .ed .phline { background: #da4453; }
+.ps .ed .phhandle path { fill: #da4453; }
+
+/* Inspector: View colors, own section headers and rows */
+.ps .ed .rpane { background: var(--bg); }
+.ps .ed .rsep { background: var(--ps-rsep); }
+.ps .ed .badge { background: #3daee9; border-radius: 7px; display: flex; align-items: center; justify-content: center; --icon-fg: #fff; }
+.ps .ed .badge.sm { background: #d68910; border-radius: 4px; }
+.ps .ed .rtitle .t { font-size: 15px; font-weight: 600; line-height: 20px; }
+.ps .ed .rtitle .s { font-size: 11px; line-height: 15px; margin-top: 1px; color: var(--ps-muted); }
+.ps .ed .dot { background: #3daee9; border-radius: 2px; }
+.ps .ed .sect { font-weight: 500; }
+.ps .ed .rlabel { display: flex; align-items: center; justify-content: flex-end; color: var(--ps-muted); font-size: 12.5px; }
+.ps .ed .rlabel.strong { color: var(--fg); }
+.ps .ed .filebtn { justify-content: space-between; padding: 0 1px 0 0; font-size: 12px; --icon-fg: var(--ps-muted); }
+.ps .ed .psw { position: absolute; }
+.ps .ed .numbox { border: 1px solid var(--ps-numb); border-radius: 4px; display: flex; align-items: center; justify-content: center; }
+.ps .ed .numbox .u { color: var(--ps-muted); white-space: pre; }
+.ps .ed .bhead { background: var(--ps-bfill); }
+.ps .ed .btitle { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .6px; color: var(--ps-muted); }
+.ps .ed .faint2 { opacity: .5; }
+.ps .ed .exportrow { background: var(--ps-exp); border-top: 1px solid var(--ps-exp-sep); }
+.ps .ed .exp { gap: 6px; }
+.ps .ed .exp .t { font-weight: 600; }
+.ps .ed .exp .s { position: relative; top: 1px; font-size: 11px; color: var(--ps-muted); }
+.ps .ed .render { padding: 0 0 0 7px; gap: 5px; justify-content: flex-start; }
+.ps .ed .addfx { font-size: 12px; display: flex; align-items: center; justify-content: center; gap: 6px; padding-right: 1px; color: var(--ps-muted); --icon-fg: var(--ps-muted); }
+.ps .ed .addfx svg.dash { position: absolute; left: 0; top: 0; }
+.ps .ed .addfx svg.dash rect { fill: none; stroke: var(--ps-dash); stroke-dasharray: 3 3; }
+.ps .ed .addfx > span { position: relative; }
+.ps .ed .kcap { margin-left: 4px; position: relative; top: -1px; font-size: 10px; line-height: 13px; padding: 0 4px; background: var(--ps-exp); border: 1px solid var(--ps-tlsep); border-radius: 3px; }
+
+/* Footer bar: Header colors, palette.mid top line, checked buttons drawn as tinted pills */
+.ps .ed .ftr, .ps .ed .ftr ~ .a { z-index: 2; }
+.ps .ed .ftr { background: var(--bg); border-top: 1px solid var(--ps-mid); }
+.ps .ed .pill { background: var(--ps-pill); border: 1px solid var(--ps-pill-b); border-radius: 4px; }
+.ps .ed .status { font-size: 11px; color: var(--ps-dtc); }
+.ps .ed .gdot { background: #27ae60; border-radius: 50%; }
+.ps .ed .badge k-icon svg * { fill: #fff !important; }  /* Kirigami.Icon color: the whole mimetype icon tinted white */
+.ps .ed .rv, .ps .ed .numbox { font-size: 12px; }
+.ps .ed .filebtn > span { margin: 2px 0 0 -2px; }
+.ps .ed .filebtn > k-icon { margin-right: -3px; }
+.ps .ed .tint k-icon svg * { fill: var(--ps-muted) !important; }
+.ps .ed .clip .trim { position: absolute; top: 4px; width: 2px; height: 4px; background: #fff; border-radius: 1px; }
+.ps .ed .clip .trim.l { left: 0; } .ps .ed .clip .trim.r { right: 0; }

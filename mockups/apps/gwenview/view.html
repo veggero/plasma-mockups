@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Gwenview: View mode with sidebar</title>
+<meta name="mockup-size" content="1164x792">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/gwenview-view-sidebar.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="gwenview qtwidgets" title="sunset.jpg — Gwenview" icon="org.kde.gwenview" w="1100" h="728">
+  <div class="k-toolbar cs-header">
+    <span class="k-toolbutton icon-only"><k-icon name="go-home" size="22"></k-icon></span>
+    <span class="k-separator v"></span>
+    <span class="k-toolbutton"><k-icon name="view-list-icons" size="22"></k-icon>Browse</span>
+    <span class="k-toolbutton checked"><k-icon name="view-preview" size="22"></k-icon>View</span>
+    <span class="align with-sidebar"><span class="k-separator v"></span></span>
+    <span class="k-toolbutton icon-only"><k-icon name="go-previous" size="22"></k-icon></span>
+    <span class="k-toolbutton icon-only"><k-icon name="go-next" size="22"></k-icon></span>
+    <span class="k-toolbutton"><k-icon name="edit-image" size="22"></k-icon>Show Editing Tools</span>
+    <span class="k-toolbutton"><k-icon name="document-share" size="22"></k-icon>Share<span class="k-arrow-down menu-arrow"></span></span>
+    <span class="spacer"></span>
+    <span class="k-toolbutton icon-only"><k-icon name="view-fullscreen" size="22"></k-icon></span>
+    <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+  </div>
+  <div class="gw-main">
+    <div class="gw-sidebar">
+      <div class="page">
+        <div class="group-title">Image Information</div>
+        <div class="key">Image Size:</div>
+        <div class="value">1600x1067 (1.7MP)</div>
+        <div class="key">Name:</div>
+        <div class="value">sunset.jpg</div>
+        <div class="more"><a>Show more details...</a></div>
+        <div class="bar"></div>
+        <div class="rating">Rating:<span class="stars"><k-icon name="rating-unrated" size="16"></k-icon><k-icon name="rating-unrated" size="16"></k-icon><k-icon name="rating-unrated" size="16"></k-icon><k-icon name="rating-unrated" size="16"></k-icon><k-icon name="rating-unrated" size="16"></k-icon></span></div>
+        <div class="tags">Tags:<a>Edit</a></div>
+        <div class="desc">Description</div>
+      </div>
+      <div class="gw-tabs">
+        <span><k-icon name="folder" size="22"></k-icon></span>
+        <span class="active"><k-icon name="documentinfo" size="22"></k-icon></span>
+        <span><k-icon name="document-edit" size="22"></k-icon></span>
+      </div>
+    </div>
+    <div class="col">
+      <div class="docview"><div class="img photo sunset"></div></div>
+      <div class="gw-status">
+        <span class="k-button icon-only"><k-icon name="sidebar-collapse-left" size="16"></k-icon></span>
+        <span class="k-button thumbs-btn">Show Thumbnails</span>
+        <span class="count">6 of 6</span>
+        <span class="k-toolbutton checked fit">Fit</span>
+        <span class="zoom">
+          <span class="k-toolbutton icon-only small-btn"><k-icon name="zoom-out" size="16"></k-icon></span>
+          <span class="k-slider" style="--value:2.6%"><span class="handle"></span></span>
+          <span class="k-toolbutton icon-only small-btn"><k-icon name="zoom-in" size="16"></k-icon></span>
+        </span>
+        <span class="k-combobox"><span class="label">Fit</span><span class="k-arrow-down"></span></span>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

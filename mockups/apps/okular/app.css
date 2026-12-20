@@ -1,0 +1,87 @@
+/* Okular (okular.git shell/ + part/: part.rc main tool bar, Sidebar, ThumbnailList, TOC, PageView).
+ * Measured on reference/apps/okular-thumbnails.png and okular-document.png (1100x700 client). */
+
+/* ---- Menu bar + main tool bar ---------------------------------------------------------------- */
+.okular .hdr { flex: none; background: var(--bg); }
+.okular .k-menubar { height: 30px; padding: 0; }
+.okular .tools { display: flex; align-items: center; height: 46px; padding: 1px 6px 0 7px; flex: none; border-bottom: 1px solid var(--separator); }
+.okular .tools .k-toolbutton { height: 32px; gap: 4px; }
+.okular .tools .k-toolbutton.icon-only { width: 34px; padding: 0; }
+.okular .tools .k-toolbutton.icon-only.sidebar { width: 32px; }
+.okular .tools .k-toolbutton.disabled k-icon { opacity: .35; }
+.okular .tools .sep { width: 1px; height: 34px; background: var(--separator); margin: 0 3px 0 5px; flex: none; }
+.okular .tools .spacer { flex: 1; }
+/* KActionMenu / ToggleActionMenu with a popup: the arrow gets its own section */
+.okular .tools .arrow { width: 20px; align-self: stretch; display: flex; align-items: center; justify-content: center; margin-left: 1px; margin-right: -8px; }
+.okular .tools .arrow::before { content: ""; width: 6.5px; height: 6.5px; border-right: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+/* zoom: editable KSelectAction combo (line-edit look) */
+.okular .tools .zoom { width: 91px; height: 32px; margin-right: 1px; padding: 0 0 0 7px; justify-content: space-between; }
+.okular .tools .zoom .arrow { margin: 0; }
+/* page number: MiniBar (go-up | page field "of N" | go-down) */
+.okular .tools .pagefield { width: 34px; height: 32px; justify-content: center; padding: 0; margin: 0 8px 0 7px; }
+.okular .tools .of { margin-right: 14px; }
+.okular .tools .of b { font-weight: 400; margin-left: 15px; }
+
+.okular .main { flex: 1; display: flex; min-height: 0; }
+
+/* ---- Side bar: QTabWidget in document mode with expanding tabs, icons only (22px) ------------ */
+.okular .side { width: 201px; flex: none; display: flex; flex-direction: column; border-right: 1px solid var(--outline); }
+
+/* panel: KTitleWidget level 4, search line, list in a rounded frame */
+.okular .ptitle { text-align: center; font-size: calc(var(--font-size) * var(--k-heading-4)); height: 35px; line-height: 38px; flex: none; }
+.okular .psearch { display: flex; align-items: center; gap: 0; margin: 0 6px 0 6px; flex: none; }
+.okular .psearch .k-textfield { flex: 1; height: 32px; padding-left: 7px; }
+.okular .psearch .filter { width: 31px; display: flex; justify-content: center; }
+.okular .plist { flex: 1; min-height: 0; margin: 6px 6px 6px 6px; border: 1px solid var(--outline); border-radius: var(--breeze-frame-frame-radius);
+  background: var(--view-background-normal); color: var(--view-foreground-normal); position: relative; overflow: hidden; }
+
+/* ThumbnailList: thumbnails with a 1px black frame and a 1px right/bottom shadow, page number under
+   each; the current page gets the Highlight background; the visible area is darkened with a
+   yellow frame (ThumbnailWidget's own colors). */
+.okular .thumbs { position: absolute; left: 1px; top: 1px; right: 22px; }
+.okular .thumb { position: relative; padding: 7px 0 0 0; height: 241px; }
+.okular .thumb.cur { background: var(--hl); color: var(--hl-fg); }
+.okular .thumb .tp { position: relative; margin-left: 7px; width: 149px; height: 210px; border: 1px solid #000; box-shadow: 1px 1px 0 rgb(160,160,164) /* Qt::gray */; overflow: hidden; background: #fff; }
+.okular .thumb .tp > .page { transform: scale(0.1693); transform-origin: 0 0; position: absolute; left: 0; top: 0; }
+.okular .thumb .vis { position: absolute; left: 0; right: 0; top: 0; border: 1px solid rgb(255,255,0,.8); background: rgb(0 0 0 / .39); }
+.okular .thumb .num { text-align: center; width: 163px; margin-top: 4px; }
+.okular .plist .vsb { position: absolute; right: 7px; top: 5px; width: 8px; height: 207px; border-radius: 4px;
+  background: color-mix(in srgb, var(--view-background-normal), var(--fg) 25%); }
+
+/* TOC: tree with alternating rows, branch lines, bold current entry, page numbers on the right */
+.okular .toc { position: absolute; left: 1px; right: 1px; top: 0; }
+.okular .toc { --branch: color-mix(in srgb, var(--view-background-normal), var(--view-foreground-normal) 25%); }
+.okular .toc > div { height: 18px; display: flex; align-items: center; padding: 1px 3px 0 23px; position: relative; }
+.okular .toc > div:nth-child(even) { background: var(--view-background-alternate); }
+.okular .toc > div::before { content: ""; position: absolute; left: 9px; top: 0; bottom: 0; border-left: 1px solid var(--branch); }
+.okular .toc > div:last-child::before { bottom: 50%; }
+.okular .toc > div::after { content: ""; position: absolute; left: 9px; width: 11px; top: 50%; border-top: 1px solid var(--branch); }
+.okular .toc > div > span:first-child { flex: 1; }
+.okular .toc > div.cur { font-weight: 700; }
+
+/* ---- Page view ------------------------------------------------------------------------------- */
+.okular .pview { flex: 1; min-width: 0; position: relative; overflow: hidden; background: var(--shade-dark); }
+/* PageView::drawDocumentRect: black outline, then a 2px right/bottom shadow of background * 1/3, 2/3 */
+.okular .pview > .page { position: absolute; left: 2px; top: 1px; border: 1px solid #000;
+  box-shadow: 1px 0 0 color-mix(in srgb, var(--shade-dark) 33.3%, black), 2px 0 0 color-mix(in srgb, var(--shade-dark) 66.7%, black); }
+.okular .pview .vsb { position: absolute; right: 0; top: 0; bottom: 0; width: 21px; background: var(--view-background-normal);
+  border-left: 1px solid color-mix(in srgb, var(--view-background-normal), var(--fg) 15%); }
+.okular .pview .vsb > i { position: absolute; left: 6px; top: 3px; width: 8px; height: 56px; border-radius: 4px;
+  background: color-mix(in srgb, var(--hl) 40%, var(--view-background-normal)); }
+
+/* ---- Document pages (document content: A4 at "Fit Width", 1.4655 px/pt) ----------------------- */
+.page { width: 872px; height: 1233px; background: #fff; color: #000; position: relative; box-sizing: content-box; }
+.page .pc { position: absolute; left: 116px; top: 0; width: 600px; font: 16.1px/22px "Liberation Serif", "Nimbus Roman", serif; }
+.page h1 { font: 700 41px/1 "Liberation Sans", "Nimbus Sans", sans-serif; margin: 0; position: absolute; top: 140px; white-space: nowrap; }
+.page .sub { font: 19px/1 "Liberation Sans", "Nimbus Sans", sans-serif; color: #808080; position: absolute; top: 198px; white-space: nowrap; }
+.page h2 { font: 700 27.5px/1 "Liberation Sans", "Nimbus Sans", sans-serif; margin: 0; position: absolute; white-space: nowrap; letter-spacing: -0.5px; }
+.page .flow { position: absolute; left: 0; width: 600px; }
+.page p { margin: 0 0 13px; white-space: nowrap; }
+.page .fig { position: absolute; display: flex; align-items: flex-end; gap: 33px; height: 214px; }
+.page .fig > i { width: 55px; background: #3daee9; display: block; }
+.page .cap { position: absolute; font: 13px/1 "Liberation Sans", "Nimbus Sans", sans-serif; color: #444; }
+.page .folio { position: absolute; left: 0; right: 0; bottom: 70px; text-align: center; font: 13px/1 "Liberation Serif", serif; color: #444; }
+/* MenuButtonPopup (ToggleActionMenu): the arrow is a separate section of the button */
+.okular .tools .k-toolbutton.mbp { margin-left: 2px; }
+.okular .tools .k-toolbutton.mbp .arrow { margin-left: 5.5px; margin-right: -10px; }
+.okular .tools .sep.end { margin-left: 7px; }

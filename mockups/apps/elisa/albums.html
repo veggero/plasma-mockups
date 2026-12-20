@@ -1,0 +1,81 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Elisa: Albums</title>
+<meta name="mockup-size" content="1164x792">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/elisa-albums.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+<style>
+  .elisa { --content-h: 700px; --hb-cover: 97px; --playlist-w: 180px; }
+</style>
+</head><body>
+<div class="k-stage">
+<k-window class="elisa" title="Elisa" icon="elisa" w="1100" h="728">
+  <div class="headerbar idle">
+    <!-- nothing playing: no background image, the application icon in place of the cover, no track text -->
+    <div class="content">
+      <k-icon class="appicon" name="media-default-album" size="97"></k-icon>
+    </div>
+    <div class="player cs-header">
+      <span class="k-toolbutton icon-only"><k-icon name="draw-arrow-down" size="22"></k-icon></span>
+      <span class="k-toolbutton icon-only disabled"><k-icon name="media-skip-backward" size="22"></k-icon></span>
+      <span class="k-toolbutton icon-only disabled"><k-icon name="media-playback-start" size="22"></k-icon></span>
+      <span class="k-toolbutton icon-only disabled"><k-icon name="media-skip-forward" size="22"></k-icon></span>
+      <div class="duration"><span class="time"></span><div class="k-slider disabled" style="--value:0%"><span class="handle"></span></div><span class="time"></span></div>
+      <span class="k-toolbutton icon-only"><k-icon name="audio-volume-high" size="22"></k-icon></span>
+      <div class="k-slider volume" style="--value:100%"><span class="handle"></span></div>
+      <div class="modes">
+        <span class="k-toolbutton icon-only menu"><k-icon name="media-playlist-no-shuffle-symbolic" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only menu"><k-icon name="media-repeat-none" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="open-menu-symbolic" size="22"></k-icon></span>
+      </div>
+    </div>
+  </div>
+  <div class="body">
+    <div class="views cs-view">
+      <div class="k-delegate"><k-icon name="view-media-lyrics" size="22"></k-icon>Now Playing</div>
+      <div class="k-delegate"><k-icon name="media-playlist-play" size="22"></k-icon>Recently Played</div>
+      <div class="k-delegate"><k-icon name="view-media-playcount" size="22"></k-icon>Frequently Played</div>
+      <div class="k-delegate selected"><k-icon name="view-media-album-cover" size="22"></k-icon>Albums</div>
+      <div class="k-delegate"><k-icon name="view-media-artist" size="22"></k-icon>Artists</div>
+      <div class="k-delegate"><k-icon name="view-media-track" size="22"></k-icon>Tracks</div>
+      <div class="k-delegate"><k-icon name="view-media-genre" size="22"></k-icon>Genres</div>
+      <div class="k-delegate"><k-icon name="folder" size="22"></k-icon>Files</div>
+      <div class="k-delegate"><k-icon name="radio" size="22"></k-icon>Radio Stations</div>
+    </div>
+    <div class="split"></div>
+    <div class="main">
+      <div class="navbar row">
+        <span class="title grow">Albums</span>
+        <span class="k-toolbutton"><k-icon name="view-sort" size="22"></k-icon>Sort: Title<span class="k-arrow-down"></span></span>
+        <span class="k-toolbutton icon-only"><k-icon name="list-add" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="media-playback-start" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="media-playlist-append-next" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="view-list-details-symbolic" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="search" size="22"></k-icon></span>
+      </div>
+      <div class="k-separator h"></div>
+      <div class="grid cs-view">
+        <div class="album"><div class="cover art-harbour"><span class="lbl">Harbour Songs</span></div><span class="name">Harbour Songs</span><span class="artist">The Lighthouse Keepers</span></div>
+        <div class="album"><div class="cover art-harbour"><span class="lbl">Harbour Songs</span></div><span class="name">Signal</span><span class="artist">Neon Fields</span></div>
+      </div>
+    </div>
+    <div class="split"></div>
+    <div class="playlist cs-view">
+      <div class="navbar row">
+        <span class="title">Playlist</span>
+        <span class="k-toolbutton icon-only disabled"><k-icon name="media-track-show-active" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="22"></k-icon></span>
+      </div>
+      <div class="k-separator h"></div>
+      <div class="list">
+        <div class="k-placeholder"><k-icon name="view-media-playlist" size="96"></k-icon><span class="k-heading l1">Playlist is empty</span><span class="explanation">Add some songs to get started. You can browse your music using the views on the left.</span></div>
+      </div>
+      <div class="barfooter"><span class="grow">0 tracks, &nbsp;total</span></div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Traffic cone in the style of the VLC app icon (drawn for the mockups) -->
+  <defs>
+    <linearGradient id="c" x1="0" x2="1"><stop offset="0" stop-color="#e86a00"/><stop offset=".45" stop-color="#ff9a1f"/><stop offset="1" stop-color="#d95a00"/></linearGradient>
+    <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#d0570a"/><stop offset=".5" stop-color="#f7861d"/><stop offset="1" stop-color="#c44e06"/></linearGradient>
+    <pattern id="s" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#e9e9e9"/><rect width="1" height="1" fill="#bdbdbd"/><rect x="1" y="1" width="1" height="1" fill="#c8c8c8"/></pattern>
+  </defs>
+  <path d="M5 40.5h38l-2.5 4.5h-33z" fill="url(#b)"/>
+  <path d="M21 3h6l13 37.5H8z" fill="url(#c)"/>
+  <path d="M18.1 12.5h11.8l2.6 8H15.5z" fill="url(#s)"/>
+  <path d="M14 25.5h20l3 9H11z" fill="url(#s)"/>
+  <path d="M21 3h6l1 3h-8z" fill="#ffb347" opacity=".7"/>
+</svg>

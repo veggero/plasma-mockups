@@ -1,0 +1,71 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>System Settings: Display Configuration</title>
+<meta name="mockup-size" content="994x742">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/systemsettings-display.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="ss" title="Display Configuration — System Settings" icon="systemsettings" w="930" h="678">
+  <div class="ss-body">
+    <div class="ss-side cs-view">
+      <div class="ss-head cs-header">
+        <span class="k-toolbutton back"><k-icon name="go-previous" size="22"></k-icon>Back</span>
+        <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+      </div>
+      <div class="ss-list">
+        <div class="items">
+          <div class="k-delegate selected solid hover"><k-icon name="preferences-desktop-display-randr" size="22"></k-icon><span class="label">Display Configuration</span></div>
+          <div class="k-delegate"><k-icon name="redshift-status-on" size="22"></k-icon><span class="label">Night Light</span></div>
+          <div class="k-delegate"><k-icon name="preferences-desktop-gestures-screenedges" size="22"></k-icon><span class="label">Screen Edges</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ss-page">
+      <div class="k-pageheader cs-header"><span class="title">Display Configuration</span></div>
+      <div class="ss-content">
+        <div class="scroll display">
+          <div class="ss-form">
+            <div class="label">Resolution:</div>
+            <div class="field">1280 × 800 (16:10)<span class="k-toolbutton icon-only help-btn"><k-icon name="help-contextual" size="22"></k-icon></span></div>
+
+            <div class="label">Scale:</div>
+            <div class="field scale">
+              <div class="slider">
+                <div class="k-slider ticks" style="--value:20%"><span class="handle"></span><span class="tickmarks"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+              </div>
+              <span class="k-spinbox"><span>100%</span><span class="arrows"><span class="up"></span><span class="down"></span></span></span>
+            </div>
+
+            <div class="label orient-label">Orientation:</div>
+            <div class="field orient">
+              <span class="k-toolbutton checked"><k-icon name="tv" size="32"></k-icon></span>
+              <span class="k-toolbutton"><k-icon class="r90" name="tv" size="32"></k-icon></span>
+              <span class="k-toolbutton"><k-icon class="r180" name="tv" size="32"></k-icon></span>
+              <span class="k-toolbutton"><k-icon class="r270" name="tv" size="32"></k-icon></span>
+            </div>
+
+            <div class="label">Refresh rate:</div>
+            <div class="field">60.00 Hz<span class="k-toolbutton icon-only help-btn"><k-icon name="help-contextual" size="22"></k-icon></span></div>
+
+            <div class="sep"></div>
+
+            <div class="label">Screen tearing:</div>
+            <div class="field"><span class="k-check on">Allow in fullscreen windows</span><span class="k-toolbutton icon-only help-btn"><k-icon name="help-contextual" size="22"></k-icon></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="ss-footer">
+        <span class="k-button disabled"><k-icon name="edit-undo" size="16"></k-icon>Reset</span>
+        <span class="spacer"></span>
+        <span class="k-button disabled"><k-icon name="dialog-ok-apply" size="16"></k-icon>Apply</span>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>System Settings: Quick Settings</title>
+<meta name="mockup-size" content="994x742">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/systemsettings-home.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="ss" title="Quick Settings — System Settings" icon="systemsettings" w="930" h="678">
+  <div class="ss-body">
+    <div class="ss-side cs-view">
+      <div class="ss-head cs-header">
+        <span class="k-textfield focus"><k-icon name="search" size="16"></k-icon><span class="grow placeholder">Search…</span></span>
+        <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+      </div>
+      <div class="ss-list">
+        <div class="items">
+          <div class="k-delegate selected solid"><k-icon name="preferences-desktop" size="22"></k-icon><span class="label">Quick Settings</span></div>
+          <div class="k-section-header"><span class="label">Input &amp; Output</span></div>
+          <div class="k-delegate"><k-icon name="preferences-desktop-keyboard" size="22"></k-icon><span class="label">Keyboard</span><k-icon class="arrow" name="go-next-symbolic" size="16"></k-icon></div>
+          <div class="k-delegate"><k-icon name="preferences-desktop-touchscreen" size="22"></k-icon><span class="label">Touchscreen</span></div>
+          <div class="k-delegate"><k-icon name="preferences-desktop-sound" size="22"></k-icon><span class="label">Sound</span></div>
+          <div class="k-delegate"><k-icon name="preferences-desktop-display" size="22"></k-icon><span class="label">Display &amp; Monitor</span><k-icon class="arrow" name="go-next-symbolic" size="16"></k-icon></div>
+          <div class="k-delegate"><k-icon name="preferences-desktop-accessibility" size="22"></k-icon><span class="label">Accessibility</span></div>
+          <div class="k-section-header"><span class="label">Connected Devices</span></div>
+          <div class="k-delegate"><k-icon name="preferences-system-bluetooth" size="22"></k-icon><span class="label">Bluetooth</span><span class="k-switch on"></span></div>
+          <div class="k-delegate"><k-icon name="preferences-system-disks" size="22"></k-icon><span class="label">Disks &amp; Cameras</span></div>
+          <div class="k-delegate"><k-icon name="preferences-desktop-thunderbolt" size="22"></k-icon><span class="label">Thunderbolt</span></div>
+          <div class="k-delegate"><k-icon name="preferences-devices-printer" size="22"></k-icon><span class="label">Printers</span></div>
+          <div class="k-section-header"><span class="label">Networking</span></div>
+          <div class="k-delegate"><k-icon name="preferences-system-network" size="22"></k-icon><span class="label">Wi-Fi &amp; Internet</span><k-icon class="arrow" name="go-next-symbolic" size="16"></k-icon></div>
+          <div class="k-delegate"><k-icon name="preferences-online-accounts" size="22"></k-icon><span class="label">Online Accounts</span></div>
+          <div class="k-section-header"><span class="label">Appearance &amp; Style</span></div>
+          <div class="k-delegate"><k-icon name="preferences-desktop-wallpaper" size="22"></k-icon><span class="label">Wallpaper</span></div>
+          <div class="k-delegate"><k-icon name="preferences-desktop-theme-global" size="22"></k-icon><span class="label">Colors &amp; Themes</span><k-icon class="arrow" name="go-next-symbolic" size="16"></k-icon></div>
+        </div>
+        <div class="k-scrollbar shown" style="--top:3px; --len:195px"><div class="handle"></div></div>
+      </div>
+    </div>
+
+    <div class="ss-page">
+      <div class="k-pageheader cs-header"><span class="title">Quick Settings</span></div>
+      <div class="ss-content">
+        <div class="scroll landing">
+          <div class="ss-form">
+            <div class="group">Theme</div>
+            <div class="wide themes">
+              <div class="lnf light">
+                <div class="box"><div class="shot"><img src="images/breeze-preview.png" alt=""></div><div class="indicator"><k-icon name="arrow-down" size="16"></k-icon></div></div>
+                <span>Breeze</span>
+              </div>
+              <div class="lnf dark">
+                <div class="box"><div class="shot"><img src="images/breezedark-preview.png" alt=""></div><div class="indicator"><k-icon name="arrow-down" size="16"></k-icon></div></div>
+                <span>Breeze Dark</span>
+              </div>
+              <div class="lnf">
+                <div class="box noindicator"><div class="shot"><div class="split"><img src="images/breeze-preview.png" alt=""><img class="dark" src="images/breezedark-preview.png" alt=""><k-icon name="lighttable" size="22"></k-icon></div></div></div>
+                <span>Automatic</span>
+              </div>
+            </div>
+            <div class="group">More appearance settings</div>
+            <div class="wide">
+              <span class="k-button kcm-button"><k-icon name="preferences-desktop-wallpaper" size="16"></k-icon>Wallpaper</span>
+              <span class="k-button kcm-button"><k-icon name="preferences-desktop-theme-global" size="16"></k-icon>Global Theme</span>
+            </div>
+
+            <div class="group new">Behavior</div>
+            <div class="label top">Animation speed:</div>
+            <div class="slider-col">
+              <div class="k-slider ticks" style="--value:50%"><span class="handle"></span><span class="tickmarks"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div>
+              <div class="ends"><span>Slow</span><span>Instant</span></div>
+            </div>
+            <div class="label" style="margin-top: calc(var(--k-large-spacing) + 5px)">Clicking files or folders:</div>
+            <div class="field" style="margin-top: calc(var(--k-large-spacing) + 5px)"><span class="k-radio on">Selects them</span></div>
+            <div class="sub">Open by double-clicking instead</div>
+            <div class="field"><span class="k-radio">Opens them</span></div>
+            <div class="sub">Select by clicking on item's selection marker</div>
+            <div class="wide" style="margin-top: var(--k-large-spacing)">
+              <span class="k-button kcm-button"><k-icon name="preferences-desktop" size="16"></k-icon>General Behavior</span>
+              <span class="k-button kcm-button"><k-icon name="preferences-system-windows-actions" size="16"></k-icon>Window Behavior</span>
+            </div>
+
+            <div class="group mid">Most used pages</div>
+            <div class="wide">
+              <span class="k-button kcm-button"><k-icon name="preferences-desktop-theme-global" size="16"></k-icon>Global Theme</span>
+              <span class="k-button kcm-button"><k-icon name="preferences-system-users" size="16"></k-icon>Users</span>
+            </div>
+          </div>
+        </div>
+        <div class="k-scrollbar shown" style="--top:3px; --len:476px"><div class="handle"></div></div>
+      </div>
+      <div class="ss-footer">
+        <span class="k-button disabled"><k-icon name="edit-undo" size="16"></k-icon>Reset</span>
+        <span class="spacer"></span>
+        <span class="k-button disabled"><k-icon name="dialog-ok-apply" size="16"></k-icon>Apply</span>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

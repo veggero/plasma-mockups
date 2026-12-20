@@ -1,0 +1,89 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>KTorrent: torrent list</title>
+<meta name="mockup-size" content="1164x792">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/ktorrent-main.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="kt qtwidgets" title="All Torrents — KTorrent" icon="ktorrent" w="1100" h="728">
+  <div class="tools cs-header">
+    <div class="k-menubar"><span>File</span><span>Edit</span><span>View</span><span>Torrents</span><span>Settings</span><span>Help</span></div>
+    <div class="k-toolbar">
+      <span class="k-toolbutton checked"><k-icon name="torrents" size="22"></k-icon>Torrents</span>
+      <span class="k-toolbutton"><k-icon name="plugins" size="22"></k-icon>Plugins</span>
+      <span class="sep"></span>
+      <span class="k-toolbutton"><k-icon name="document-new" size="22"></k-icon>New</span>
+      <span class="k-toolbutton"><k-icon name="document-open" size="22"></k-icon>Open</span>
+      <span class="k-toolbutton"><k-icon name="document-open-remote" size="22"></k-icon>Open URL</span>
+      <span class="k-toolbutton"><k-icon name="view-filter" size="22"></k-icon>IP Filter</span>
+      <span class="gap"></span>
+      <span class="k-toolbutton checked"><k-icon name="view-list-tree" size="22"></k-icon>Group View</span>
+      <span class="sep"></span>
+      <span class="k-toolbutton off"><k-icon name="kt-start" size="22"></k-icon>Start</span>
+      <span class="k-toolbutton off"><k-icon name="media-playback-pause" size="22"></k-icon>Pause</span>
+      <span class="k-toolbutton off"><k-icon name="kt-stop" size="22"></k-icon>Stop</span>
+      <span class="k-toolbutton off"><k-icon name="kt-remove" size="22"></k-icon>Remove</span>
+      <span class="grow"></span>
+      <span class="k-toolbutton icon-only ext"><k-icon name="arrow-right" size="22"></k-icon></span>
+    </div>
+  </div>
+  <div class="upper">
+    <div class="groups cs-view">
+      <div class="k-treerow g"><k-icon name="folder" size="16"></k-icon>All Torrents (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch item sib children open"></i><k-icon name="network-connect" size="16"></k-icon>Active Torrents (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch line"></i><i class="k-branch item sib"></i><k-icon name="go-down" size="16"></k-icon>Active Downloads (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch line"></i><i class="k-branch item"></i><k-icon name="go-up" size="16"></k-icon>Active Uploads (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch item sib children open"></i><k-icon name="go-down" size="16"></k-icon>Downloads (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch line"></i><i class="k-branch item sib"></i><k-icon name="kt-stop" size="16"></k-icon>Not Running Downloads (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch line"></i><i class="k-branch item"></i><k-icon name="kt-start" size="16"></k-icon>Running Downloads (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch item sib children open"></i><k-icon name="go-up" size="16"></k-icon>Uploads (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch line"></i><i class="k-branch item sib"></i><k-icon name="kt-stop" size="16"></k-icon>Not Running Uploads (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch line"></i><i class="k-branch item"></i><k-icon name="kt-start" size="16"></k-icon>Running Uploads (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch item sib children open"></i><k-icon name="network-disconnect" size="16"></k-icon>Passive Torrents (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch line"></i><i class="k-branch item sib"></i><k-icon name="go-down" size="16"></k-icon>Passive Downloads (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch line"></i><i class="k-branch item"></i><k-icon name="go-up" size="16"></k-icon>Passive Uploads (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch item sib"></i><k-icon name="application-x-bittorrent" size="16"></k-icon>Ungrouped Torrents (0/0)</div>
+      <div class="k-treerow g"><i class="k-branch item"></i><k-icon name="folder" size="16"></k-icon>Custom Groups</div>
+    </div>
+    <div class="viewpart">
+      <div class="switcher">
+        <span class="k-button icon-only"><k-icon name="list-add" size="16"></k-icon></span>
+        <span class="k-button icon-only disabled"><k-icon name="preferences-other" size="16"></k-icon></span>
+        <span class="k-toolbutton checked"><k-icon name="folder" size="22"></k-icon>All Torrents 0/0</span>
+        <span class="k-toolbutton"><k-icon name="go-down" size="22"></k-icon>Downloads 0/0</span>
+        <span class="k-toolbutton"><k-icon name="go-up" size="22"></k-icon>Uploads 0/0</span>
+        <span class="grow"></span>
+        <span class="k-button icon-only"><k-icon name="list-remove" size="16"></k-icon></span>
+      </div>
+      <div class="view cs-view">
+<div class="k-header"><span class="sorted">Name</span><span>Downloaded</span><span>Session Downloaded</span><span>Size</span><span>Left</span><span>Uploaded</span><span>Session Uploaded</span><span>Down Speed</span><span>Up Speed</span><span>Time Left</span><span>Seeders</span><span>Leechers</span><span>% Complete</span></div>
+<div class="rows"></div>
+<div class="hscroll"><span class="handle"></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="toolview">
+    <div class="k-toolbar tabs">
+      <span class="k-toolbutton"><k-icon name="kt-queue-manager" size="22"></k-icon>Queue Manager</span>
+      <span class="k-toolbutton"><k-icon name="kt-magnet" size="22"></k-icon>Magnet Downloader</span>
+      <span class="k-toolbutton"><k-icon name="dialog-information" size="22"></k-icon>Status</span>
+      <span class="k-toolbutton"><k-icon name="folder" size="22"></k-icon>Files</span>
+      <span class="k-toolbutton"><k-icon name="network-server" size="22"></k-icon>Webseeds</span>
+      <span class="k-toolbutton"><k-icon name="system-users" size="22"></k-icon>Peers</span>
+      <span class="k-toolbutton"><k-icon name="kt-chunks" size="22"></k-icon>Chunks</span>
+      <span class="k-toolbutton"><k-icon name="network-server" size="22"></k-icon>Trackers</span>
+    </div>
+  </div>
+  <div class="k-statusbar">
+    <span class="grow"></span>
+    <span>DHT: off</span>
+    <span>Speed down: 0 B/s / up: 0 B/s</span>
+    <span>Transferred down: 0 B / up: 0 B</span>
+  </div>
+</k-window>
+</div>
+</body></html>

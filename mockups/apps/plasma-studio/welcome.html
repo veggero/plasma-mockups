@@ -1,0 +1,120 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Plasma Studio: Welcome</title>
+<meta name="mockup-size" content="1504x992">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/plasma-studio-welcome.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage" style="--screen-w:1504px; --screen-h:992px">
+<k-window class="ps" title="Welcome — Plasma Studio" icon="love.nicco.plasmastudio" w="1440" h="928">
+<div class="welcome">
+  <div class="rail cs-view">
+    <div class="brand"><img src="media/logo.png" alt=""><div><div class="name">Plasma Studio</div><div class="ver">Version 0.0.13</div></div></div>
+    <div class="ri"><span class="k-item selected solid"><k-icon name="go-home" size="16"></k-icon>Home</span></div>
+    <div class="ri"><span><k-icon name="document-open-recent" size="16"></k-icon>Recent</span></div>
+    <div class="ri"><span><k-icon name="view-list-icons" size="16"></k-icon>Templates</span></div>
+    <div class="ri"><span><k-icon name="help-contents" size="16"></k-icon>Learn</span></div>
+    <div class="ri"><span><k-icon name="plugins" size="16"></k-icon>Node plugins</span></div>
+    <div class="gap"></div>
+    <div class="ri"><span><k-icon name="configure" size="16"></k-icon>Settings</span></div>
+    <div class="ri"><span><k-icon name="help-about" size="16"></k-icon>About &amp; donate</span></div>
+  </div>
+
+  <div class="page">
+    <div class="titlerow"><h1>New project</h1><span class="k-button"><k-icon name="document-open" size="16"></k-icon>Open…</span></div>
+
+    <!-- TemplateCard x10: TemplateArt is drawn in a 176x104 box scaled to fit (views/Welcome/TemplateArt.qml) -->
+    <div class="templates">
+      <div class="wcard"><div class="art"><svg viewBox="0 0 176 104">
+        <path d="M51 16H125A3 3 0 0 1 128 19V85A3 3 0 0 1 125 88H51A3 3 0 0 1 48 85V19A3 3 0 0 1 51 16Z" fill="var(--view-background-normal)" stroke="var(--ps-view-28)" stroke-dasharray="4 3"/>
+        <path d="M88 42v20M78 52h20" stroke="var(--view-foreground-inactive)" stroke-width="2"/></svg></div>
+        <div class="texts"><div class="tname">Empty canvas</div></div></div>
+      <div class="wcard"><div class="art"><svg viewBox="0 0 176 104">
+        <defs><linearGradient id="gv"><stop offset="0" stop-color="#1f3348"/><stop offset="1" stop-color="#34597a"/></linearGradient></defs>
+        <rect x="18" y="14" width="140" height="62" rx="3" fill="url(#gv)"/><circle cx="60" cy="42" r="14" fill="#f5b041"/>
+        <rect x="18" y="82" width="46" height="10" rx="2" fill="#3daee9"/><rect x="66" y="82" width="58" height="10" rx="2" fill="#3daee9" opacity=".7"/>
+        <rect x="126" y="82" width="32" height="10" rx="2" fill="#27ae60" opacity=".8"/></svg></div>
+        <div class="texts"><div class="tname">Video</div><div class="tline">4K</div></div></div>
+      <div class="wcard"><div class="art"><svg viewBox="0 0 176 104">
+        <defs><linearGradient id="gr" x2="0" y2="1"><stop offset="0" stop-color="#b9c3b0"/><stop offset="1" stop-color="#6f7d68"/></linearGradient>
+        <clipPath id="cr"><rect x="64" y="8" width="48" height="86" rx="4"/></clipPath></defs>
+        <rect x="64" y="8" width="48" height="86" rx="4" fill="url(#gr)"/>
+        <g clip-path="url(#cr)"><circle cx="88" cy="42" r="10" fill="#d8a98b"/><rect x="76" y="30" width="24" height="9" rx="4" fill="#5a4031"/><rect x="71" y="55" width="34" height="50" rx="12" fill="#3d6b4f"/></g>
+        <rect x="70" y="68" width="36" height="8" rx="3" fill="#111" opacity=".8"/><rect x="74" y="71" width="28" height="2" fill="#fff" opacity=".8"/></svg></div>
+        <div class="texts"><div class="tname">Vertical video</div><div class="tline">9:16</div></div></div>
+      <div class="wcard"><div class="art"><svg viewBox="0 0 176 104">
+        <defs><linearGradient id="gp" x2="0" y2="1"><stop offset="0" stop-color="#8fb8d8"/><stop offset=".7" stop-color="#e8d6b0"/></linearGradient></defs>
+        <rect x="30" y="10" width="116" height="84" fill="url(#gp)"/><circle cx="114" cy="36" r="9" fill="#fff4d6"/>
+        <path d="M30 94 60 60 86 80 112 50 146 94Z" fill="#4f6b3a"/><path d="M30 94 52 74 70 86 96 70 146 94Z" fill="#2f4a2a"/>
+        <rect x="118" y="16" width="22" height="14" rx="2" fill="rgba(0,0,0,.55)"/><text x="129" y="26" fill="#fff" font-size="8" text-anchor="middle">RAW</text></svg></div>
+        <div class="texts"><div class="tname">Photo</div><div class="tline">Raw photo</div></div></div>
+      <div class="wcard"><div class="art"><svg viewBox="0 0 176 104">
+        <rect x="56.5" y="6.5" width="63" height="89" rx="2" fill="#f3f0e6" stroke="var(--ps-view-16)"/>
+        <rect x="62" y="12" width="52" height="78" fill="none" stroke="#138a5a" stroke-width="3"/>
+        <circle cx="76" cy="30" r="8" fill="#138a5a"/><rect x="88" y="22" width="18" height="16" fill="#f67400"/>
+        <path d="M68 52A10 10 0 0 1 88 52Z" fill="#e93a9a"/><rect x="90" y="44" width="16" height="8" rx="4" fill="#138a5a"/>
+        <rect x="66" y="66" width="44" height="6" fill="#232629"/><rect x="66" y="76" width="30" height="4" fill="#99aaaa"/></svg></div>
+        <div class="texts"><div class="tname">Print &amp; poster</div><div class="tline">A3</div></div></div>
+      <div class="wcard"><div class="art"><svg viewBox="0 0 176 104">
+        <path d="M24 76C60 10 110 100 152 30" fill="none" stroke="#f67400" stroke-width="2" stroke-dasharray="3 4"/>
+        <circle cx="24" cy="76" r="6" fill="#f67400" opacity=".35"/><circle cx="62" cy="44" r="7" fill="#f67400" opacity=".55"/>
+        <circle cx="104" cy="58" r="8" fill="#f67400" opacity=".75"/><circle cx="152" cy="30" r="10" fill="#f67400"/>
+        <path d="M40 94l4-4 4 4-4 4ZM88 94l4-4 4 4-4 4ZM136 94l4-4 4 4-4 4Z" fill="var(--view-foreground-neutral)"/></svg></div>
+        <div class="texts"><div class="tname">Motion graphics</div><div class="tline">Keyframes</div></div></div>
+      <div class="wcard"><div class="art"><svg viewBox="0 0 176 104" class="wave"></svg></div>
+        <div class="texts"><div class="tname">Podcast &amp; audio</div></div></div>
+      <div class="wcard"><div class="art"><svg viewBox="0 0 176 104">
+        <defs><linearGradient id="gl" x2="0" y2="1"><stop offset="0" stop-color="#99b0b0"/><stop offset="1" stop-color="#6f8888"/></linearGradient></defs>
+        <rect x="20" y="14" width="136" height="76" rx="4" fill="#1d2833"/><rect x="28" y="22" width="84" height="54" rx="2" fill="#2e4153"/>
+        <rect x="28" y="22" width="84" height="7" fill="#3daee9" opacity=".6"/><circle cx="130" cy="64" r="16" fill="url(#gl)"/>
+        <rect x="28" y="80" width="30" height="4" rx="2" fill="#da4453"/><circle cx="138" cy="24" r="4" fill="#da4453"/></svg></div>
+        <div class="texts"><div class="tname">Record &amp; stream</div></div></div>
+      <div class="wcard"><div class="art"><svg viewBox="0 0 176 104">
+        <ellipse cx="88" cy="96" rx="52" ry="5" fill="rgba(0,0,0,.12)"/>
+        <path d="M88 20 120 38 88 56 56 38Z" fill="#9d93ff"/><path d="M56 38 88 56 88 92 56 74Z" fill="#6c60e0"/><path d="M120 38 88 56 88 92 120 74Z" fill="#4c41b8"/></svg></div>
+        <div class="texts"><div class="tname">3D scene</div></div></div>
+      <div class="wcard"><div class="art"><svg viewBox="0 0 176 104">
+        <rect x="16" y="12" width="104" height="80" rx="3" fill="#141a2b"/>
+        <path d="M32 76 54 52 76 38" fill="none" stroke="#f9b937" stroke-width="1.5" stroke-dasharray="3 3" opacity=".6"/>
+        <circle cx="80" cy="35" r="7" fill="#f9b937"/><rect x="50" y="78" width="38" height="5" rx="2.5" fill="#3daee9"/>
+        <rect x="104.5" y="24.5" width="53" height="71" rx="5" fill="#f3f0e6" stroke="var(--ps-view-28)"/>
+        <path d="M109 25H153A4 4 0 0 1 157 29V36H105V29A4 4 0 0 1 109 25Z" fill="#3daee9"/>
+        <rect x="112" y="46" width="38" height="4" rx="2" fill="#99aaaa"/><rect x="112" y="55" width="26" height="4" rx="2" fill="#99aaaa"/>
+        <rect x="112" y="72" width="38" height="13" rx="3" fill="#3daee9"/>
+        <path d="M134 76 134 91 138 87.5 141 94 143.5 93 140.5 86.5 145.5 86.5Z" fill="#fff" stroke="#232629"/></svg></div>
+        <div class="texts"><div class="tname">Interactive</div><div class="tline">Apps and games</div></div></div>
+    </div>
+
+    <div class="dropzone"><svg class="dash"><rect x=".75" y=".75" rx="9.25" fill="none" stroke="var(--ps-win-28)" stroke-width="1.5" stroke-dasharray="4.5 3" style="width:calc(100% - 1.5px);height:calc(100% - 1.5px)"/></svg>
+      <k-icon name="document-import" size="22"></k-icon><span>Drop a file to start</span></div>
+
+    <div class="recent">
+      <div class="head"><h2>Recent projects</h2>
+        <span class="k-textfield"><k-icon name="search" size="16"></k-icon><span class="grow"><span class="placeholder">Search projects</span></span></span>
+        <span class="joined"><span class="on"><k-icon name="view-list-icons" size="16"></k-icon></span><span><k-icon name="view-list-details" size="16"></k-icon></span></span>
+      </div>
+      <div class="grid">
+        <div class="wcard"><div class="pic"><img class="thumb" src="media/thumb-demotimeline.png" alt=""></div>
+          <div class="rtexts"><div class="rname">DemoTimeline</div><div class="redit">Edited just now</div><div class="rdir">~/ps-demo</div></div></div>
+        <div class="wcard"><div class="pic"><k-icon name="text-x-qml" size="64"></k-icon><span class="pill"><k-icon name="security-medium" size="12"></k-icon>Safe Mode</span></div>
+          <div class="rtexts"><div class="rname">Paddle Game</div><div class="redit">Edited just now</div><div class="rdir">~/ps-demo</div></div></div>
+        <div class="wcard"><div class="pic"><k-icon name="text-x-qml" size="64"></k-icon><span class="pill"><k-icon name="security-medium" size="12"></k-icon>Safe Mode</span></div>
+          <div class="rtexts"><div class="rname">DemoComposition</div><div class="redit">Edited just now</div><div class="rdir">~/ps-demo</div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</k-window>
+</div>
+<script>
+// TemplateArt audioArt: 37 bars, h = 6 + |sin(i*0.7)*22 + sin(i*2.1)*10|
+const w = document.querySelector("svg.wave");
+let s = "";
+for (let i = 0; i < 37; i++) { const h = 6 + Math.abs(Math.sin(i * 0.7) * 22 + Math.sin(i * 2.1) * 10);
+  s += `<rect x="${14 + i * 4}" y="${52 - h}" width="2.4" height="${h * 2}" rx="1" fill="#27ae60"/>`; }
+w.innerHTML = s;
+</script>
+</body></html>

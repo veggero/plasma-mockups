@@ -1,0 +1,73 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>System Monitor: Processes</title>
+<meta name="mockup-size" content="1054x794">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/systemmonitor-processes.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window title="Processes — System Monitor" icon="utilities-system-monitor" w="990" h="730">
+  <div class="sm">
+    <aside class="drawer cs-view">
+      <div class="hdr cs-header">
+        <span class="k-toolbutton"><k-icon name="tools-symbolic" size="22"></k-icon>Tools<span class="k-arrow-down"></span></span>
+        <span class="grow"></span>
+        <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+      </div>
+      <div class="dlist">
+        <div class="act"><k-icon name="speedometer" size="22"></k-icon>Overview</div>
+        <div class="act"><k-icon name="applications-all-symbolic" size="22"></k-icon>Applications</div>
+        <div class="act"><k-icon name="office-chart-line" size="22"></k-icon>History</div>
+        <div class="act selected hover"><k-icon name="view-process-system" size="22"></k-icon>Processes</div>
+      </div>
+    </aside>
+    <div class="main pr">
+      <div class="hdr cs-header">
+        <span class="title">Processes</span>
+        <span class="k-textfield focus"><k-icon name="search" size="16"></k-icon><span class="grow"><span class="placeholder">Search…</span></span></span>
+        <span class="k-toolbutton disabled"><k-icon name="process-stop" size="22"></k-icon>End Process</span>
+        <span class="k-toolbutton icon-only checked"><k-icon name="view-list-details" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="view-list-tree" size="22"></k-icon></span>
+        <span class="k-toolbutton"><k-icon name="user" size="22"></k-icon>Show: Own Processes<span class="k-arrow-down"></span></span>
+        <span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="22"></k-icon></span>
+      </div>
+      <div class="page">
+        <div class="tface pr">
+          <div class="thead"><span class="c1">Name</span><span class="c2">CPU</span><span class="c3 sorted">Memory<k-icon name="arrow-down" size="16"></k-icon></span><span class="c4">Read</span><span class="c5">Write</span></div>
+          <div class="tbody cs-view">
+            <div class="rows">
+              <div class="trow"><span class="c1 name"><k-icon name="plasmashell" size="22"></k-icon>plasmashell</span><span class="c2"></span><span class="c3">193.0 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><k-icon name="plasmashell" size="22"></k-icon>plasma-systemmonitor</span><span class="c2">0.4%</span><span class="c3">149.8 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>kwin_wayland</span><span class="c2">0.1%</span><span class="c3">95.5 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><k-icon name="blueman" size="22"></k-icon>blueman-applet</span><span class="c2"></span><span class="c3">29.1 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><k-icon name="blueman" size="22"></k-icon>blueman-tray</span><span class="c2"></span><span class="c3">25.3 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>krdpserver</span><span class="c2"></span><span class="c3">25.3 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>kded6</span><span class="c2"></span><span class="c3">22.8 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>xdg-desktop-portal-kde</span><span class="c2"></span><span class="c3">10.8 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>pipewire-pulse</span><span class="c2"></span><span class="c3">10.2 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>org_kde_powerdevil</span><span class="c2"></span><span class="c3">9.8 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>xdg-desktop-portal-gtk</span><span class="c2"></span><span class="c3">7.4 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>ksystemstats</span><span class="c2"></span><span class="c3">7.1 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>baloo_file</span><span class="c2"></span><span class="c3">6.3 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>kactivitymanagerd</span><span class="c2"></span><span class="c3">6.1 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>dart:firmware-n</span><span class="c2"></span><span class="c3">5.5 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>xdg-desktop-portal</span><span class="c2"></span><span class="c3">4.5 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>startplasma-wayland</span><span class="c2"></span><span class="c3">4.3 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>kioworker</span><span class="c2"></span><span class="c3">4.0 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><k-icon name="ksmserver" size="22"></k-icon>ksmserver</span><span class="c2"></span><span class="c3">3.8 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>systemd</span><span class="c2"></span><span class="c3">2.9 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>wireplumber</span><span class="c2"></span><span class="c3">2.8 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              <div class="trow"><span class="c1 name"><span class="noicon"></span>pipewire</span><span class="c2"></span><span class="c3">2.6 MiB</span><span class="c4"></span><span class="c5"></span></div>
+            </div>
+            <div class="k-scrollbar shown"><div class="handle" style="--len:322px"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

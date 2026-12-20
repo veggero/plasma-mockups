@@ -1,0 +1,69 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Partition Manager: main window</title>
+<meta name="mockup-size" content="1164x792">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/partitionmanager-main.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="pm qtwidgets" title="/dev/nvme0n1 — KDE Partition Manager" icon="partitionmanager" w="1100" h="728">
+  <div class="tools cs-header">
+    <div class="k-menubar"><span>File</span><span>Edit</span><span>Device</span><span>Partition</span><span>Tools</span><span>Settings</span><span>Help</span></div>
+    <div class="k-toolbar">
+      <span class="k-toolbutton"><k-icon name="dialog-ok-apply" size="22"></k-icon>Apply</span>
+      <span class="k-toolbutton"><k-icon name="edit-undo" size="22"></k-icon>Undo</span>
+      <span class="k-toolbutton off"><k-icon name="document-new" size="22"></k-icon>New</span>
+      <span class="k-toolbutton"><k-icon name="arrow-right-double" size="22"></k-icon>Resize/Move</span>
+      <span class="k-toolbutton"><k-icon name="edit-delete" size="22"></k-icon>Delete</span>
+      <span class="k-toolbutton"><k-icon name="view-refresh" size="22"></k-icon>Refresh Devices</span>
+    </div>
+  </div>
+  <div class="main">
+    <div class="upper">
+      <div class="dock devices">
+        <div class="k-docktitle"><span class="title">Devices</span><span class="k-dockbutton float"></span><span class="k-dockbutton close"></span></div>
+        <div class="list cs-view">
+          <div class="dev k-item selected solid"><k-icon name="drive-harddisk" size="32"></k-icon><span class="ellipsis">Samsung SSD 980 PRO 1TB – 931.51 GiB (/dev/nvme0n1)</span></div>
+          <div class="dev k-item"><k-icon name="drive-removable-media-usb" size="32"></k-icon><span class="ellipsis">WD Elements 25A3 – 1.82 TiB (/dev/sda)</span></div>
+          <div class="dev k-item"><k-icon name="drive-removable-media-usb" size="32"></k-icon><span class="ellipsis">SanDisk Ultra Fit – 57.30 GiB (/dev/sdb)</span></div>
+        </div>
+      </div>
+      <div class="center">
+        <div class="graph">
+          <div class="part narrow" style="--c: var(--pm-fat32); --used: 5%; flex-grow: 0.6"><span>nvme0n1p1<br>600.00 MiB</span></div>
+          <div class="part narrow" style="--c: var(--pm-ext4); --used: 30%; flex-grow: 1"><span>nvme0n1p2<br>1.00 GiB</span></div>
+          <div class="part" style="--c: var(--pm-btrfs); --used: 40%; flex-grow: 600"><span>nvme0n1p3<br>600.00 GiB</span></div>
+          <div class="part narrow" style="--c: var(--pm-swap); --used: 100%; flex-grow: 16"><span>nvme0n1p4<br>16.00 GiB</span></div>
+          <div class="part active" style="--c: var(--pm-ntfs); --used: 58%; flex-grow: 150"><span>nvme0n1p5<br>150.00 GiB</span></div>
+          <div class="part unalloc" style="--c: var(--pm-unknown); flex-grow: 163.9"><span>unallocated<br>163.92 GiB</span></div>
+        </div>
+        <div class="tree cs-view">
+          <div class="k-header">
+            <span style="width:140px">Partition</span><span style="width:150px">Type</span><span style="width:120px">Mount Point</span><span style="width:80px">Label</span><span style="width:110px">Partition Name</span><span style="width:90px" class="r">Size</span><span style="width:90px" class="r">Used</span><span class="grow"></span>
+          </div>
+          <div class="rows">
+            <div class="row dev"><span class="c0" style="width:100%"><k-icon name="drive-harddisk" size="32"></k-icon>Samsung SSD 980 PRO 1TB – 931.51 GiB (/dev/nvme0n1)</span></div>
+            <div class="row"><span style="width:140px">/dev/nvme0n1p1</span><span style="width:150px"><i class="fs" style="--c: var(--pm-fat32)"></i>fat32</span><span style="width:120px"><k-icon name="object-locked" size="16"></k-icon>/boot/efi</span><span style="width:80px"></span><span style="width:110px" class="el">EFI System Partition</span><span style="width:90px" class="r">600.00 MiB</span><span style="width:90px" class="r">29.85 MiB</span></div>
+            <div class="row"><span style="width:140px">/dev/nvme0n1p2</span><span style="width:150px"><i class="fs" style="--c: var(--pm-ext4)"></i>ext4</span><span style="width:120px"><k-icon name="object-locked" size="16"></k-icon>/boot</span><span style="width:80px"></span><span style="width:110px"></span><span style="width:90px" class="r">1.00 GiB</span><span style="width:90px" class="r">307.42 MiB</span></div>
+            <div class="row"><span style="width:140px">/dev/nvme0n1p3</span><span style="width:150px"><i class="fs" style="--c: var(--pm-btrfs)"></i>btrfs</span><span style="width:120px"><k-icon name="object-locked" size="16"></k-icon>/, /home</span><span style="width:80px">fedora</span><span style="width:110px"></span><span style="width:90px" class="r">600.00 GiB</span><span style="width:90px" class="r">241.37 GiB</span></div>
+            <div class="row"><span style="width:140px">/dev/nvme0n1p4</span><span style="width:150px"><i class="fs" style="--c: var(--pm-swap)"></i>linuxswap</span><span style="width:120px"><k-icon name="object-locked" size="16"></k-icon>swap</span><span style="width:80px"></span><span style="width:110px"></span><span style="width:90px" class="r">16.00 GiB</span><span style="width:90px" class="r">16.00 GiB</span></div>
+            <div class="row k-item selected solid"><span style="width:140px">/dev/nvme0n1p5</span><span style="width:150px"><i class="fs" style="--c: var(--pm-ntfs)"></i>ntfs</span><span style="width:120px">/mnt/shared</span><span style="width:80px">Shared</span><span style="width:110px" class="el">Basic data partition</span><span style="width:90px" class="r">150.00 GiB</span><span style="width:90px" class="r">87.12 GiB</span></div>
+            <div class="row"><span style="width:140px">unallocated</span><span style="width:150px"><i class="fs" style="--c: var(--pm-unknown)"></i>unknown</span><span style="width:120px"></span><span style="width:80px"></span><span style="width:110px"></span><span style="width:90px" class="r">163.92 GiB</span><span style="width:90px" class="r">---</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="dock ops">
+      <div class="k-docktitle"><span class="title">Pending Operations</span><span class="k-dockbutton float"></span><span class="k-dockbutton close"></span></div>
+      <div class="list cs-view">
+        <div class="op"><k-icon name="arrow-right-double" size="16"></k-icon>Grow partition ‘/dev/nvme0n1p5’ from 120.00 GiB to 150.00 GiB</div>
+      </div>
+    </div>
+  </div>
+  <div class="k-statusbar">One pending operation</div>
+</k-window>
+</div>
+</body></html>

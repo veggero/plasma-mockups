@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Film strip with a download arrow (drawn for the mockups) -->
+  <rect x="4" y="9" width="40" height="32" rx="2" fill="#d93a2b"/>
+  <rect x="4" y="9" width="40" height="5" fill="#a8261b"/><rect x="4" y="36" width="40" height="5" fill="#a8261b"/>
+  <g fill="#f6d2a8"><rect x="7" y="10.5" width="3" height="2"/><rect x="13" y="10.5" width="3" height="2"/><rect x="19" y="10.5" width="3" height="2"/><rect x="26" y="10.5" width="3" height="2"/><rect x="32" y="10.5" width="3" height="2"/><rect x="38" y="10.5" width="3" height="2"/>
+  <rect x="7" y="37.5" width="3" height="2"/><rect x="13" y="37.5" width="3" height="2"/><rect x="19" y="37.5" width="3" height="2"/><rect x="26" y="37.5" width="3" height="2"/><rect x="32" y="37.5" width="3" height="2"/><rect x="38" y="37.5" width="3" height="2"/></g>
+  <path d="M20 16h8v8h5l-9 10-9-10h5z" fill="#fff4e0"/>
+</svg>

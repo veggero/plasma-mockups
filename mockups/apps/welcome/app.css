@@ -1,0 +1,32 @@
+/* Plasma Welcome Center (plasma-welcome: Kirigami.ApplicationWindow 36x32 gridUnits, Welcome.Page with a
+ * description header, footer ToolBar in the Header color set with Skip/Back, PageIndicator, Next). */
+.welcome .k-pageheader { padding-left: var(--k-grid-unit); padding-right: var(--k-medium-spacing); } /* ToolBarPageHeader rightPadding */
+.welcome .k-pageheader .title { line-height: 1; }
+.welcome .page { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 0 var(--k-grid-unit) var(--k-grid-unit); }
+/* Welcome.Page header: description label + topContent, padded by the page padding */
+.welcome .page > .desc { flex: none; padding: var(--k-grid-unit) 0; display: flex; flex-direction: column; }
+.welcome .page > .desc p { margin: 0; }
+.welcome .page > .desc p + p { margin-top: var(--line-height); }
+.welcome .k-urlbutton { align-self: flex-start; }
+.welcome .page > .desc .k-urlbutton { margin-top: calc(var(--k-large-spacing) + var(--k-medium-spacing) - 1px); }
+.welcome .page > .desc .k-urlbutton + .k-urlbutton { margin-top: calc(var(--k-large-spacing) + var(--k-medium-spacing) - 1px); }
+.welcome .content { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; gap: var(--k-small-spacing); }
+.welcome .content .konqi { flex: 1; min-height: 0; max-width: 100%; object-fit: contain; }
+.welcome .content .caption { width: 50%; text-align: center; }
+
+/* Footer (Footer.qml + FooterDefault.qml): a ToolBar forced to the Header color set, content margins
+ * mediumSpacing; the button item has a 1px inset around its frame, so frames sit 7px from the window edges, 6px under
+ * the separator, 7px above the window edge; all as wide as the widest label ("Finish", 82px frame) with centered content. */
+.welcome .footer { flex: none; display: flex; align-items: center; padding: var(--k-medium-spacing) calc(var(--k-medium-spacing) + 1px) calc(var(--k-medium-spacing) + 1px); background: var(--bg); border-top: 1px solid var(--separator); position: relative; }
+.welcome .footer .k-button { min-width: 0; width: 82px; padding: 0; gap: var(--breeze-button-item-spacing); }
+.welcome .footer .k-button.next { margin-left: auto; }
+.welcome .footer .k-pageindicator { position: absolute; left: 50%; transform: translateX(-50%); }
+
+/* Powerful When Needed: FormCard (kirigami-addons) with FormButtonDelegates */
+.welcome .pwn { flex: 1; display: flex; flex-direction: column; justify-content: space-around; align-items: stretch; gap: var(--k-large-spacing); }
+/* FormCard maximumWidth 25 gridUnits; trailing unread dot: largeSpacing circle in activeTextColor (PowerfulWhenNeeded.qml) */
+.welcome .k-formcard { max-width: calc(var(--k-grid-unit) * 25); }
+.welcome .unread { width: var(--k-large-spacing); height: var(--k-large-spacing); border-radius: 50%; background: var(--fg-active); }
+/* FormButtonDelegate description is Kirigami.Theme.disabledTextColor, which the Plasma integration sets to
+ * InactiveText (plasmadesktoptheme.cpp), measured (112,125,138) on the reference. (Kit candidate for k-formdelegate.) */
+.welcome .k-formdelegate .descr { color: var(--fg-inactive); }

@@ -1,0 +1,118 @@
+/* Dolphin (src/dolphinmainwindow, kitemviews, panels/places, kio KUrlNavigator / KFilePlacesView).
+ * Sizes measured on reference/apps/dolphin-*.png (Plasma master, 760x563 default window). */
+
+/* ---- Main tool bar ----------------------------------------------------------------------- */
+.dolphin .k-toolbar { padding: 0 7px 0 6px; min-height: 45px; }
+.dolphin .k-toolbar .k-toolbutton.narrow { min-width: 22px; }
+.dolphin .k-toolbar .k-toolbutton.disabled k-icon { opacity: .4; }
+/* KUrlNavigator: PE_FrameLineEdit with Base = AlternateBase */
+.dolphin .urlnav {
+  flex: 1; display: flex; align-items: center; gap: 5px;
+  height: 32px; margin: 0 1px 0 9px; padding: 0 8px 0 0;
+  background: var(--view-background-alternate); color: var(--view-foreground-normal);
+  /* outline from the Header palette: the navigator sits in the tools area (measured 185,187,189) */
+  border: 1px solid var(--outline);
+  border-radius: var(--breeze-frame-frame-radius);
+}
+.dolphin .urlnav b { font-weight: 700; }
+.dolphin .urlnav .crumb-sep { opacity: .7; }
+.dolphin .urlnav .dim-crumb { color: color-mix(in srgb, var(--view-foreground-normal) 75%, transparent); }
+
+/* ---- Body: places panel | view(s) | information panel --------------------------------------- */
+.dolphin .body { flex: 1; display: flex; min-height: 0; border-top: 1px solid color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) var(--frame-contrast)); }
+
+/* KFilePlacesView: 22px icons at the default width, rows 30px, lateral margin 4 */
+.dolphin .places { width: 141px; flex: none; background: var(--window-background-normal); padding: 5px 0 4px; border-right: 1px solid var(--separator); overflow: hidden; }
+.dolphin .places .section { color: var(--fg-inactive); padding: 7px 4px 4px 6px; height: 30px; display: flex; align-items: flex-end; }
+.dolphin .places .section:first-child { height: 25px; padding-top: 2px; padding-bottom: 4px; }
+.dolphin .places .k-item { display: flex; align-items: center; gap: 4px; height: 30px; margin: 0 2px 0 2px; padding: 0 2px; white-space: nowrap; }
+/* Breeze ItemView margins: the selection is 1px inset top and bottom (28px in a 30px row) */
+.dolphin .places .k-item.selected, .dolphin .places .k-item.hover { border-block: 1px solid transparent; background-clip: padding-box; }
+/* the places view has no focus: Inactive color group = Window colors tinted with the selection color (KColorScheme) */
+.dolphin .places .k-item.selected { background-color: var(--selection-background-inactive); box-shadow: none; }
+.dolphin .places .k-item.hover { background-color: color-mix(in srgb, var(--hl) 12%, var(--bg)); box-shadow: none; }
+/* capacity bar under the device: ceil(iconSize / 8) high */
+.dolphin .places .cap { height: 3px; border-radius: 2px; background: color-mix(in srgb, var(--fg) 15%, transparent); margin: -9px 9px 0 30px; position: relative; }
+/* text of a device row moves up to make room for the bar: (rowHeight - fontHeight - barHeight) / 2 */
+.dolphin .places .k-item.dev > span { position: relative; top: -2px; }
+.dolphin .places .cap::after { content: ""; position: absolute; inset: 0 16% 0 0; background: var(--hl); border-radius: 2px; }
+
+.dolphin .view { flex: 1; position: relative; background: var(--view-background-normal); color: var(--view-foreground-normal); min-width: 0; overflow: hidden; }
+/* additional information text: 70% text + 30% base (KStandardItemListWidget::updateAdditionalInfoTextColor) */
+.dolphin .view { --info-fg: color-mix(in srgb, var(--view-foreground-normal) 70%, var(--view-background-normal)); }
+
+/* Item backgrounds, as KItemListWidget::drawItemStyleOption paints them with Breeze: rounded 5px,
+   selected = Highlight @ 0.32 (0.40 hovered), hovered = Text @ 0.06, current item = 1.25px pen of
+   Highlight.darker(110) (lighter(110) on dark bases) @ 0.8 (1.0 when selected) */
+.dolphin .view { --focus-ring: color-mix(in srgb, var(--hl) 91%, black); }
+[data-scheme="dark"] .dolphin .view { --focus-ring: color-mix(in srgb, var(--hl) 91%, white); }
+.dolphin .view .k-item { border-radius: 5px; box-shadow: none; }
+.dolphin .view .k-item.hover { background: color-mix(in srgb, var(--view-foreground-normal) 6%, transparent); }
+.dolphin .view .k-item.selected { background: color-mix(in srgb, var(--hl) 32%, transparent); }
+.dolphin .view .k-item.selected.hover { background: color-mix(in srgb, var(--hl) 40%, transparent); }
+.dolphin .view .k-item.current { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--focus-ring) 80%, transparent); }
+.dolphin .view .k-item.selected.current { box-shadow: inset 0 0 0 1px var(--focus-ring), inset 0 0 0 1.5px color-mix(in srgb, var(--focus-ring) 30%, transparent); }
+
+/* ---- Icons view --------------------------------------------------------------------------- */
+/* KItemListView icons layout, measured: 149px grid pitch, 124px wide items, frame = 2 + 64 + 2 + lines x 18 + 1 */
+/* KItemListView icons layout, measured: 149px grid pitch, 124px wide items, frame = 2 + 64 + 2 + lines x 18 + 1 */
+.dolphin .icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(149px, 1fr)); align-items: start; row-gap: 14px; padding: 13px 12px 14px 11px; }
+.dolphin .icons .k-item { width: 124px; justify-self: center; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px; padding: 2px 4px 1px; text-align: center; }
+.dolphin .icons .k-item .name { line-height: 18px; max-height: 54px; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow-wrap: anywhere; }
+.dolphin .thumb .page.text { white-space: pre; }
+
+/* ---- Details view (KItemListHeaderWidget + KStandardItemListWidget DetailsLayout) ----------- */
+.dolphin .details { --row: 52px; --lead: 20px; --trail: 20px; --c-name: 363px; --c-size: 71px; --c-mod: 145px; }
+.dolphin .details .k-header { background: var(--button-background-normal); --bg: var(--button-background-normal); --fg: var(--button-foreground-normal); color: var(--fg); }
+.dolphin .details .k-header > span { flex: none; padding: 0 6px; }
+.dolphin .details .k-header > .lead { width: var(--lead); padding: 0; }
+.dolphin .details .k-header > .name { width: var(--c-name); }
+.dolphin .details .k-header > .size { width: var(--c-size); }
+.dolphin .details .k-header > .mod { width: var(--c-mod); }
+.dolphin .details .k-header > .trail { flex: 1; border-right: 0; }
+.dolphin .details .k-header .sort { margin-left: auto; width: 8px; height: 8px; border-left: 1.2px solid currentColor; border-top: 1.2px solid currentColor; transform: translateY(2px) rotate(45deg); margin-right: 2px; opacity: .85; }
+.dolphin .details .rows { position: relative; }
+.dolphin .details .r { display: flex; align-items: center; height: var(--row); position: relative; }
+.dolphin .details .r:nth-child(even) { background: var(--view-background-alternate); }
+.dolphin .details .r .lead { width: var(--lead); flex: none; }
+/* expansion area: one row-height square with the sibling lines (PE_IndicatorBranch) */
+.dolphin .details .r .exp { width: var(--row); height: 100%; flex: none; position: relative; --tree: color-mix(in srgb, var(--view-background-normal), var(--view-foreground-normal) 25%); }
+.dolphin .details .r .exp::before { content: ""; position: absolute; left: calc(50% - 1px); top: 0; bottom: 0; width: 1px; background: var(--tree); }
+.dolphin .details .r.last .exp::before { bottom: calc(50% + 1px); }
+.dolphin .details .r .exp::after { content: ""; position: absolute; left: calc(50% - 1px); right: 0; top: calc(50% - 1px); height: 1px; background: var(--tree); }
+/* Style::drawIndicatorBranchPrimitive: with an expander the lines stay arrowSize / 2 + 1 = 6px away from it */
+.dolphin .details .r .exp.closed::before { background: linear-gradient(var(--tree) 0 0) 0 0 / 1px calc(50% - 7px) no-repeat, linear-gradient(var(--tree) 0 0) 0 100% / 1px calc(50% - 5px) no-repeat; }
+.dolphin .details .r.last .exp.closed::before { background: linear-gradient(var(--tree) 0 0) 0 0 / 1px calc(100% - 7px) no-repeat; }
+.dolphin .details .r .exp.closed::after { left: calc(50% + 5px); }
+.dolphin .details .r .exp.closed i { position: absolute; left: calc(50% - 5px); top: calc(50% - 5px); transform: rotate(-90deg); color: var(--view-foreground-normal); }
+.dolphin .details .r .cell-main { flex: none; display: flex; align-items: center; height: 100%; width: calc(var(--c-name) + var(--c-size) + var(--c-mod) - var(--row) + 2px); padding-left: 2px; }
+/* current item: 1.25px pen, so a second faint pixel inside the solid one (measured) */
+.dolphin .details .r .cell-main.current { border: 1px solid color-mix(in srgb, var(--focus-ring) 80%, transparent); padding-left: 1px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--focus-ring) 20%, transparent); }
+.dolphin .details .r .cell-main k-icon { margin-right: 4px; }
+.dolphin .details .r .nm { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dolphin .details .r .sz { width: var(--c-size); text-align: right; padding-right: 6px; color: var(--info-fg); flex: none; }
+.dolphin .details .r .md { width: calc(var(--c-mod) + 2px); padding-left: 6px; color: var(--info-fg); flex: none; white-space: nowrap; overflow: hidden; }
+
+/* ---- Status bar overlay (DolphinStatusBar, "small" style in the view corner) -------------- */
+.dolphin .status { position: absolute; left: 0; bottom: 0; padding: 0 8px; height: 34px; display: flex; align-items: center; gap: 8px; background: var(--window-background-normal); color: var(--window-foreground-normal); border-top: 1px solid var(--separator); border-right: 1px solid var(--separator); border-top-right-radius: 4px; white-space: nowrap; }
+
+/* ---- Information panel (panels/information) ------------------------------------------------ */
+.dolphin .info { width: 220px; flex: none; border-left: 1px solid var(--separator); background: var(--window-background-normal); display: flex; flex-direction: column; align-items: stretch; padding: 12px 10px; gap: 6px; overflow: hidden; }
+.dolphin .info .preview { align-self: center; margin: 4px 0 6px; }
+.dolphin .info .title { text-align: center; font-weight: 700; word-break: break-word; }
+.dolphin .info .meta { display: grid; grid-template-columns: auto 1fr; column-gap: 6px; row-gap: 2px; margin-top: 6px; }
+.dolphin .info .meta .l { text-align: right; color: var(--fg-inactive); white-space: nowrap; }
+
+/* ---- Document thumbnails (previews are on by default). Content colors only. ---------------- */
+.dolphin .thumb { display: flex; align-items: center; justify-content: center; flex: none; }
+.dolphin .thumb .page { background: white; box-shadow: 0 0 0 1px rgb(0 0 0 / .18), 0 1px 3px rgb(0 0 0 / .25); padding: 5px 5px; display: flex; flex-direction: column; gap: 2px; overflow: hidden; }
+.dolphin .thumb .page i { display: block; height: 1.5px; background: #8a8d90; }
+.dolphin .thumb .page i.h { height: 3px; width: 70%; background: #2b2e31; margin-bottom: 2px; }
+.dolphin .thumb .page i.s { width: 60%; }
+.dolphin .thumb .page b { display: block; height: 14px; background: linear-gradient(90deg, #3daee9 0 14%, transparent 14% 20%, #3daee9 20% 34%, transparent 34% 40%, #3daee9 40% 54%, transparent 54%); margin: 2px 0; }
+.dolphin .thumb .page.text { padding: 4px; gap: 0; font: 3.2px/4.2px var(--font-fixed); color: #232629; white-space: pre; }
+.dolphin .thumb .photo { box-shadow: 0 0 0 1px rgb(0 0 0 / .15); }
+
+/* ---- Context menu placement --------------------------------------------------------------- */
+.dolphin .k-menu { z-index: 5; }
+.dolphin .details .r .cell-main.current .md { width: calc(var(--c-mod) + 1px); }

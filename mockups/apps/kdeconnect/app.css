@@ -1,0 +1,39 @@
+/* KDE Connect app (kdeconnect-kde/app/qml: Main.qml, WelcomePage.qml, DevicePage.qml) */
+.kdeconnect .k-window-body { flex-direction: row; }
+
+/* Global drawer, not modal at >= 50 gridUnits: 16 gridUnits wide, Window color set */
+.kdeconnect .drawer { width: calc(var(--k-grid-unit) * 16 + 1px); /* 16 gridUnits + the edge separator (measured) */ flex: none; display: flex; flex-direction: column; background: var(--bg); }
+.kdeconnect .drawer .k-pageheader { padding-left: calc(var(--k-large-spacing) + var(--k-small-spacing)); position: relative; }
+/* drawer edge: full-height separator below the toolbar, a short one inside it */
+.kdeconnect .drawer .list, .kdeconnect .drawer .footer { border-right: 1px solid var(--separator); }
+.kdeconnect .drawer > .k-pageheader:first-child::after { content: ""; position: absolute; right: 0; top: var(--k-large-spacing); bottom: calc(var(--k-medium-spacing) + 1px); width: 1px; background: var(--separator); }
+.kdeconnect .drawer .k-pageheader .k-heading { flex: 1; }
+.kdeconnect .drawer .list { flex: 1; overflow: hidden; padding-bottom: var(--k-small-spacing); }
+.kdeconnect .drawer .k-delegate { margin: 0 var(--k-small-spacing) 2px; padding: var(--k-medium-spacing) var(--k-large-spacing); gap: var(--k-large-spacing); }
+.kdeconnect .drawer .footer { border-top: 1px solid var(--separator); border-bottom: 0; }
+.kdeconnect .drawer .footer { background: var(--window-background-normal); }
+.kdeconnect .drawer .footer .label { flex: 1; }
+
+/* measured on the reference: section headers end 2px lower than ListSectionHeader's smallSpacing */
+.kdeconnect .k-section-header { padding-bottom: var(--k-medium-spacing); }
+
+/* Kirigami.IconTitleSubtitle: title + small subtitle in a lighter color */
+
+.kdeconnect .page { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.kdeconnect .page .k-pageheader { padding-left: calc(var(--k-large-spacing) + var(--k-small-spacing)); }
+.kdeconnect .page .k-pageheader .k-toolbutton { gap: var(--k-small-spacing); }
+
+/* FormCardPage (kit .k-formcardpage) with a centered column */
+.kdeconnect .formpage { flex: 1; display: flex; flex-direction: column; align-items: center; padding: var(--k-grid-unit) 0; overflow: hidden; }
+.kdeconnect .formpage .k-heading { margin-top: var(--k-large-spacing); }
+.kdeconnect .formpage > p { margin: var(--k-large-spacing) 0 0; }
+.kdeconnect .k-formheader { margin-top: var(--k-grid-unit); }
+.kdeconnect .k-formheader.tight { margin-top: 0; }
+
+/* Device page: ScrollablePage with a ListView (View color set) */
+.kdeconnect .plugins { flex: 1; overflow: hidden; background: var(--bg); padding-bottom: var(--k-small-spacing); }
+/* QQC2.ItemDelegate (qqc2-desktop-style): padding medium+small (10), bottomPadding small (4), spacing medium,
+   22px icon; the background is inset by padding - smallSpacing (6 left/right/top, 0 bottom): 36px pitch */
+.kdeconnect .plugins .k-delegate { margin: var(--k-medium-spacing) var(--k-medium-spacing) 0; padding: var(--k-small-spacing); gap: var(--k-medium-spacing); min-height: calc(var(--k-icon-small-medium) + 2 * var(--k-small-spacing)); }
+.kdeconnect .plugins .segments { display: flex; align-items: center; gap: var(--k-medium-spacing); }
+.kdeconnect .plugins .segments .dot { margin: 0 var(--k-small-spacing); }

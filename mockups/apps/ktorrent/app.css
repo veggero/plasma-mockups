@@ -1,0 +1,73 @@
+/* KTorrent (ktorrent/ktorrentui.rc, kttorrentactivityui.rc, torrentactivity.cpp, view/view.cpp,
+ * groups/groupswitcher.cpp, libktcore/gui/tabbarwidget.cpp, plugins/infowidget/statustab.ui) */
+.kt .tools { background: var(--bg); border-bottom: 1px solid var(--separator); }
+.kt .k-menubar { padding: 0; }
+.kt .k-toolbar { gap: 2px; padding: 0 7px; min-height: 45px; }  /* measured: Breeze draws the frame 1px inside each QToolButton rect, so frames are 2px apart */
+.kt .k-toolbutton { height: 31px; gap: 4px; }
+.kt .k-toolbutton.icon-only.ext { width: 20px; min-width: 0; }  /* QToolBarExtension, Breeze ToolBar_ExtensionWidth 20 */
+.kt .k-toolbutton.icon-only { width: 30px; padding: 0; }
+.kt .k-toolbutton.off { color: var(--fg-disabled); }
+.kt .k-toolbutton.off k-icon { opacity: .45; }
+/* empty space between IP Filter and Group View, measured on the reference (no line) */
+.kt .k-toolbar .gap { width: 11px; flex: none; }
+/* KToolBar separator: vertical line with ToolBar_SeparatorVerticalMargin */
+.kt .sep { width: 1px; align-self: stretch; margin: 4px 3px; background: var(--separator); flex: none; }
+
+.kt .upper { flex: 3; display: flex; min-height: 0; }
+/* GroupView: QTreeView, splitter stretch 1 : 3 */
+.kt .groups { width: 276px; flex: none; background: var(--bg); border-right: 1px solid var(--outline); padding-top: 0; overflow: hidden; }
+/* tree rows: kit .k-treerow (root not decorated) */
+.kt .groups .g { border-radius: 0; }
+.kt .groups .g > k-icon { margin: 0 7px 0 5px; } /* measured on the reference */
+
+.kt .viewpart { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+/* GroupSwitcher: [+][policy] toolbar of group "tabs" [-], margins 6, then a 1px HLine */
+.kt .switcher { display: flex; align-items: center; gap: 2px; padding: 7px 6px; border-bottom: 1px solid var(--separator); flex: none; }
+.kt .view { flex: 1; min-height: 0; background: var(--bg); overflow: hidden; display: flex; flex-direction: column; }
+/* no torrents: every section at QHeaderView's default 100px, labels clipped */
+.kt .view .k-header { flex: none; }
+.kt .view .k-header > span { flex: none; width: 100px; text-overflow: clip; }
+.kt .view .rows { flex: 1; }
+/* horizontal QScrollBar (always shown for QtWidgets): separator line on the leading edge, 8px handle */
+.kt .hscroll { flex: none; height: var(--breeze-scroll-bar-extend); border-top: 1px solid var(--separator); position: relative; }
+.kt .hscroll .handle { position: absolute; left: 3px; width: 354px; top: calc((var(--breeze-scroll-bar-extend) - var(--breeze-scroll-bar-slider-width) - 1px) / 2); height: var(--breeze-scroll-bar-slider-width); box-sizing: border-box; border-radius: 999px;
+  background: color-mix(in srgb, var(--bg), var(--fg) 17.5%); border: 1px solid color-mix(in srgb, var(--bg), var(--fg) 27%); }
+.kt .view .k-header > span.sorted::after { content: ""; margin-left: auto; width: 5px; height: 5px; border-right: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; transform: rotate(45deg) translate(-2px, -2px); opacity: .7; }
+.kt .rows .tr { display: flex; align-items: center; height: 26px; white-space: nowrap; border-radius: 0; }
+.kt .rows .tr:nth-child(even) { background: var(--bg-alt); }
+.kt .rows .tr.selected.solid { background: var(--hl); }
+.kt .rows .tr > span { flex: none; display: flex; align-items: center; gap: 6px; padding: 0 var(--breeze-header-margin-width); overflow: hidden; }
+.kt .rows .tr > span.r { justify-content: flex-end; }
+/* "% Complete": CE_ProgressBar with the percentage as text (ViewDelegate::paintProgressBar) */
+.kt .pb .bar { --value: 50%; position: relative; flex: 1; height: 18px; display: flex; align-items: center; justify-content: center; }
+.kt .pb .bar::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: var(--breeze-progress-bar-thickness); transform: translateY(-50%); border-radius: 999px; background: color-mix(in srgb, var(--fg) 20%, transparent); }
+.kt .pb .bar::after { content: ""; position: absolute; left: 0; width: var(--value); top: 50%; height: var(--breeze-progress-bar-thickness); transform: translateY(-50%); border-radius: 999px; background: var(--hl); }
+.kt .tr.selected .pb .bar::after { background: var(--hl-fg); }
+.kt .pb .bar b { display: none; }
+
+/* Tool views: QStackedWidget (in the vertical splitter, stretch 3 : 1) + KToolBar of checkable tabs */
+.kt .toolview { flex: none; display: flex; flex-direction: column; }
+.kt .status { height: 218px; padding: var(--breeze-layout-child-margin-width); display: flex; flex-direction: column; gap: var(--breeze-layout-default-spacing); }
+/* section headers: bold QLabel with autoFillBackground in QPalette::Mid */
+.kt .hdr { font-weight: 700; padding: 1px 4px; background: color-mix(in srgb, var(--button-background-normal), var(--button-foreground-normal) 22%); }
+.kt .info { display: grid; grid-template-columns: auto auto auto 1fr; column-gap: 12px; row-gap: 2px; padding: 0 4px; }
+.kt .info .span3 { grid-column: 2 / -1; }
+.kt .cols { flex: 1; display: flex; gap: var(--breeze-layout-default-spacing); min-height: 0; }
+.kt .cols .col { display: flex; flex-direction: column; gap: 4px; }
+.kt .cols .col > span { padding: 0 4px; }
+.kt .chunkbar { position: relative; height: 20px; border: 1px solid var(--outline); background: var(--view-background-normal); margin: 0 4px; }
+.kt .chunkbar > span { position: absolute; top: 0; bottom: 0; background: var(--hl); }
+.kt .sharing { width: 300px; flex: none; }
+.kt .sgrid { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 8px; row-gap: 4px; padding: 0 4px; }
+.kt .k-spinbox { width: 140px; padding-left: 6px; }
+.kt .k-spinbox.off { color: var(--fg-disabled); }
+.kt .tabs { padding: 0 7px; min-height: 46px; }
+
+.kt .k-statusbar { border-top: 1px solid var(--separator); gap: 18px; min-height: 27px; padding-right: 26px; }  /* measured: QSizeGrip and margins right of the last label */
+.kt .vsep { width: 1px; height: 16px; background: var(--separator); }
+.kt .switcher .k-button.icon-only { width: 30px; height: 30px; min-height: 0; }
+.kt .switcher .k-toolbutton { height: 32px; }
+/* spacing measured on the reference: 9px between the two buttons, 15px before the group tabs */
+.kt .switcher .k-button + .k-button { margin-left: 7px; }
+.kt .switcher .k-button + .k-toolbutton { margin-left: 12px; }
+.kt .switcher .k-button.disabled { --icon-fg: var(--fg-disabled); background: color-mix(in srgb, var(--window-background-normal), var(--button-background-normal) 8%); border-color: color-mix(in srgb, var(--window-background-normal), var(--window-foreground-normal) 4%); } /* measured: disabled button, no frame contrast */

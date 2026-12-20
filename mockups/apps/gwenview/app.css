@@ -1,0 +1,95 @@
+/* Gwenview (app/gwenviewui.rc, browsemainpage.ui, viewmainpage.cpp, sidebar.cpp, lib/thumbnailview) */
+
+.gwenview {
+  /* QPalette::Mid (KColorScheme MidShade): background of the URL navigator strip.
+     Measured on gwenview-browse.png / gwenview-dark.png. */
+  --gw-mid: rgb(196,200,204);
+  /* PreviewItemDelegate thumbnail border: view background lighter(200) */
+  --gw-thumb-border: #fff;
+}
+[data-scheme="dark"] .gwenview, .gwenview[data-scheme="dark"] { --gw-mid: rgb(28,31,33); --gw-thumb-border: rgb(40,44,48); }
+
+/* Main toolbar (mainToolBar, Header colors). 45px + 1px separator like every KXmlGui toolbar. */
+.gwenview .k-toolbar { gap: 2px; padding: 0 7px; min-height: 45px; border-bottom: 1px solid var(--separator); }
+.gwenview .k-toolbar .k-separator.v { margin: 6px 2px 6px 3px; height: 33px; }
+/* Checked tool button: Breeze fills it with text @ 12.5% and no separate outline */
+.gwenview .k-toolbutton .menu-arrow { margin-left: 7px; }
+/* align_with_sidebar widget: an empty slot (as wide as the sidebar when it is shown) */
+.gwenview .align { width: 20px; flex: none; }
+.gwenview .align.with-sidebar { width: 20px; margin-right: 0; display: flex; justify-content: flex-end; align-self: stretch; }
+.gwenview .align.with-sidebar .k-separator.v { margin: 6px 0 5px; height: auto; }
+
+/* Browse page: KUrlNavigator on a Mid strip, then the thumbnail view */
+.gwenview .urlstrip { flex: none; background: var(--gw-mid); padding: 6px; }
+.gwenview .urlnav { display: flex; align-items: center; gap: 0; height: 32px; padding: 0; background: var(--view-background-alternate); color: var(--view-foreground-normal); }
+.gwenview .urlnav > span { display: inline-flex; align-items: center; height: 100%; padding: 0 6px 0 5px; }
+.gwenview .urlnav > span.home { padding: 0 6px 0 5px; }
+.gwenview .urlnav .crumb-arrow { padding: 0; }
+.gwenview .urlnav b { font-weight: 700; }
+
+.gwenview .thumbs { flex: 1; min-height: 0; background: var(--view-background-normal); color: var(--view-foreground-normal); display: flex; align-content: flex-start; flex-wrap: wrap; padding: 0 0 0 4px; }
+.gwenview .thumb { width: 146px; height: 118px; display: flex; flex-direction: column; align-items: flex-start; }
+.gwenview .thumb .frame { position: relative; width: 138px; height: 95px; display: flex; align-items: center; justify-content: center; border-radius: 4px; }
+/* PreviewItemDelegate: 1px border = view background lighter(200), 4px fuzzy shadow (black @ 128) offset 1px down */
+.gwenview .thumb .img { width: 128px; height: 85px; box-shadow: 0 0 0 1px var(--gw-thumb-border),
+  /* fuzzy shadow: a linear 4px ramp (alpha 112, 80, 48, 16 /255) around the frame moved 1px down and 1px in */
+  0 1px 0 1px rgb(0 0 0 / .182), 0 1px 0 2px rgb(0 0 0 / .155), 0 1px 0 3px rgb(0 0 0 / .134), 0 1px 0 4px rgb(0 0 0 / .063); }
+/* selected: vertical gradient from a lighter highlight to Highlight, border = Highlight.darker(), inner light border */
+.gwenview .thumb.selected .frame { background: linear-gradient(rgb(87,200,255), var(--hl)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--hl) 50%, black), inset 0 0 0 2px rgb(115,156,176); }
+.gwenview .thumb.selected .img { box-shadow: 0 0 0 1px color-mix(in srgb, var(--hl) 50%, black); }
+.gwenview .thumb .name { width: 138px; text-align: center; margin-top: -1px; }
+
+/* Status bar of both pages: ToolBarItemMargin + ToolBarFrameWidth around 32px buttons */
+.gwenview .gw-status { flex: none; display: flex; align-items: center; gap: 2px; padding: 7px; height: 46px; background: var(--window-background-normal); }
+.gwenview .gw-status .count { flex: 1; text-align: center; margin-right: 4px; }  /* measured: "6 images" 521-574 on gwenview-browse.png */
+.gwenview .gw-status .k-button.icon-only { width: 32px; }
+.gwenview .gw-status .addfilter { min-width: 0; width: 100px; justify-content: space-between; padding: 0 7px 0 10px; gap: 8px; }
+.gwenview .gw-status .zoom { display: flex; align-items: center; gap: 2px; margin-right: 3px; }
+.gwenview .gw-status .zoom .k-slider { width: var(--gw-zoom-w, 88px); min-width: 0; margin: 0; }
+/* "Fit" is a checked QToolButton without autoRaise: a framed Button, filled with ButtonText @ 12.5% */
+.gwenview .gw-status .fit.k-toolbutton.checked { height: 32px; width: 35px; padding: 0; justify-content: center; margin-right: 3px; background: color-mix(in srgb, var(--button-background-normal), var(--button-foreground-normal) 12.5%); border: 1px solid color-mix(in srgb, var(--button-background-normal), var(--button-foreground-normal) var(--frame-contrast)); }
+/* the zoom combo box is editable: drawn as a line edit (View background, line edit frame) */
+.gwenview .gw-status .k-combobox { width: 86px; margin-left: 2px; background: var(--view-background-normal); color: var(--view-foreground-normal); border-color: color-mix(in srgb, var(--bg), var(--fg) var(--frame-contrast)); box-shadow: none; }
+
+/* View page: the document view in the View palette (Base), image zoomed to fit */
+.gwenview .docview { flex: 1; min-height: 0; background: var(--view-background-normal); display: flex; align-items: center; justify-content: center; position: relative; container-type: size; }
+/* zoom to fit: the whole 1600x1067 image, as large as the view allows */
+.gwenview .docview .img { width: min(100cqw, 100cqh * 1600 / 1067); aspect-ratio: 1600 / 1067; }
+
+/* Sidebar (QTabWidget with document-mode tabs at the bottom) */
+.gwenview .gw-main { flex: 1; min-height: 0; display: flex; }
+.gwenview .gw-main > .col { flex: 1; min-width: 0; }
+.gwenview .gw-sidebar { width: 228px; flex: none; display: flex; flex-direction: column; border-right: 1px solid var(--outline); }
+.gwenview .gw-sidebar .page { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 12px 9px 11px 10px; }
+.gwenview .gw-sidebar .group-title { font-size: calc(var(--font-size) * 1.1); margin-bottom: 7px; }
+.gwenview .gw-sidebar .key { color: var(--fg-inactive); line-height: 18px; }
+.gwenview .gw-sidebar .value { padding-left: 13px; line-height: 18px; margin-bottom: 0; }
+.gwenview .gw-sidebar a { color: var(--fg-link); text-decoration: underline; text-underline-offset: 2px; }
+.gwenview .gw-sidebar .more { margin-top: 6px; }
+/* SideBarGroup separator: a raised 4px bar */
+.gwenview .gw-sidebar .bar { height: 7px; margin: 72px 0 5px; background: linear-gradient(var(--outline) 0 5px, transparent 5px 6px, var(--outline) 6px); }
+.gwenview .gw-sidebar .rating { display: flex; align-items: center; gap: 6px; height: 22px; }
+.gwenview .gw-sidebar .stars { display: flex; gap: 0; }
+.gwenview .gw-sidebar .tags { display: flex; align-items: center; gap: 13px; height: 22px; padding-left: 9px; margin-top: 4px; }
+.gwenview .gw-sidebar .desc { flex: 1; margin-top: 6px; border: 1px solid var(--outline); border-radius: var(--breeze-frame-frame-radius); background: var(--view-background-normal); color: var(--view-foreground-inactive); padding: 5px 5px; }
+/* Tabs at the bottom: three equal tabs with icons only, document mode */
+.gwenview .gw-tabs { display: flex; height: 47px; flex: none; padding-bottom: 2px; background: var(--window-background-normal); }
+.gwenview .gw-tabs > span { flex: 1; display: flex; align-items: center; justify-content: center; background: color-mix(in srgb, var(--view-background-normal) 70%, var(--window-background-normal)); position: relative; }
+.gwenview .gw-tabs > span.active { background: color-mix(in srgb, var(--hl) 20%, var(--window-background-normal)); box-shadow: inset 0 0 0 1px color-mix(in srgb, color-mix(in srgb, var(--hl) 51%, var(--fg)) 42%, var(--bg)); }
+.gwenview .gw-tabs > span.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--hl); }
+
+/* Sample photos (content: the same pictures the reference shows, drawn like the sample script's
+   ImageMagick gradients plus a soft disc or a dark polygon). Hard-coded colors are image pixels. */
+.photo { background-size: 100% 100%; background-repeat: no-repeat; }
+.photo.sunset { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1067' preserveAspectRatio='none'%3E%3Cdefs%3E%3CradialGradient id='g' gradientUnits='userSpaceOnUse' cx='800' cy='533' r='961'%3E%3Cstop offset='0' stop-color='%23ff7e5f'/%3E%3Cstop offset='1' stop-color='%23feb47b'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='1600' height='1067' fill='url(%23g)'/%3E%3Ccircle cx='300' cy='300' r='120' fill='white' fill-opacity='.12'/%3E%3C/svg%3E"); }
+.photo.ocean { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1067' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%232193b0'/%3E%3Cstop offset='1' stop-color='%236dd5ed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1600' height='1067' fill='url(%23g)'/%3E%3Cpolygon points='0,1067 500,600 900,900 1300,500 1600,900 1600,1067' fill='black' fill-opacity='.18'/%3E%3C/svg%3E"); }
+.photo.forest { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1067' preserveAspectRatio='none'%3E%3Cdefs%3E%3CradialGradient id='g' gradientUnits='userSpaceOnUse' cx='800' cy='533' r='961'%3E%3Cstop offset='0' stop-color='%23134e5e'/%3E%3Cstop offset='1' stop-color='%2371b280'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='1600' height='1067' fill='url(%23g)'/%3E%3Ccircle cx='660' cy='300' r='120' fill='white' fill-opacity='.12'/%3E%3C/svg%3E"); }
+.photo.dusk { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1067' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%232c3e50'/%3E%3Cstop offset='1' stop-color='%23fd746c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1600' height='1067' fill='url(%23g)'/%3E%3Cpolygon points='0,1067 500,600 900,900 1300,500 1600,900 1600,1067' fill='black' fill-opacity='.18'/%3E%3C/svg%3E"); }
+.photo.meadow { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1067' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2356ab2f'/%3E%3Cstop offset='1' stop-color='%23a8e063'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1600' height='1067' fill='url(%23g)'/%3E%3Cpolygon points='0,1067 500,600 900,900 1300,500 1600,900 1600,1067' fill='black' fill-opacity='.18'/%3E%3C/svg%3E"); }
+.photo.aurora { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1067' preserveAspectRatio='none'%3E%3Cdefs%3E%3CradialGradient id='g' gradientUnits='userSpaceOnUse' cx='800' cy='533' r='961'%3E%3Cstop offset='0' stop-color='%230f2027'/%3E%3Cstop offset='1' stop-color='%232c5364'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='1600' height='1067' fill='url(%23g)'/%3E%3Ccircle cx='1200' cy='300' r='120' fill='white' fill-opacity='.12'/%3E%3C/svg%3E"); }
+/* ZoomSlider's −/+ buttons: auto-raise QToolButtons sized to their 16px icon */
+.gwenview .zoom .small-btn { width: 20px; min-width: 20px; height: 20px; }
+.gwenview .gw-main .gw-status { --gw-zoom-w: 98px; padding-right: 6px; }
+.gwenview .gw-main .gw-status .zoom { margin-right: 0; }
+.gwenview .gw-main .gw-status .count { margin-right: 0; }
+.gwenview .gw-status .thumbs-btn { min-width: 0; padding: 0 9px; }

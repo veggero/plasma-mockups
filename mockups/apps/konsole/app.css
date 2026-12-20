@@ -1,0 +1,65 @@
+/* Konsole (src/MainWindow, widgets/ViewContainer, terminalDisplay, widgets/TerminalHeaderBar).
+ * Sizes measured on reference/apps/konsole-ls.png (Plasma master, 560x330 default window). */
+
+/* Terminal content colors: Konsole's default profile uses the "Breeze" terminal color scheme
+   (data/color-schemes/Breeze.colorscheme) in both Plasma color schemes. */
+:root, [data-scheme] {
+  --term-bg: rgb(35,38,39);          /* Background */
+  --term-fg: rgb(252,252,252);       /* Foreground */
+  --term-c0: rgb(35,38,39);    --term-c0i: rgb(127,140,141);
+  --term-c1: rgb(237,21,21);   --term-c1i: rgb(192,57,43);
+  --term-c2: rgb(17,209,22);   --term-c2i: rgb(28,220,154);
+  --term-c3: rgb(246,116,0);   --term-c3i: rgb(253,188,75);
+  --term-c4: rgb(29,153,243);  --term-c4i: rgb(61,174,233);
+  --term-c5: rgb(155,89,182);  --term-c5i: rgb(142,68,173);
+  --term-c6: rgb(26,188,156);  --term-c6i: rgb(22,160,133);
+  --term-c7: rgb(252,252,252); --term-c7i: rgb(255,255,255);
+}
+
+/* ---- Main tool bar (konsoleui.rc mainToolBar + sessionui.rc sessionToolbar, text beside icons) */
+.konsole .k-toolbar { padding: 0 7px; min-height: 46px; border-bottom: 1px solid var(--separator); }
+.konsole .k-toolbar .k-toolbutton:nth-child(2) { padding-left: 5px; }  /* measured: Split View (KActionMenu, MenuButton_IndicatorWidth arrow) */
+.konsole .k-toolbar .k-toolbutton.disabled k-icon { opacity: .4; }
+/* KActionMenu with instant popup: Breeze draws the arrow in a MenuButton_IndicatorWidth area */
+.konsole .k-toolbutton .k-arrow-down { margin-left: 9px; }
+
+.konsole .tabs .corner { margin-left: auto; align-self: center; margin-right: 4px; }
+
+/* ---- Terminal display ------------------------------------------------------------------------ */
+.konsole .split { flex: 1; display: flex; min-height: 0; }
+.konsole .split > .pane + .pane { border-left: 1px solid var(--separator); }
+.konsole .pane { flex: 1 1 0; display: flex; flex-direction: column; min-width: 0; }
+.konsole .term {
+  flex: 1; position: relative; overflow: hidden; margin: 0;
+  background: var(--term-bg); color: var(--term-fg);
+  /* Hack 10: 8px cells, 15px lines; margin 1 + 3px column for the scrolled-lines marker */
+  font: 10pt/15px var(--font-fixed); letter-spacing: -0.03px; white-space: pre;
+  padding: 2px 0 0 4px;   /* rows from 1px; glyphs sit 1px lower in the row with hinted text (measured) */
+}
+/* with a .lines wrapper, output starts at the top and, once it is taller than the view, stays
+   scrolled to the bottom like a real terminal */
+.konsole .term:has(> .lines) { display: flex; flex-direction: column; justify-content: flex-end; }
+.konsole .term > .lines { display: block; margin-bottom: auto; position: relative; top: 1px; flex: none; }
+.konsole .term b { font-weight: 700; }
+.konsole .term .c1 { color: var(--term-c1); } .konsole .term .c2 { color: var(--term-c2); }
+.konsole .term .c3 { color: var(--term-c3); } .konsole .term .c4 { color: var(--term-c4); }
+.konsole .term .c5 { color: var(--term-c5); } .konsole .term .c6 { color: var(--term-c6); }
+/* bold text is drawn with the intense colors (profile BoldIntense=true) */
+.konsole .term b.c1 { color: var(--term-c1i); } .konsole .term b.c2 { color: var(--term-c2i); }
+.konsole .term b.c3 { color: var(--term-c3i); } .konsole .term b.c4 { color: var(--term-c4i); }
+.konsole .term b.c5 { color: var(--term-c5i); } .konsole .term b.c6 { color: var(--term-c6i); }
+.konsole .term .cursor { background: var(--term-fg); color: var(--term-bg); display: inline-block; width: 8px; height: 15px; vertical-align: top; }
+.konsole .term .cursor.hollow { background: none; box-shadow: inset 0 0 0 1px var(--term-fg); }
+/* HighlightScrolledLines: 3px column of Color4 @ ~0.6 next to lines that just scrolled in */
+.konsole .term .scrolled { position: absolute; left: 0; width: 4px; background: color-mix(in srgb, var(--term-c4) 60%, var(--term-bg)); }
+/* Breeze scroll bar inside the terminal (palette from the terminal colors) */
+.konsole .term .sb { position: absolute; right: 0; top: 0; bottom: 0; width: var(--breeze-scroll-bar-extend); }
+.konsole .term .sb > i { position: absolute; left: 7px; width: var(--breeze-scroll-bar-slider-width); border-radius: 4px; background: color-mix(in srgb, var(--term-fg) 18%, var(--term-bg)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--term-fg) 27%, var(--term-bg)); }
+
+/* ---- Split view header (TerminalHeaderBar, shown when the tab is split) ------------------------ */
+.konsole .hbar { display: flex; align-items: center; height: 28px; flex: none; background: var(--window-background-normal); position: relative; }
+.konsole .hbar > .ico { width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; margin-left: 2px; }
+.konsole .hbar > .ttl { flex: 1; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.konsole .hbar .k-toolbutton { height: 28px; min-width: 28px; }
+/* unfocused terminal: Shadow color @ 0.2 over the header (same as Breeze) */
+.konsole .hbar.unfocused::after { content: ""; position: absolute; inset: 0; background: rgb(0 0 0 / .2); pointer-events: none; }

@@ -1,0 +1,127 @@
+/* plasma-sdk: Icon Explorer (formerly Cuttlefish, iconexplorer/src/qml) and Plasmoid Viewer
+ * (plasmoidviewer/qmlpackages/shell). Layout only; every color and spacing comes from kit tokens. */
+
+/* ============================== Icon Explorer ============================================== */
+.iconexplorer .k-window-body { background: var(--bg); }
+
+/* Tools.qml: QQC2.ToolBar header (padding smallSpacing, RowLayout spacing largeSpacing).
+   Measured on the reference: 46px + separator, the search field 8px from the top. */
+.iconexplorer .tools {
+  display: flex; align-items: center; gap: var(--k-large-spacing);
+  padding: 8px var(--k-small-spacing) 7px;
+  background: var(--bg); border-bottom: 1px solid var(--separator);
+  flex: none;
+}
+.iconexplorer .tools .search { flex: 1 1 auto; }
+.iconexplorer .tools .search .clear { opacity: 1; }
+.iconexplorer .tools .cats { width: calc(var(--k-grid-unit) * 6); }
+/* slider: preferredWidth preview.width - 2 gridUnits; measured 80px groove on the reference */
+.iconexplorer .tools .size-slider { width: 84px; min-width: 0; flex: none; } /* the kit slider insets its groove 2px each side */
+.iconexplorer .tools .pixel-size { width: calc(var(--k-grid-unit) * 3); flex: none; }
+.iconexplorer .tools .schemes { width: 121px; } /* implicit width from the longest scheme name, measured */
+
+/* QQC2.SplitView: grid fills, preview preferredWidth 22 gridUnits, 1px handle */
+.iconexplorer .split { flex: 1 1 auto; min-height: 0; display: flex; }
+.iconexplorer .grid-pane { flex: 1 1 auto; min-width: 0; position: relative; background: var(--bg); color: var(--fg); overflow: hidden; border-right: 1px solid color-mix(in srgb, var(--window-background-normal), var(--window-foreground-normal) var(--frame-contrast)); } /* SplitView handle: Window-set separator (measured) */
+.iconexplorer .grid-pane > .k-scrollbar { position: absolute; right: 0; top: 0; bottom: 0; }
+
+/* IconGrid.qml: margins gridUnit, cell = iconSize + 1.5 gu wide, iconSize + 3.5 gu tall */
+.iconexplorer {
+  --icon-size: var(--k-icon-large);
+  --cell-w: calc(var(--icon-size) + var(--k-grid-unit) * 1.5);
+  --cell-h: calc(var(--icon-size) + var(--k-grid-unit) * 3.5);
+}
+.iconexplorer .grid {
+  display: grid; grid-template-columns: repeat(auto-fill, var(--cell-w)); grid-auto-rows: var(--cell-h);
+  padding: var(--k-grid-unit);
+}
+/* IconGridDelegate.qml */
+.iconexplorer .cell { display: flex; flex-direction: column; align-items: center; padding-top: var(--k-small-spacing); position: relative; border-radius: calc(var(--k-small-spacing) / 2); }
+.iconexplorer .cell .name {
+  margin: calc(var(--k-small-spacing) + 2px) var(--k-small-spacing) var(--k-small-spacing); align-self: stretch; /* +2: Qt places the first line lower (measured) */
+  font-size: var(--font-size-small); line-height: var(--line-height-small); text-align: center; opacity: .7;
+  overflow-wrap: anywhere;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.iconexplorer .cell.current { background: color-mix(in srgb, var(--focus) 30%, transparent); box-shadow: inset 0 0 0 1px var(--focus); }
+.iconexplorer .cell.current .name { opacity: 1; }
+
+/* Preview.qml */
+.iconexplorer .preview {
+  width: calc(var(--k-grid-unit) * 22); flex: none;
+  display: flex; flex-direction: column; align-items: stretch; gap: var(--k-large-spacing);
+  background: var(--bg); overflow: hidden;
+}
+.iconexplorer .preview .title {
+  margin: calc(var(--k-grid-unit) * 2) var(--k-large-spacing) var(--k-large-spacing);
+  font-size: round(calc(var(--font-size) * var(--k-heading-1)), 1px); font-weight: 600; text-align: center; line-height: round(up, 1.362em, 1px); /* Heading: Qt line = ceil(ascent + descent) */
+}
+.iconexplorer .preview .k-form { margin: 0 var(--k-large-spacing) var(--k-large-spacing); grid-template-columns: auto auto; justify-content: center; } /* the whole form is centered (measured) */
+.iconexplorer .preview .k-form .field { min-height: var(--k-grid-unit); }
+
+/* IconMontage.qml: GridLayout (default spacing 5) — sizes 8…64 bottom-aligned in row 0, 128 below */
+.iconexplorer .montage {
+  display: flex; flex-direction: column; align-items: center; gap: 5px;
+  margin: calc(var(--k-large-spacing) + 6px) 0 calc(var(--k-large-spacing) * 4); /* +6 measured */
+}
+.iconexplorer .montage .row1 { display: flex; align-items: flex-end; gap: 5px; }
+.iconexplorer .montage .size { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+
+.iconexplorer .actions { display: flex; flex-direction: column; align-items: center; gap: calc(var(--k-large-spacing) + 2px); } /* a QQC2 Button item is its frame + 2px (measured 42px pitch) */
+
+/* ============================== Plasmoid Viewer ============================================ */
+/* Desktop.qml fills the window with the containment (org.kde.desktopcontainment, image wallpaper) */
+/* .p-screen paints the wallpaper (its url resolves from kit/); here it fills the window instead of the screen */
+.plasmoidviewer .desktop.p-screen { flex: 1 1 auto; width: auto; height: auto; }
+
+/* The applet on the desktop: widgets/background frame (same Plasma surface as popups). Measured on
+   reference/apps/plasma-sdk-plasmoidviewer.png: 400x272 at (8,8) of the 500x500 view. */
+.plasmoidviewer .applet {
+  position: absolute; left: var(--k-large-spacing); top: var(--k-large-spacing);
+  width: 400px; height: 272px;
+  display: flex; flex-direction: column;
+  padding: 0 var(--k-large-spacing);
+}
+
+/* Calendar applet = MonthView without PlasmoidHeading (components/calendar/qml/MonthViewHeader.qml):
+   row 1: Heading level 2 + previous/Today/next; row 2: Days/Months/Years TabBar (no line under it) */
+.plasmoidviewer .cal-head { display: flex; align-items: center; height: 44px; padding: 0 0 0 var(--k-large-spacing); margin-right: -2px; }
+/* PlasmaComponents3.ToolButtons: 22px icons; the text button's frame margins are narrower (measured) */
+.plasmoidviewer .cal-head .today-btn { padding: 0 3px; }
+.plasmoidviewer .cal-head .month { flex: 1 1 auto; font-size: calc(var(--font-size) * var(--k-heading-2)); }
+.plasmoidviewer .cal-tabs { display: flex; align-items: stretch; height: 34px; padding-bottom: 2px; }
+.plasmoidviewer .cal-tabs .p-tab.active::before { bottom: -2px; }
+.plasmoidviewer .cal-tabs .p-tab { flex: 1; }
+/* DaysCalendar: cellWidth = floor((width - 8 borders) / 7) = 54, cellHeight 22, 1px borderWidth between
+   cells. Weekday names: Heading level 2, Primary (bold), opacity .75. Day numbers: DayDelegate
+   mainLabelFontPixelSize = max(defaultFont * 1.35, height / 6). Today: viewitem highlight (Highlight @ .3 + 1px Highlight). */
+.plasmoidviewer .days {
+  display: grid; grid-template-columns: repeat(7, 54px); grid-auto-rows: 22px; gap: 1px;
+  margin: 4px 0 0 1px; text-align: center;
+}
+.plasmoidviewer .days > span { display: flex; align-items: center; justify-content: center; border-radius: 3px; border: 1px solid transparent; font-size: calc(var(--font-size) * var(--k-heading-1)); line-height: 1; }
+.plasmoidviewer .days .dow { font-size: calc(var(--font-size) * var(--k-heading-2)); font-weight: 700; opacity: .75; }
+.plasmoidviewer .days .other { color: color-mix(in srgb, var(--fg) 35%, transparent); }
+.plasmoidviewer .days .today { background: color-mix(in srgb, var(--hl) 30%, transparent); border-color: var(--hl); }
+
+/* SdkButtons.qml in FloatingToolBar.qml: widgets/background frame (its 6px margins are the padding;
+   the frame's shadow margin keeps it 8px off the bottom), PlasmaComponents3.Buttons smallSpacing apart.
+   Measured: buttons 30px high, text 5px + 1px frame from the edge, icon-only 30x30. */
+.plasmoidviewer .sdk-buttons {
+  position: absolute; bottom: var(--k-large-spacing); left: 50%; transform: translateX(-50%);
+  display: flex; align-items: center; gap: var(--k-small-spacing);
+  padding: var(--k-medium-spacing);
+  background: var(--window-background-normal); backdrop-filter: none;
+  white-space: nowrap;
+}
+.plasmoidviewer .sdk-buttons .k-button { min-width: 0; height: 30px; padding: 0 5px; }
+.plasmoidviewer .sdk-buttons .k-button.icon-only { width: 30px; padding: 0; }
+/* The image wallpaper picks the package image whose aspect ratio is nearest the 500x500 view: Next's
+   1440x2960 portrait image (measured on the reference), scaled to cover. */
+.plasmoidviewer .desktop.p-screen { background: url(../../../assets/wallpapers/next-light-portrait.jpg) center / cover no-repeat; }
+[data-scheme="dark"] .plasmoidviewer .desktop.p-screen { background-image: url(../../../assets/wallpapers/next-dark-portrait.jpg); }
+/* QQC2 Button / ComboBox (Breeze via StyleItem): text 8px inside a Button frame; ComboBox text and arrow 6px inside its
+   frame, and the item's width includes 1px insets around the frame (measured) */
+.iconexplorer .actions .k-button { padding: 0 calc(var(--breeze-button-margin-width) + 1px); }
+.iconexplorer .tools .k-combobox { box-sizing: border-box; padding: 0 calc(var(--breeze-combo-box-frame-width) - 1px); margin: 0 1px; }
+.iconexplorer .tools .cats { width: calc(var(--k-grid-unit) * 6 - 2px); }

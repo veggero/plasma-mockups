@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Overview</title>
+<meta name="mockup-size" content="1280x800">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/plasma/overview.png">
+<link rel="stylesheet" href="../../kit/kit.css">
+<script type="module" src="../../kit/plasma.js"></script>
+</head><body>
+<!-- Overview (Meta+W) over the desktop-windows page: Dolphin and Konsole tiled -->
+<p-screen>
+  <div class="overview">
+    <div class="desktops">
+      <div class="desktop current">
+        <div class="thumb"><k-embed src="desktop-windows.html" whole scale="0.1125"></k-embed></div>
+        <div class="label">Desktop 1</div>
+      </div>
+      <div class="add-desktop cs-button"><k-icon name="list-add" size="77"></k-icon></div>
+    </div>
+    <div class="search p-textfield cs-view"><k-icon name="search" size="16"></k-icon><span class="placeholder">Search…</span></div>
+    <div class="area"><div class="desk"><div class="p-watermark"><div class="big">KDE Plasma 6.9 Dev</div><div>Visit bugs.kde.org to report issues</div></div></div></div>
+    <k-embed src="../apps/dolphin/icons.html" x="203" y="228" w="640" h="754" tiled scale="0.648"></k-embed>
+    <k-embed src="../apps/konsole/ls.html" x="670" y="228" w="640" h="754" tiled scale="0.648"></k-embed>
+    <div class="caption" style="left: 410px; top: 682px"><k-icon name="org.kde.dolphin" size="48"></k-icon><span>Home — Dolphin</span></div>
+    <div class="caption" style="left: 877px; top: 682px"><k-icon name="utilities-terminal" size="48"></k-icon><span>~ : bash — Konsole</span></div>
+  </div>
+</p-screen>
+</body></html>

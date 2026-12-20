@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Ark: Archive with information panel</title>
+<meta name="mockup-size" content="1064x692">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/ark-archive.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="ark qtwidgets" title="project.zip — Ark" icon="ark" w="1000" h="628">
+  <div class="k-toolbar cs-header">
+    <span class="k-toolbutton"><k-icon name="archive-extract" size="22"></k-icon>Extract<span class="popup"><span class="k-arrow-down"></span></span></span>
+    <span class="k-toolbutton"><k-icon name="archive-insert" size="22"></k-icon>Add Files</span>
+    <span class="k-toolbutton"><k-icon name="edit-find" size="22"></k-icon>Find</span>
+    <span class="k-separator v"></span>
+    <span class="k-toolbutton disabled"><k-icon name="document-preview-archive" size="22"></k-icon>Preview</span>
+    <span class="k-toolbutton disabled"><k-icon name="document-export" size="22"></k-icon>Open in External Application</span>
+    <span class="k-toolbutton disabled"><k-icon name="archive-remove" size="22"></k-icon>Remove from Archive</span>
+    <span class="spacer"></span>
+    <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+  </div>
+  <div class="body">
+    <div class="tree cs-view">
+      <div class="k-header cs-button"><span class="c1">Name<span class="sort k-arrow-down"></span></span><span class="c2">Original Size</span><span class="c3">Compressed Size</span><span class="c4">Mode</span><span class="c5">CRC checksum</span><span class="c6">Method</span><span class="c7">Date</span></div>
+      <div class="rows">
+      <div class="row"><span class="name c1 k-treerow"><i class="k-branch item children open"></i><k-icon class="file" name="folder" size="16"></k-icon>project</span><span class="c2">102.4 KiB</span><span class="c3"></span><span class="c4">drwxr-xr-x</span><span class="c5"></span><span class="c6">Store</span><span class="c7">12/11/26 3:53 PM</span></div>
+      <div class="row"><span class="name c1 k-treerow"><i class="k-branch"></i><i class="k-branch item sib children open"></i><k-icon class="file" name="folder" size="16"></k-icon>docs</span><span class="c2">100.7 KiB</span><span class="c3"></span><span class="c4">drwxr-xr-x</span><span class="c5"></span><span class="c6">Store</span><span class="c7">12/11/26 3:53 PM</span></div>
+      <div class="row"><span class="name c1 k-treerow"><i class="k-branch"></i><i class="k-branch line"></i><i class="k-branch item sib"></i><k-icon class="file" name="image-jpeg" size="16"></k-icon>cover.jpg</span><span class="c2">93.6 KiB</span><span class="c3">91.7 KiB</span><span class="c4">-rw-r--r--</span><span class="c5">FE2E9C78</span><span class="c6">Deflate</span><span class="c7">12/11/26 3:53 PM</span></div>
+      <div class="row"><span class="name c1 k-treerow"><i class="k-branch"></i><i class="k-branch line"></i><i class="k-branch item sib"></i><k-icon class="file" name="text-plain" size="16"></k-icon>notes.txt</span><span class="c2">321 B</span><span class="c3">227 B</span><span class="c4">-rw-r--r--</span><span class="c5">36C779A2</span><span class="c6">Deflate</span><span class="c7">12/11/26 3:53 PM</span></div>
+      <div class="row"><span class="name c1 k-treerow"><i class="k-branch"></i><i class="k-branch line"></i><i class="k-branch item"></i><k-icon class="file" name="application-pdf" size="16"></k-icon>report.pdf</span><span class="c2">6.8 KiB</span><span class="c3">3.7 KiB</span><span class="c4">-rw-r--r--</span><span class="c5">FC399AD7</span><span class="c6">Deflate</span><span class="c7">12/11/26 3:53 PM</span></div>
+      <div class="row"><span class="name c1 k-treerow"><i class="k-branch"></i><i class="k-branch item sib children open"></i><k-icon class="file" name="folder" size="16"></k-icon>src</span><span class="c2">1.7 KiB</span><span class="c3"></span><span class="c4">drwxr-xr-x</span><span class="c5"></span><span class="c6">Store</span><span class="c7">12/11/26 3:53 PM</span></div>
+      <div class="row"><span class="name c1 k-treerow"><i class="k-branch"></i><i class="k-branch line"></i><i class="k-branch item sib"></i><k-icon class="file" name="text-x-python" size="16"></k-icon>hello.py</span><span class="c2">1.2 KiB</span><span class="c3">557 B</span><span class="c4">-rw-r--r--</span><span class="c5">CADE5510</span><span class="c6">Deflate</span><span class="c7">12/11/26 3:53 PM</span></div>
+      <div class="row"><span class="name c1 k-treerow"><i class="k-branch"></i><i class="k-branch line"></i><i class="k-branch item"></i><k-icon class="file" name="text-x-c++src" size="16"></k-icon>main.cpp</span><span class="c2">503 B</span><span class="c3">261 B</span><span class="c4">-rw-r--r--</span><span class="c5">F0C68A5A</span><span class="c6">Deflate</span><span class="c7">12/11/26 3:53 PM</span></div>
+      <div class="row"><span class="name c1 k-treerow"><i class="k-branch"></i><i class="k-branch item"></i><k-icon class="file" name="text-markdown" size="16"></k-icon>README.md</span><span class="c2">10 B</span><span class="c3">10 B</span><span class="c4">-rw-r--r--</span><span class="c5">2C0F9505</span><span class="c6">Store</span><span class="c7">12/11/26 3:53 PM</span></div>
+      </div>
+    </div>
+    <div class="info">
+      <k-icon name="utilities-file-archiver" size="48"></k-icon>
+      <div class="fname">project.zip</div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

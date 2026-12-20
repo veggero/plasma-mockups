@@ -1,0 +1,99 @@
+/* Discover (discover/discover/qml: DiscoverWindow, DiscoverDrawer, BrowsingPage, ApplicationDelegate,
+ * ApplicationPage, ApplicationPageFullComponent, CarouselInlineView). Sizes measured on
+ * reference/apps/discover-home.png and discover-app-page.png (window 936x730). */
+
+/* view scroll bars (kit .k-scrollbar.shown) sit on the right edge of the page */
+.dsc .k-scrollbar.shown { position: absolute; top: 0; bottom: 0; right: 0; }
+
+/* ---- window layout: GlobalDrawer (14 grid units, View colors) + page --------------------- */
+.dsc { flex: 1; display: flex; min-height: 0; }
+.dsc .drawer { width: calc(var(--k-grid-unit) * 14); flex: none; display: flex; flex-direction: column; background: var(--bg); position: relative; }
+.dsc .main { flex: 1; display: flex; flex-direction: column; min-width: 0; border-left: 1px solid var(--k-separator-header, var(--separator)); }
+
+/* Both headers: Kirigami ToolBar in the Header color set, 45px + 1px separator */
+.dsc .hdr { height: calc(var(--k-grid-unit) * 2 + var(--k-small-spacing) * 2 + 1px); box-sizing: content-box; flex: none; display: flex; align-items: center; background: var(--bg); border-bottom: 1px solid var(--k-separator-header, var(--separator)); position: relative; }
+.dsc .drawer > .hdr { padding: 0 var(--k-medium-spacing); }
+.dsc .drawer > .hdr .k-textfield { flex: 1; padding-left: var(--k-medium-spacing); }
+.dsc .drawer > .hdr .k-textfield .grow { margin-left: var(--k-small-spacing); }
+/* the page header's leading separator (Kirigami separator between drawer header and page header) */
+.dsc .main > .hdr { margin-left: -1px; border-left: 0; }
+.dsc .main > .hdr::before { content: ""; position: absolute; left: 0; top: calc(var(--k-large-spacing) - 1px); bottom: calc(var(--k-large-spacing) - 1px); width: 1px; background: var(--k-separator-header, var(--separator)); }
+.dsc .main > .hdr .title { font-size: calc(var(--font-size) * var(--k-heading-1)); padding-left: calc(var(--k-grid-unit) + 1px); flex: 1; }
+.dsc .main > .hdr .k-toolbutton { height: calc(var(--k-grid-unit) + 2 * var(--k-medium-spacing) + 2px); padding: 0 var(--k-medium-spacing); }
+
+/* Drawer list: ActionListItem (ItemDelegate + IconTitleSubtitle) */
+.dsc .dlist { flex: 1; position: relative; overflow: hidden; padding-top: calc(var(--k-medium-spacing) + 1px); padding-right: var(--breeze-scroll-bar-extend); }
+.dsc .act { display: flex; align-items: center; gap: var(--k-medium-spacing); height: calc(var(--k-grid-unit) + 2 * var(--k-small-spacing) + 2px); margin: 0 var(--k-small-spacing) var(--k-large-spacing); padding: 0 var(--k-medium-spacing); border-radius: var(--k-corner-radius); white-space: nowrap; }
+.dsc .act.cat { gap: var(--k-large-spacing); }
+.dsc .act .label { flex: 1; overflow: hidden; text-overflow: ellipsis; }
+.dsc .act.selected { background: var(--hl); color: var(--hl-fg); --icon-fg: var(--hl-fg); }
+.dsc .act .chev { margin-right: 1px; }
+.dsc .dlist .k-separator.h { margin: calc(var(--k-small-spacing) - 6px) calc(var(--k-large-spacing) + 4px) calc(var(--k-medium-spacing) + 5px) calc(var(--k-large-spacing) - 0px); }
+
+/* Kirigami.Badge, Information type: highlight-tinted pill with a highlight outline */
+.dsc .badge { display: inline-flex; align-items: center; justify-content: center; height: calc(var(--k-grid-unit) + 5px); min-width: calc(var(--k-grid-unit) * 2 - 1px); padding: 0 var(--k-medium-spacing); border-radius: 999px; border: 1px solid var(--hl); background: color-mix(in srgb, var(--hl) 20%, var(--view-background-normal)); color: var(--fg); font-size: var(--font-size-small); font-weight: 700; margin-right: 1px; }
+
+/* ---- page content ----------------------------------------------------------------------- */
+.dsc .page { flex: 1; position: relative; overflow: hidden; background: var(--bg); color: var(--fg); }
+.dsc .page .scroll { position: absolute; inset: 0 var(--breeze-scroll-bar-extend) 0 0; overflow: hidden; }
+
+/* BrowsingPage: Kirigami.CardsLayout, 2 columns here, page.padding (gridUnit) spacing */
+/* (the kit card outline is drawn outside the box, Kirigami's inside: +2px gaps, +1px padding) */
+.dsc .cards { display: grid; grid-template-columns: 1fr 1fr; gap: calc(var(--k-grid-unit) + 2px); padding: var(--k-grid-unit) calc(var(--k-grid-unit) + 1px) var(--k-grid-unit) var(--k-grid-unit); }
+.dsc .cards > .k-heading { grid-column: 1 / -1; margin: 1px 0 calc(var(--k-grid-unit) / -2 - 2px); }
+.dsc .cards > .k-heading.next { margin-top: calc(var(--k-grid-unit) - 1px); }
+.dsc .cards > .k-button { justify-self: start; grid-column: 1 / -1; padding: 0 var(--k-medium-spacing) 0 calc(var(--k-medium-spacing) + 0px); min-width: 0; }
+
+/* ApplicationDelegate on a BasicAbstractCard (padding largeSpacing, icon 48 in a square cell) */
+.dsc .k-card.app {
+  display: flex; gap: var(--k-large-spacing); padding: calc(var(--k-large-spacing) - 1px); /* + the 1px outline drawn outside */
+  min-height: calc(var(--k-grid-unit) * 4 + var(--k-small-spacing) + 2 * var(--k-large-spacing) - 2px);
+}
+.dsc .k-card.app.two { min-height: calc(var(--k-grid-unit) * 4 + 2 * var(--k-small-spacing) + 2 * var(--k-large-spacing) - 2px); }
+.dsc .k-card.app .ic { align-self: stretch; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; flex: none; }
+/* ColumnLayout (spacing 0, minimumHeight gridUnit x 4 + lines x smallSpacing): the extra height goes to the cells in
+   proportion to their heights; the title sits at the bottom of its cell, the description at the top of its own */
+.dsc .k-card.app .txt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.dsc .k-card.app .txt > .name { flex: 11 0 auto; display: flex; flex-direction: column; justify-content: flex-end; }
+.dsc .k-card.app .txt > .desc { flex: 9 0 auto; }
+.dsc .k-card.app .txt > .l2 { flex-grow: 18; }
+.dsc .k-card.app .txt > .name.l2 { flex-grow: 22; }
+.dsc .k-card.app .name { font-size: calc(var(--font-size) * var(--k-heading-2)); font-weight: 700; line-height: 1.375; }
+.dsc .k-card.app .desc { opacity: .75; }
+
+/* ---- application page ---------------------------------------------------------------- */
+.dsc.apppage .page { background: var(--view-background-normal); color: var(--view-foreground-normal); }
+.dsc .main > .hdr .back { margin-left: calc(var(--k-large-spacing) - 3px); }
+.dsc .main > .hdr .origin { margin-right: calc(var(--k-small-spacing) + 1px); gap: var(--k-large-spacing); }
+/* ApplicationPageStickyHeader: page background tinted 10% with the icon's dominant color
+   (Kirigami.ColorUtils.tintWithAlpha + Kirigami.ImageColors; the dominant color is app content) */
+.dsc .apphdr { --dominant: rgb(255 194 122); background: color-mix(in srgb, var(--view-background-normal), var(--dominant) 10%); border-bottom: 1px solid var(--k-separator-view, var(--separator)); padding: calc(var(--k-grid-unit) + 1px) var(--k-grid-unit) calc(var(--k-grid-unit) + 1px); display: flex; gap: var(--k-grid-unit); }
+.dsc .apphdr .info { display: flex; flex-direction: column; gap: var(--k-large-spacing); }
+.dsc .apphdr .top { display: flex; gap: var(--k-grid-unit); align-items: center; }
+.dsc .apphdr .appname { font-size: calc(var(--font-size) * var(--k-heading-1)); font-weight: 700; line-height: 1.3; }
+.dsc .apphdr .author { display: flex; align-items: center; gap: calc(var(--k-large-spacing) + 1px); }
+.dsc .apphdr .rating { display: flex; align-items: center; gap: calc(var(--k-large-spacing) + 2px); margin-left: 3px; } /* measured */
+.dsc .apphdr .install { margin-left: calc(var(--k-icon-huge) + var(--k-grid-unit)); }
+.dsc .apphdr .install .k-button { min-width: calc(var(--breeze-button-min-width) + 2px); } /* QQC2 Button: Breeze minimum width, measured 82 */
+.dsc .apphdr .meta { margin-left: auto; align-self: center; display: grid; grid-template-columns: auto auto; column-gap: var(--k-small-spacing); }
+.dsc .apphdr .meta > :nth-child(odd) { text-align: right; }
+.dsc .apphdr .meta .lic { color: var(--fg-positive); text-decoration: underline; display: inline-flex; gap: var(--k-small-spacing); align-items: center; --icon-fg: var(--fg-positive); }
+.dsc .stars { display: inline-flex; }
+
+/* CarouselInlineView: Math.round(width / 2) + 2 7/9 grid units tall; screenshot centered with a shadow,
+   a round CarouselNavigationButton at the edge, CarouselPageIndicator dots below */
+.dsc .carousel { position: relative; height: 381px; margin: calc(var(--k-grid-unit) * 2) 0 calc(var(--k-grid-unit) * 2 + 3px); }
+.dsc .carousel .shot { position: absolute; left: calc(50% - 226px); top: 10px; width: 451px; height: 311px; border-radius: var(--k-small-spacing); overflow: hidden; box-shadow: 0 2px 10px rgb(0 0 0 / .4); }
+.dsc .carousel .shot img { display: block; width: 100%; height: 100%; } /* the AppStream screenshot (cropped from reference/apps/discover-app-page.png) */
+/* kirigami-addons FloatingButton, radius Infinity: medium icon + 2 x round(32 x (sqrt 2 - 1)) padding, Button colours,
+   border = linearInterpolation(bg, text, frameContrast), shadow size 10 y 2 black 20% */
+.dsc .carousel .navbtn { position: absolute; right: var(--k-grid-unit); top: 142px; width: calc(var(--k-icon-medium, 32px) + 26px); height: calc(var(--k-icon-medium, 32px) + 26px); box-sizing: border-box; border-radius: 50%; background: var(--button-background-normal); color: var(--button-foreground-normal); border: 1px solid var(--k-separator-button, var(--outline)); box-shadow: 0 2px 8px rgb(0 0 0 / .2); display: flex; align-items: center; justify-content: center; }
+.dsc .carousel .dots { position: absolute; left: 0; right: 0; top: 365px; display: flex; justify-content: center; gap: var(--k-large-spacing); }
+.dsc .carousel .dots span { width: var(--k-large-spacing); height: var(--k-large-spacing); border-radius: 50%; background: color-mix(in srgb, var(--fg) 30%, transparent); }
+.dsc .carousel .dots span.on { background: var(--fg); }
+.dsc .desc-block { padding: 0 var(--k-grid-unit); display: flex; flex-direction: column; gap: var(--k-small-spacing); }
+.dsc .desc-block .summary { font-size: calc(var(--font-size) * var(--k-heading-1)); font-weight: 700; line-height: 1.3; }
+
+/* Screenshot content: a media player window drawn in CSS (app content, not UI, so real colors) */
+.dsc .apphdr .author k-icon { margin: -2px 0; }
+.dsc .main > .hdr .share { margin-right: var(--k-large-spacing); } /* measured: ActionToolBar spacing before the origin menu */

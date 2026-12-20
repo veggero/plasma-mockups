@@ -1,0 +1,97 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Ark: Extract dialog</title>
+<meta name="mockup-size" content="1264x664">
+<meta name="mockup-schemes" content="light dark">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="ark ark-extract qtwidgets" title="Extract — Ark" icon="ark" w="1200" h="600" buttons="close">
+  <div class="dlg">
+    <div class="places">
+        <div class="section">Places</div>
+        <div class="k-item selected"><k-icon name="user-home" size="16"></k-icon><span class="ellipsis">Home</span></div>
+        <div class="k-item"><k-icon name="user-desktop" size="16"></k-icon><span class="ellipsis">Desktop</span></div>
+        <div class="k-item"><k-icon name="folder-documents" size="16"></k-icon><span class="ellipsis">Documents</span></div>
+        <div class="k-item"><k-icon name="folder-download" size="16"></k-icon><span class="ellipsis">Downloads</span></div>
+        <div class="k-item"><k-icon name="folder-music" size="16"></k-icon><span class="ellipsis">Music</span></div>
+        <div class="k-item"><k-icon name="folder-pictures" size="16"></k-icon><span class="ellipsis">Pictures</span></div>
+        <div class="k-item"><k-icon name="folder-videos" size="16"></k-icon><span class="ellipsis">Videos</span></div>
+        <div class="k-item"><k-icon name="user-trash" size="16"></k-icon><span class="ellipsis">Trash</span></div>
+        <div class="section">Remote</div>
+        <div class="k-item"><k-icon name="network-workgroup" size="16"></k-icon><span class="ellipsis">Network</span></div>
+        <div class="section">Recent</div>
+        <div class="k-item"><k-icon name="document-open-recent" size="16"></k-icon><span class="ellipsis">Recent Files</span></div>
+        <div class="k-item"><k-icon name="folder-open-recent" size="16"></k-icon><span class="ellipsis">Recent Locations</span></div>
+        <div class="section">Devices</div>
+        <div class="k-item"><k-icon name="drive-harddisk" size="16"></k-icon><span class="ellipsis">952.8 GiB Internal Drive</span></div>
+        <div class="cap"></div>
+    </div>
+    <div class="ops">
+      <div class="k-toolbar">
+        <span class="k-toolbutton icon-only"><k-icon name="go-previous" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only disabled"><k-icon name="go-next" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="go-up" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="view-refresh" size="22"></k-icon></span>
+        <span class="k-separator v"></span>
+        <span class="k-toolbutton icon-only checked"><k-icon name="view-list-icons" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="view-list-details" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="view-list-tree" size="22"></k-icon></span>
+        <span class="k-separator v"></span>
+        <span class="k-toolbutton icon-only"><k-icon name="view-preview" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="view-sort" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="bookmarks" size="22"></k-icon></span>
+        <span class="spacer"></span>
+        <span class="k-toolbutton icon-only"><k-icon name="zoom-out" size="22"></k-icon></span>
+        <span class="k-slider" style="--value:30%"><span class="handle"></span></span>
+        <span class="k-toolbutton icon-only"><k-icon name="zoom-in" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="folder-new" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="configure" size="22"></k-icon></span>
+      </div>
+      <div class="navrow">
+        <div class="urlnav">
+          <span class="home"><k-icon name="go-home" size="22"></k-icon></span>
+          <span class="crumb-arrow"><k-icon name="arrow-right" size="16"></k-icon></span>
+          <span><b>Home</b></span>
+        </div>
+      </div>
+      <div class="files cs-view" style="background:var(--bg)">
+        <div class="k-item"><k-icon name="user-desktop" size="48"></k-icon>Desktop</div>
+        <div class="k-item"><k-icon name="folder-documents" size="48"></k-icon>Documents</div>
+        <div class="k-item"><k-icon name="folder-download" size="48"></k-icon>Downloads</div>
+        <div class="k-item"><k-icon name="folder-music" size="48"></k-icon>Music</div>
+        <div class="k-item"><k-icon name="folder-pictures" size="48"></k-icon>Pictures</div>
+        <div class="k-item"><k-icon name="folder-publicshare" size="48"></k-icon>Public</div>
+        <div class="k-item"><k-icon name="folder-templates" size="48"></k-icon>Templates</div>
+        <div class="k-item"><k-icon name="folder-videos" size="48"></k-icon>Videos</div>
+      </div>
+      <div class="form">
+        <span class="label">Name:</span>
+        <span class="k-textfield"><span class="grow"></span><k-icon name="edit-clear" size="16"></k-icon></span>
+        <span class="label">Filter:</span>
+        <span class="k-combobox"><span class="label">All Folders</span><span class="k-arrow-down"></span></span>
+      </div>
+      <div class="buttons">
+        <span class="k-button default"><k-icon name="document-save" size="16"></k-icon>Extract</span>
+        <span class="k-button"><k-icon name="dialog-cancel" size="16"></k-icon>Cancel</span>
+      </div>
+    </div>
+    <div class="arkpanel">
+      <div class="title"><k-icon name="archive-extract" size="48"></k-icon><span class="label">Extract All Files</span></div>
+      <div class="k-groupbox off">
+        <span class="title k-check">Extraction into subfolder:</span>
+        <span class="k-textfield"><span class="grow">project</span></span>
+      </div>
+      <div class="k-groupbox grow">
+        <span class="title">Options</span>
+        <span class="k-check">Open destination folder after extraction</span>
+        <span class="k-check">Close Ark after extraction</span>
+        <span class="k-check on">Preserve paths when extracting</span>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

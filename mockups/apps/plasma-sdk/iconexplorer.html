@@ -1,0 +1,111 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Icon Explorer (Cuttlefish)</title>
+<meta name="mockup-size" content="1054x812">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/plasma-sdk-iconexplorer.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<!-- plasma-sdk/iconexplorer (formerly Cuttlefish): Iconexplorer.qml, Tools.qml, IconGrid.qml,
+     IconGridDelegate.qml, Preview.qml, IconMontage.qml, Actions.qml.
+     State: search "folder", category "places", size slider at 48, "folder-cloud" selected. -->
+<div class="k-stage">
+<k-window class="iconexplorer" title="Icon Explorer" icon="org.kde.iconexplorer" w="990" h="748">
+  <!-- header: Tools.qml (QQC2.ToolBar, Header color set, padding smallSpacing, spacing largeSpacing) -->
+  <div class="tools cs-header">
+    <span class="k-textfield search"><k-icon name="search" size="16"></k-icon><span class="grow">folder</span><k-icon class="clear" name="edit-clear-locationbar-rtl" size="16"></k-icon></span>
+    <span class="k-combobox cats"><span class="label">places</span><span class="k-arrow-down"></span></span>
+    <span class="k-slider ticks size-slider" style="--value:66.667%"><span class="handle"></span><span class="tickmarks"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span>
+    <span class="pixel-size">48</span>
+    <span>Color scheme:</span>
+    <span class="k-combobox schemes"><span class="label">Default</span><span class="k-arrow-down"></span></span>
+  </div>
+  <div class="split">
+    <!-- QQC2.Pane (View color set) > ScrollView > IconGrid -->
+    <div class="grid-pane cs-view">
+      <div class="grid">
+        <div class="cell"><k-icon name="folder" size="48"></k-icon><span class="name">folder</span></div>
+        <div class="cell"><k-icon name="folder-activities" size="48"></k-icon><span class="name">folder-activities</span></div>
+        <div class="cell"><k-icon name="folder-activities-symbolic" size="48"></k-icon><span class="name">folder-activities-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-android" size="48"></k-icon><span class="name">folder-android</span></div>
+        <div class="cell"><k-icon name="folder-android-symbolic" size="48"></k-icon><span class="name">folder-android-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-appimage" size="48"></k-icon><span class="name">folder-appimage</span></div>
+        <div class="cell"><k-icon name="folder-appimage-symbolic" size="48"></k-icon><span class="name">folder-appimage-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-black" size="48"></k-icon><span class="name">folder-black</span></div>
+        <div class="cell"><k-icon name="folder-black-symbolic" size="48"></k-icon><span class="name">folder-black-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-blender" size="48"></k-icon><span class="name">folder-blender</span></div>
+        <div class="cell"><k-icon name="folder-blender-symbolic" size="48"></k-icon><span class="name">folder-blender-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-blue" size="48"></k-icon><span class="name">folder-blue</span></div>
+        <div class="cell"><k-icon name="folder-blue-symbolic" size="48"></k-icon><span class="name">folder-blue-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-book" size="48"></k-icon><span class="name">folder-book</span></div>
+        <div class="cell"><k-icon name="folder-book-symbolic" size="48"></k-icon><span class="name">folder-book-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-bookmark" size="48"></k-icon><span class="name">folder-bookmark</span></div>
+        <div class="cell"><k-icon name="folder-bookmark-symbolic" size="48"></k-icon><span class="name">folder-bookmark-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-brown" size="48"></k-icon><span class="name">folder-brown</span></div>
+        <div class="cell"><k-icon name="folder-brown-symbolic" size="48"></k-icon><span class="name">folder-brown-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-build" size="48"></k-icon><span class="name">folder-build</span></div>
+        <div class="cell"><k-icon name="folder-build-symbolic" size="48"></k-icon><span class="name">folder-build-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-calculate" size="48"></k-icon><span class="name">folder-calculate</span></div>
+        <div class="cell"><k-icon name="folder-calculate-symbolic" size="48"></k-icon><span class="name">folder-calculate-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-chart" size="48"></k-icon><span class="name">folder-chart</span></div>
+        <div class="cell"><k-icon name="folder-chart-symbolic" size="48"></k-icon><span class="name">folder-chart-symbolic</span></div>
+        <div class="cell current"><k-icon name="folder-cloud" size="48"></k-icon><span class="name">folder-cloud</span></div>
+        <div class="cell"><k-icon name="folder-cloud-symbolic" size="48"></k-icon><span class="name">folder-cloud-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-comic" size="48"></k-icon><span class="name">folder-comic</span></div>
+        <div class="cell"><k-icon name="folder-comic-symbolic" size="48"></k-icon><span class="name">folder-<br>comic-<br>symbolic</span></div>
+        <div class="cell"><k-icon name="folder-crash" size="48"></k-icon><span class="name">folder-crash</span></div>
+        <div class="cell"><k-icon name="folder-crash-symbolic" size="48"></k-icon><span class="name">folder-crash-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-cyan" size="48"></k-icon><span class="name">folder-cyan</span></div>
+        <div class="cell"><k-icon name="folder-cyan-symbolic" size="48"></k-icon><span class="name">folder-cyan-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-database" size="48"></k-icon><span class="name">folder-database</span></div>
+        <div class="cell"><k-icon name="folder-database-symbolic" size="48"></k-icon><span class="name">folder-database-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-deb" size="48"></k-icon><span class="name">folder-deb</span></div>
+        <div class="cell"><k-icon name="folder-deb-symbolic" size="48"></k-icon><span class="name">folder-deb-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-decrypted" size="48"></k-icon><span class="name">folder-decrypted</span></div>
+        <div class="cell"><k-icon name="folder-decrypted-symbolic" size="48"></k-icon><span class="name">folder-decrypted-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-design" size="48"></k-icon><span class="name">folder-design</span></div>
+        <div class="cell"><k-icon name="folder-design-symbolic" size="48"></k-icon><span class="name">folder-design-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-desktop" size="48"></k-icon><span class="name">folder-desktop</span></div>
+        <div class="cell"><k-icon name="folder-desktop-symbolic" size="48"></k-icon><span class="name">folder-desktop-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-development" size="48"></k-icon><span class="name">folder-development</span></div>
+        <div class="cell"><k-icon name="folder-development-symbolic" size="48"></k-icon><span class="name">folder-development-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-docker" size="48"></k-icon><span class="name">folder-docker</span></div>
+        <div class="cell"><k-icon name="folder-docker-symbolic" size="48"></k-icon><span class="name">folder-docker-symbolic</span></div>
+        <div class="cell"><k-icon name="folder-documents" size="48"></k-icon><span class="name">folder-documents</span></div>
+        <div class="cell"><k-icon name="folder-documents-symbolic" size="48"></k-icon><span class="name">folder-documents-symbolic</span></div>
+      </div>
+      <span class="k-scrollbar shown" style="--top:3px; --len:148px"><span class="handle"></span></span>
+    </div>
+    <!-- Preview.qml: Window color set, 22 gridUnits wide -->
+    <div class="preview">
+      <div class="title">folder-cloud</div>
+      <div class="k-form">
+        <span class="label">File name:</span><span class="field">folder-cloud.svg</span>
+        <span class="label">Category:</span><span class="field">Places</span>
+        <span class="label">Scalable:</span><span class="field">Yes</span>
+      </div>
+      <div class="montage">
+        <div class="row1">
+          <span class="size"><k-icon name="folder-cloud" size="8"></k-icon><span>8</span></span>
+          <span class="size"><k-icon name="folder-cloud" size="16"></k-icon><span>16</span></span>
+          <span class="size"><k-icon name="folder-cloud" size="22"></k-icon><span>22</span></span>
+          <span class="size"><k-icon name="folder-cloud" size="32"></k-icon><span>32</span></span>
+          <span class="size"><k-icon name="folder-cloud" size="48"></k-icon><span>48</span></span>
+          <span class="size"><k-icon name="folder-cloud" size="64"></k-icon><span>64</span></span>
+        </div>
+        <span class="size"><k-icon name="folder-cloud" size="128"></k-icon><span>128</span></span>
+      </div>
+      <div class="actions">
+        <span class="k-button"><k-icon name="document-open-symbolic" size="16"></k-icon>Open with External Program</span>
+        <span class="k-button"><k-icon name="document-open-folder-symbolic" size="16"></k-icon>Open Containing Folder</span>
+        <span class="k-button"><k-icon name="edit-copy-symbolic" size="16"></k-icon>Copy Name to Clipboard</span>
+        <span class="k-button"><k-icon name="camera-web-symbolic" size="16"></k-icon>Take Screenshot…</span>
+        <span class="k-button"><k-icon name="document-equal-symbolic" size="16"></k-icon>View in Other Icon Themes</span>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

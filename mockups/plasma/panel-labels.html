@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Panel: task manager with labels</title>
+<meta name="mockup-size" content="1280x800">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/plasma/panel-labels.png">
+<link rel="stylesheet" href="../../kit/kit.css">
+<script type="module" src="../../kit/plasma.js"></script>
+</head><body>
+<!-- Default panel with org.kde.plasma.taskmanager instead of icontasks: pinned launchers stay icons,
+     Konsole and Dolphin windows (minimized) show labels -->
+<p-screen watermark>
+  <p-panel floating labels clock="8:20 PM|12/11/26" tray="audio-volume-high, blueman, bluetooth, brightness, network-wireless, battery"
+    tasks="plasmadiscover, google-chrome, utilities-terminal:minimized:label=~ : bash — Konsole, org.kde.dolphin:minimized:label=Home — Dolphin"></p-panel>
+</p-screen>
+</body></html>

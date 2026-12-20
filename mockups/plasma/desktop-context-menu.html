@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Desktop context menu</title>
+<meta name="mockup-size" content="1280x800">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/plasma/desktop-context-menu.png">
+<link rel="stylesheet" href="../../kit/kit.css">
+<script type="module" src="../../kit/plasma.js"></script>
+<style>
+  /* plasmashell's QMenu, measured on the reference: background between Window and View, 29px items,
+     icon 13px in with 4px to the text, shortcuts leave room for the submenu arrow column */
+  .ctx { --bg: color-mix(in srgb, var(--window-background-normal), var(--view-background-normal) 33%); padding: 2px 0 4px; }
+  .ctx .k-menuitem { height: 29px; padding-left: 13px; gap: 4px; }
+  .ctx .k-menuitem .shortcut { margin-right: 14px; color: color-mix(in srgb, currentColor 69%, transparent); }
+  .ctx .k-menu-separator { margin: 3px 6px 1px 8px; }
+</style>
+</head><body>
+<p-screen watermark>
+  <!-- plasma-desktop containment actions (QMenu, Breeze style) -->
+  <div class="k-menu ctx" style="left:602px;top:301px;width:320px">
+    <div class="k-menuitem"><k-icon name="document-new" size="16"></k-icon>Create New<span class="submenu-arrow"></span></div>
+    <div class="k-menuitem"><k-icon name="edit-paste" size="16"></k-icon><span class="ellipsis">Paste Clipboard Contents…</span><span class="shortcut">Ctrl+V</span></div>
+    <div class="k-menuitem disabled"><k-icon name="edit-undo" size="16"></k-icon>Undo<span class="shortcut">Ctrl+Z</span></div>
+    <div class="k-menuitem"><k-icon name="view-list-icons" size="16"></k-icon>Icons<span class="submenu-arrow"></span></div>
+    <div class="k-menu-separator"></div>
+    <div class="k-menuitem"><k-icon name="edit-entry" size="16"></k-icon>Enter Edit Mode</div>
+    <div class="k-menu-separator"></div>
+    <div class="k-menuitem"><k-icon name="preferences-desktop-wallpaper" size="16"></k-icon>Desktop and Wallpaper<span class="shortcut">Ctrl+Shift+D</span></div>
+    <div class="k-menuitem"><k-icon name="preferences-desktop-display" size="16"></k-icon>Display Configuration</div>
+  </div>
+  <p-panel floating clock="3:31 PM|12/11/26"></p-panel>
+</p-screen>
+</body></html>

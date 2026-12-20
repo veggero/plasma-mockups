@@ -1,0 +1,57 @@
+/* Info Center: the same shell as System Settings (kinfocenter runs systemsettings' sidebar UI),
+ * so it reuses systemsettings/app.css and adds its own KCMs. */
+@import url(../systemsettings/app.css);
+
+/* ---- About this System (kinfocenter/kcms/about-distro) -------------------------------------- */
+.ss .about { padding: var(--k-grid-unit) var(--k-grid-unit) 0; display: flex; flex-direction: column; align-items: center; gap: var(--k-large-spacing); }
+.ss .about .distro { display: flex; align-items: center; gap: var(--k-large-spacing); }
+.ss .about .distro .col { gap: 3px; }
+.ss .about .distro .name { font-weight: 700; font-size: calc(var(--font-size) * var(--k-heading-1)); line-height: 1.3; }
+.ss .about .distro a { color: var(--fg-link); text-decoration: underline; }
+/* Kirigami.Form with auto-sized columns centered as a whole */
+.kic-form { display: grid; grid-template-columns: auto auto; justify-content: center; column-gap: calc(var(--k-small-spacing) + 1px); row-gap: var(--k-small-spacing); align-items: center; }
+.kic-form > .label { text-align: right; white-space: nowrap; }
+.kic-form > .field { display: flex; align-items: center; gap: var(--k-small-spacing); white-space: nowrap; min-height: var(--line-height); }
+.kic-form > .group { grid-column: 1 / -1; text-align: center; font-weight: 700; font-size: calc(var(--font-size) * var(--k-heading-2)); margin: calc(var(--k-large-spacing) * 3 - 2px) 0 calc(var(--k-small-spacing) + 2px); }
+.kic-form > .group.first { margin-top: calc(var(--k-large-spacing) * 2); }
+.kic-form > .gap { grid-column: 1 / -1; height: var(--k-small-spacing); }
+/* Kirigami.ContextualHelpButton: QQC2 ToolButton, 22px icon + 2 x 6px padding: hardware rows 30px apart */
+.ss .about .kic-form { transform: translateX(6px); } /* measured: the twin FormLayouts sit 6px right of the centred headings */
+.ss .about .kic-form > .group { transform: translateX(-6px); }
+.kic-form .help-btn { width: calc(var(--k-icon-small-medium) + 2 * var(--k-medium-spacing)); height: calc(var(--k-icon-small-medium) + 2 * var(--k-medium-spacing)); min-width: 0; margin-left: var(--k-small-spacing); }
+.kic-form .k-button.show { height: calc(var(--line-height) + 2 * var(--k-small-spacing) + 2px); min-width: 0; }
+
+/* ---- Energy (kinfocenter/kcms/energy) -------------------------------------------------------- */
+/* SimpleKCM header: battery buttons (QQC2.Button, width floor(listWidth / count - smallSpacing), list = count x 12 gridUnit,
+   padding 2 x smallSpacing, centred, margins smallSpacing), then the page separator */
+.ss .en-head { padding: var(--k-small-spacing) var(--k-small-spacing) var(--k-small-spacing) 0; /* measured: list centred 2px left of the page centre */ border-bottom: 1px solid var(--k-separator); display: flex; justify-content: center; }
+.ss .en-head .devices { display: flex; gap: var(--k-small-spacing); }
+.ss .en-head .dev { width: calc(var(--k-grid-unit) * 12 - var(--k-small-spacing) - 2px); height: auto; margin: 1px; padding: calc(var(--k-small-spacing) * 2 - 1px); flex-direction: column; align-items: stretch; gap: 5px; box-shadow: none; }
+.ss .en-head .dev .top { display: flex; align-items: center; gap: 5px; }
+.ss .en-head .dev .names { display: flex; flex-direction: column; min-width: 0; }
+.ss .en-head .dev .product { color: var(--fg-inactive); }
+.ss .en-head .dev .bottom { display: flex; align-items: center; gap: 5px; height: 21px; }
+.ss .en-head .dev .k-progress { flex: 1; margin: 0 1px; --bg: var(--button-background-normal); }
+/* SimpleKCM padding gridUnit (+1px: the card outline is drawn outside its box) */
+.ss .energy { padding: calc(var(--k-grid-unit) + 1px) calc(var(--k-grid-unit) + 1px) 0; display: flex; flex-direction: column; gap: var(--k-large-spacing); }
+/* Kirigami.AbstractCard, height root.width / 3; Graph.qml (QtGraphs GraphsView, fixed theme colours #d3d3d6 / #dfdfdf) */
+.ss .energy .graph { position: relative; height: 218px; padding: 0; flex: none; }
+.ss .energy .graph > svg.plot { position: absolute; left: 0; top: 0; overflow: visible; font-family: var(--font-family); }
+.ss .energy .graph .bg { fill: var(--button-background-normal); }
+.ss .energy .graph .main { fill: #d3d3d6; }
+.ss .energy .graph .sub { fill: #dfdfdf; }
+.ss .energy .graph .axis { fill: #545151; }
+.ss .energy .graph text { fill: var(--window-foreground-normal); }
+.ss .energy .graph text.y { font-size: 12px; text-anchor: end; }
+.ss .energy .graph text.x { font-size: 11px; text-anchor: middle; }
+.ss .energy .graph .nohist { position: absolute; left: 71px; width: 518px; top: 11px; height: 113px; }
+.ss .energy .graph .card-footer { position: absolute; left: var(--k-large-spacing); right: var(--k-large-spacing); top: 178px; display: flex; align-items: center; gap: 7px; }
+.ss .energy .graph .card-footer .k-button { min-width: 0; padding: 0 calc(var(--breeze-button-margin-width) + 1px); } /* QQC2 Button: text 8px inside the frame */
+.ss .energy .graph .card-footer .k-button.icon-only { width: 30px; }
+.ss .energy .graph .card-footer .k-combobox { width: 117px; box-sizing: border-box; padding: 0 calc(var(--breeze-combo-box-frame-width) - 1px); } /* measured: QQC2 ComboBox text and arrow 6px inside the frame */
+.ss .energy .graph .card-footer .spacer { flex: 1; }
+/* Battery / Energy / Environment: twin Kirigami.FormLayouts (headings centred; measured: label/value boundary 13.5px left of the
+   page centre, colon-to-value gap 6px) */
+.ss .energy .kic-form { column-gap: var(--k-small-spacing); }
+.ss .energy .kic-form > .label, .ss .energy .kic-form > .field { transform: translateX(-42px); }
+.ss .energy .kic-form > .group.first { margin-top: calc(var(--k-large-spacing) * 2 + 4px); margin-bottom: var(--k-small-spacing); }

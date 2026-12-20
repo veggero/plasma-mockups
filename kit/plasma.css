@@ -1,0 +1,601 @@
+/* Plasma shell: desktop, panel, applets, popups. Plasma style "Breeze"
+ * (libplasma/src/desktoptheme/breeze), which takes its colors from the color scheme.
+ * Measured against reference/plasma/*.png (real Plasma master, 1280x800). */
+
+:root {
+  /* FrameSvg corners in dialogs/background.svg and widgets/panel-background.svg (~6px curve) */
+  --plasma-radius: var(--k-corner-radius);
+  /* Floating panel gap to the screen edge and between panel and popups (measured: 8px) */
+  --panel-margin: var(--k-large-spacing);
+  --popup-gap: var(--k-large-spacing);
+  /* Plasma dialogs: Background @ 85% + KWin blur */
+  --plasma-blur: 26px;
+  --plasma-outline: rgb(255 255 255 / 0.35);
+  --plasma-shadow: 0 2px 10px rgb(0 0 0 / 0.20), 0 0 1px rgb(0 0 0 / 0.25);
+  /* Panel applet sizes */
+  --task-icon: var(--k-icon-medium);
+  --tray-icon: var(--k-icon-small-medium);
+}
+[data-scheme="dark"] { --plasma-outline: rgb(0 0 0 / 0.14); --plasma-shadow: 0 2px 10px rgb(0 0 0 / 0.35), 0 0 1px rgb(0 0 0 / 0.6); }
+
+/* ---- Screen / desktop -------------------------------------------------------------------- */
+.p-screen {
+  position: relative; overflow: hidden;
+  width: var(--screen-w); height: var(--screen-h);
+  background: var(--wallpaper) center / cover no-repeat, #556;
+  color: var(--window-foreground-normal);
+}
+/* Preview banner (plasma-desktop views/PreviewBanner.qml): two PlasmaExtras.ShadowedLabels (white,
+   DropShadow 1,1 radius 4 spread .35), title at round(10pt * 1.35) = 14pt; largeSpacing from the
+   available screen region's bottom-right corner */
+.p-watermark { position: absolute; right: var(--k-large-spacing); bottom: 7px; text-align: right; color: white; text-shadow: 1px 1px 1px rgb(0 0 0 / .85), 1px 1px 3px rgb(0 0 0 / .6); }
+.p-watermark .big { font-size: 19px; line-height: 26px; }   /* 14pt, rounded to whole pixels like Qt */
+/* measured: a floating bottom panel keeps thickness + 2 margins free, a normal one its thickness,
+   a fit-content one nothing (the corner stays in the available region) */
+.p-screen:has(> .p-panel.bottom.floating:not(.fit)) > .p-watermark { bottom: calc(var(--panel-thickness) + 2 * var(--panel-margin) + 7px); }
+.p-screen:has(> .p-panel.bottom:not(.floating):not(.fit)) > .p-watermark { bottom: calc(var(--panel-thickness) + 7px); }
+
+/* Plasma "surface": what dialogs/background.svg and panel-background.svg paint */
+.p-surface {
+  background: var(--plasma-surface);
+  backdrop-filter: blur(var(--plasma-blur)) saturate(1.1);
+  border-radius: var(--plasma-radius);
+  box-shadow: inset 0 0 0 1px var(--plasma-outline), var(--plasma-shadow);
+}
+
+/* ---- Panel --------------------------------------------------------------------------------- */
+/* Positions measured on reference/plasma/*.png (46px floating panel): kickoff box 40px from 7px,
+   task slots 54px (frame 52 + 1px each side), tray items 30px, clock, show desktop 40px, 4px end. */
+.p-panel {
+  position: absolute; display: flex; align-items: stretch;
+  --thickness: var(--panel-thickness);
+}
+.p-panel.bottom, .p-panel.top { left: 0; right: 0; height: var(--thickness); flex-direction: row; }
+.p-panel.bottom { bottom: 0; }
+.p-panel.top { top: 0; }
+.p-panel.left, .p-panel.right { top: 0; bottom: 0; width: var(--thickness); flex-direction: column; }
+.p-panel.left { left: 0; }
+.p-panel.right { right: 0; }
+.p-panel.floating.bottom { bottom: var(--panel-margin); left: var(--panel-margin); right: var(--panel-margin); }
+.p-panel.floating.top { top: var(--panel-margin); left: var(--panel-margin); right: var(--panel-margin); }
+.p-panel.floating.left { left: var(--panel-margin); top: var(--panel-margin); bottom: var(--panel-margin); }
+.p-panel.floating.right { right: var(--panel-margin); top: var(--panel-margin); bottom: var(--panel-margin); }
+.p-panel:not(.floating) { border-radius: 0; }
+/* Adaptive opacity with a window touching the panel: solid Theme.backgroundColor, no outline */
+.p-panel.opaque { background: var(--window-background-normal); backdrop-filter: none; box-shadow: 0 0 6px rgb(0 0 0 / .16); }
+.p-panel.defloated.bottom > .applets, .p-panel.defloated.top > .applets { margin: 0 var(--panel-margin); }
+.p-panel.defloated.left > .applets, .p-panel.defloated.right > .applets { margin: var(--panel-margin) 0; }
+/* Edit mode (horizontal panels; measured on panel-config-dialog.png / panel-edit-mode.png): the
+   panel margins are highlighted; applets left of the margins separator sit in a 4px-inset area,
+   the ones after it in an 8px-inset one, joined by a 17px slope. */
+.p-panel.editing { overflow: hidden; background: color-mix(in oklab, var(--hl) 45%, var(--view-background-normal)); --edit-area: color-mix(in srgb, var(--window-background-normal) 92%, transparent); }
+.p-panel.editing .p-marginsep { position: relative; flex: 0 0 18px; display: block; }
+.p-panel.editing .p-marginsep::before, .p-panel.editing .p-marginsep::after { content: ""; position: absolute; top: 4px; bottom: 4px; z-index: -1; background: var(--edit-area); }
+.p-panel.editing .p-marginsep::before { right: calc(100% + 2px); width: 3000px; }
+.p-panel.editing .p-marginsep::after { left: -2px; width: 3000px; clip-path: polygon(0 0, 1px 0, 18px 4px, 100% 4px, 100% calc(100% - 4px), 18px calc(100% - 4px), 1px 100%, 0 100%); }
+.p-panel.editing .p-marginsep { background: linear-gradient(var(--separator), var(--separator)) 8px 11px / 1px 23px no-repeat; }
+.p-panel.editing > .applets { isolation: isolate; }
+.p-panel.editing .p-edit-drop { flex: 0 0 60px; margin: 4px 1px 4px 3px; background: color-mix(in srgb, var(--hl) 60%, var(--view-background-normal)); }
+.p-panel.editing .p-edit-config { width: 30px; margin: 0 -4px 0 4px; display: flex; align-items: center; justify-content: center; }
+.p-panel.editing .p-applet.edit-hover::before { content: ""; position: absolute; left: -1px; right: -1px; top: 0; height: 3px; background: var(--hl); }
+.p-panel.editing .p-applet.edit-hover::after { content: ""; position: absolute; left: 1px; width: 1px; top: 3px; bottom: -4px; background: var(--edit-area); }
+.p-panel.fit.bottom, .p-panel.fit.top { left: 50%; right: auto; transform: translateX(-50%); }
+.p-panel.fit.left, .p-panel.fit.right { top: 50%; bottom: auto; transform: translateY(-50%); }
+.p-panel.fit .spacer { flex: 0 0 6px; }   /* measured: tasks to tray gap in a fit-content panel */
+/* applets row */
+.p-panel > .applets { display: flex; align-items: stretch; flex: 1 1 auto; min-width: 0; padding: 0 4px 0 7px; }
+.p-panel.left > .applets, .p-panel.right > .applets { flex-direction: column; padding: 7px 0 4px; }
+.p-panel .spacer { flex: 1 1 auto; }
+
+/* panel applet "button" area, with the hover/active effect of tasks.svg / tabbar.svg */
+.p-applet { position: relative; display: flex; align-items: center; justify-content: center; flex: none; }
+.p-panel.bottom .p-applet, .p-panel.top .p-applet { height: 100%; }
+.p-panel.left .p-applet, .p-panel.right .p-applet { width: 100%; }
+.p-applet.expanded::after, .p-tray .item.expanded::after {
+  /* applet expanded indicator: highlight line on the panel edge away from the screen edge */
+  content: ""; position: absolute; left: 0; right: 0; height: 3px; background: var(--hl); top: 0;
+}
+.p-tray .item.expanded::after { left: -5px; right: -5px; }
+.p-clock.expanded::after { left: -7px; right: -4px; }
+.p-tray.expanded::after { left: -1px; right: 1px; }   /* systray-expanded.png: x 900..1145 (the part right of 1080 is under the popup shadow) */
+.p-panel.top .p-applet.expanded::after, .p-panel.top .p-tray .item.expanded::after { top: auto; bottom: 0; }
+.p-panel.left .p-applet.expanded::after, .p-panel.right .p-applet.expanded::after,
+.p-panel.left .p-tray .item.expanded::after, .p-panel.right .p-tray .item.expanded::after { top: 0; bottom: 0; left: auto; right: 0; width: 3px; height: auto; }
+.p-panel.left .p-tray .item.expanded::after, .p-panel.right .p-tray .item.expanded::after { top: -5px; bottom: -5px; }
+.p-panel.right .p-applet.expanded::after, .p-panel.right .p-tray .item.expanded::after { right: auto; left: 0; }
+
+/* Kickoff button: start-here-kde-symbolic, thickness - 14 */
+.p-kickoff { width: calc(var(--thickness) - 6px); }
+.p-panel.left .p-kickoff, .p-panel.right .p-kickoff { height: calc(var(--thickness) - 6px); width: 100%; }
+
+/* Icons-only task manager (org.kde.plasma.icontasks). The task frame (tasks.svg) fills the panel
+   thickness with 1px between tasks; its state line sits on the edge away from the screen edge. */
+.p-tasks { display: flex; align-items: stretch; flex: none; margin-left: 3px; }
+.p-panel.left .p-tasks, .p-panel.right .p-tasks { flex-direction: column; margin: 3px 0 0; }
+.p-task {
+  position: relative; width: calc(var(--thickness) + 6px); margin: 0 1px; flex: none;
+  display: flex; align-items: center; justify-content: center;
+  --fill: transparent; --line: transparent;
+  background: linear-gradient(var(--line) 0 0) top / 100% 3px no-repeat, var(--fill);
+}
+.p-panel.top .p-task { background-position: bottom; }
+.p-panel.left .p-task, .p-panel.right .p-task { width: 100%; height: calc(var(--thickness) + 6px); margin: 1px 0; background-size: 3px 100%; background-position: right; }
+.p-panel.right .p-task { background-position: left; }
+/* measured: running = text 15% + 33% line, active = highlight 45% + 90% line, hover = highlight 33% */
+.p-task.running, .p-task.minimized { --fill: color-mix(in srgb, var(--fg) 15%, transparent); --line: color-mix(in srgb, var(--fg) 33%, transparent); }
+/* minimized (tasks.svgz "minimized"): a faint fill, no line (measured on panel-labels.png) */
+.p-task.minimized { --fill: color-mix(in srgb, var(--fg) 7%, transparent); --line: transparent; }
+.p-task.active { --fill: color-mix(in srgb, var(--hl) 45%, transparent); --line: color-mix(in srgb, var(--hl) 90%, transparent); }
+.p-task.hover { --fill: color-mix(in srgb, var(--hl) 33%, transparent); --line: var(--hl); }
+.p-task.hover > k-icon { filter: url(#p-icon-active); }
+/* the tray item whose page is open is drawn with the active (hover) icon effect: systray-battery/-network/-volume-error/-clipboard/-bluetooth/-brightness.png */
+.p-tray .item.expanded > k-icon { filter: url(#p-icon-active); }
+.p-task.attention { --fill: color-mix(in srgb, var(--fg-neutral) 30%, transparent); --line: var(--fg-neutral); }
+.p-task.group::before { content: ""; position: absolute; right: 3px; top: 6px; width: 0; height: 0; border-left: 6px solid transparent; border-top: 6px solid var(--fg-inactive); }
+.p-task .badge { position: absolute; right: 4px; top: 4px; }
+
+/* Task manager with labels (org.kde.plasma.taskmanager) */
+/* Measured on panel-labels.png (46px panel): launchers stay icon-only, thickness wide with no frame;
+   window tasks are LayoutMetrics.preferredMaxWidth wide (263 frame + 1px each side at 46px, medium
+   width), icon 10px in, label 10px after it */
+.p-panel.labels .p-task.launcher { width: var(--thickness); margin: 0; }
+.p-task.labeled { width: var(--task-label-width, 263px); justify-content: flex-start; gap: 10px; padding: 0 var(--k-medium-spacing) 0 10px; min-width: 0; }
+.p-task.labeled k-icon { flex: none; }
+.p-task.labeled .label { min-width: 0; }
+
+/* Pager */
+.p-pager { display: flex; gap: 2px; padding: 0 4px; }
+.p-pager .desk { width: calc((var(--thickness) - 14px) * 1.6); height: calc(var(--thickness) - 14px); border: 1px solid color-mix(in srgb, var(--fg) 30%, transparent); border-radius: 2px; position: relative; }
+.p-pager .desk.current { background: color-mix(in srgb, var(--hl) 30%, transparent); border-color: var(--hl); }
+.p-pager .desk .win { position: absolute; border: 1px solid color-mix(in srgb, var(--fg) 50%, transparent); background: color-mix(in srgb, var(--bg) 60%, transparent); }
+
+/* System tray: 22px icons in 30px cells, expander arrow 26px */
+.p-tray { display: flex; align-items: stretch; padding: 0 4px 0 6px; }
+.p-panel.left .p-tray, .p-panel.right .p-tray { flex-direction: column; padding: 6px 0 0; }
+.p-tray .item { width: calc(var(--tray-icon) + 8px); display: flex; align-items: center; justify-content: center; position: relative; }
+.p-panel.left .p-tray .item, .p-panel.right .p-tray .item { width: 100%; height: calc(var(--tray-icon) + 8px); }
+.p-tray .arrow { width: calc(var(--tray-icon) + 4px); }
+.p-panel.left .p-tray .arrow, .p-panel.right .p-tray .arrow { width: 100%; height: calc(var(--tray-icon) + 4px); }
+
+/* Digital clock (DigitalClock.qml): time + date below at 0.8 of its height */
+.p-clock { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 10px 0 7px; line-height: 1; }
+.p-clock .time { font-size: calc(var(--thickness) * 0.37); }
+.p-clock .date { font-size: calc(var(--thickness) * 0.27); margin-top: 1px; }
+.p-clock.oneline { flex-direction: row; gap: var(--k-small-spacing); }
+.p-clock.oneline .time, .p-clock.oneline .date { font-size: round(var(--font-size), 1px); }
+/* vertical panel: time and date on one line each, shrunk to fit the panel width (Text.Fit) */
+.p-panel.left .p-clock, .p-panel.right .p-clock { padding: 2px 0 0; text-align: center; }
+.p-panel.left .p-clock :is(.time, .date), .p-panel.right .p-clock :is(.time, .date) { font-size: 6.5px; line-height: 9px; margin: 0; white-space: nowrap; }
+
+.p-showdesktop { width: calc(var(--thickness) - 6px); }
+.p-panel.left .p-showdesktop, .p-panel.right .p-showdesktop { height: calc(var(--thickness) - 6px); }
+
+/* ---- Popups (PlasmaCore.Dialog + PlasmoidItem fullRepresentation) ----------------------------- */
+.p-popup {
+  position: absolute; display: flex; flex-direction: column; overflow: hidden;
+  padding: 0;
+}
+.p-popup.from-bottom { bottom: calc(var(--panel-thickness) + var(--panel-margin) + var(--popup-gap)); }
+.p-popup.from-top { top: calc(var(--panel-thickness) + var(--panel-margin) + var(--popup-gap)); }
+.p-popup.from-left { left: calc(var(--panel-thickness) + var(--panel-margin) + var(--popup-gap)); }
+/* Plasma lines (widgets/line.svg, plasmoidheading.svg edge) are ColorScheme-Frame:
+   mix(background, text, frameContrast) of the color set they sit in */
+.p-popup, .p-heading { --p-line: var(--outline); }
+/* PlasmoidHeading (widgets/plasmoidheading.svg): Header color set Background @ 0.75 over the dialog,
+   1px Frame-colored line on the edge towards the content */
+.p-heading {
+  display: flex; align-items: center; gap: var(--k-small-spacing);
+  min-height: 40px;
+  padding: var(--k-small-spacing) var(--k-small-spacing) var(--k-small-spacing) var(--k-large-spacing);
+  background: color-mix(in srgb, var(--header-background-normal) 75%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) var(--frame-contrast));
+  flex: none;
+}
+.p-heading .title { font-size: calc(var(--font-size) * var(--k-heading-1)); flex: 1 1 auto; }
+.p-heading.footer { border-bottom: 0; border-top: 1px solid color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) var(--frame-contrast)); }
+/* Plasma flat ToolButton (PlasmaComponents3.ToolButton, widgets/button.svg toolbutton-hover):
+   22px icon, 4px frame margins (toolbutton-hover-hint-*-margin), smallSpacing between icon and text */
+.p-toolbutton {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--k-small-spacing);
+  height: calc(var(--k-icon-small-medium) + 8px); min-width: calc(var(--k-icon-small-medium) + 8px);
+  padding: 0 4px; border-radius: 3px; border: 1px solid transparent; white-space: nowrap; flex: none;
+}
+.p-toolbutton.icon-only { padding: 0; }
+.p-toolbutton.hover { border-color: var(--hl); background: var(--hl-fill); }
+.p-toolbutton.checked { background: color-mix(in srgb, var(--hl) 25%, transparent); border-color: var(--hl); }
+
+/* PlasmaExtras.Highlight (widgets/viewitem.svg "hover": ButtonFocus fill @ 0.3, 1px ButtonFocus
+   border, ~5px corners); active: false draws the same frame at opacity 0.6 */
+.p-listitem { position: relative; isolation: isolate; display: flex; align-items: center; gap: var(--k-medium-spacing); padding: var(--k-small-spacing) var(--k-medium-spacing); }
+.p-listitem.hover::before, .p-listitem.selected::before, .kickoff .cell.hover::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: var(--k-corner-radius);
+  background: color-mix(in srgb, var(--hl) 30%, transparent); box-shadow: inset 0 0 0 1px var(--hl);
+}
+.p-listitem.inactive::before, .kickoff .cell.inactive::before { opacity: .6; }
+.p-listitem .sub { color: var(--fg); opacity: .75; font-size: var(--font-size-small); line-height: var(--line-height-small); }
+/* PlasmaExtras.ListSectionHeader: Heading level 5 bold @ 0.75, largeSpacing, then the line */
+.p-section-header { display: flex; align-items: center; gap: var(--k-large-spacing); flex: none; }
+.p-section-header .label { font-weight: 700; opacity: .75; }
+.p-section-header .line { flex: 1; height: 1px; background: var(--p-line); }
+/* Plasma ScrollView scroll bar (widgets/scrollbar.svg), measured on kickoff-all-apps.png: a faint
+   line on its leading edge and a 6px rounded handle in Frame outline over mix(window, text, 10%) */
+.p-scrollbar { position: absolute; top: 0; bottom: 0; right: 0; width: 17px; border-left: 1px solid color-mix(in srgb, var(--fg) 9%, transparent); }
+.p-scrollbar .handle { position: absolute; left: 5px; width: 6px; top: 4px; height: var(--sb-h, 46px); box-sizing: border-box; border-radius: 3px;
+  border: 1px solid var(--outline); background: color-mix(in srgb, var(--window-background-normal), var(--window-foreground-normal) 10%); }
+
+/* Plasma text field (widgets/lineedit.svg) */
+.p-textfield {
+  display: flex; align-items: center; gap: var(--k-small-spacing);
+  height: calc(var(--line-height) + 2 * var(--k-medium-spacing) + 2px); padding: 0 var(--k-medium-spacing);
+  background: var(--view-background-normal); color: var(--view-foreground-normal);
+  border-radius: 3px; border: 1px solid color-mix(in srgb, var(--view-background-normal), var(--view-foreground-normal) 25%);
+}
+.p-textfield.focus { border-color: var(--hl); }
+.p-textfield .placeholder { color: var(--view-foreground-inactive); }
+
+/* Tab bar used in Kickoff footer and calendar (tabbar.svg: highlight line on the active tab) */
+.p-tabbar { display: flex; align-items: stretch; }
+.p-tab { position: relative; display: flex; align-items: center; justify-content: center; gap: var(--k-small-spacing); padding: 0 var(--k-large-spacing); }
+.p-tab.active::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--hl); }
+.p-tab.active.below::before { top: auto; bottom: 0; }
+
+/* ---- Kickoff -------------------------------------------------------------------------------------- */
+/* Measured on reference/plasma/kickoff-open.png: 655x522 popup, 46px header, 235px sidebar,
+   103px grid cells with 48px icons, 41px two-line list rows with 32px icons, 47px footer */
+.kickoff { width: 655px; height: 522px; }
+.kickoff .p-heading { min-height: 0; padding: var(--k-large-spacing) var(--k-small-spacing) 7px; gap: var(--k-small-spacing); }
+.kickoff .p-heading { padding-right: 8px; }
+.kickoff .p-heading .p-toolbutton { width: 30px; height: 30px; }
+.kickoff .p-heading .p-toolbutton + .p-toolbutton { margin-left: 1px; }
+.kickoff .user { display: flex; align-items: center; gap: var(--k-small-spacing); width: 231px; flex: none; padding-left: 4px; }
+.kickoff .user .name { position: relative; top: 1px; font-size: calc(var(--font-size) * var(--k-heading-3)); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.kickoff .p-textfield { flex: 1; height: 30px; gap: 6px; }
+.kickoff .body { flex: 1; display: flex; min-height: 0; padding-top: 2px; }
+.kickoff .sidebar { width: 235px; flex: none; padding: var(--k-small-spacing); display: flex; flex-direction: column; gap: 0; overflow: hidden; border-right: 1px solid var(--p-line); }
+.kickoff .sidebar .p-listitem { height: 30px; flex: none; margin-bottom: 4px; padding: 0 var(--k-small-spacing) 0 6px; gap: 12px; }
+.kickoff .sidebar .sep { height: 1px; background: var(--p-line); margin: 4px 4px 8px; flex: none; }
+.kickoff .sidebar .newdot { margin: 0 10px 0 auto; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--fg-positive); box-sizing: border-box; }
+.kickoff .grid { flex: 1; display: grid; grid-template-columns: repeat(4, 103px); grid-auto-rows: 103px; padding: var(--k-small-spacing); align-content: start; }
+.kickoff .cell { position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 8px 3px 0; gap: 4px; text-align: center; line-height: 18px; }
+.kickoff .cell .label { width: 93px; }
+.kickoff .cell .label > span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kickoff .list { position: relative; flex: 1; min-width: 0; padding: 5px 22px var(--k-small-spacing) var(--k-small-spacing); overflow: hidden; }
+.kickoff .list .p-section-header { height: 34px; padding-top: 12px; }
+.kickoff .list .p-section-header .label { position: relative; top: -1px; }
+.kickoff .list .p-listitem { gap: 11px; padding: 0 6px; }
+.kickoff .list .p-listitem.two { height: 41px; }
+.kickoff .list .p-listitem.one { height: 40px; }
+.kickoff .list .p-listitem.one:not(.nodesc) .text { position: relative; top: -1px; padding-left: 1px; }
+/* search results keep the multi-line layout: an app without a description shows its name on the title line */
+.kickoff .list .p-listitem.nodesc { align-items: flex-start; }
+.kickoff .list .p-listitem.nodesc > .k-icon { align-self: center; }
+.kickoff .list .p-listitem.nodesc .text { padding: 4px 0 0 1px; }
+.kickoff .list .p-listitem .text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.kickoff .list .p-listitem .text > span:first-child { line-height: 17px; }
+.kickoff .list .p-listitem .sub { line-height: 16px; }
+.kickoff .list .p-listitem.two .text { padding-left: 1px; }
+.kickoff .body.searching .list { padding-left: var(--k-small-spacing); }
+.kickoff .footer { height: 47px; display: flex; align-items: stretch; gap: 0; padding: 0 var(--k-small-spacing); flex: none;
+  background: color-mix(in srgb, var(--header-background-normal) 75%, transparent);
+  border-top: 1px solid color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) var(--frame-contrast)); }
+/* TabBar: both tabs as wide as the wider one */
+.kickoff .footer { padding: 0 4px 0 7px; }
+.kickoff .footer .tabs { display: grid; grid-template-columns: 1fr 1fr; column-gap: 5px; margin-top: -1px; }
+.kickoff .footer .p-tab { padding: 0 3px; }
+.kickoff .footer .p-tab > *, .kickoff .footer .power { position: relative; top: -1px; }
+.kickoff .footer .power { margin-left: auto; display: flex; align-items: center; gap: 3px; }
+.kickoff .footer .p-toolbutton.menu { margin-left: 2px; }
+
+/* ---- System tray popup ----------------------------------------------------------------------- */
+/* 440x440 (popupWidth/Height 432 + frame), measured on reference/plasma/systray-*.png */
+.tray-popup { width: 440px; height: 440px; }
+.p-heading.tray { flex-direction: column; align-items: stretch; gap: 5px; min-height: 0; padding: 3px 4px 4px; }
+.p-heading.tray .row1 { display: flex; align-items: center; gap: 5px; height: 30px; }
+.p-heading.tray .row1 .title { flex: 1; padding-left: 8px; position: relative; top: 2px; font-size: calc(var(--font-size) * var(--k-heading-1)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.p-heading.tray .row1 .p-toolbutton:first-child + .title { padding-left: 0; }
+.p-heading.tray .row2 { display: flex; align-items: center; gap: var(--k-small-spacing); min-height: 30px; margin-bottom: -1px; }
+.tray-popup.page-network .p-heading .row2 { padding-left: 5px; }
+.tray-popup.page-network .row2 .p-toolbutton.disabled:not(.icon-only) { margin-left: 12px; }
+.tray-popup.page-notifications .p-heading .row2 { min-height: 22px; padding-left: 6px; margin-bottom: -3px; }
+.tray-popup.page-notifications .p-heading .row2 > * { position: relative; top: -1px; }
+.tray-popup .body { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+/* hidden items grid (HiddenItemsView.qml): 2 columns, cell height 2 text lines + 2 * smallSpacing,
+   32px icons, smallSpacing between icon and label */
+.tray-popup .items { display: grid; grid-template-columns: 216px 216px; grid-auto-rows: 43px; padding: 4px 4px 0; align-content: start; }
+.tray-popup .items .p-listitem { gap: var(--k-small-spacing); padding: 0 4px; }
+
+/* Plasma switch (widgets/switch.svg): 36x18 rounded track, 22px white knob with a Frame outline */
+.p-switch { position: relative; display: inline-block; width: 36px; height: 24px; flex: none; }
+.p-switch .track { position: absolute; left: 0; right: 0; top: 3px; height: 18px; box-sizing: border-box; border-radius: 9px;
+  background: color-mix(in srgb, var(--bg), var(--fg) 15%); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--bg), var(--fg) 25%); }
+.p-switch.on .track { background: color-mix(in srgb, var(--bg), var(--hl) 50%); box-shadow: inset 0 0 0 1px var(--hl); }
+.p-switch .knob { position: absolute; left: 0; top: 1px; width: 22px; height: 22px; box-sizing: border-box; border-radius: 50%;
+  background: var(--button-background-normal); box-shadow: 0 0 0 1px color-mix(in srgb, var(--bg), var(--fg) 30%), 0 1px 2px rgb(0 0 0 / .15); }
+.p-switch.on .knob { left: auto; right: 0; }
+/* Plasma progress bar (widgets/bar_meter_horizontal.svg) */
+.p-progress { position: relative; display: block; height: 8px; border-radius: 4px; box-sizing: border-box;
+  background: color-mix(in srgb, var(--bg), var(--fg) 8%); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--bg), var(--fg) 20%); }
+.p-progress .fill { position: absolute; left: 0; top: 0; bottom: 0; width: var(--value); border-radius: 4px; box-sizing: border-box;
+  background: color-mix(in srgb, var(--bg), var(--hl) 60%); box-shadow: inset 0 0 0 1px var(--hl); }
+.p-toolbutton.disabled { opacity: .5; }
+
+/* Power and Battery (powerdevil/applets/batterymonitor): 32px icons, gridUnit between icon and text */
+.tray-popup .battery { padding: 10px 12px 0 10px; gap: 14px; }
+.tray-popup .battery .bitem.center { margin-top: 7px; }
+.tray-popup .battery .bitem { display: flex; gap: 18px; align-items: flex-start; }
+.tray-popup .battery .bitem.center { align-items: center; }
+.tray-popup .battery .bicon { width: 32px; height: 32px; flex: none; }
+.tray-popup .battery .row { display: flex; align-items: center; gap: var(--k-small-spacing); }
+.tray-popup .battery .dim { color: var(--fg-inactive); }
+.tray-popup .battery .hint { font-size: var(--font-size-small); line-height: 15px; margin: 5px 0 1px; }
+.tray-popup .battery .p-progress { margin-top: 7px; }
+.tray-popup .battery .details { display: grid; grid-template-columns: 1fr auto; font-size: var(--font-size-small); line-height: 15px; margin: 10px 0 5px; }
+.tray-popup .battery .details > span:nth-child(even) { text-align: right; }
+
+/* Networks (plasma-nm applet): toolbar row in the heading, "Connected" section, connection rows */
+.tray-popup .p-heading .row2 .gap { width: 10px; }
+.tray-popup .p-heading .row2 .p-textfield { height: 30px; }
+.tray-popup .network { padding: 4px 8px 0 5px; }
+.tray-popup .network .p-section-header { height: 22px; padding-left: 3px; margin: 6px 0 -6px; }
+.tray-popup .network .conn { height: 52px; padding: 0 2px 0 7px; gap: 5px; }
+.tray-popup .network .conn > .col { position: relative; top: -1px; }
+.tray-popup .network .conn .sub { margin-top: 1px; }
+.tray-popup .network .conn .sub { opacity: .75; }
+
+/* Notifications: PlaceholderMessage (icon huge * 1.5 = 96px, Heading) */
+.tray-popup .notifications { position: absolute; inset: 0; align-items: center; justify-content: center; padding-top: 24px; pointer-events: none; }
+.tray-popup .notifications .placeholder { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+.tray-popup .notifications .placeholder k-icon { opacity: .75; }
+.tray-popup .notifications .placeholder .text { font-size: calc(var(--font-size) * var(--k-heading-1)); font-weight: 700; }
+
+/* Clipboard (klipper applet): search in the heading, plain text rows */
+.tray-popup .clipboard { padding: 10px 4px 9px 5px; }
+.tray-popup .clipboard .p-listitem { height: 34px; padding: 0 12px; }
+
+/* Audio Volume (plasma-pa applet/main.qml, ListItemBase.qml) */
+.tray-popup.page-volume .p-heading .tabs { flex: 1; display: flex; align-self: stretch; margin: -3px 0; }
+.tray-popup.page-volume .p-heading .tabs .p-tab { flex: 1; }
+.tray-popup .volume { padding: 0 8px; }
+.tray-popup .volume .p-section-header { height: 34px; padding-top: 8px; padding-left: 3px; }
+.tray-popup .volume .vitem { display: flex; gap: var(--k-small-spacing); padding: 6px 2px; align-items: flex-start; }
+.tray-popup .volume .vitem .row { display: flex; align-items: center; gap: var(--k-small-spacing); min-height: 30px; }
+.tray-popup .volume .vitem .k-radio { margin: 0 7px; }
+.tray-popup .volume .vitem .pct { width: 40px; text-align: right; }
+.tray-popup.page-volume .p-heading.footer { display: flex; align-items: center; gap: var(--k-small-spacing); padding: 4px 8px; min-height: 0; flex: none; margin-top: auto; }
+
+/* ---- Calendar -------------------------------------------------------------------------------------- */
+/* Digital clock calendar (MonthViewHeader.qml, DaysCalendar.qml, DayDelegate.qml), measured on
+   reference/plasma/clock-calendar.png: 568x459, 76px heading, 7 rows of 50px */
+.calendar-popup { width: 568px; height: 459px; }
+.calendar-popup .p-heading.cal { flex-direction: column; align-items: stretch; gap: var(--k-small-spacing); padding: var(--k-small-spacing) var(--k-small-spacing) 0; min-height: 0; }
+.calendar-popup .cal .row1 { display: flex; align-items: center; gap: 5px; height: 30px; }
+.calendar-popup .cal .row1 .title { padding-left: var(--k-large-spacing); position: relative; top: 1px; }
+.calendar-popup .cal .row2 { display: flex; align-items: stretch; height: 37px; }
+.calendar-popup .cal .row2 .p-toolbutton { align-self: center; }
+.calendar-popup .cal .row2 .p-toolbutton:not(.icon-only) { padding: 0 3.5px; }
+.calendar-popup .cal .tabs { display: flex; flex: 1; }
+.calendar-popup .cal .tabs .p-tab { flex: 1; }
+.calendar-popup .cal .p-tab.active::before { left: 3px; right: 4px; }
+.calendar-popup .days { display: grid; grid-template-columns: repeat(7, 1fr); grid-template-rows: repeat(7, 50px); margin-top: -1px; padding: 0 5px 0 11px; text-align: center; align-items: center; justify-items: center; }
+.calendar-popup .days .dow { font-weight: 700; font-size: calc(var(--font-size) * var(--k-heading-2)); opacity: .75; }
+.calendar-popup .days .d { position: relative; isolation: isolate; width: 78px; height: 49px; display: flex; align-items: center; justify-content: center; font-size: 17px; padding-top: 2px; box-sizing: border-box; }
+.calendar-popup .days .dow { padding-top: 2px; }
+.calendar-popup .days .d.other { opacity: .27; }
+/* today: PlasmaExtras.Highlight at full opacity (viewitem.svg hover) */
+.calendar-popup .days .d.today::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: var(--k-corner-radius);
+  background: color-mix(in srgb, var(--hl) 30%, transparent); box-shadow: inset 0 0 0 1px var(--hl); }
+
+/* ---- Notifications --------------------------------------------------------------------------------- */
+.notification { width: 332px; }
+.notification .head { position: relative; display: flex; align-items: center; gap: var(--k-small-spacing); height: 30px; padding: 0 3px 0 4px;
+  background: color-mix(in srgb, var(--header-background-normal) 75%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) var(--frame-contrast)); }
+.notification .head .app { flex: 1; opacity: .9; }
+.notification .head .p-toolbutton { width: 24px; height: 24px; min-width: 0; }
+.notification .head .timeout { position: absolute; left: 0; bottom: -1px; height: 2px; background: var(--hl); }
+.notification .content { display: flex; align-items: flex-start; gap: var(--k-large-spacing); padding: 4px; }
+.notification .summary { margin-top: 1px; }
+.notification .content > .k-icon { margin: -2px 0 2px; }
+.notification .content .text { flex: 1; display: flex; flex-direction: column; }
+.notification .body { margin-top: 2px; }
+.notification .summary { font-weight: 700; font-size: calc(var(--font-size) * var(--k-heading-4)); }
+.notification .actions { display: flex; justify-content: flex-end; gap: var(--k-small-spacing); padding: 0 var(--k-large-spacing) var(--k-large-spacing); }
+
+/* ---- OSD ------------------------------------------------------------------------------------------- */
+/* measured on reference/plasma/osd-volume.png and osd-brightness.png: 278x40, centred on 2/3 of the screen height minus the panel (KWin placeOnScreenDisplay) */
+.osd { display: flex; flex-direction: row; align-items: center; gap: var(--k-large-spacing); padding: 0 3px 0 8px; width: 278px; height: 40px;
+  left: calc(50% - 139px); top: calc(round(down, (var(--screen-h) - var(--panel-thickness)) * 2 / 3, 1px) - 20px); }
+.osd .p-progress { flex: 1; height: 6px; border-radius: 3px; margin-right: 4px;
+  background: color-mix(in srgb, var(--bg), var(--fg) 3%); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--bg), var(--fg) 15%); }
+.osd .p-progress .fill { border-radius: 3px; background: color-mix(in srgb, var(--bg), var(--hl) 42%); }
+.osd .value { width: 39px; margin-right: 5px; text-align: center; font-size: calc(var(--font-size) * var(--k-heading-3)); }
+.osd .p-progress + .value { margin-left: -4px; }
+
+/* ---- KRunner --------------------------------------------------------------------------------------- */
+/* KRunner (RunCommand.qml, milou ResultDelegate.qml), measured on reference/plasma/krunner*.png:
+   563px wide, 450px (gridUnit*25) field 30px tall, 34px result rows */
+.krunner { width: 563px; left: calc(50% - 281px); top: 0; border-top-left-radius: 0; border-top-right-radius: 0; }
+.krunner .bar { display: flex; align-items: center; gap: 5px; padding: var(--k-small-spacing); }
+.krunner .p-textfield { flex: none; width: 450px; height: 30px; padding: 0 5px 0 7px; gap: 6px; position: relative; }
+.krunner .p-textfield .text, .krunner .p-textfield .placeholder { flex: 1; }
+.krunner .p-textfield .caret { width: 1px; height: 18px; background: var(--view-foreground-normal); margin-right: -6px; }
+.krunner .p-textfield .placeholder { margin-left: -1px; }
+/* history button: "expand" icon (max(height*0.8, 16)), 6px from the right, disabled while history is empty */
+.krunner .p-textfield .history { position: absolute; right: 5px; top: 2px; display: flex; opacity: .35; }
+.krunner .results { padding: 0 var(--k-small-spacing) var(--k-small-spacing); }
+.krunner .kr-row { position: relative; isolation: isolate; display: flex; align-items: center; height: 34px; padding: 0 6px; white-space: nowrap; }
+.krunner .kr-row.selected::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: var(--k-corner-radius);
+  background: color-mix(in srgb, var(--hl) 30%, transparent); box-shadow: inset 0 0 0 1px var(--hl); }
+.krunner .kr-row.section::after { content: ""; position: absolute; left: 6px; right: 6px; top: 1px; height: 1px; background: var(--p-line); opacity: .5; }
+.krunner .kr-row .cat { width: 172px; margin-right: 8px; text-align: right; opacity: .75; overflow: hidden; text-overflow: ellipsis; flex: none; }
+.krunner .kr-row .k-icon { margin-right: 9px; }
+.krunner .kr-row .name { flex: none; margin-right: 9px; }
+.krunner .kr-row .sub { flex: 1; opacity: .75; min-width: 0; overflow: hidden; }
+
+/* ---- Desktop context menu uses .k-menu (Plasma menus are QMenu with Breeze) ------------------ */
+
+/* ---- Overview (KWin effect) ---------------------------------------------------------------------- */
+/* Overview (kwin/src/plugins/overview: Main.qml, DesktopBar.qml, private/qml/WindowHeapDelegate.qml).
+   Background: wallpaper blurred (radius 64) under Theme.backgroundColor @ 0.7. Desktop thumbnails
+   are gridUnit*5 high, current one ringed by a highlight smallSpacing thick (radius cornerRadius +
+   smallSpacing); search field 20 gridUnits wide. Positions below the bar were measured on master. */
+.overview { position: absolute; inset: 0; overflow: hidden; --thumb-h: calc(var(--k-grid-unit) * 5); --thumb-w: calc(var(--thumb-h) * 1.6); }
+.overview::before { content: ""; position: absolute; inset: -64px; background: var(--wallpaper) center/cover; filter: blur(32px); }
+.overview::after { content: ""; position: absolute; inset: 0; background: var(--window-background-normal); opacity: .7; }
+.overview > * { position: absolute; z-index: 1; }
+.overview .desktops { top: calc(var(--k-small-spacing) * 3); left: calc(50% + var(--k-small-spacing)); transform: translateX(-50%); display: flex; gap: calc(var(--k-large-spacing) + var(--k-small-spacing)); }
+.overview .desktop { width: var(--thumb-w); display: flex; flex-direction: column; align-items: center; gap: var(--k-small-spacing); }
+.overview .desktop .thumb { position: relative; width: var(--thumb-w); height: var(--thumb-h); border-radius: var(--k-corner-radius); overflow: hidden; box-shadow: 0 0 0 1px color-mix(in srgb, var(--fg) 100%, transparent); }
+.overview .desktop.current .thumb { box-shadow: 0 0 0 1px var(--hl), 0 0 0 var(--k-small-spacing) var(--hl); }
+.overview .desktop .label { height: var(--k-grid-unit); }
+.overview .add-desktop { width: var(--thumb-w); height: var(--thumb-h); border-radius: var(--k-corner-radius); display: flex; align-items: center; justify-content: center; background: var(--button-background-normal); box-shadow: 0 0 0 1px var(--outline), 0 1px 2px var(--widget-shadow); }
+.overview .search { top: 136px; left: 50%; transform: translateX(-50%); width: calc(var(--k-grid-unit) * 20); }
+.overview .area { left: 168px; top: 187px; width: 952px; height: 595px; border-radius: var(--k-corner-radius); overflow: hidden; background: var(--wallpaper) center/cover; box-shadow: 0 0 calc(var(--k-grid-unit) * 2) rgb(0 0 0 / .3); }
+/* the area shows the desktop (wallpaper and preview banner, no panels) at the area's scale */
+.overview .area .desk { position: absolute; left: 0; top: 0; width: var(--screen-w); height: var(--screen-h); transform: scale(calc(952 / 1280)); transform-origin: 0 0; }
+.overview .area .p-watermark { bottom: calc(var(--panel-thickness) + 2 * var(--panel-margin) + 7px); }
+.overview .caption { display: flex; flex-direction: column; align-items: center; gap: var(--k-small-spacing); transform: translateX(-50%); }
+.overview .caption span { background: var(--window-background-normal); border-radius: var(--k-corner-radius); padding: 0 calc(var(--k-small-spacing) / 2); }
+
+/* ---- Logout / lock screens ----------------------------------------------------------------------- */
+.fullscreen-dim { position: absolute; inset: 0; background: rgb(0 0 0 / .55); backdrop-filter: blur(20px); color: white; --fg: white; --icon-fg: white; }
+
+/* ---- Lock screen (kscreenlocker greeter: plasma-desktop lockscreen/LockScreenUi.qml, lookandfeel/components) ---
+   Positions measured on reference/plasma/lockscreen.png. WallpaperFader "on": FastBlur radius 50, contrast 0.8,
+   saturation 1.5, intensity 0.7 (dark scheme); the clock's drop shadow is hidden while the UI shows. */
+.lock { position: absolute; inset: 0; color: white; --fg: white; --icon-fg: white; text-align: center; }
+.lock .blur { position: absolute; inset: 0; backdrop-filter: blur(18px) saturate(1.5) contrast(.8) brightness(.7); }
+.lock > * { position: absolute; left: 0; right: 0; }
+/* Clock.qml: time at 7.2x the default point size, DemiBold, letter spacing -3; date at 2.4x.
+   (reference/plasma/lockscreen.png is wider: the rig had no Noto Sans SemiBold then, so Qt drew Bold) */
+.lock .clock { top: 62px; }
+.lock .clock .t { font-size: 96px; font-weight: 600; letter-spacing: -3px; word-spacing: 3px; line-height: 96px; }
+.lock .clock .d { font-size: 32px; line-height: 32px; margin-top: 29px; }
+/* UserDelegate.qml: 124px face, background circle at 0.6, ring from 0.47 to 0.49 of the size; name at default + 6pt */
+.lock .user { top: 266px; display: flex; flex-direction: column; align-items: center; }
+.lock .face::before { content: ""; position: absolute; inset: 1px; border-radius: 50%; background: rgb(32 35 38 / .6); }
+.lock .face k-icon { position: relative; clip-path: circle(58.3px); }
+.lock .face::after { content: ""; position: absolute; inset: .5px; border-radius: 50%; border: 2.5px solid white; }
+.lock .user .name { font-size: 21px; line-height: 22px; margin-top: 24px; }
+.lock .pw { top: 475px; display: flex; justify-content: center; gap: 5px; padding-right: 1px; }
+.lock .pw .p-textfield { width: 250px; height: 33px; font-size: 16px; padding: 0 6px 0 5px; color: var(--view-foreground-normal); --icon-fg: var(--view-foreground-normal); }
+.lock .pw .caret { width: 1px; height: 18px; background: var(--view-foreground-normal); margin-right: -5px; }
+.lock .pw .placeholder { flex: 1; text-align: left; }
+.lock .pw .go { width: 33px; height: 33px; box-sizing: border-box; border-radius: 3px; border: 1px solid color-mix(in srgb, var(--button-background-normal), var(--button-foreground-normal) 20%);
+  background: var(--button-background-normal); display: flex; align-items: center; justify-content: center; --icon-fg: var(--button-foreground-normal); }
+/* ActionButton.qml: 48px icon, label at default + 1pt, opacity 0.85 */
+.lock .actions { top: 664px; display: flex; justify-content: center; }
+.lock .action { display: flex; flex-direction: column; align-items: center; gap: 10px; opacity: .85; font-size: 15px; }
+.lock .corner { top: auto; bottom: 4px; display: flex; align-items: center; gap: 4px; height: 32px; }
+.lock .corner.left { left: 4px; right: auto; padding: 0 4px; gap: 6px; }
+.lock .corner.right { left: auto; right: 4px; gap: 4px; }
+
+/* ---- Logout screen (plasma-desktop desktoppackage/contents/logout: Logout.qml, LogoutControls.qml, LogoutButton.qml) ---
+   Black at 0.85 over the blurred desktop; UserDelegate like the lock screen; labels at default + 1pt; LogoutButton:
+   ActionButton with a 64px icon, 4px padding circle (text colour at 0.15 when focused), opacity 0.75 unless focused.
+   Positions measured on reference/plasma/logout.png. */
+.logout { position: absolute; inset: 0; color: white; --fg: white; --icon-fg: white; text-align: center; background: rgb(0 0 0 / .85); backdrop-filter: blur(50px); }
+.logout > * { position: absolute; left: 0; right: 0; }
+.logout .user { top: 239px; display: flex; flex-direction: column; align-items: center; }
+.lock .face, .logout .face { position: relative; width: 124px; height: 124px; }
+.logout .face::before { content: ""; position: absolute; inset: 1px; border-radius: 50%; background: rgb(32 35 38 / .6); }
+.logout .face k-icon { position: relative; clip-path: circle(58.3px); }
+.logout .face::after { content: ""; position: absolute; inset: .5px; border-radius: 50%; border: 2.5px solid white; }
+.logout .user .name { font-size: 21px; line-height: 22px; margin-top: 24px; }
+.logout .status { top: 439px; font-size: 15px; line-height: 20px; }
+.logout .actions { top: 508px; display: flex; justify-content: center; gap: 8px; }
+.logout .action { width: 136px; display: flex; flex-direction: column; align-items: center; gap: 5px; opacity: .75; font-size: 15px; line-height: 20px; }
+.logout .action.focus { opacity: 1; }
+.logout .action .circle { width: 72px; height: 72px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.logout .action.focus .circle { background: rgb(255 255 255 / .15); }
+/* ---- Task manager tooltip (window thumbnail) ---------------------------------------------------- */
+/* Task manager tooltip (plasma-desktop/applets/taskmanager/qml/ToolTipInstance.qml): instance
+   width gridUnit*16, content margin smallSpacing*2, app name Heading level 3, window title at 0.75
+   opacity, close button with a small icon, preview area gridUnit*8 high. */
+.task-tooltip { position: absolute; padding: 15px calc(var(--k-small-spacing) * 3) 13px; width: calc(var(--k-grid-unit) * 16 + var(--k-small-spacing) * 6); }
+.task-tooltip .head { display: flex; align-items: flex-start; gap: var(--k-small-spacing); }
+.task-tooltip .head .k-heading { line-height: 19px; }
+.task-tooltip .sub { opacity: .75; }
+/* close button: its icon, not its hover frame, lines up with the top of the text (measured) */
+.task-tooltip .head .p-toolbutton { margin: -7px 0 0 0; }
+.task-tooltip .preview { position: relative; height: calc(var(--k-grid-unit) * 8); margin-top: 11px; }
+.task-tooltip .preview k-embed { filter: drop-shadow(0 2px 4px rgb(0 0 0 / .35)); }
+
+/* ---- Edit mode ----------------------------------------------------------------------------------- */
+/* plasma-desktop views/DesktopEditMode.qml: the containment blurred (blurMax 64) under
+   Theme.backgroundColor @ 0.7, like the Overview; the zoomed desktop sits in a ShadowedRectangle
+   (backgroundColor, cornerRadius, shadow gridUnit*2 rgba(0,0,0,.3) y+3) that also holds the toolbar
+   (ToolButtons, smallSpacing margins and spacing) and is toolbar + largeSpacing taller. */
+.p-screen.editing { background: var(--window-background-normal); }
+.p-screen.editing::before { content: ""; position: absolute; inset: -64px; background: var(--wallpaper) center/cover; filter: blur(32px); }
+.p-screen.editing::after { content: ""; position: absolute; inset: 0; background: var(--window-background-normal); opacity: .7; }
+.p-screen.editing > * { z-index: 1; }
+.editmode-card { position: absolute; background: var(--window-background-normal); border-radius: var(--k-corner-radius); box-shadow: 0 3px 32px rgb(0 0 0 / .3); }
+.editmode-card .toolbar { display: flex; align-items: center; gap: var(--k-small-spacing); padding: var(--k-small-spacing); height: calc(var(--k-icon-small) + 2 * var(--k-medium-spacing) + 2px + 2 * var(--k-small-spacing)); }
+/* measured: 4px from the button edge to the icon (the kit p-toolbutton has 1px border + 4px) */
+.editmode-card .toolbar .p-toolbutton { padding: 0 3px; }
+.editmode-desktop { position: relative; border-radius: var(--k-corner-radius); overflow: hidden; background: var(--wallpaper) center/cover; }
+
+/* Panel Settings (configuration/PanelConfiguration.qml + panelconfiguration/PanelRepresentation.qml):
+   3x2 grid of Heading level 2 + 108x72 preview (gridUnit 6x4) + button, spacing largeSpacing*2;
+   then Panel Height / Focus shortcut in a centred GridLayout; footer PlasmoidHeading. */
+.panel-settings { width: 468px; height: 496px; }
+.panel-settings > .p-heading:first-child { min-height: 38px; padding: 0 3px 0 var(--k-large-spacing); }
+.panel-settings > .p-heading .title { font-size: calc(var(--font-size) * var(--k-heading-1)); }
+.panel-settings .grid { display: grid; grid-template-columns: repeat(3, 108px); column-gap: 44px; row-gap: calc(var(--k-large-spacing) * 2); justify-content: center; margin-top: 17px; }
+.panel-settings .opt { display: flex; flex-direction: column; align-items: center; gap: var(--k-medium-spacing); }
+.panel-settings .opt .k-heading { line-height: 21px; white-space: nowrap; }
+.panel-settings .opt > .k-button, .panel-settings .opt > .k-combobox { width: 108px; min-width: 108px; height: 30px; flex: none; margin-bottom: 1px; }
+.panel-settings .opt > .k-combobox { padding-left: 5px; padding-right: 8px; }
+.panel-settings .opt > .k-combobox.wide { width: auto; gap: 7px; }
+.panel-settings .opt > .k-combobox .label { flex: 1 1 auto; }
+.panel-settings .pic { position: relative; width: 108px; height: 72px; flex: none; border-radius: var(--k-corner-radius);
+  background: color-mix(in srgb, var(--window-background-normal) 70%, white); box-shadow: inset 0 0 0 1px var(--hl); }
+/* Kirigami.Icon height 36 (implicit width 32) centred, painted at the rounded 32px size, then
+   translated up by a quarter of its distance to the panel image */
+.panel-settings .pic > k-icon { position: absolute; left: 38px; top: 11px; }
+.panel-settings .pic .panel { position: absolute; left: 16px; bottom: 0; width: 76px; height: 18px; box-sizing: border-box; border: 1px solid var(--hl); border-radius: var(--k-corner-radius); background: var(--window-background-normal); overflow: hidden; }
+.panel-settings .pic .panel.fill { left: 0; width: 108px; }
+.panel-settings .pic .panel.floating { bottom: 4px; }
+/* adaptive: a 45° rotated width x height*4 pill, x = width/3, in the Loader (whose top is the image's top);
+   Qt.lighter(screen colour) ~ 1.5x the tinted background */
+.panel-settings .pic .panel.adaptive > span { position: absolute; left: 24px; top: -1px; width: 76px; height: 72px; border-radius: 36px; box-sizing: border-box; border: 1px solid var(--hl); background: rgb(from var(--window-background-normal) calc(r * 1.05 + 115) calc(g * 1.05 + 115) calc(b * 1.05 + 115)); transform: rotate(45deg); }
+.panel-settings .pic .panel::after { content: ""; position: absolute; inset: -1px; border: 1px solid var(--hl); border-radius: inherit; }
+.panel-settings .pic .window { position: absolute; left: 33px; top: 22px; width: 43px; height: 29px; border-radius: 5px; background: var(--hl); display: flex; justify-content: flex-end; gap: 4px; padding: 4px; box-sizing: border-box; }
+.panel-settings .pic .window i { width: 3px; height: 3px; border-radius: 50%; background: var(--fg); }
+.panel-settings .pic .applet { position: absolute; left: 16px; top: 10px; width: 36px; height: 36px; border-radius: 5px; background: var(--hl); }
+.panel-settings .fields { display: grid; grid-template-columns: auto auto; gap: var(--k-large-spacing); justify-content: center; align-items: center; margin-top: calc(var(--k-large-spacing) * 2 - 1px); }
+.panel-settings .fields > .label { text-align: right; }
+.panel-settings .spin { display: flex; align-items: stretch; width: 90px; height: 30px; box-sizing: border-box; border-radius: 3px; border: 1px solid color-mix(in srgb, var(--view-background-normal), var(--view-foreground-normal) 20%); background: var(--view-background-normal); }
+.panel-settings .spin.focus { border-color: var(--hl); }
+/* Breeze QStyle spin box buttons: a 2px minus and a 1px plus, ~11px across */
+.panel-settings .spin .step { width: 28px; position: relative; }
+.panel-settings .spin .step::before, .panel-settings .spin .step.plus::after { content: ""; position: absolute; left: 50%; top: 50%; background: currentColor; }
+.panel-settings .spin .step.minus::before { width: 10px; height: 2px; transform: translate(-50%, -50%); }
+.panel-settings .spin .step.plus::before { width: 11px; height: 1px; transform: translate(-50%, 0); }
+.panel-settings .spin .step.plus::after { width: 1px; height: 11px; transform: translate(0, -50%); }
+.panel-settings .spin .value { flex: 1; display: flex; align-items: center; justify-content: center; border-left: 1px solid var(--separator); border-right: 1px solid var(--separator); margin: 5px 0; }
+.panel-settings .k-button.disabled { opacity: .5; }
+.panel-settings .fields > .row { margin: 1px 0 0 1px; gap: 7px; }
+.panel-settings .k-button.shortcut { min-width: 0; width: 82px; height: 32px; gap: 10px; }
+.panel-settings .k-button.icon-only { width: 32px; height: 32px; }
+.panel-settings .p-heading.footer { position: absolute; left: 0; right: 0; bottom: 0; min-height: 46px; padding: 0 7px 2px; gap: 6px;
+  background: color-mix(in srgb, var(--header-background-normal) 24%, transparent); }
+
+/* ---- Widget explorer (Add Widgets sidebar) ------------------------------------------------------- */
+/* explorer/WidgetExplorer.qml: width enormous*3 + smallSpacing*4 + gridUnit*5 (+ the side panel's
+   right margin); heading (Heading 1, Get New…, close) and search row in a PlasmoidHeading with
+   largeSpacing padding and spacing; GridView with largeSpacing margins, cells floor(width/3) wide and
+   enormous + smallSpacing*4 + 3 heading lines * 0.95 + 2 small lines tall (AppletDelegate.qml). */
+.widget-explorer { position: absolute; left: 0; top: 0; bottom: calc(var(--panel-thickness) + var(--panel-margin) * 2); width: 498px; display: flex; flex-direction: column; border-radius: 0 var(--plasma-radius) var(--plasma-radius) 0; overflow: hidden; }
+.widget-explorer > .p-heading { flex-direction: column; align-items: stretch; gap: var(--k-large-spacing); padding: var(--k-large-spacing) var(--k-large-spacing) 6px; min-height: 0; }
+.widget-explorer > .p-heading .row1, .widget-explorer > .p-heading .row2 { display: flex; align-items: center; gap: var(--k-small-spacing); }
+.widget-explorer > .p-heading .title { flex: 1 1 auto; line-height: 30px; }
+.widget-explorer > .p-heading .p-textfield { flex: 1 1 auto; height: 30px; padding-left: 7px; gap: 6px; }
+.widget-explorer .grid { display: grid; grid-template-columns: repeat(3, 154px); grid-auto-rows: 232px; padding: var(--k-large-spacing); }
+.widget-explorer .w { position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center; gap: var(--k-small-spacing); padding: calc(var(--k-small-spacing) * 2); text-align: center; overflow: hidden; }
+.widget-explorer .w.selected::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: var(--k-corner-radius); background: color-mix(in srgb, var(--hl) 30%, transparent); box-shadow: inset 0 0 0 1px var(--hl); }
+.widget-explorer .w .name { font-size: calc(var(--font-size) * var(--k-heading-4)); line-height: 20px; margin-top: 1px; width: 100%; }
+.widget-explorer .w .desc { font-size: var(--font-size-small); line-height: var(--line-height-small); width: 100%; }
+.widget-explorer .p-scrollbar { top: 82px; }
+.widget-explorer .p-scrollbar .handle { --sb-h: 82px; }

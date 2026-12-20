@@ -1,0 +1,74 @@
+/* KTextEditor view (ktexteditor/src/view): icon border, text area, minimap, status bar.
+ * Shared by Kate and KWrite. Measured on reference/apps/kate-editor.png and kwrite-editor.png.
+ *
+ * Colors: the editor follows the color scheme with the KSyntaxHighlighting "Breeze Light" /
+ * "Breeze Dark" themes (syntax-highlighting/data/themes/breeze-*.theme). These are the only
+ * hard-coded colors here: they are document/syntax-theme colors, not Plasma colors. */
+:root, [data-scheme="light"] {
+  --kte-bg: #ffffff; --kte-current-line: #f8f7f6; --kte-icon-border: #f0f0f0;
+  --kte-line-numbers: #a0a0a0; --kte-current-line-number: #1e1e1e; --kte-separator: #d5d5d5;
+  --kte-selection: #94caef; --kte-modified: #fdbc4b; --kte-saved: #2ecc71;
+  --ks-normal: #1f1c1b; --ks-keyword: #1f1c1b; --ks-function: #644a9b; --ks-variable: #0057ae;
+  --ks-controlflow: #1f1c1b; --ks-operator: #ca60ca; --ks-builtin: #644a9b; --ks-extension: #0095ff;
+  --ks-preprocessor: #006e28; --ks-attribute: #0057ae; --ks-char: #924c9d; --ks-specialchar: #3daee9;
+  --ks-string: #bf0303; --ks-specialstring: #ff5500; --ks-import: #ff5500; --ks-datatype: #0057ae;
+  --ks-decval: #b08000; --ks-comment: #898887; --ks-constant: #aa5500;
+  --ks-builtin-weight: 700;
+}
+[data-scheme="dark"] {
+  --kte-bg: #232629; --kte-current-line: #2a2e32; --kte-icon-border: #31363b;
+  --kte-line-numbers: #7a7c7d; --kte-current-line-number: #a5a6a8; --kte-separator: #3f4347;
+  --kte-selection: #2d5c76; --kte-modified: #c04900; --kte-saved: #1c8042;
+  --ks-normal: #cfcfc2; --ks-keyword: #cfcfc2; --ks-function: #8e44ad; --ks-variable: #27aeae;
+  --ks-controlflow: #fdbc4b; --ks-operator: #3f8058; --ks-builtin: #609ca0; --ks-extension: #0099ff;
+  --ks-preprocessor: #27ae60; --ks-attribute: #2980b9; --ks-char: #3daee9; --ks-specialchar: #3daee9;
+  --ks-string: #f44f4f; --ks-specialstring: #da4453; --ks-import: #27ae60; --ks-datatype: #2980b9;
+  --ks-decval: #f67400; --ks-comment: #7a7c7d; --ks-constant: #27aeae;
+  --ks-builtin-weight: 400;
+}
+
+/* ---- View: icon border | text | minimap ---------------------------------------------------- */
+/* The editor font is the system fixed font, Hack 10, which Qt rasterizes at 13px: 7.8px advance,
+   16px line spacing. */
+.kte { flex: 1; display: flex; min-height: 0; background: var(--kte-bg); color: var(--ks-normal); position: relative; overflow: hidden;
+  --kte-line: 16px; --kte-ch: 7.8px; font: 13px/var(--kte-line) var(--font-fixed); }
+.kte > .border { flex: none; width: 45px; background: var(--kte-icon-border); border-right: 1px solid var(--kte-separator); color: var(--kte-line-numbers); }
+/* line numbers are right aligned in a (digits+1) character wide area, 4px from its right edge */
+.kte > .border > i { display: block; font-style: normal; height: var(--kte-line); line-height: calc(var(--kte-line) + 2px); width: calc(3 * var(--kte-ch) - 4px); text-align: right; }
+.kte > .border > i.cur { color: var(--kte-current-line-number); background: var(--kte-current-line); width: auto; padding-right: calc(45px - 3 * var(--kte-ch) + 4px); }
+.kte > .text { flex: 1; min-width: 0; white-space: pre; position: relative; }
+.kte > .text > div { height: var(--kte-line); line-height: calc(var(--kte-line) + 2px); padding-left: 3px; }
+.kte > .text > div.cur { background: var(--kte-current-line); }
+.kte .caret { display: inline-block; width: 0; height: var(--kte-line); vertical-align: top; box-shadow: 0 0 0 1px var(--ks-normal); margin-left: 1px; }
+.kte .t-kw { color: var(--ks-keyword); font-weight: 700; }
+.kte .t-cf { color: var(--ks-controlflow); font-weight: 700; }
+.kte .t-dt { color: var(--ks-datatype); }
+.kte .t-ext { color: var(--ks-extension); font-weight: 700; }
+.kte .t-op, .kte .t-sym { color: var(--ks-operator); }
+.kte .t-pre { color: var(--ks-preprocessor); }
+.kte .t-imp, .kte .t-pre2 { color: var(--ks-import); }
+.kte .t-str { color: var(--ks-string); }
+.kte .t-fstr { color: var(--ks-specialstring); }
+.kte .t-ch, .kte .t-sc { color: var(--ks-specialchar); }
+.kte .t-dec, .kte .t-flt { color: var(--ks-decval); }
+.kte .t-cm { color: var(--ks-comment); }
+.kte .t-fn { color: var(--ks-function); }
+.kte .t-var { color: var(--ks-variable); }
+.kte .t-bi { color: var(--ks-builtin); font-weight: var(--ks-builtin-weight); }
+.kte .t-attr { color: var(--ks-attribute); }
+
+/* Minimap (KateScrollBar, "Show minimap", default on, width 60): one 2px row per line and
+   about half a pixel per character, drawn in the text colors; the visible part is framed by
+   a Highlight@50/255 slider with a 1px Highlight outline. */
+.kte > .minimap { flex: none; width: 60px; position: relative; border-left: 1px solid color-mix(in srgb, var(--kte-bg), var(--ks-normal) 4%); }
+.kte > .minimap > .rows { position: absolute; left: 7px; top: 4px; }
+.kte > .minimap > .rows > div { height: 1.94px; display: flex; }
+.kte > .minimap > .rows i { flex: none; height: 100%; }
+.kte > .minimap > .rows b { flex: none; height: 100%; background: currentColor; opacity: .85; }
+.kte > .minimap > .rows b.t-n { color: var(--ks-normal); }
+.kte > .minimap > .slider { position: absolute; left: 0; right: 1px; top: 3px; border: 1px solid var(--hl); border-radius: 2px;
+  background: color-mix(in srgb, var(--hl) 19.6%, transparent); }
+
+/* ---- Status bar (KateStatusBar: flat StatusBarButtons, right aligned) ------------------------- */
+.kte-status { display: flex; align-items: center; justify-content: flex-end; flex: none; padding-right: 0; }
+.kte-status > span { padding: 0 8px; line-height: 30px; white-space: nowrap; }

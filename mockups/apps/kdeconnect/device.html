@@ -1,0 +1,57 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>KDE Connect: Paired device</title>
+<meta name="mockup-size" content="964x692">
+<meta name="mockup-schemes" content="light dark">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="kdeconnect" title="KDE Connect" icon="kdeconnect" w="900" h="628">
+  <div class="drawer">
+    <div class="k-pageheader cs-header">
+      <span class="k-heading l1">Devices</span>
+      <span class="k-toolbutton icon-only"><k-icon name="view-refresh-symbolic" size="22"></k-icon></span>
+    </div>
+    <div class="list">
+      <div class="k-section-header"><span class="label">Connected</span></div>
+      <div class="k-delegate selected solid"><k-icon name="smartphone-symbolic" size="32"></k-icon><span class="k-titlesubtitle"><span>Pixel 8</span><span class="subtitle">Device trusted and connected</span></span></div>
+      <div class="k-section-header"><span class="label">Remembered</span></div>
+      <div class="k-delegate"><k-icon name="tablet-symbolic" size="32"></k-icon><span class="k-titlesubtitle"><span>Galaxy Tab S9</span><span class="subtitle">Device disconnected</span></span></div>
+      <div class="k-section-header"><span class="label">Available</span></div>
+      <div class="k-delegate"><k-icon name="computer-laptop-symbolic" size="32"></k-icon><span class="k-titlesubtitle"><span>ladybird</span><span class="subtitle">Device not trusted</span></span></div>
+    </div>
+    <div class="k-pageheader footer">
+      <span class="label ellipsis">luna</span>
+      <span class="k-toolbutton icon-only"><k-icon name="settings-configure" size="22"></k-icon></span>
+    </div>
+  </div>
+  <div class="page">
+    <div class="k-pageheader cs-header">
+      <span class="title">Pixel 8</span>
+      <span class="k-toolbutton"><k-icon name="network-disconnect" size="22"></k-icon>Unpair</span>
+      <span class="k-toolbutton"><k-icon name="hands-free" size="22"></k-icon>Send Ping</span>
+      <span class="k-toolbutton"><k-icon name="settings-configure" size="22"></k-icon>Plugin Settings</span>
+    </div>
+    <div class="plugins cs-view">
+      <div class="k-section-header"><span class="label">Controls</span></div>
+      <div class="k-delegate"><k-icon name="applications-multimedia" size="22"></k-icon>Multimedia control</div>
+      <div class="k-delegate hover"><k-icon name="preferences-desktop-notification" size="22"></k-icon>Notifications</div>
+      <div class="k-delegate"><k-icon name="edit-select" size="22"></k-icon>Remote input</div>
+      <div class="k-delegate"><k-icon name="player-volume" size="22"></k-icon>Volume control</div>
+      <div class="k-delegate"><k-icon name="mail-message-new-list" size="22"></k-icon>SMS Messages</div>
+      <div class="k-section-header"><span class="label">Actions</span></div>
+      <div class="k-delegate"><k-icon name="edit-find" size="22"></k-icon>Find Device</div>
+      <div class="k-delegate"><k-icon name="klipper" size="22"></k-icon>Send Clipboard</div>
+      <div class="k-delegate"><k-icon name="folder-network" size="22"></k-icon>Share File</div>
+      <div class="k-delegate"><k-icon name="folder-documents" size="22"></k-icon>Browse this device</div>
+      <div class="k-section-header"><span class="label">Information</span></div>
+      <div class="k-delegate"><k-icon name="battery-070-charging" size="22"></k-icon>Battery: 72% (Charging)</div>
+      <div class="k-delegate"><span class="segments"><k-icon name="network-mobile-80" size="22"></k-icon>SIM 1: 5G<span class="dot">·</span><k-icon name="network-mobile-40" size="22"></k-icon>Iliad: LTE</span></div>
+      <div class="k-delegate">Address: 192.168.1.47</div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

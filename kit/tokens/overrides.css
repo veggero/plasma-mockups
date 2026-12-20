@@ -1,0 +1,11 @@
+/* Design changes go here. Anything set here wins over the values generated from the KDE sources
+ * (generated.css), and every component that uses the token follows.
+ *
+ * Examples:
+ *   :root { --k-corner-radius: 8px; }                 Kirigami corner radius
+ *   :root { --breeze-frame-frame-radius: 8px; }       Breeze widget frames (buttons, fields)
+ *   :root { --panel-thickness: 56px; }                default panel
+ *   :root, [data-scheme="light"] { --selection-background-normal: rgb(120, 80, 220); }   accent
+ *
+ * Keep this file empty to mock up Plasma exactly as it is on master.
+ */

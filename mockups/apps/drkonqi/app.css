@@ -1,0 +1,19 @@
+/* DrKonqi crash dialog (drkonqi/src/qml/MainPage.qml). Layout only, tokens only. */
+/* Kirigami.Page: padding gridUnit; ColumnLayout spacing smallSpacing; a largeSpacing spacer under
+   the heading; the buttons sit centred between two fillHeight spacers */
+.drkonqi .page {
+  flex: 1; display: flex; flex-direction: column; gap: var(--k-small-spacing);
+  padding: var(--k-grid-unit);
+}
+.drkonqi .page .k-heading { margin-bottom: calc(var(--k-large-spacing) + var(--k-small-spacing)); } /* + the largeSpacing Item, which adds one more layout spacing */
+/* Kirigami.Page header (ToolBar header style): title at gridUnit, like every Kirigami page header */
+.drkonqi .k-pageheader { padding-left: var(--k-grid-unit); }
+.drkonqi .k-pageheader .title { line-height: 1; }
+.drkonqi .page p { margin: 0; }
+.drkonqi .page a { color: var(--fg-link); text-decoration: underline; }
+.drkonqi .buttons {
+  flex: 1; display: grid; grid-template-columns: max-content; justify-content: center; align-content: center;
+  gap: calc(var(--k-small-spacing) + 2px); /* measured: 6px between the frames (frames are inset in the button item) */
+}
+/* MainPageButton: QQC2.Button with an iconSizes.medium icon; both as wide as the widest */
+.drkonqi .buttons .k-button { height: calc(var(--k-icon-medium) + 2 * var(--breeze-button-margin-width) + 2px); justify-content: center; }

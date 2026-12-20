@@ -1,0 +1,31 @@
+/* Filelight (src/qml/Main.qml, OverviewPage.qml, MapPage.qml). Ring colors are computed in
+ * rings.js from the Rainbow scheme (radialMap/map.cpp colorise); strokes use the text color. */
+.filelight .k-pageheader { gap: 0; padding-right: 6px; }
+.filelight .k-pageheader .k-toolbutton { height: 34px; padding: 0 11px; gap: 4px; }  /* measured on the reference */
+.filelight .k-pageheader .k-toolbutton.icon-only { width: 34px; padding: 0; }
+.filelight .k-toolbutton.off { color: var(--fg-disabled); }
+/* Qt disabled icon mode: greyed out */
+.filelight .k-toolbutton.off k-icon { opacity: .45; filter: grayscale(1); }
+
+/* Overview page: ColumnLayout centered, spacing gridUnit; ToolButtons TextUnderIcon with huge icons */
+.filelight .welcome { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--k-grid-unit); padding: 0 calc(var(--k-large-spacing) * 2); }
+.filelight .intro { display: flex; flex-direction: column; align-items: center; gap: var(--k-small-spacing); text-align: center; }
+.filelight .intro p { margin: 0; max-width: calc(var(--k-grid-unit) * 25); }
+.filelight .choices { display: flex; gap: var(--k-small-spacing); }
+.filelight .k-toolbutton.big { flex-direction: column; height: auto; padding: 6px; gap: 4px; }
+
+/* Map page: folders sidebar (View colors, SubtitleDelegate with huge icons) + radial map */
+.filelight .body { flex: 1; display: flex; min-height: 0; }
+/* implicitWidth 10 gridUnits, fillWidth, maximumWidth 22 gridUnits */
+.filelight .folders { width: calc(var(--k-grid-unit) * 22); flex: none; background: var(--bg); overflow: hidden; padding-top: 1px; }
+.filelight .folders .k-delegate { margin: 0; border-radius: 0; padding: 9px 8px 3px 27px; gap: 22px; }
+.filelight .folders .k-titlesubtitle .subtitle { margin-top: 2px; }
+.filelight .folders .k-delegate .sub { font-size: var(--font-size-small); }
+.filelight .folders .k-delegate .col { gap: 0; }
+.filelight .map { flex: 1; position: relative; margin: var(--k-grid-unit); }
+.filelight .map svg { width: 100%; height: 100%; display: block; }
+.filelight .map .seg, .filelight .map .center { stroke: var(--fg); stroke-width: 1px; stroke-linejoin: round; }
+.filelight .map .center { fill: var(--view-background-normal); }
+.filelight .map .total { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: var(--view-foreground-normal); }
+/* footer: QQC2.ToolBar in the footer position */
+.filelight .footer { display: flex; align-items: center; height: 26px; padding: 0 var(--k-small-spacing); border-top: 1px solid var(--separator); flex: none; }

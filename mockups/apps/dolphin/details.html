@@ -1,0 +1,60 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Dolphin: Details view</title>
+<meta name="mockup-size" content="824x625">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/dolphin-details.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="dolphin qtwidgets" title="Home — Dolphin" icon="org.kde.dolphin" w="760" h="561">
+  <div class="k-toolbar cs-header">
+    <span class="k-toolbutton icon-only disabled popup"><k-icon name="go-previous" size="22"></k-icon></span>
+    <span class="k-toolbutton icon-only disabled popup"><k-icon name="go-next" size="22"></k-icon></span>
+    <span class="k-toolbutton icon-only"><k-icon name="view-list-tree" size="22"></k-icon></span>
+    <span class="k-toolbutton icon-only narrow"><k-icon name="arrow-down" size="16"></k-icon></span>
+    <span class="urlnav"><k-icon name="arrow-right" size="16"></k-icon><b>Home</b></span>
+    <span class="k-toolbutton split"><k-icon name="view-split-left-right" size="22"></k-icon>Split</span>
+    <span class="k-toolbutton icon-only"><k-icon name="search" size="22"></k-icon></span>
+    <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+  </div>
+  <div class="body">
+    <div class="places">
+      <div class="section">Places</div>
+      <div class="k-item selected"><k-icon name="user-home" size="22"></k-icon>Home</div>
+      <div class="k-item"><k-icon name="user-desktop" size="22"></k-icon>Desktop</div>
+      <div class="k-item"><k-icon name="folder-documents" size="22"></k-icon>Documents</div>
+      <div class="k-item"><k-icon name="folder-download" size="22"></k-icon>Downloads</div>
+      <div class="k-item"><k-icon name="folder-music" size="22"></k-icon>Music</div>
+      <div class="k-item"><k-icon name="folder-pictures" size="22"></k-icon>Pictures</div>
+      <div class="k-item"><k-icon name="folder-videos" size="22"></k-icon>Videos</div>
+      <div class="k-item"><k-icon name="user-trash-full" size="22"></k-icon>Trash</div>
+      <div class="section">Remote</div>
+      <div class="k-item"><k-icon name="folder-network" size="22"></k-icon>Network</div>
+      <div class="section">Recent</div>
+      <div class="k-item"><k-icon name="document-open-recent" size="22"></k-icon>Recent Files</div>
+      <div class="k-item"><k-icon name="folder-open-recent" size="22"></k-icon><span class="ellipsis">Recent Locations</span></div>
+      <div class="section">Devices</div>
+      <div class="k-item dev"><k-icon name="drive-harddisk-root" size="22"></k-icon><span class="ellipsis">952.8 GiB Internal Drive</span></div>
+      <div class="cap"></div>
+    </div>
+    <div class="view details">
+      <div class="k-header"><span class="lead"></span><span class="name">Name<i class="sort"></i></span><span class="size">Size</span><span class="mod">Modified</span><span class="trail"></span></div>
+      <div class="rows">
+        <div class="r"><span class="lead"></span><span class="exp"></span><span class="cell-main k-item current"><k-icon name="user-desktop" size="48"></k-icon><span class="nm">Desktop</span><span class="sz">0 items</span><span class="md">5 minutes ago</span></span></div>
+        <div class="r"><span class="lead"></span><span class="exp closed"><i class="k-arrow-down"></i></span><span class="cell-main k-item"><k-icon name="folder-documents" size="48"></k-icon><span class="nm">Documents</span><span class="sz">1 item</span><span class="md">Yesterday at 10:47 AM</span></span></div>
+        <div class="r"><span class="lead"></span><span class="exp closed"><i class="k-arrow-down"></i></span><span class="cell-main k-item"><k-icon name="folder-download" size="48"></k-icon><span class="nm">Downloads</span><span class="sz">1 item</span><span class="md">11/3/26 at 4:46 PM</span></span></div>
+        <div class="r"><span class="lead"></span><span class="exp"></span><span class="cell-main k-item"><k-icon name="folder-music" size="48"></k-icon><span class="nm">Music</span><span class="sz">0 items</span><span class="md">10/21/26 at 10:50 PM</span></span></div>
+        <div class="r"><span class="lead"></span><span class="exp"></span><span class="cell-main k-item"><k-icon name="folder-pictures" size="48"></k-icon><span class="nm">Pictures</span><span class="sz">0 items</span><span class="md">10/21/26 at 10:50 PM</span></span></div>
+        <div class="r"><span class="lead"></span><span class="exp"></span><span class="cell-main k-item"><k-icon name="folder-publicshare" size="48"></k-icon><span class="nm">Public</span><span class="sz">0 items</span><span class="md">10/21/26 at 10:50 PM</span></span></div>
+        <div class="r"><span class="lead"></span><span class="exp"></span><span class="cell-main k-item"><k-icon name="folder-templates" size="48"></k-icon><span class="nm">Templates</span><span class="sz">0 items</span><span class="md">10/21/26 at 10:50 PM</span></span></div>
+        <div class="r last"><span class="lead"></span><span class="exp"></span><span class="cell-main k-item"><k-icon name="folder-videos" size="48"></k-icon><span class="nm">Videos</span><span class="sz">0 items</span><span class="md">10/21/26 at 10:50 PM</span></span></div>
+      </div>
+      <div class="status">8 folders</div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

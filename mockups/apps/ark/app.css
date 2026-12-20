@@ -1,0 +1,66 @@
+/* Ark (part/ark_part.rc, part/archiveview.cpp, part/infopanel.ui, part/extractiondialog.ui) */
+
+/* Main toolbar (KPart mainToolBar, Header colors), 45px + separator */
+.ark .k-toolbar { gap: 2px; padding: 0 7px; min-height: 45px; border-bottom: 1px solid var(--separator); }
+.ark .k-toolbar .k-separator.v { margin: 6px 3px; height: 33px; }
+.ark .k-toolbutton.disabled k-icon { opacity: .4; }
+/* MenuButtonPopup: the action and its menu arrow share one button */
+.ark .k-toolbutton .popup { display: inline-flex; align-items: center; justify-content: center; width: 10px; margin: 0 -4px 0 11px; }
+
+.ark .body { flex: 1; min-height: 0; display: flex; }
+
+/* ArchiveView: QTreeView, alternating rows, 16px icons, Breeze branch lines */
+.ark .tree { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.ark .k-header { height: 30px; }
+.ark .k-header > span { padding: 0 7px 0 6px; }
+/* sort indicator: Breeze ArrowUp (ItemView_ArrowSize), 5px from the section end */
+.ark .k-header .sort { margin-left: auto; margin-right: -2px; transform: rotate(180deg); }
+.ark .rows { flex: 1; background: var(--bg); }
+.ark .row { display: flex; height: 26px; align-items: center; white-space: nowrap; }
+.ark .row:nth-child(even) { background: var(--bg-alt); }
+.ark .row > span { flex: none; padding: 0 2px 0 5px; overflow: hidden; text-overflow: ellipsis; }
+.ark .row > .name { height: 100%; padding: 0; }
+.ark .k-treerow > k-icon { margin: 0 7px 0 5px; }
+/* column widths measured on the reference (sections end at the header dividers) */
+.ark .c1 { width: 159px; } .ark .c2 { width: 107px; } .ark .c3 { width: 135px; } .ark .c4 { width: 76px; }
+.ark .c5 { width: 120px; } .ark .c6 { width: 77px; } .ark .c7 { flex: 1 !important; }
+
+/* Information panel (InfoPanel, right of a splitter) */
+.ark .info { width: 148px; flex: none; border-left: 1px solid var(--outline); display: flex; flex-direction: column; align-items: center; padding-top: 6px; }
+.ark .info .fname { font-weight: 700; font-size: calc(var(--font-size) * 1.1); margin-top: 7px; }
+
+/* ---- Extract dialog: KFileWidget (kio/src/filewidgets/kfilewidget.cpp) + ExtractionDialogUI ---- */
+.ark-extract .dlg { flex: 1; min-height: 0; display: flex; }
+/* Places: KFilePlacesView in a dock, transparent viewport (window color), like Dolphin's panel */
+.ark-extract .places { width: 150px; flex: none; padding: 4px 2px; overflow: hidden; }
+.ark-extract .places .section { color: var(--fg-inactive); padding: 6px 4px 4px; }
+.ark-extract .places .k-item { display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 6px; white-space: nowrap; }
+.ark-extract .places .k-item.selected { background: color-mix(in srgb, var(--hl) 25%, var(--bg)); box-shadow: none; }
+.ark-extract .places .cap { height: 3px; border-radius: 2px; background: color-mix(in srgb, var(--fg) 15%, transparent); margin: -6px 6px 0 30px; position: relative; }
+.ark-extract .places .cap::after { content: ""; position: absolute; inset: 0 15% 0 0; background: var(--hl); border-radius: 2px; }
+.ark-extract .ops { flex: 1; min-width: 0; display: flex; flex-direction: column; border-left: 1px solid var(--outline); }
+/* QToolBar inside the dialog: icon-only tool buttons */
+.ark-extract .ops .k-toolbar { min-height: 40px; padding: 4px 6px 2px; gap: 0; }
+.ark-extract .ops .k-toolbar .k-separator.v { height: 22px; margin: 0 4px; }
+.ark-extract .ops .k-toolbar .k-slider { width: 80px; min-width: 0; margin: 0 2px; }
+.ark-extract .navrow { padding: 0 6px 6px; }
+.ark-extract .urlnav { display: flex; align-items: center; height: 32px; padding: 0; background: var(--view-background-alternate); color: var(--view-foreground-normal); border: 1px solid var(--outline); border-radius: var(--breeze-frame-frame-radius); }
+.ark-extract .urlnav > span { display: inline-flex; align-items: center; height: 100%; padding: 0 4px 0 7px; }
+.ark-extract .urlnav > span.home { padding: 0 5px; }
+.ark-extract .urlnav .crumb-arrow { padding: 0; }
+.ark-extract .urlnav b { font-weight: 700; }
+/* KDirOperator icon view between two HLine separators */
+.ark-extract .files { flex: 1; min-height: 0; border-top: 1px solid var(--outline); border-bottom: 1px solid var(--outline); display: grid; grid-template-columns: repeat(auto-fill, 110px); grid-auto-rows: 86px; align-content: start; padding: 10px 8px; }
+.ark-extract .files .k-item { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 6px; margin: 0 4px; }
+/* Name / Filter rows (QFormLayout) and the OK / Cancel row */
+.ark-extract .form { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 6px; row-gap: 6px; padding: 6px 6px 0; }
+.ark-extract .form > .label { text-align: right; }
+.ark-extract .form .k-textfield, .ark-extract .form .k-combobox { width: 100%; }
+.ark-extract .buttons { display: flex; justify-content: flex-end; gap: 6px; padding: 6px; }
+.ark-extract .buttons .k-button k-icon { margin-right: 0; }
+/* Ark's own panel (extractiondialog.ui) to the right of a 1px VLine */
+.ark-extract .arkpanel { width: 314px; flex: none; border-left: 1px solid var(--outline); display: flex; flex-direction: column; gap: 6px; padding: 10px; }
+.ark-extract .arkpanel > .title { display: flex; align-items: center; gap: 6px; height: 56px; }
+.ark-extract .arkpanel > .title .label { font-size: 11pt; }
+.ark-extract .k-groupbox.grow { flex: 1; }
+.ark-extract .k-groupbox.off > :not(.title), .ark-extract .k-groupbox.off .k-textfield { color: var(--fg-disabled); }

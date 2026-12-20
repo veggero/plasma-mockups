@@ -1,0 +1,153 @@
+/* Elisa (src/qml: ElisaMainWindow, HeaderBar, MediaPlayerControl, ViewSelector, ContentView,
+   NavigationActionBar, GridBrowserDelegate, MediaPlayListView, PlayListEntry, ContextView, Theme.qml).
+   Pixel values not derivable from the source were measured on Elisa 25.x (reference/apps/elisa-*.png). */
+
+.elisa { --player-h: 48px; --bar-h: 48px; --footer-h: 36px; }
+.elisa .k-window-body { background: var(--view-background-normal); }
+
+/* Background image cropped like Image.PreserveAspectCrop: a square as wide as the area, centred */
+/* KIT CANDIDATE: crop-fill image (Image.PreserveAspectCrop) */
+.elisa .cropbg { position: absolute; left: -40px; right: -40px; top: 50%; aspect-ratio: 1; transform: translateY(-50%); }
+
+/* ---- Header bar: blurred cover of the playing track + MediaPlayerControl at its bottom ---------- */
+/* Height: Layout.maximumHeight = window height * 0.2 + toolbar height (headerBarHeight defaults huge) */
+.elisa .headerbar { position: relative; flex: none; height: calc(var(--content-h) * 0.2 + var(--player-h)); overflow: hidden; display: flex; flex-direction: column; }
+/* MultiEffect blur 1 / blurMax 64, brightness -0.2, saturation -0.3 */
+.elisa .headerbar .cropbg { left: -160px; right: -160px; filter: blur(56px) contrast(1.667) brightness(0.6) saturate(0.7); }
+/* Theme.headerForegroundColor "#eff0f1": header text is always light (the background is always dark).
+   Left margin 15% of the width; image = min(0.9 * (height - 4 largeSpacing), width / 2) */
+.elisa .headerbar .content { flex: 1; min-height: 0; position: relative; display: flex; align-items: center; gap: var(--k-large-spacing); padding-left: 15%; color: #eff0f1; }
+.elisa .headerbar .content .cover { width: var(--hb-cover); height: var(--hb-cover); flex: none; }
+.elisa .headerbar .info { display: flex; flex-direction: column; gap: var(--k-large-spacing); height: var(--hb-cover); min-width: 0; }
+.elisa .headerbar .info > * { line-height: 1.36; white-space: nowrap; }
+.elisa .headerbar .info .title { font-size: calc(var(--font-size) * var(--k-heading-1)); }
+.elisa .headerbar .info .sub { font-size: calc(var(--font-size) * var(--k-heading-3)); }
+
+/* MediaPlayerControl: ToolBar (Header color set, background hidden) over
+   Rectangle { color: palette.midlight; opacity: Theme.mediaPlayerControlOpacity 0.6 } */
+.elisa .player { position: relative; flex: none; height: var(--player-h); display: flex; align-items: center; padding: 0 var(--k-small-spacing); }
+/* palette.midlight (measured: 247,248,248 light, 47,52,55 dark) */
+.elisa { --elisa-midlight: rgb(247,248,248); }
+[data-scheme="dark"] .elisa, .elisa[data-scheme="dark"] { --elisa-midlight: rgb(47,52,55); }
+.elisa .player::before { content: ""; position: absolute; inset: 0; background: var(--elisa-midlight); opacity: .6; }
+.elisa .player > * { position: relative; }
+.elisa .player .k-toolbutton { width: 34px; height: 34px; }
+.elisa .k-toolbutton.disabled { --icon-fg: var(--fg-disabled); }
+/* disabled colour = KColorScheme fade of the set's own text towards its background (opaque; the player bar is translucent) */
+.elisa .player .k-toolbutton.disabled { --icon-fg: color-mix(in srgb, var(--fg) 35%, var(--bg)); }
+.elisa .player .time { font-variant-numeric: tabular-nums; white-space: nowrap; width: 47px; flex: none; }
+/* DurationSlider: | label (width of "00:00:00") | slider | label | with largeSpacing margins */
+.elisa .player .duration { flex: 1; display: flex; align-items: center; margin-left: 23px; min-width: 0; }
+.elisa .player .duration .k-slider { flex: 1; margin: 0 var(--k-large-spacing) 0 var(--k-small-spacing); }
+.elisa .player .duration .time + .k-slider + .time { width: 52px; margin-left: 11px; }
+.elisa .player .volume { width: calc(var(--k-grid-unit) * 5); margin-right: var(--k-large-spacing); }
+.elisa .player .modes { display: flex; gap: var(--k-small-spacing); }
+/* Menu indicator of the shuffle / repeat buttons (Accessible.role ButtonMenu) */
+.elisa .player .menu { position: relative; }
+/* KIT CANDIDATE: tool button menu indicator (ToolButton with menu) */
+.elisa .player .menu::after { content: ""; position: absolute; right: 6px; bottom: 7px; width: 3px; height: 3px; border-right: 1px solid currentColor; border-bottom: 1px solid currentColor; transform: rotate(45deg); opacity: .7; }
+
+/* ---- Body: view selector | content | playlist (SplitView) --------------------------------------- */
+.elisa .body { flex: 1; min-height: 0; display: flex; }
+.elisa .split { width: 1px; flex: none; background: var(--separator); }
+
+/* ViewSelector: ScrollView + ListView of ItemDelegates, wideWidth = 12 gridUnits */
+.elisa .views { width: calc(var(--k-grid-unit) * 12); flex: none; padding-top: 3px; }
+.elisa .views .k-delegate { height: 28px; min-height: 0; margin: var(--k-small-spacing); padding: 0 var(--k-large-spacing); gap: var(--k-small-spacing); border-radius: var(--k-corner-radius); }
+.elisa .views .k-delegate + .k-delegate { margin-top: calc(var(--k-small-spacing) * 2); }
+.elisa .views .k-delegate.selected { background: rgb(from var(--hl) calc(r * 1.0944) calc(g * 1.0944) calc(b * 1.0944)); color: var(--hl-fg); --icon-fg: var(--hl-fg); box-shadow: none; }
+
+.elisa .main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+
+/* NavigationActionBar / playlist header: ToolBar with the Window color set; heading level 1 */
+.elisa .navbar { flex: none; height: calc(var(--bar-h) - 1px); padding: 0 var(--k-small-spacing) 0 calc(var(--k-small-spacing) + var(--k-large-spacing)); background: var(--window-background-normal); color: var(--window-foreground-normal); gap: var(--k-small-spacing); }
+.elisa .navbar .title { font-size: calc(var(--font-size) * var(--k-heading-1)); white-space: nowrap; }
+.elisa .navbar .k-toolbutton { height: 34px; }
+.elisa .navbar .k-toolbutton.icon-only { width: 34px; }
+.elisa .navbar .k-toolbutton.disabled { --icon-fg: var(--fg-disabled); }
+.elisa .navbar .k-toolbutton .k-arrow-down { margin-left: 2px; }
+
+/* DataGridView: cellWidth = width / floor(width / gridDelegateSize); GridBrowserDelegate is
+   gridDelegateSize (9 gridUnits) wide at the left of its cell, cover 7 gridUnits with a shadow,
+   labels centred (main: heading level 4, secondary: subtitleOpacity 0.75) */
+.elisa .grid { flex: 1; min-height: 0; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--k-grid-unit) * 9), 1fr)); grid-auto-rows: calc(var(--k-grid-unit) * 11 + var(--k-large-spacing)); align-content: start; padding-top: 10px; }
+/* KIT CANDIDATE: grid delegate (Kirigami-style cover + two centred labels) */
+.elisa .album { width: calc(var(--k-grid-unit) * 9); display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.elisa .album .cover { width: calc(var(--k-grid-unit) * 7); height: calc(var(--k-grid-unit) * 7); margin-top: 18px; flex: none; box-shadow: 0 2px 6px rgb(0 0 0 / .3); }
+.elisa .album .name { font-size: calc(var(--font-size) * var(--k-heading-4)); margin-top: 10px; line-height: 1.36; }
+.elisa .album .artist { opacity: .75; line-height: 1.36; }
+.elisa .album .name, .elisa .album .artist { max-width: calc(var(--k-grid-unit) * 7); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+
+/* ---- Playlist (MediaPlayListView: View color set; header and footer ToolBars with Window colors) -- */
+.elisa .playlist { width: var(--playlist-w); flex: none; display: flex; flex-direction: column; }
+.elisa .playlist .navbar { padding-left: var(--k-large-spacing); }
+.elisa .playlist .navbar .title { flex: 1; }
+.elisa .playlist .list { flex: 1; min-height: 0; overflow: hidden; }
+/* KIT CANDIDATE: footer toolbar (ToolBar position Footer, 36px) */
+.elisa .barfooter { flex: none; height: var(--footer-h); display: flex; align-items: center; gap: var(--k-small-spacing); padding: 0 var(--k-small-spacing) 0 var(--k-large-spacing); border-top: 1px solid var(--separator); background: var(--window-background-normal); color: var(--window-foreground-normal); white-space: nowrap; }
+.elisa .barfooter > .grow { overflow: hidden; text-overflow: ellipsis; }
+/* BasicPlayListAlbumHeader (drag handle shown on hover only), coverArtSize (2 gridUnits) cover,
+   album (heading level 2) + album artist */
+.elisa .albumhead { display: flex; align-items: center; gap: var(--k-small-spacing); height: 48px; padding-left: 26px; background: var(--window-background-normal); color: var(--window-foreground-normal); }
+.elisa .albumhead .cover { width: calc(var(--k-grid-unit) * 2); height: calc(var(--k-grid-unit) * 2); flex: none; }
+.elisa .albumhead .t { font-size: calc(var(--font-size) * var(--k-heading-2)); line-height: 1.25; }
+.elisa .albumhead .a { line-height: 1.3; margin-top: 2px; opacity: .75; }
+/* PlayListEntry: drag handle, number column (max of trackNumberWidth and coverArtSize; playing icon
+   instead of the number), title, duration (bold while playing), Track Options button */
+.elisa .entry { display: flex; align-items: center; gap: var(--k-small-spacing); height: 38px; padding: 0 8px 0 var(--k-small-spacing); }
+/* Kirigami.ListItemDragHandle: smallMedium handle-sort at opacity 0.6, leftMargin = spacing */
+.elisa .entry .handle { opacity: .6; }
+.elisa .entry .num { width: calc(var(--k-grid-unit) * 2); display: flex; justify-content: flex-end; font-variant-numeric: tabular-nums; flex: none; }
+.elisa .entry .num k-icon { margin: 0 auto; }  /* centred in the number column */
+.elisa .entry .t { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.elisa .entry .d { font-variant-numeric: tabular-nums; }
+.elisa .entry .k-toolbutton { width: 34px; height: 34px; flex: none; }
+.elisa .entry.playing .t, .elisa .entry.playing .d { font-weight: 700; }
+
+/* ---- Now Playing (ContextView) ------------------------------------------------------------------ */
+.elisa .context { flex: 1; min-height: 0; position: relative; overflow: hidden; display: flex; }
+/* opacity 0.2 in the source; the reference measures ~0.27 over the view background */
+.elisa .context .cropbg { filter: blur(8px); opacity: .27; }
+/* wide mode: metadata FormLayout and lyrics side by side, each half the width */
+.elisa .context .meta, .elisa .context .lyrics { position: relative; width: 50%; display: flex; align-items: center; justify-content: center; }
+.elisa .context .meta .k-form { grid-template-columns: auto auto; column-gap: var(--k-large-spacing); row-gap: 4px; }
+.elisa .context .meta .k-form .label { font-weight: 700; }
+/* RatingStar: padding smallSpacing, five 16px icons with no spacing, unset stars at opacity 0.7 */
+.elisa .context .meta .stars { gap: 0; padding: var(--k-small-spacing); }
+.elisa .context .meta .stars k-icon { opacity: .7; }
+.elisa .context .lyrics .k-heading { font-weight: 700; }
+
+/* ---- Album covers (content: drawn, not from any real release) ---------------------------------- */
+.cover { position: relative; overflow: hidden; background: var(--art); container-type: inline-size; }
+.cover::after { content: ""; position: absolute; inset: 0; background: var(--art2, none); }
+.cover .lbl { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; font-size: 9.5cqw; line-height: 1.1; padding: 8%; z-index: 1; white-space: nowrap; }
+.art-harbour { --art: linear-gradient(#2c3e50, #3daee9); }
+.art-signal { --art: radial-gradient(circle at 30% 70%, #ff4f9a 0 18%, transparent 19%), radial-gradient(circle at 70% 35%, #6c5ce7 0 26%, transparent 27%), linear-gradient(135deg, #101026, #1f1147); }
+.art-paper { --art: linear-gradient(160deg, transparent 0 55%, #e9d8a6 55% 58%, transparent 58%), linear-gradient(20deg, #f4a261, #e76f51 60%, #9c4a3c); }
+.art-aurora { --art: linear-gradient(170deg, transparent 0 40%, rgb(0 0 0 / .35) 40%), radial-gradient(ellipse at 40% 20%, #5ef2c2, transparent 55%), linear-gradient(#0f2027, #203a43 50%, #2c5364); }
+.art-trains { --art: repeating-linear-gradient(90deg, rgb(255 255 255 / .08) 0 6px, transparent 6px 22px), linear-gradient(#383838 0 62%, #d9a441 62% 66%, #262626 66%); }
+.art-copper { --art: radial-gradient(circle at 50% 45%, #f6d365 0 22%, #e2965a 23% 36%, transparent 37%), linear-gradient(#7b4b2a, #3b2416); }
+.art-bluehour { --art: linear-gradient(transparent 0 70%, #12203a 70%), linear-gradient(#5b7cc4, #a3b8e8 60%, #e8c6d8); }
+.art-field { --art: repeating-linear-gradient(0deg, rgb(0 0 0 / .1) 0 2px, transparent 2px 9px), linear-gradient(#a8c66c, #56813a); }
+.art-market { --art: radial-gradient(circle at 25% 30%, #ffcf5a 0 6%, transparent 7%), radial-gradient(circle at 60% 25%, #ff6b6b 0 5%, transparent 6%), radial-gradient(circle at 80% 45%, #ffd166 0 4%, transparent 5%), linear-gradient(#1b1b3a, #3a1c5a 70%, #13132b); }
+.art-salt { --art: linear-gradient(135deg, #e0e0d8 0 50%, #c9c3b5 50%); --art2: radial-gradient(circle at 50% 50%, #1f3b4d 0 20%, transparent 21%); }
+
+/* Sliders inside MediaPlayerControl take the Header palette: Window and Button are both the header background */
+.elisa .player .k-slider > .handle { background: var(--bg); border-color: color-mix(in srgb, var(--bg), var(--fg) var(--frame-contrast)); }
+/* ContextView footer: ToolBar with smallSpacing padding */
+.elisa .main .barfooter { padding-left: var(--k-small-spacing); }
+
+/* ---- Nothing playing (HeaderBar without an image: plain background, application icon) ------------ */
+.elisa .headerbar.idle { background: var(--view-background-normal); }
+.elisa .headerbar.idle .content { padding-left: 15%; }
+/* Album grid cover shadow: MultiEffect shadowBlur 0.8 in palette.shadow */
+.elisa .album .cover { box-shadow: 0 0 16px rgb(0 0 0 / .55); }
+/* Empty playlist placeholder: width = playlist width - 4 largeSpacing */
+.elisa .playlist .list:has(> .k-placeholder) { display: flex; align-items: center; justify-content: center; }
+.elisa .playlist .list > .k-placeholder { width: calc(100% - 4 * var(--k-large-spacing)); }
+.elisa .k-placeholder .explanation { opacity: .75; }
+/* disabled slider: no fill; measured ~37% of the enabled look over the bar */
+.elisa .k-slider.disabled { opacity: .37; }
+.elisa .k-slider.disabled::after { display: none; }
+.elisa .k-toolbutton.disabled k-icon { filter: grayscale(1); }   /* disabled icons are grey (media-track-show-active is coloured) */
+.elisa .k-toolbutton .k-arrow-down { margin: 0 5px 0 14px; }   /* measured: Sort button menu arrow */

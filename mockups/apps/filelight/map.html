@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Filelight: scan result</title>
+<meta name="mockup-size" content="1064x742">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/filelight-usr.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+<script type="module">
+import { drawRings } from "./rings.js";
+drawRings(document.querySelector("svg.rings"));
+</script>
+</head><body>
+<div class="k-stage">
+<k-window class="filelight" title="/usr/ — Filelight" icon="filelight" w="1000" h="678">
+  <div class="k-pageheader cs-header">
+    <span class="grow"></span>
+    <span class="k-toolbutton"><k-icon name="go-parent-folder" size="22"></k-icon>Up</span>
+    <span class="k-toolbutton"><k-icon name="go-home" size="22"></k-icon>Go to Overview</span>
+    <span class="k-toolbutton"><k-icon name="view-refresh" size="22"></k-icon>Rescan</span>
+    <span class="k-toolbutton off"><k-icon name="process-stop" size="22"></k-icon>Stop</span>
+    <span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="16"></k-icon></span>
+  </div>
+  <div class="body">
+    <div class="folders cs-view">
+      <div class="k-delegate"><k-icon name="folder" size="32"></k-icon><div class="k-titlesubtitle"><span>lib64/</span><span class="subtitle">1.4 GiB</span></div></div>
+      <div class="k-delegate"><k-icon name="folder" size="32"></k-icon><div class="k-titlesubtitle"><span>share/</span><span class="subtitle">527.4 MiB</span></div></div>
+      <div class="k-delegate"><k-icon name="folder" size="32"></k-icon><div class="k-titlesubtitle"><span>bin/</span><span class="subtitle">183.3 MiB</span></div></div>
+      <div class="k-delegate"><k-icon name="folder" size="32"></k-icon><div class="k-titlesubtitle"><span>lib/</span><span class="subtitle">126.4 MiB</span></div></div>
+      <div class="k-delegate"><k-icon name="folder" size="32"></k-icon><div class="k-titlesubtitle"><span>libexec/</span><span class="subtitle">49.1 MiB</span></div></div>
+      <div class="k-delegate"><k-icon name="folder" size="32"></k-icon><div class="k-titlesubtitle"><span>include/</span><span class="subtitle">60.0 KiB</span></div></div>
+      <div class="k-delegate"><k-icon name="folder" size="32"></k-icon><div class="k-titlesubtitle"><span>local/</span><span class="subtitle">0 B</span></div></div>
+      <div class="k-delegate"><k-icon name="folder" size="32"></k-icon><div class="k-titlesubtitle"><span>src/</span><span class="subtitle">0 B</span></div></div>
+      <div class="k-delegate"><k-icon name="folder" size="32"></k-icon><div class="k-titlesubtitle"><span>games/</span><span class="subtitle">0 B</span></div></div>
+    </div>
+    <div class="k-separator v"></div>
+    <div class="map">
+      <svg class="rings"></svg>
+      <span class="total">2.3 GiB</span>
+    </div>
+  </div>
+  <div class="footer">48,167 files shown</div>
+</k-window>
+</div>
+</body></html>

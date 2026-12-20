@@ -1,0 +1,58 @@
+/* Plasma Print Queue Manager (print-manager/src/print-queue/qml). Layout only, tokens only. */
+.printqueue .body { flex: 1; display: flex; min-height: 0; }
+/* Kirigami.GlobalDrawer, non-modal: Window colors, 25 % of the window, separator on the trailing edge */
+/* measured on the reference (990 px window): drawer 248 px, separator at x 248 */
+.printqueue .drawer { width: calc(25% + 1.5px); box-sizing: border-box; flex: none; display: flex; flex-direction: column; border-right: 1px solid color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) var(--frame-contrast)); }
+.printqueue .k-pageheader { gap: var(--k-small-spacing); }
+/* QQC2.ToolBar header: 47 px + line (the page header is 45 + line) */
+.printqueue .drawer .k-pageheader { padding-left: calc(var(--k-large-spacing) + var(--k-small-spacing) * 2); min-height: calc(var(--k-grid-unit) * 2 + 2 * var(--k-small-spacing) + 4px); }
+/* About button: Layout.preferred size iconSizes.medium */
+.printqueue .about { width: var(--k-icon-medium); height: var(--k-icon-medium); min-width: 0; }
+/* ListView in View colors; ItemDelegate background 40 px tall (32 px icon + 4 + 4), 12 px apart, 11 px from the top (measured) */
+.printqueue .printers { flex: 1; display: flex; flex-direction: column; gap: 12px; background: var(--bg); padding-top: 11px; }
+.printqueue .printers .k-delegate { margin: 0 var(--k-small-spacing); gap: var(--k-small-spacing); padding: 0 8px 0 6px; height: 40px; min-height: 0; box-sizing: border-box; }
+/* the ActionToolBar keeps its own colors on the highlighted delegate */
+.printqueue .printers .k-delegate .k-toolbutton k-icon { --icon-fg: var(--fg); }
+.printqueue .printers .k-delegate k-icon[size="32"] { margin-right: 2px; }  /* icon x 12, text x 49 (measured) */
+.printqueue .printers .k-delegate .col { line-height: 1.25; margin-top: 3px; }
+.printqueue .printers .k-delegate .sub { margin-top: 3px; }
+.printqueue .printers .default { font-weight: 700; }   /* bold when it is the default of several printers */
+.printqueue .printers .k-delegate .k-toolbutton { height: 30px; min-width: 30px; }
+
+/* Kirigami.ScrollablePage in the View colors with a Kirigami.CardsListView */
+.printqueue .page { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+/* measured: title at x 266; Filter Jobs icon-text gap smallSpacing, text-arrow 12 (ink); 38 px between the icon-only buttons */
+.printqueue .page .k-pageheader { padding-left: calc(var(--k-large-spacing) + 9px); padding-right: calc(var(--k-small-spacing) + 3px); }
+.printqueue .page .k-pageheader .k-toolbutton:not(.icon-only) { gap: var(--k-small-spacing); padding-right: 7px; }
+.printqueue .page .k-pageheader .k-arrow-down { margin-left: 6px; }
+.printqueue .page .k-pageheader .icon-only { margin-left: 2px; }
+.printqueue .jobs {
+  flex: 1; background: var(--bg);
+  display: flex; flex-direction: column; gap: 6px;
+  /* delegate width = view width - 2 gridUnits: cards x 264..969 in a page from x 249 (measured) */
+  padding: 6px calc(var(--k-grid-unit) * 2 - 15px) 6px 15px;
+}
+/* Kirigami.AbstractCard (DefaultCardBackground) with colorSet Header: background color, 1px
+   frameContrast border, cornerRadius, faint shadow; padding largeSpacing */
+.printqueue .job {
+  background: var(--bg); color: var(--fg);
+  border: 1px solid var(--outline); border-radius: var(--k-corner-radius);
+  box-shadow: 0 1px 9px rgb(0 0 0 / .09);
+  padding: var(--k-large-spacing) var(--k-large-spacing) calc(var(--k-large-spacing) + 1px);
+  display: flex; flex-direction: column;
+}
+.printqueue .jobhead { display: flex; align-items: center; gap: var(--k-small-spacing); position: relative; top: -1px; }
+.printqueue .jobhead .name, .printqueue .jobinfo { font-size: calc(var(--font-size) * var(--k-heading-4)); }
+.printqueue .jobhead .name { font-weight: 700; }
+/* content: GridLayout, row/column spacing smallSpacing; CardLabel = Heading level 4, left margin 2*largeSpacing */
+.printqueue .jobinfo {
+  display: grid; grid-template-columns: 1fr auto; row-gap: var(--k-small-spacing); column-gap: var(--k-small-spacing);
+  padding: calc(var(--k-large-spacing) + 1px) 0 var(--k-large-spacing) calc(var(--k-large-spacing) * 2);
+  line-height: 21px;
+}
+.printqueue .jobinfo .span2 { grid-column: 1 / -1; }
+.printqueue .jobinfo .faded { opacity: .75; }
+.printqueue .jobinfo .right { text-align: right; }
+/* footer: Kirigami.ActionToolBar, left aligned */
+.printqueue .jobactions { display: flex; gap: 4px; }
+.printqueue .jobactions .k-toolbutton { height: 30px; padding: 0 8px; }

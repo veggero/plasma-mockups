@@ -1,0 +1,71 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>KDE Menu Editor</title>
+<meta name="mockup-size" content="643x556">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/kmenuedit-main.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="kme qtwidgets" title="KDE Menu Editor" icon="kmenuedit" w="579" h="492">
+  <div class="bars cs-header">
+    <div class="k-menubar"><span>File</span><span>Edit</span><span>Settings</span><span>Help</span></div>
+    <div class="k-toolbar">
+      <span class="k-toolbutton"><k-icon name="list-add" size="22"></k-icon>New<span class="k-arrow-down"></span></span>
+      <span class="k-separator v"></span>
+      <span class="k-toolbutton"><k-icon name="go-up" size="22"></k-icon>Move Up</span>
+      <span class="k-toolbutton"><k-icon name="go-down" size="22"></k-icon>Move Down</span>
+      <span class="k-separator v"></span>
+      <span class="k-toolbutton"><k-icon name="edit-delete" size="22"></k-icon>Delete</span>
+      <span class="spacer"></span>
+      <span class="k-toolbutton"><k-icon name="document-save" size="22"></k-icon>Save</span>
+    </div>
+  </div>
+  <div class="body">
+    <div class="left">
+      <div class="search"><span class="k-textfield focus"><span class="grow placeholder">Search…</span></span></div>
+      <div class="tree cs-view">
+        <div class="rows">
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="applications-development-symbolic" size="16"></k-icon>Development</div>
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="applications-education-symbolic" size="16"></k-icon>Education</div>
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="applications-games-symbolic" size="16"></k-icon>Games</div>
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="applications-graphics-symbolic" size="16"></k-icon>Graphics</div>
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="help-about-symbolic" size="16"></k-icon>Help</div>
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="applications-internet-symbolic" size="16"></k-icon>Internet</div>
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="applications-multimedia-symbolic" size="16"></k-icon>Multimedia</div>
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="applications-office-symbolic" size="16"></k-icon>Office</div>
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="applications-science-symbolic" size="16"></k-icon>Science &amp; Math</div>
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="applications-system-symbolic" size="16"></k-icon>System</div>
+          <div class="k-treerow"><i class="k-branch item sib children"></i><k-icon name="applications-utilities-symbolic" size="16"></k-icon>Utilities</div>
+          <div class="k-treerow"><i class="k-branch item"></i><k-icon name="applications-other-symbolic" size="16"></k-icon>Lost &amp; Found</div>
+        </div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="k-tabbar static"><span class="k-tab active">General</span><span class="k-tab">Advanced</span></div>
+      <!-- nothing selected: BasicTab is disabled and its line edits are empty (sizeHint width) -->
+      <div class="page off">
+        <span class="label">Name:</span>
+        <span class="k-textfield name"></span>
+        <span class="k-button iconbtn"><k-icon name="document-edit" size="16"></k-icon></span>
+        <span class="label">Generic name:</span>
+        <span class="k-textfield name"></span>
+        <span class="label">Comment:</span>
+        <span class="k-textfield span3"></span>
+        <span class="label">Environment variables:</span>
+        <span class="k-textfield span3"></span>
+        <span class="label">Program:</span>
+        <span class="k-textfield span2"></span>
+        <span class="k-button urlbtn"><k-icon name="document-open" size="16"></k-icon></span>
+        <span class="label">Command-line arguments:</span>
+        <span class="k-textfield span3"></span>
+        <span class="k-check check">Enable launch feedback</span>
+        <span class="k-check check">Only show when logged into a Plasma session</span>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

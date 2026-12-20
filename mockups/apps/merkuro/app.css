@@ -1,0 +1,218 @@
+/* Merkuro (src/calendar/qml: Drawers/MainDrawer.qml, Controls/CheckableCollectionNavigationView.qml,
+ * MainViews/DayGridView*.qml, Delegates/DayGridViewIncidenceDelegate.qml + CalendarUtils/LabelUtils.js;
+ * src/contacts/qml: Sidebar.qml, ContactView.qml, ContactListItem.qml, private/ContactPage.qml, Header.qml) */
+:root {
+  /* content: Akonadi collection colors (picked per calendar) */
+  --mk-personal: rgb(0 130 201);
+  --mk-work: rgb(233 120 34);
+  --mk-libre: rgb(155 89 182);
+  --mk-shared: rgb(39 174 96);
+  --mk-bday: rgb(218 68 83);
+  --mk-dav: var(--fg-inactive);
+}
+
+.merkuro .body { flex: 1; display: flex; min-height: 0; }
+
+/* Global drawer (OverlayDrawer, View colors, 16 grid units) with a header-colored ToolBar on top */
+.merkuro .drawer { width: calc(var(--k-grid-unit) * 16); flex: none; display: flex; flex-direction: column; background: var(--bg); border-right: 1px solid var(--separator); }
+.merkuro .k-pageheader { padding-left: var(--k-small-spacing); }
+.merkuro .dtitle { margin-left: calc(var(--k-small-spacing) + var(--k-large-spacing)); flex: 1; }
+.merkuro .views { padding: 2px 0; }
+.merkuro .k-delegate { margin: 0 var(--k-small-spacing) 2px; padding: var(--k-small-spacing) var(--k-medium-spacing); min-height: 0; gap: var(--k-medium-spacing); white-space: nowrap; }
+.merkuro .k-separator.mx { height: 1px; margin: 0 var(--k-small-spacing); }
+.merkuro .cols .head { margin-top: var(--k-large-spacing); color: var(--fg-disabled); --icon-fg: var(--fg-disabled); font-size: calc(var(--font-size) * var(--k-heading-4)); }
+.merkuro .cols .head k-icon:last-child, .merkuro .source > k-icon:nth-of-type(2) { --icon-fg: var(--fg); }
+.merkuro .cols .source { margin-top: calc(var(--k-large-spacing) * 2); color: var(--fg-disabled); --icon-fg: var(--fg-disabled); font-size: calc(var(--font-size) * var(--k-heading-4)); }
+.merkuro .cols .source > :last-child { margin-right: var(--k-small-spacing); }
+.merkuro .cols .citem { padding-right: calc(var(--k-small-spacing) * 2.5); }
+/* ColoredCheckbox: 16px rounded square, 1.25px border in the collection color, 10% fill, inner square when checked */
+.merkuro .ccheck { width: 16px; height: 16px; flex: none; border-radius: 3px; box-sizing: border-box; border: 1.25px solid var(--cc); background: color-mix(in srgb, var(--cc) 10%, transparent); position: relative; }
+.merkuro .ccheck.on::after { content: ""; position: absolute; inset: 2px; border-radius: 1px; background: var(--cc); }
+
+/* Page: View background, global toolbar with the title button + actions */
+.merkuro .page { flex: 1; min-width: 0; display: flex; flex-direction: column; background: var(--bg); }
+.merkuro .mtitle { padding: 0 calc(var(--k-large-spacing) + var(--k-small-spacing)); white-space: nowrap; }
+.merkuro .page .k-arrow-down { margin-left: 2px; }
+
+/* Month grid: Kirigami.Separator behind 1px-spaced cells; weekday headings (level 2, right aligned) */
+.merkuro .month { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.merkuro .daylabels { display: grid; grid-template-columns: repeat(7, 1fr); flex: none; }
+.merkuro .daylabels span { font-size: calc(var(--font-size) * var(--k-heading-2)); text-align: right; padding: var(--k-small-spacing) var(--k-small-spacing) var(--k-small-spacing); }
+.merkuro .grid { flex: 1; display: grid; grid-template-rows: repeat(6, 1fr); gap: 1px; padding-top: 1px; background: var(--separator); min-height: 0; }
+.merkuro .week { position: relative; display: grid; grid-template-columns: repeat(7, 1fr); gap: 1px; min-height: 0; }
+.merkuro .day { background: var(--bg); }
+.merkuro .day.other { background: var(--bg-alt); }
+/* "today" = KColorScheme ActiveBackground (background tinted with the active text color) */
+.merkuro .day.today { background: color-mix(in srgb, var(--bg), var(--view-foreground-active) 18%); }
+.merkuro .num { display: flex; padding: 0 0 0 0; }
+.merkuro .num > span:last-child, .merkuro .num .tl { padding: var(--k-small-spacing); }
+.merkuro .day.other .num { color: var(--fg-disabled); }
+.merkuro .day.today .num { color: var(--hl); font-weight: 700; }
+.merkuro .tl { font-weight: 700; }
+
+/* Incidences: one line per event; timed ones as dot + Medium title + time, all-day ones on a
+   tinted rounded background (collection color at 70% / 40% in dark) with a 20% text-tinted border */
+.merkuro .evs { position: absolute; left: 0; right: 0; top: calc(var(--line-height) + 2 * var(--k-small-spacing)); display: grid; grid-template-columns: repeat(7, 1fr); grid-auto-rows: calc(var(--line-height) + 2px); row-gap: 2px; column-gap: 1px; pointer-events: none; }
+.merkuro .ev { --c: var(--mk-personal); display: flex; align-items: center; gap: var(--k-small-spacing); margin: 0 var(--k-small-spacing); padding: 0 var(--k-small-spacing); border-radius: var(--k-small-spacing); white-space: nowrap; overflow: hidden; min-width: 0; }
+.merkuro .ev.work { --c: var(--mk-work); }
+.merkuro .ev.libre { --c: var(--mk-libre); }
+.merkuro .ev.bday { --c: var(--mk-bday); }
+.merkuro .ev .dot { width: calc(var(--k-grid-unit) / 2); height: calc(var(--k-grid-unit) / 2); border-radius: 50%; background: var(--c); flex: none; }
+.merkuro .ev .t { font-weight: 500; flex: 1; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.merkuro .ev.multi .t { flex: none; }
+.merkuro .ev .mark { flex: 1; height: calc(var(--k-grid-unit) / 8); border-radius: 2px; background: var(--c); }
+.merkuro .ev .tm { flex: none; }
+.merkuro .ev.allday .dot { background: transparent; }
+.merkuro .ev.allday { background: color-mix(in srgb, var(--c) 70%, transparent); border: 1px solid color-mix(in srgb, var(--c), var(--fg) 20%); color: color-mix(in srgb, var(--c), black 52%); box-shadow: 0 2px 6px rgb(0 0 0 / .2); }
+[data-scheme="dark"] .merkuro .ev.allday { background: color-mix(in srgb, var(--c) 40%, transparent); color: color-mix(in srgb, var(--c), white 45%); }
+.merkuro .ev.other { opacity: .5; }
+
+/* ---- Merkuro Contact ------------------------------------------------------------------------- */
+/* Matched to reference/apps/merkuro-contact.png (Merkuro 26.08.3, menu bar shown so no hamburger).
+   The page uses class "contacts" only, so the calendar rules above don't apply to it. */
+:root {
+  /* content: Kirigami Addons Avatar colors (picked from the name) */
+  --mk-av0: #e93a9a; --mk-av1: #e93d58; --mk-av2: #e9643a; --mk-av3: #ef973c; --mk-av4: #e8cb2d; --mk-av5: #b6e521;
+  --mk-av6: #3dd425; --mk-av7: #00d485; --mk-av8: #00d3b8; --mk-av9: #3daee9; --mk-av10: #b875dc; --mk-av11: #926ee4;
+  --mk-pc: rgb(53 235 240);   /* content: the "Personal Contacts" collection color (measured) */
+}
+.contacts .k-menubar { background: var(--bg); height: 26px; padding: 0; }
+.contacts .k-menubar > span { padding: 0 8px 0 9px; }
+.contacts .body { flex: 1; display: flex; min-height: 0; background: var(--bg); }
+/* the column and drawer edge lines are Kirigami.Separators of the global toolbar (Header colors) all the way down */
+.contacts { --mk-colsep: color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) 20%); }
+/* Sidebar.qml: OverlayDrawer, View colors, 16 grid units; its ToolBar (search field) is as tall as the global
+   toolbar plus the menu bar (measured 71px + 1px line); the drawer's edge line starts 8px into the toolbar */
+.contacts .drawer { width: calc(var(--k-grid-unit) * 16); flex: none; display: flex; flex-direction: column; background: var(--bg); position: relative; z-index: 3; }
+.contacts .drawer::after { content: ""; position: absolute; right: -1px; top: 8px; bottom: 0; width: 1px; background: var(--mk-colsep); z-index: 1; }
+.contacts .dhead { height: 71px; box-sizing: border-box; flex: none; display: flex; align-items: center; padding: 2px var(--k-small-spacing) 0; background: var(--bg); border-bottom: 1px solid var(--separator); }
+.contacts .dhead .k-textfield { height: 32px; box-sizing: border-box; gap: 4px; padding-left: 7px; --icon-fg: var(--view-foreground-inactive); }
+.contacts .drawer .k-delegate { margin: 0 var(--k-small-spacing); padding: 0 calc(var(--k-small-spacing) * 2.5) 0 var(--k-small-spacing); min-height: 0; height: 36px; gap: 5px; white-space: nowrap; box-shadow: none; }
+.contacts .drawer .head { margin-top: 1px; color: var(--fg-inactive); --icon-fg: var(--fg-inactive); font-size: calc(var(--font-size) * var(--k-heading-4)); }
+.contacts .drawer .citem { font-size: round(var(--font-size), 1px); }
+/* ColoredCheckbox: 16px square, 1.25px border in the collection color, 10% fill, inner square when checked */
+.contacts .ccheck { width: 16px; height: 16px; flex: none; border-radius: 3px; box-sizing: border-box; border: 1.25px solid var(--cc); background: color-mix(in srgb, var(--cc) 10%, transparent); position: relative; }
+.contacts .ccheck.on::after { content: ""; position: absolute; inset: 3px; border-radius: 1px; background: var(--cc); }
+
+/* Kirigami ColumnView: 20 grid unit list column; global toolbar 45px + 1px line, column separators in it
+   inset 6px at the top and 5px at the bottom */
+.contacts .column { display: flex; flex-direction: column; min-width: 0; position: relative; }
+.contacts .listcol { width: calc(var(--k-grid-unit) * 20); flex: none; z-index: 2; }
+.contacts .listcol::after { content: ""; position: absolute; right: -1px; top: 6px; bottom: 0; width: 1px; background: var(--mk-colsep); z-index: 1; }
+.contacts .listcol .k-pageheader::after { content: ""; position: absolute; right: -1px; top: 40px; height: 5px; width: 1px; background: var(--bg); z-index: 2; }
+.contacts .cpage { flex: 1; }
+.contacts .k-pageheader { height: 45px; min-height: 0; box-sizing: content-box; padding: 0 var(--k-small-spacing) 0 0; gap: 0; position: relative; }
+.contacts .k-pageheader .title { padding-left: 18px; font-size: calc(var(--font-size) * var(--k-heading-1)); flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.contacts .k-pageheader .k-toolbutton { height: 34px; padding: 0 6px; gap: 4px; }
+.contacts .listcol .k-pageheader { padding-right: 8px; }
+.contacts .listcol .k-pageheader .k-arrow-down { margin-left: 5px; }
+.contacts .cpage .k-pageheader { padding-right: 8px; }
+.contacts .cpage .k-pageheader .k-toolbutton + .k-toolbutton { margin-left: 8px; }
+.contacts .cpage .k-pageheader k-icon[name="edit-delete"] { --icon-fg: var(--fg-negative); }
+
+/* ContactView.qml: sections (ListSectionHeader; its separator collapses to a 1px dot in 26.08), ContactListItem */
+.contacts .plist { flex: 1; overflow: hidden; background: var(--bg); }
+.contacts .plist .k-section-header { height: 34px; box-sizing: border-box; padding: 12px 12px 0 10px; align-items: flex-start; gap: 8px; line-height: 18px; }
+.contacts .plist .k-section-header > .label { opacity: 1; color: color-mix(in srgb, var(--fg) 75%, var(--bg)); }
+.contacts .plist .k-section-header::after { flex: none; width: 1px; height: 1px; margin-top: 7px; }
+.contacts .person { height: 40px; min-height: 0; box-sizing: border-box; margin: 4px 4px 2px 4px; padding: 0 4px; gap: var(--k-large-spacing); border-radius: 5px; }
+.contacts .person.selected { box-shadow: none; }
+.contacts .person .k-avatar { --size: calc(var(--k-grid-unit) + var(--k-large-spacing) * 2); }
+.contacts .name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.3; font-size: 15px; }  /* Heading level 3 = 11.5pt, Qt renders it at 15px */
+
+/* ContactPage.qml (FormCardPage) + Header.qml: blurred avatar backdrop under a transparent → Window gradient
+   (on the reference the backdrop comes out grey: mix(Window, black 17.6%) at the top) */
+.contacts .scroll { flex: 1; overflow: hidden; }
+.contacts .hero { padding: 6px; background: linear-gradient(color-mix(in srgb, var(--window-background-normal), black 17.6%) -100%, var(--window-background-normal) 100%); }
+.contacts .hero-in { max-width: calc(var(--k-grid-unit) * 30); margin: 0 auto; display: flex; align-items: center; }
+.contacts .k-avatar.big { --size: calc(var(--k-grid-unit) * 5); margin: calc(var(--k-grid-unit) * 2); border-width: 1.25px; box-shadow: var(--k-small-spacing) var(--k-small-spacing) var(--k-grid-unit) rgb(0 0 0 / .2); background: color-mix(in srgb, var(--window-background-normal), var(--avatar) 7%); }
+/* RowLayout spacing 5 between the avatar and the text column (leftMargin largeSpacing) */
+.contacts .hero-text { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 0 var(--k-large-spacing); margin-left: 5px; min-width: 0; }
+.contacts .hero-text .k-heading { line-height: 24px; }
+.contacts .acts { display: flex; align-items: center; gap: 8px; margin-left: 2px; white-space: nowrap; }
+.contacts .acts .k-toolbutton { height: 34px; padding: 0 6px; gap: 4px; }
+.contacts .acts .k-toolbutton.icon-only { width: 34px; }
+/* FormHeader / FormCard / FormTextDelegate / FormButtonDelegate: kit .k-formheader, .k-formcard, … */
+.contacts .forms { width: calc(var(--k-grid-unit) * 30); max-width: calc(100% - 2 * var(--k-grid-unit)); margin: 0 auto; background: none; }
+.contacts .k-formcard { background: var(--view-background-normal); }
+.contacts .k-formdelegate { min-height: 36px; padding-top: 12px; padding-bottom: 12px; }
+.contacts .k-formdelegate .trailing { width: 34px; height: 34px; margin: -8px -9px -8px 0; }
+.contacts .k-formdelegate .descr { color: var(--fg-inactive); }  /* Kirigami disabledTextColor = ForegroundInactive */
+
+/* ---- Merkuro Calendar, month view (month.html, k-window.mkcal; own rules, nothing shared) -------------
+   Measured on reference/apps/merkuro-calendar-month.png; values from the QML named in gen-merkuro_month.py. */
+.mkcal {
+  /* KColorScheme View Negative/ActiveBackground = KColorUtils::tint(NormalBackground, Negative/ActiveText, 0.3) */
+  --mk-negative-bg: rgb(250 236 237);
+  /* Kirigami.Separator (Header colors, frameContrast) and the lighter month grid lines, measured */
+  --mk-sep: color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) 22%);
+  --mk-grid: color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) 15%);
+}
+[data-scheme="dark"] .mkcal { --mk-negative-bg: rgb(60 22 26); }
+.mkcal .k-menubar { height: 26px; padding: 0 0 0 1.3px; background: var(--header-background-normal); }
+.mkcal .k-menubar > span { padding: 0 8.7px; }
+.mkcal .body { flex: 1; display: flex; min-height: 0; }
+.mkcal .grow { flex: 1; min-width: 0; }
+
+/* Global drawer: 16 grid units, View colors; its ToolBar is as tall as the global toolbar plus the menu bar */
+.mkcal .drawer { width: 288px; flex: none; display: flex; flex-direction: column; background: var(--bg); position: relative; z-index: 1; }
+/* drawer edge: a separator from below its toolbar; in the toolbar row only a short one (measured) */
+.mkcal .drawer::after { content: ""; position: absolute; right: -1px; top: 72px; bottom: 0; width: 1px; background: var(--mk-sep); }
+.mkcal .page { position: relative; }
+.mkcal .page::before { content: ""; position: absolute; left: 0; top: 8px; height: 56px; width: 1px; background: var(--mk-sep); z-index: 2; }
+.mkcal .dhead { height: 72px; flex: none; display: flex; align-items: center; padding: 4px 0 0 16px; background: var(--bg); border-bottom: 1px solid var(--mk-sep); }
+.mkcal .views { padding: 2px 0; display: flex; flex-direction: column; }
+.mkcal .cols { display: flex; flex-direction: column; }
+/* Delegates.RoundedItemDelegate: insets 4 (sides) and 2, padding 6 + 2, min height 2 grid units, cornerRadius */
+.mkcal .item { height: 32px; margin: 2px 4px; padding: 0 4px; display: flex; align-items: center; gap: 4px; border-radius: var(--k-corner-radius); white-space: nowrap; }
+.mkcal .item.checked { background: color-mix(in srgb, var(--hl) 30%, var(--bg)); }
+.mkcal .sep { height: 1px; flex: none; margin: 0 4px; background: color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) 9%); }
+.mkcal .cols .item { gap: 5px; padding: 0 4px; }
+.mkcal .cols .head { margin-top: 11px; margin-bottom: 1px; color: var(--fg-inactive); --icon-fg: var(--fg-inactive); font-size: calc(var(--font-size) * var(--k-heading-4)); }
+.mkcal .cols .head .chev { --icon-fg: var(--fg); margin-right: 2px; }
+.mkcal .cols .leaf { padding: 0 6px 0 2px; }
+.mkcal .cols .leaf > k-icon:first-child { margin-left: 2px; }
+.mkcal .ccheck { width: 16px; height: 16px; flex: none; border-radius: 3px; box-sizing: border-box; border: 1.25px solid var(--cc); background: color-mix(in srgb, var(--cc) 10%, transparent); position: relative; }
+.mkcal .ccheck.on::after { content: ""; position: absolute; inset: 2px; border-radius: 1px; background: var(--cc); }
+.mkcal .foot { margin-top: auto; height: 1px; background: color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) 9%); }
+
+/* Page: global toolbar (title delegate = drawer toggle + TitleDateButton, then the actions) */
+.mkcal .page { flex: 1; min-width: 0; display: flex; flex-direction: column; background: var(--bg); }
+.mkcal .page .k-pageheader { min-height: 45px; height: 46px; box-sizing: border-box; border-bottom-color: var(--mk-sep); padding: 0 6px 0 6px; gap: 0; }
+.mkcal .page .k-toolbutton { gap: 4px; padding: 0 6px; height: 34px; }
+.mkcal .page .k-toolbutton.icon-only { width: 34px; padding: 0; }
+.mkcal .page .k-toolbutton + .k-toolbutton { margin-left: 4px; }
+.mkcal .page .k-toolbutton.today { margin-left: 6px; }
+.mkcal .page .k-toolbutton.create { margin-left: 9px; }
+.mkcal .page .k-toolbutton.today, .mkcal .page .k-toolbutton.create { gap: 3px; }
+.mkcal .page .k-toolbutton .chev { margin-left: 3px; }
+.mkcal .mtitle { padding: 5px 12px 3px; white-space: nowrap; }
+
+/* Month grid: Kirigami.Separator behind 1px-spaced cells; weekday labels (Heading 2, right aligned) */
+.mkcal .month { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.mkcal .labels { display: grid; grid-template-columns: repeat(7, 1fr); flex: none; height: 34px; }
+.mkcal .labels span { font-size: calc(var(--font-size) * var(--k-heading-2)); text-align: right; padding: 0 10px; line-height: 34px; }
+.mkcal .grid { flex: 1; display: grid; grid-template-rows: repeat(6, 1fr); gap: 1px; padding-top: 1px; background: var(--mk-grid); min-height: 0; }
+.mkcal .week { position: relative; display: grid; grid-template-columns: repeat(7, 1fr); gap: 1px; min-height: 0; }
+.mkcal .day { background: var(--bg); min-width: 0; }
+.mkcal .day.other { background: var(--bg-alt); }
+.mkcal .day.today { background: var(--bg-active); }
+.mkcal .day.holiday { background: var(--mk-negative-bg); }
+.mkcal .num { display: flex; align-items: flex-start; white-space: nowrap; }
+.mkcal .num > * { padding: 4px; }
+.mkcal .hl { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-weight: 700; color: var(--view-foreground-negative); }
+.mkcal .hl:empty { padding: 0; }
+.mkcal .tl { color: var(--hl); font-weight: 700; }
+.mkcal .day.out .dn { color: var(--fg-inactive); }
+.mkcal .day.today .dn { color: var(--hl); font-weight: 700; }
+
+/* Incidences: lines of gridUnit + smallSpacing, listViewSpacing apart, below the day number;
+   dot (gridUnit / 2) + Medium title + narrow time, RowLayout spacing 5, other month at opacity .5 */
+.mkcal .evs { position: absolute; left: 0; right: 0; top: 30px; display: grid; grid-template-columns: repeat(7, 1fr); grid-auto-rows: 22px; row-gap: 4px; column-gap: 1px; pointer-events: none; }
+.mkcal .ev { display: flex; align-items: center; gap: 5px; margin: 0 4px; padding: 0 4px; white-space: nowrap; overflow: hidden; min-width: 0; }
+.mkcal .ev .dot { width: 9px; height: 9px; border-radius: 50%; background: #000; flex: none; }
+.mkcal .ev .t { flex: 1; overflow: hidden; text-overflow: ellipsis; min-width: 0; font-weight: 500; }
+.mkcal .ev .mark { width: 0; flex: none; }
+.mkcal .ev .tm { flex: none; }
+.mkcal .ev.other { opacity: .5; }
+[data-scheme="dark"] .mkcal .ev .dot { background: #000; }

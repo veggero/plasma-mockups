@@ -1,0 +1,91 @@
+/* Kate (kate.git apps/lib: KateMainWindow, katemdi Sidebar, KateViewSpace, KateTabBar, KateUrlBar).
+ * Measured on reference/apps/kate-editor.png and kate-sidebar-terminal.png (1100x700 client). */
+
+/* Terminal tool view: Konsole's default profile uses the "Breeze" terminal color scheme
+   (konsole data/color-schemes/Breeze.colorscheme) in both Plasma color schemes. */
+:root, [data-scheme] { --term-bg: rgb(35,38,39); --term-fg: rgb(252,252,252); }
+
+/* ---- Menu bar + main tool bar (kateui.rc + katepart5ui.rc: New, Open | Save, Save As | Undo, Redo).
+   Both sit in the Header color set; a 1px separator closes the header. */
+.kate .k-menubar { height: 30px; padding: 0; }
+.kate .tools { display: flex; align-items: center; gap: 2px; height: 46px; padding: 1px 7px 0 7px; flex: none; border-bottom: 1px solid var(--separator); }
+.kate .tools .k-toolbutton.disabled k-icon { opacity: .4; }
+.kate .tools .sep { width: 1px; height: 34px; background: var(--separator); margin: 0 1px 0 4px; flex: none; }
+/* QToolButton::MenuButtonPopup: the arrow gets its own 20px section */
+.kate .tools .k-toolbutton.split { padding-right: 0; }
+.kate .tools .k-toolbutton.split .arrow { width: 20px; display: flex; justify-content: center; margin-left: 5px; }
+.kate .tools .k-toolbutton.split .arrow::before { content: ""; width: 6px; height: 6px; border-right: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+
+.kate .main { flex: 1; display: flex; min-height: 0; }
+
+/* ---- Left side bar (KMultiTabBar, KDEV3ICON, icon only, 32px icons) ------------------------------ */
+.kate .lsb { flex: none; width: 45px; padding-top: 1px; display: flex; flex-direction: column; align-items: center; border-right: 1px solid var(--outline); }
+.kate .lsb .k-toolbutton { width: 42px; height: 42px; margin-top: 2px; padding: 0; }
+.kate .lsb .k-toolbutton + .k-toolbutton { margin-top: 2px; }
+
+/* ---- Tool view panel (left): KToolBar of the tool view + its widget ----------------------------- */
+.kate .panel { flex: none; width: 201px; display: flex; flex-direction: column; border-right: 1px solid var(--outline); }
+.kate .panel .ptools { display: flex; align-items: center; height: 29px; flex: none; border-bottom: 1px solid var(--outline); }
+.kate .panel .ptools .k-toolbutton { height: 28px; min-width: 28px; padding: 0 5px; }
+.kate .panel .ptools .k-toolbutton.split { padding-right: 0; }
+.kate .panel .ptools .k-toolbutton .arrow { width: 20px; display: flex; justify-content: center; margin-left: 2px; }
+.kate .panel .ptools .k-toolbutton .arrow::before { content: ""; width: 6.5px; height: 6.5px; border-right: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+/* Breeze tool bar separator: 8px wide, a 1px line in the middle */
+.kate .panel .ptools .sep { width: 8px; align-self: stretch; flex: none; background: linear-gradient(var(--outline), var(--outline)) center / 1px 100% no-repeat; }
+.kate .panel .ptools .ext { margin-left: auto; width: 20px; display: flex; justify-content: center; }
+.kate .panel .ptools .ext::before { content: ""; width: 7px; height: 7px; border-right: 1px solid currentColor; border-top: 1px solid currentColor; transform: translate(-4px, -0.5px) rotate(45deg); }
+/* KateFileTree: QTreeView with tree lines, 26px rows; selection inset by 1px with rounded corners */
+/* branch lines: mix(Base, Text, 0.25) (Breeze drawIndicatorBranchPrimitive) */
+.kate .tree { --branch: color-mix(in srgb, var(--bg), var(--fg) 25%); flex: 1; min-height: 0; padding-top: 0; background: var(--bg); color: var(--fg); }
+.kate .tree .row { height: 26px; display: flex; align-items: center; gap: 8px; position: relative; padding-left: var(--indent, 0px); }
+.kate .tree .row .exp { width: 12px; height: 16px; display: flex; align-items: center; justify-content: center; margin-right: -3px; }
+.kate .tree .row .exp::before { content: ""; width: 7px; height: 7px; border-right: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.kate .tree .row.leaf { padding-left: 29px; }
+.kate .tree .row.leaf::before { content: ""; position: absolute; left: 17px; top: 0; bottom: 50%; border-left: 1px solid var(--branch); }
+.kate .tree .row.leaf::after { content: ""; position: absolute; left: 17px; width: 7px; top: 50%; border-top: 1px solid var(--branch); }
+.kate .tree .row.leaf.mid::before { bottom: -1px; }
+.kate .tree .row.sel > .k-item-sel { position: absolute; inset: 1px 1px 1px 25px; background: var(--hl); border-radius: 3px; z-index: 0; }
+.kate .tree .row > * { position: relative; z-index: 1; }
+.kate .tree .row.sel .name { color: var(--hl-fg, var(--selection-foreground-normal)); }
+.kate .panel .filter { height: 32px; flex: none; border-top: 1px solid var(--outline); display: flex; align-items: center; padding: 0 0 2px 9px; background: var(--bg); color: var(--fg-inactive); }
+
+/* ---- View space: history buttons + tab bar + quick open / split, URL bar, view --------------------- */
+.kate .vspace { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.kate .tabrow { display: flex; align-items: stretch; height: 30px; flex: none; }
+.kate .tabrow .hist { width: 28px; height: 29px; min-width: 0; padding: 0; color: var(--fg-disabled); }
+.kate .tabrow .hist k-icon { opacity: .55; }
+.kate .tabrow .rbtn { width: 28px; height: 29px; min-width: 0; padding: 0; }
+
+.kate .tabrow .k-tabbar { flex: 1; min-width: 0; height: auto; }
+.kate .tabrow .k-tab .label, .kate .tabrow .k-tab-close { position: relative; top: -1px; }
+
+/* KateUrlBar: breadcrumb of flat buttons, window background */
+.kate .urlbar { display: flex; align-items: center; height: 18px; flex: none; padding-left: 7px; white-space: nowrap; }
+.kate .urlbar .crumb { display: inline-flex; align-items: center; gap: 10px; }
+.kate .urlbar .crumb.file { margin-left: -4px; }
+.kate .urlbar .chev { width: 16px; height: 16px; display: inline-flex; align-items: center; justify-content: center; margin: 0 4px 0 6px; }
+/* separator: Breeze ArrowRight, polygon (-2,-4) (2,0) (-2,4) */
+.kate .urlbar .chev .k-arrow-down { transform: translateX(-1px) rotate(-90deg) scale(.89); }
+/* measured on kate-dark.png: the crumbs are a dimmed gray in Breeze Dark */
+[data-scheme="dark"] .kate .urlbar, .kate[data-scheme="dark"] .urlbar { color: rgb(168,168,168); }
+
+/* ---- Bottom row: bottom side bar buttons (with text) and the view's status bar, under a 1px line ---- */
+.kate .bottom { display: flex; align-items: center; height: 33px; flex: none; border-top: 1px solid color-mix(in srgb, var(--bg), var(--fg) 12%); }
+.kate .bsb { display: flex; align-items: center; flex: none; }
+.kate .bsb .k-toolbutton { height: 30px; padding: 0 5px 0 5px; gap: 6px; }
+.kate .bottom .kte-status { flex: 1; }
+
+/* ---- Terminal tool view (Konsole KPart, default "Breeze" terminal colors) ---------------------- */
+.kate .split-v { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+/* splitter: a 1px separator right under the view, then 1px of window, then the terminal */
+.kate .term { height: 203px; flex: none; position: relative; margin-top: 2px;
+  background: var(--term-bg); color: var(--term-fg); font: 13px/16px var(--font-fixed); white-space: pre; padding: 3px 0 0 4px; box-sizing: border-box; }
+.kate .term .cursor { display: inline-block; width: 8px; height: 16px; vertical-align: top; background: var(--term-fg); }
+.kate .term .sb { position: absolute; right: 6px; top: 3px; bottom: 3px; width: 8px; border-radius: 4px; background: color-mix(in srgb, var(--term-fg) 18%, var(--term-bg)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--term-fg) 27%, var(--term-bg)); }
+
+.kate .hdr { flex: none; background: var(--bg); }
+
+.kate .term::before { content: ""; position: absolute; left: 0; right: 0; top: -2px; height: 1px; background: var(--outline); }
+/* the top-level expander keeps its branch line above the arrow (PE_IndicatorBranch, measured) */
+.kate .tree .row > .exp { position: relative; align-self: stretch; height: auto; }
+.kate .tree .row > .exp::after { content: ""; position: absolute; left: 5px; top: 0; height: 6px; width: 1px; background: var(--branch); }

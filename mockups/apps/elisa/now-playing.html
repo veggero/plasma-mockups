@@ -1,0 +1,108 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Elisa: Now Playing</title>
+<meta name="mockup-size" content="1164x792">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/elisa-now-playing.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+<style>
+  .elisa { --content-h: 700px; --hb-cover: 97px; --playlist-w: 180px; }
+</style>
+</head><body>
+<div class="k-stage">
+<k-window class="elisa" title="Morning Light — Elisa" icon="elisa" w="1100" h="728">
+  <div class="headerbar">
+    <div class="cropbg cover art-harbour"><span class="lbl">Harbour Songs</span></div>
+    <div class="content">
+      <div class="cover art-harbour"><span class="lbl">Harbour Songs</span></div>
+      <div class="info">
+        <div class="title">Morning Light</div>
+        <div class="sub">The Lighthouse Keepers</div>
+        <div class="sub">Harbour Songs</div>
+      </div>
+    </div>
+    <div class="player cs-header">
+      <span class="k-toolbutton icon-only"><k-icon name="draw-arrow-down" size="22"></k-icon></span>
+      <span class="k-toolbutton icon-only disabled"><k-icon name="media-skip-backward" size="22"></k-icon></span>
+      <span class="k-toolbutton icon-only"><k-icon name="media-playback-pause" size="22"></k-icon></span>
+      <span class="k-toolbutton icon-only"><k-icon name="media-skip-forward" size="22"></k-icon></span>
+      <div class="duration"><span class="time">00:08</span><div class="k-slider" style="--value:32%"><span class="handle"></span></div><span class="time">00:25</span></div>
+      <span class="k-toolbutton icon-only"><k-icon name="audio-volume-high" size="22"></k-icon></span>
+      <div class="k-slider volume" style="--value:100%"><span class="handle"></span></div>
+      <div class="modes">
+        <span class="k-toolbutton icon-only menu"><k-icon name="media-playlist-no-shuffle-symbolic" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only menu"><k-icon name="media-repeat-none" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="open-menu-symbolic" size="22"></k-icon></span>
+      </div>
+    </div>
+  </div>
+  <div class="body">
+    <div class="views cs-view">
+      <div class="k-delegate selected"><k-icon name="view-media-lyrics" size="22"></k-icon>Now Playing</div>
+      <div class="k-delegate"><k-icon name="media-playlist-play" size="22"></k-icon>Recently Played</div>
+      <div class="k-delegate"><k-icon name="view-media-playcount" size="22"></k-icon>Frequently Played</div>
+      <div class="k-delegate"><k-icon name="view-media-album-cover" size="22"></k-icon>Albums</div>
+      <div class="k-delegate"><k-icon name="view-media-artist" size="22"></k-icon>Artists</div>
+      <div class="k-delegate"><k-icon name="view-media-track" size="22"></k-icon>Tracks</div>
+      <div class="k-delegate"><k-icon name="view-media-genre" size="22"></k-icon>Genres</div>
+      <div class="k-delegate"><k-icon name="folder" size="22"></k-icon>Files</div>
+      <div class="k-delegate"><k-icon name="radio" size="22"></k-icon>Radio Stations</div>
+    </div>
+    <div class="split"></div>
+    <div class="main">
+      <div class="navbar row">
+        <span class="title grow">Now Playing</span>
+      </div>
+      <div class="k-separator h"></div>
+      <div class="context cs-view">
+        <div class="cropbg cover art-harbour"><span class="lbl">Harbour Songs</span></div>
+        <div class="meta">
+          <div class="k-form">
+            <span class="label">Title:</span><span class="field">Morning Light</span>
+            <span class="label">Artist:</span><span class="field">The Lighthouse Keepers</span>
+            <span class="label">Album:</span><span class="field">Harbour Songs</span>
+            <span class="label">Track number:</span><span class="field">1</span>
+            <span class="label">Rating:</span><span class="field"><span class="row stars"><k-icon name="non-starred" size="16"></k-icon><k-icon name="non-starred" size="16"></k-icon><k-icon name="non-starred" size="16"></k-icon><k-icon name="non-starred" size="16"></k-icon><k-icon name="non-starred" size="16"></k-icon></span></span>
+            <span class="label">Genre:</span><span class="field">Folk</span>
+            <span class="label">Channels:</span><span class="field">1</span>
+            <span class="label">Bit rate:</span><span class="field">97 kbit/s</span>
+            <span class="label">Sample rate:</span><span class="field">44.1 kHz</span>
+            <span class="label">Last played:</span><span class="field">12/11/26</span>
+            <span class="label">Play count:</span><span class="field">0</span>
+            <span class="label">Duration:</span><span class="field">00:25</span>
+          </div>
+        </div>
+        <div class="lyrics">
+          <div class="k-placeholder"><k-icon name="view-media-lyrics" size="96"></k-icon><span class="k-heading l1">No lyrics found</span></div>
+        </div>
+      </div>
+      <div class="barfooter">
+        <span class="grow">/root/samples/music/01.flac</span>
+        <span class="k-toolbutton"><k-icon name="document-open-folder" size="22"></k-icon>Show In Folder</span>
+      </div>
+    </div>
+    <div class="split"></div>
+    <div class="playlist cs-view">
+      <div class="navbar row">
+        <span class="title">Playlist</span>
+        <span class="k-toolbutton icon-only"><k-icon name="media-track-show-active" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="22"></k-icon></span>
+      </div>
+      <div class="k-separator h"></div>
+      <div class="list">
+        <div class="albumhead"><div class="cover art-harbour"><span class="lbl">Harbour Songs</span></div><div class="col grow" style="min-width:0"><span class="t ellipsis">Harbour Songs</span><span class="a ellipsis">The Lighthouse Keepers</span></div></div>
+        <div class="entry playing"><k-icon class="handle" name="handle-sort" size="22"></k-icon><span class="num"><k-icon name="media-playback-playing" size="22"></k-icon></span><span class="t">Morning Light</span><span class="d">00:25</span><span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="16"></k-icon></span></div>
+        <div class="entry"><k-icon class="handle" name="handle-sort" size="22"></k-icon><span class="num">2</span><span class="t">Salt and Rope</span><span class="d">00:30</span><span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="16"></k-icon></span></div>
+        <div class="entry"><k-icon class="handle" name="handle-sort" size="22"></k-icon><span class="num">3</span><span class="t">Long Way Home</span><span class="d">00:22</span><span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="16"></k-icon></span></div>
+        <div class="albumhead"><div class="cover art-harbour"><span class="lbl">Harbour Songs</span></div><div class="col grow" style="min-width:0"><span class="t ellipsis">Signal</span><span class="a ellipsis">Neon Fields</span></div></div>
+        <div class="entry"><k-icon class="handle" name="handle-sort" size="22"></k-icon><span class="num">1</span><span class="t">Static</span><span class="d">00:28</span><span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="16"></k-icon></span></div>
+        <div class="entry"><k-icon class="handle" name="handle-sort" size="22"></k-icon><span class="num">2</span><span class="t">Afterglow</span><span class="d">00:35</span><span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="16"></k-icon></span></div>
+      </div>
+      <div class="barfooter"><span class="grow">4/5 tracks, 02:11/02:20 remaining</span></div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

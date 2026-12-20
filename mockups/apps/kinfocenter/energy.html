@@ -1,0 +1,90 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Info Center: Energy</title>
+<meta name="mockup-size" content="994x742">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/kinfocenter-energy.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="ss" title="Energy — Info Center" icon="hwinfo" w="930" h="678">
+  <div class="ss-body">
+    <div class="ss-side cs-view">
+      <div class="ss-head cs-header">
+        <span class="k-textfield"><k-icon name="search" size="16"></k-icon><span class="grow placeholder">Search…</span></span>
+        <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+      </div>
+      <div class="ss-list">
+        <div class="items">
+          <div class="k-section-header"><span class="label">Basic Information</span></div>
+          <div class="k-delegate"><k-icon name="ktip" size="22"></k-icon><span class="label">About this System</span></div>
+          <div class="k-delegate"><k-icon name="utilities-system-monitor" size="22"></k-icon><span class="label">System Monitor</span></div>
+          <div class="k-delegate selected solid"><k-icon name="battery" size="22"></k-icon><span class="label">Energy</span></div>
+          <div class="k-section-header"><span class="label">Network</span></div>
+          <div class="k-delegate"><k-icon name="network-card" size="22"></k-icon><span class="label">Network Interfaces</span></div>
+          <div class="k-delegate"><k-icon name="preferences-system-network-sharing" size="22"></k-icon><span class="label">Samba Status</span></div>
+          <div class="k-section-header"><span class="label">Devices</span></div>
+          <div class="k-delegate"><k-icon name="audio-card" size="22"></k-icon><span class="label">Audio</span></div>
+          <div class="k-delegate"><k-icon name="drive-multidisk" size="22"></k-icon><span class="label">Block Devices</span></div>
+          <div class="k-delegate"><k-icon name="preferences-devices-cpu" size="22"></k-icon><span class="label">CPU</span></div>
+          <div class="k-delegate"><k-icon name="preferences-security" size="22"></k-icon><span class="label">Firmware Security</span></div>
+          <div class="k-delegate"><k-icon name="cpu" size="22"></k-icon><span class="label">Interrupts</span></div>
+          <div class="k-delegate"><k-icon name="memory" size="22"></k-icon><span class="label">Memory</span></div>
+          <div class="k-delegate"><k-icon name="hwinfo" size="22"></k-icon><span class="label">PCI</span></div>
+          <div class="k-delegate"><k-icon name="preferences-smart-status" size="22"></k-icon><span class="label">SMART Status</span></div>
+          <div class="k-delegate"><k-icon name="temperature-normal" size="22"></k-icon><span class="label">Sensors</span></div>
+          <div class="k-delegate"><k-icon name="drive-removable-media-usb-pendrive" size="22"></k-icon><span class="label">USB Devices</span></div>
+        </div>
+        <div class="k-scrollbar shown" style="--top:3px; --len:350px"><div class="handle"></div></div>
+      </div>
+    </div>
+
+    <div class="ss-page">
+      <div class="k-pageheader cs-header"><span class="title">Energy</span></div>
+      <div class="en-head">
+        <div class="devices">
+          <div class="k-button checked dev"><div class="top"><k-icon name="battery-100-charging" size="22"></k-icon><div class="names"><span class="name">Internal Battery</span><span class="product">SR Real Battery</span></div></div><div class="bottom"><span class="k-progress" style="--value:99%"></span><span>99% (Charging)</span></div></div>
+          <div class="k-button dev"><div class="top"><k-icon name="input-tablet" size="22"></k-icon><div class="names"><span class="name">Tablet Battery</span><span class="product">PNP0C50:00 222A:550D S…</span></div></div><div class="bottom"><span class="k-progress" style="--value:0%"></span><span>0%</span></div></div>
+        </div>
+      </div>
+      <div class="ss-content">
+        <div class="scroll energy">
+          <div class="k-card graph">
+            <svg class="plot" width="600" height="170" viewBox="0 0 600 170"><rect class="bg" x="71" y="11" width="518" height="113"/><rect class="main" x="56" y="11.00" width="533" height="1"/><rect class="main" x="56" y="39.25" width="533" height="1"/><rect class="main" x="56" y="67.50" width="533" height="1"/><rect class="main" x="56" y="95.75" width="533" height="1"/><rect class="main" x="56" y="124" width="15" height="1" opacity=".5"/><rect class="sub" x="71.00" y="11" width="1" height="113"/><rect class="main" x="114.08" y="11" width="1" height="113"/><rect class="sub" x="157.17" y="11" width="1" height="113"/><rect class="main" x="200.25" y="11" width="1" height="113"/><rect class="sub" x="243.33" y="11" width="1" height="113"/><rect class="main" x="286.42" y="11" width="1" height="113"/><rect class="sub" x="329.50" y="11" width="1" height="113"/><rect class="main" x="372.58" y="11" width="1" height="113"/><rect class="sub" x="415.67" y="11" width="1" height="113"/><rect class="main" x="458.75" y="11" width="1" height="113"/><rect class="sub" x="501.83" y="11" width="1" height="113"/><rect class="main" x="544.92" y="11" width="1" height="113"/><rect class="sub" x="588.00" y="11" width="1" height="113"/><rect class="axis" x="71" y="123.67" width="518" height="2.07"/><rect class="axis" x="114.08" y="124" width="2" height="16"/><text class="x" x="114.08" y="152">7:40 PM</text><rect class="axis" x="200.25" y="124" width="2" height="16"/><text class="x" x="200.25" y="152">7:50 PM</text><rect class="axis" x="286.42" y="124" width="2" height="16"/><text class="x" x="286.42" y="152">8:00 PM</text><rect class="axis" x="372.58" y="124" width="2" height="16"/><text class="x" x="372.58" y="152">8:10 PM</text><rect class="axis" x="458.75" y="124" width="2" height="16"/><text class="x" x="458.75" y="152">8:20 PM</text><rect class="axis" x="544.92" y="124" width="2" height="16"/><text class="x" x="544.92" y="152">8:30 PM</text><text class="y" x="50" y="15">100 %</text><text class="y" x="50" y="43">75 %</text><text class="y" x="50" y="72">50 %</text><text class="y" x="50" y="100">25 %</text><text class="y" x="50" y="128">0 %</text></svg>
+            <div class="k-placeholder nohist"><div class="k-heading l1">No history information for this time span</div></div>
+            <div class="card-footer">
+              <span class="k-button checked">Charge Percentage</span>
+              <span class="k-button">Energy Consumption</span>
+              <span class="spacer"></span>
+              <span class="k-combobox"><span class="label">Last hour</span><span class="k-arrow-down"></span></span>
+              <span class="k-button icon-only"><k-icon name="view-refresh-symbolic" size="16"></k-icon></span>
+            </div>
+          </div>
+          <div class="kic-form">
+            <div class="group first">Battery</div>
+            <div class="label">Rechargeable:</div><div class="field">Yes</div>
+            <div class="label">Charge state:</div><div class="field">Charging</div>
+            <div class="label">Current charge:</div><div class="field">99%</div>
+            <div class="label">Health:</div><div class="field">71%</div>
+            <div class="label">Charge Cycles:</div><div class="field">315</div>
+            <div class="label">Vendor:</div><div class="field">Standard</div>
+            <div class="label">Model:</div><div class="field">SR Real Battery</div>
+            <div class="label">Serial Number:</div><div class="field">123456789</div>
+            <div class="label">Technology:</div><div class="field">Lithium ion</div>
+            <div class="group">Energy</div>
+            <div class="label">Consumption:</div><div class="field">0.38 W</div>
+            <div class="label">Voltage:</div><div class="field">12.77 V</div>
+            <div class="label">Remaining energy:</div><div class="field">35.71 Wh</div>
+            <div class="label">Last full charge:</div><div class="field">36.08 Wh</div>
+            <div class="label">Original charge capacity:</div><div class="field">50.82 Wh</div>
+          </div>
+        </div>
+        <div class="k-scrollbar shown" style="--top:3px; --len:402px"><div class="handle"></div></div>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

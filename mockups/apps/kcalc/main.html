@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>KCalc: Simple mode</title>
+<meta name="mockup-size" content="704x572">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/kcalc-main.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="kcalc qtwidgets" title="KCalc" icon="accessories-calculator" w="640" h="508">
+  <div class="k-menubar cs-header"><span>File</span><span>Edit</span><span>Settings</span><span>Help</span></div>
+  <div class="display cs-view" style="background:var(--bg)">
+    <div class="input">70</div>
+    <div class="result"></div>
+  </div>
+  <div class="pads">
+    <div class="pad numeric">
+      <span class="k-button">%</span><span class="k-button">÷</span><span class="k-button">×</span><span class="k-button">−</span>
+      <span class="k-button">7</span><span class="k-button">8</span><span class="k-button">9</span><span class="k-button tall">+</span>
+      <span class="k-button">4</span><span class="k-button">5</span><span class="k-button">6</span>
+      <span class="k-button">1</span><span class="k-button">2</span><span class="k-button">3</span><span class="k-button tall">=</span>
+      <span class="k-button wide">0</span><span class="k-button">.</span>
+    </div>
+    <div class="pad right">
+      <span class="k-button">C</span><span class="k-button">AC</span><span class="k-button">(</span><span class="k-button">)</span><span class="k-button">+/−</span>
+    </div>
+  </div>
+  <div class="k-statusbar"><span>NORM</span></div>
+</k-window>
+</div>
+</body></html>

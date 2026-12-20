@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Stacked cardboard boxes (generic package installer icon, drawn for the mockups) -->
+  <g stroke="#8a5a1c" stroke-width=".8" stroke-linejoin="round">
+    <path d="M22 6l9 3v8l-9-3z" fill="#e7b56a"/><path d="M31 9l6-2v8l-6 2z" fill="#c98f3e"/><path d="M22 6l6-2 9 3-6 2z" fill="#f3d39a"/>
+    <path d="M9 22l10 3v9l-10-3z" fill="#e7b56a"/><path d="M19 25l7-2v9l-7 2z" fill="#c98f3e"/><path d="M9 22l7-2 10 3-7 2z" fill="#f3d39a"/>
+    <path d="M24 17l11 3v10l-11-3z" fill="#eec07a"/><path d="M35 20l7-2v10l-7 2z" fill="#cf9645"/><path d="M24 17l7-2 11 3-7 2z" fill="#f6dba6"/>
+    <path d="M14 33l11 3v9l-11-3z" fill="#e7b56a"/><path d="M25 36l8-2v9l-8 2z" fill="#c98f3e"/><path d="M14 33l8-2 11 3-8 2z" fill="#f3d39a"/>
+  </g>
+  <path d="M27 24.5l5 1.4M27 26.5l3 .8" stroke="#8a5a1c" stroke-width=".8"/>
+</svg>

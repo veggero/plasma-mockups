@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>DrKonqi: crash dialog</title>
+<meta name="mockup-size" content="604x542">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/drkonqi-crash.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<!-- src/qml/Main.qml (ApplicationWindow 30x25 grid units, ToolBar header style) + MainPage.qml -->
+<k-window class="drkonqi" title="Dolphin — Crash Handler" icon="tools-report-bug" w="540" h="478">
+  <div class="k-pageheader cs-header"><span class="title">Crash Handler</span></div>
+  <div class="page">
+    <h1 class="k-heading l1">Dolphin has closed unexpectedly.</h1>
+    <p>You can help us improve KDE Software by reporting this error. Please write your bug report in English.<br><a href="#">Learn more about bug reporting.</a></p>
+    <div class="buttons">
+      <span class="k-button"><k-icon name="document-send-symbolic" size="32"></k-icon>Send Automatic Report</span>
+      <span class="k-button"><k-icon name="code-class-symbolic" size="32"></k-icon>See Developer Information</span>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

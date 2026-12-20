@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Desktop with windows</title>
+<meta name="mockup-size" content="1280x800">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/plasma/desktop-windows.png">
+<link rel="stylesheet" href="../../kit/kit.css">
+<script type="module" src="../../kit/plasma.js"></script>
+</head><body>
+<!-- Dolphin and Konsole quick-tiled left/right; the panel stops floating when a window touches it -->
+<p-screen>
+  <k-embed src="../apps/dolphin/icons.html" x="0" y="0" w="640" h="754" tiled active="false"></k-embed>
+  <k-embed src="../apps/konsole/ls.html" x="640" y="0" w="640" h="754" tiled></k-embed>
+  <p-panel location="bottom" defloated clock="3:30 PM|12/11/26" tasks="plasmadiscover, org.kde.dolphin:running, google-chrome, utilities-terminal:running:active"></p-panel>
+</p-screen>
+</body></html>

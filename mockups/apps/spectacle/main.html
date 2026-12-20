@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Spectacle: main window</title>
+<meta name="mockup-size" content="544x415">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/spectacle-main.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<!-- src/Gui/DialogPage.qml: NavigationTabBar header, two-column GridLayout, padding mediumSpacing*4 -->
+<k-window class="spectacle-dialog" title="Spectacle" icon="spectacle" w="480" h="351" buttons="minimize close">
+  <div class="k-navtabbar cs-header" style="--tabs:2">
+    <div class="k-navtab checked"><k-icon name="camera-photo" size="22"></k-icon><span>Screenshot</span></div>
+    <div class="k-navtab"><k-icon name="camera-video" size="22"></k-icon><span>Recording</span></div>
+  </div>
+  <div class="page">
+    <div class="column">
+      <h3 class="k-heading l3">Take a Screenshot:</h3>
+      <div class="modes">
+        <span class="k-button">Rectangular Region</span>
+        <span class="k-button">Full Screen</span>
+        <span class="k-button">Active Window</span>
+        <span class="k-button">Select Window</span>
+      </div>
+    </div>
+    <div class="column">
+      <h3 class="k-heading l3">Options</h3>
+      <div class="settings">
+        <span class="k-check">Include mouse pointer</span>
+        <span class="k-check on">Include window titlebar and borders</span>
+        <span class="k-check on">Include window shadow</span>
+        <span class="k-check">Quit after manual Save or Copy</span>
+        <div class="row gap-m"><span>Delay:</span>
+          <span class="k-spinbox delay"><span class="grow">No Delay</span><span class="arrows"><span class="up"></span><span class="down"></span></span></span>
+        </div>
+        <div class="row gap-m">
+          <span class="k-button"><k-icon name="configure" size="16"></k-icon>Configure Spectacle…</span>
+          <span class="k-button menu"><k-icon name="help-contents" size="16"></k-icon>Help<span class="k-arrow-down"></span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

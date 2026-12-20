@@ -1,0 +1,167 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Kdenlive: editing layout</title>
+<meta name="mockup-size" content="1344x892">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/kdenlive-main-light.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage" style="--screen-w:1344px; --screen-h:892px">
+<k-window class="kdenlive qtwidgets" title="Untitled / Sequence 1 — Kdenlive" icon="kdenlive" w="1280" h="828">
+  <div class="tools cs-header">
+    <div class="k-menubar">
+      <span>File</span><span>Edit</span><span>View</span><span>Media</span><span>Sequence</span><span>Tool</span><span>Monitor</span><span>Markers</span><span>Settings</span><span>Help</span>
+      <span class="grow"></span>
+      <span class="switcher"><span>Logging</span><span class="on">Editing</span><span>Audio</span><span>Effects</span><span>Color</span></span>
+    </div>
+    <div class="k-toolbar main">
+      <span class="handle"></span>
+      <span class="k-toolbutton"><k-icon name="document-new" size="22"></k-icon>New</span>
+      <span class="k-toolbutton"><k-icon name="document-open" size="22"></k-icon>Open</span>
+      <span class="k-toolbutton off"><k-icon name="document-save" size="22"></k-icon>Save</span>
+      <span class="sep"></span>
+      <span class="k-toolbutton off"><k-icon name="edit-undo" size="22"></k-icon>Undo</span>
+      <span class="k-toolbutton off"><k-icon name="edit-redo" size="22"></k-icon>Redo</span>
+      <span class="k-toolbutton off"><k-icon name="edit-cut" size="22"></k-icon>Cut</span>
+      <span class="k-toolbutton off"><k-icon name="edit-copy" size="22"></k-icon>Copy</span>
+      <span class="k-toolbutton"><k-icon name="edit-paste" size="22"></k-icon>Paste</span>
+      <span class="k-toolbutton render"><span class="rdot"></span>Render<span class="k-arrow-down"></span></span>
+    </div>
+  </div>
+  <div class="docks">
+    <div class="top">
+      <div class="dock bin">
+        <div class="btools">
+          <span class="k-toolbutton icon-only "><k-icon name="kdenlive-add-clip" size="16"></k-icon></span><span class="k-toolbutton icon-only drop"><span class="k-arrow-down"></span></span>
+          <span class="k-toolbutton icon-only "><k-icon name="folder-new" size="16"></k-icon></span><span class="k-toolbutton icon-only off"><k-icon name="edit-delete" size="16"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="tag" size="16"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="application-menu" size="16"></k-icon></span>
+          <span class="grow"></span>
+          <span class="k-toolbutton icon-only "><k-icon name="view-filter" size="16"></k-icon></span><span class="k-toolbutton icon-only drop"><span class="k-arrow-down"></span></span>
+          <span class="k-textfield search"><span class="placeholder grow">Search...</span></span>
+        </div>
+        <div class="bview cs-view">
+          <div class="k-header"><span class="grow">Name</span><span class="chev u"></span></div>
+<div class="bi lvl0 short"><span class="arrow"></span><k-icon name="folder-yellow" size="16"></k-icon><span class="nm b">Sequences</span></div>
+<div class="binhint">Double click, drop files<br>or click <k-icon name="kdenlive-add-clip" size="16"></k-icon> to import media</div>
+        </div>
+        <div class="k-tabbar dtabs"><span class="k-tab active">Project Bin</span><span class="k-tab">Compositions</span><span class="k-tab">Effects</span><span class="k-tab">Clip Properties</span><span class="grow"></span><span class="tscroll"><span class="chev l"></span><span class="chev r"></span></span></div>
+      </div>
+
+      <div class="dock monitor">
+        <div class="screen noclip"></div>
+        <div class="mruler"></div>
+        <div class="mtools">
+          <span class="k-toolbutton res">1080p<span class="k-arrow-down"></span></span><span class="sep"></span>
+          <span class="k-toolbutton icon-only "><k-icon name="kdenlive-add-clip" size="16"></k-icon></span><span class="sep"></span><span class="k-toolbutton icon-only "><k-icon name="zone-in" size="16"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="zone-out" size="16"></k-icon></span>
+          <span class="k-toolbutton icon-only "><k-icon name="media-seek-backward" size="16"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="media-playback-start" size="16"></k-icon></span><span class="k-toolbutton icon-only drop"><span class="k-arrow-down"></span></span><span class="k-toolbutton icon-only "><k-icon name="media-seek-forward" size="16"></k-icon></span>
+          <span class="k-toolbutton icon-only checked"><k-icon name="transform-crop" size="16"></k-icon></span><span class="sep"></span>
+          <span class="grow"></span>
+          <span class="chev r more"></span>
+        </div>
+        <div class="k-tabbar dtabs"><span class="k-tab active">Clip Monitor</span><span class="k-tab">Library</span></div>
+      </div>
+
+      <div class="dock monitor">
+        <div class="screen black"><span class="inpoint">In Point</span></div>
+        <div class="mruler empty"><span class="ph"></span></div>
+        <div class="mtools">
+          <span class="k-toolbutton res">1080p<span class="k-arrow-down"></span></span><span class="sep"></span>
+          <span class="k-toolbutton icon-only "><k-icon name="zone-in" size="16"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="zone-out" size="16"></k-icon></span>
+          <span class="k-toolbutton icon-only "><k-icon name="media-seek-backward" size="16"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="media-playback-start" size="16"></k-icon></span><span class="k-toolbutton icon-only drop"><span class="k-arrow-down"></span></span><span class="k-toolbutton icon-only "><k-icon name="media-seek-forward" size="16"></k-icon></span>
+          <span class="k-toolbutton icon-only checked"><k-icon name="transform-crop" size="16"></k-icon></span><span class="sep"></span>
+          <span class="grow"></span>
+          <span class="tcode">00:00:00:00</span><span class="updown"></span><span class="chev r more"></span>
+        </div>
+        <div class="k-tabbar dtabs"><span class="k-tab active">Project Monitor</span><span class="k-tab">Speech Editor</span><span class="k-tab">Project Notes</span></div>
+      </div>
+    </div>
+    <div class="bottom">
+      <div class="dock timeline">
+        <div class="dtitle"><span class="grow">Timeline</span><span class="dbtn pin"></span><span class="dbtn float"></span><span class="dbtn close"></span></div>
+        <div class="ttools">
+          <span class="k-toolbutton icon-only "><k-icon name="application-menu" size="22"></k-icon></span>
+          <span class="k-combobox mode"><k-icon name="timeline-mode-normal" size="16"></k-icon><span class="label">Normal Mode</span><span class="k-arrow-down"></span></span>
+          <span class="k-toolbutton icon-only "><k-icon name="timeline-use-zone-off" size="22"></k-icon></span><span class="sep"></span>
+          <span class="k-toolbutton icon-only checked"><k-icon name="cursor-arrow" size="22"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="edit-cut" size="22"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="distribute-horizontal-x" size="22"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="kdenlive-slip" size="22"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="kdenlive-ripple" size="22"></k-icon></span><span class="sep"></span>
+          <span class="tlcode">00:00:08:20 / 00:00:00:00</span><span class="k-toolbutton icon-only drop"><span class="k-arrow-down"></span></span><span class="sep"></span>
+          <span class="k-toolbutton icon-only "><k-icon name="composite-track-preview" size="22"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="timeline-insert" size="22"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="timeline-overwrite" size="22"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="timeline-extract" size="22"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="timeline-lift" size="22"></k-icon></span><span class="sep"></span>
+          <span class="k-toolbutton icon-only "><k-icon name="favorite" size="22"></k-icon></span><span class="prv"><span class="sep"></span>
+          <span class="k-toolbutton icon-only "><k-icon name="preview-render-on" size="22"></k-icon></span><span class="k-toolbutton icon-only drop"><span class="k-arrow-down"></span></span></span>
+          <span class="grow"></span><span class="chev r more"></span>
+        </div>
+        <div class="tbody">
+          <div class="heads">
+            <div class="corner"><k-icon name="tools-wizard" size="22"></k-icon><span>Sequence</span></div>
+<div class="head"><span class="collapse"></span><span class="ttag">V2</span><span class="grow"></span><k-icon name="tools-wizard" size="22"></k-icon><k-icon name="kdenlive-show-video" size="22"></k-icon><k-icon name="object-unlocked" size="22"></k-icon></div>
+<div class="head active"><span class="collapse"></span><span class="ttag">V1</span><span class="grow"></span><k-icon name="tools-wizard" size="22"></k-icon><k-icon name="kdenlive-show-video" size="22"></k-icon><k-icon name="object-unlocked" size="22"></k-icon></div>
+<div class="head"><span class="collapse"></span><span class="ttag">A1</span><span class="grow"></span><k-icon name="tools-wizard" size="22"></k-icon><k-icon name="audio-volume-high" size="22"></k-icon><k-icon name="object-unlocked" size="22"></k-icon></div>
+<div class="head"><span class="collapse"></span><span class="ttag">A2</span><span class="grow"></span><k-icon name="tools-wizard" size="22"></k-icon><k-icon name="audio-volume-high" size="22"></k-icon><k-icon name="object-unlocked" size="22"></k-icon></div>
+          </div>
+          <div class="tracks">
+            <div class="ruler"><span class="tick major" style="left:0.0px"></span><span class="tlabel" style="left:0.0px">00:00:00:00</span><span class="tick" style="left:38.5px"></span><span class="tick major" style="left:77.0px"></span><span class="tlabel" style="left:77.0px">00:00:04:24</span><span class="tick" style="left:115.5px"></span><span class="tick major" style="left:154.0px"></span><span class="tlabel" style="left:154.0px">00:00:09:23</span><span class="tick" style="left:192.5px"></span><span class="tick major" style="left:231.0px"></span><span class="tlabel" style="left:231.0px">00:00:14:22</span><span class="tick" style="left:269.5px"></span><span class="tick major" style="left:308.0px"></span><span class="tlabel" style="left:308.0px">00:00:19:21</span><span class="tick" style="left:346.5px"></span><span class="tick major" style="left:385.0px"></span><span class="tlabel" style="left:385.0px">00:00:24:20</span><span class="tick" style="left:423.5px"></span><span class="tick major" style="left:462.0px"></span><span class="tlabel" style="left:462.0px">00:00:29:19</span><span class="tick" style="left:500.5px"></span><span class="tick major" style="left:539.0px"></span><span class="tlabel" style="left:539.0px">00:00:34:18</span><span class="tick" style="left:577.5px"></span><span class="tick major" style="left:616.0px"></span><span class="tlabel" style="left:616.0px">00:00:39:17</span><span class="tick" style="left:654.5px"></span><span class="tick major" style="left:693.0px"></span><span class="tlabel" style="left:693.0px">00:00:44:16</span><span class="tick" style="left:731.5px"></span><span class="tick major" style="left:770.0px"></span><span class="tlabel" style="left:770.0px">00:00:49:15</span><span class="tick" style="left:808.5px"></span><span class="tick major" style="left:847.0px"></span><span class="tlabel" style="left:847.0px">00:00:54:14</span><span class="tick" style="left:885.5px"></span><span class="tick major" style="left:924.0px"></span><span class="tlabel" style="left:924.0px">00:00:59:13</span><span class="tick" style="left:962.5px"></span><span class="rzone"></span></div>
+<div class="lane"></div>
+<div class="lane active"></div>
+<div class="lane"></div>
+<div class="lane"></div>
+            <div class="playhead" style="left:0"></div>
+          </div>
+          <div class="k-scrollbar hover vscroll"><span class="handle" style="--top:40px; --len:150px"></span></div>
+        </div>
+        <div class="hscroll"><span></span></div>
+      </div>
+      <div class="dock mixer">
+        <div class="strips">
+        <div class="strip s-a1">
+          <div class="sname">A1</div>
+          <div class="sbtns"><k-icon name="audio-volume-high" size="16"></k-icon><k-icon name="headphones" size="16"></k-icon><k-icon name="audio-input-microphone" size="16"></k-icon><k-icon name="tools-wizard" size="16"></k-icon></div>
+          <div class="pan"><span></span></div>
+          <div class="lr"><span>L</span><span class="k-spinbox"><span class="grow">0</span></span><span>R</span></div>
+          <div class="sbody">
+            <div class="mscale"><i style="top:3.4%">0</i><i style="top:17.8%">-6</i><i style="top:32.2%">-12</i><i style="top:46.6%">-18</i><i style="top:59.5%">-24</i><i style="top:70.8%">-30</i><i style="top:79.2%">-36</i><i style="top:91.7%">-48</i></div>
+            <div class="meter"><div class="vmeter" style="--l:0%"></div><div class="vmeter" style="--l:0%"></div></div>
+            <div class="mscale r"><i style="top:8.3%">24</i><i style="top:18.6%">10</i><i style="top:29.2%">4</i><i style="top:40.5%">0</i><i style="top:53.4%">-4</i><i style="top:67.8%">-10</i><i style="top:89%">-24</i></div>
+            <div class="fader"><b style="top:8.3%"></b><b style="top:18.6%"></b><b style="top:29.2%"></b><b style="top:53.4%"></b><b style="top:67.8%"></b><b style="top:89%"></b><span class="knob"></span></div>
+          </div>
+          <div class="dbv"><span class="k-spinbox"><span class="grow">0.00</span></span><span>dB</span></div>
+        </div><div class="strip s-a2">
+          <div class="sname">A2</div>
+          <div class="sbtns"><k-icon name="audio-volume-high" size="16"></k-icon><k-icon name="headphones" size="16"></k-icon><k-icon name="audio-input-microphone" size="16"></k-icon><k-icon name="tools-wizard" size="16"></k-icon></div>
+          <div class="pan"><span></span></div>
+          <div class="lr"><span>L</span><span class="k-spinbox"><span class="grow">0</span></span><span>R</span></div>
+          <div class="sbody">
+            <div class="mscale"><i style="top:3.4%">0</i><i style="top:17.8%">-6</i><i style="top:32.2%">-12</i><i style="top:46.6%">-18</i><i style="top:59.5%">-24</i><i style="top:70.8%">-30</i><i style="top:79.2%">-36</i><i style="top:91.7%">-48</i></div>
+            <div class="meter"><div class="vmeter" style="--l:0%"></div><div class="vmeter" style="--l:0%"></div></div>
+            <div class="mscale r"><i style="top:8.3%">24</i><i style="top:18.6%">10</i><i style="top:29.2%">4</i><i style="top:40.5%">0</i><i style="top:53.4%">-4</i><i style="top:67.8%">-10</i><i style="top:89%">-24</i></div>
+            <div class="fader"><b style="top:8.3%"></b><b style="top:18.6%"></b><b style="top:29.2%"></b><b style="top:53.4%"></b><b style="top:67.8%"></b><b style="top:89%"></b><span class="knob"></span></div>
+          </div>
+          <div class="dbv"><span class="k-spinbox"><span class="grow">0.00</span></span><span>dB</span></div>
+        </div><span class="grow"></span><div class="strip s-master">
+          <div class="sname">Master</div>
+          <div class="sbtns"><span class="chev r"></span><k-icon name="audio-volume-high" size="16"></k-icon><k-icon name="tools-wizard" size="16"></k-icon></div>
+          <div class="pan"><span></span></div>
+          <div class="lr"><span>L</span><span class="k-spinbox"><span class="grow">0</span></span><span>R</span></div>
+          <div class="sbody">
+            <div class="mscale"><i style="top:3.4%">0</i><i style="top:17.8%">-6</i><i style="top:32.2%">-12</i><i style="top:46.6%">-18</i><i style="top:59.5%">-24</i><i style="top:70.8%">-30</i><i style="top:79.2%">-36</i><i style="top:91.7%">-48</i></div>
+            <div class="meter"><div class="vmeter" style="--l:0%"></div><div class="vmeter" style="--l:0%"></div></div>
+            <div class="mscale r"><i style="top:8.3%">24</i><i style="top:18.6%">10</i><i style="top:29.2%">4</i><i style="top:40.5%">0</i><i style="top:53.4%">-4</i><i style="top:67.8%">-10</i><i style="top:89%">-24</i></div>
+            <div class="fader"><b style="top:8.3%"></b><b style="top:18.6%"></b><b style="top:29.2%"></b><b style="top:53.4%"></b><b style="top:67.8%"></b><b style="top:89%"></b><span class="knob"></span></div>
+          </div>
+          <div class="dbv"><span class="k-spinbox"><span class="grow">0.00</span></span><span>dB</span></div>
+        </div>
+        </div>
+        <div class="k-tabbar dtabs"><span class="k-tab active">Audio Mixer</span><span class="k-tab">Effect/Composition Stack</span><span class="k-tab">Time Remapping</span><span class="grow"></span><span class="tscroll"><span class="chev l"></span><span class="chev r"></span></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="k-statusbar">
+    <span class="grow"></span>
+    <span class="vsep"></span><span class="k-toolbutton icon-only "><k-icon name="view-refresh" size="16"></k-icon></span><span class="k-toolbutton icon-only checked"><k-icon name="tag" size="16"></k-icon></span><span class="k-toolbutton icon-only checked"><k-icon name="kdenlive-show-video" size="16"></k-icon></span><span class="group checked"><span class="k-toolbutton icon-only "><k-icon name="distribute-horizontal-x" size="16"></k-icon></span><span class="k-toolbutton icon-only drop"><span class="k-arrow-down"></span></span></span><span class="k-toolbutton icon-only checked"><k-icon name="flag" size="16"></k-icon></span><span class="k-toolbutton icon-only checked"><k-icon name="kdenlive-insert-rect" size="16"></k-icon></span><span class="k-toolbutton icon-only checked"><k-icon name="snap" size="16"></k-icon></span>
+    <span class="vsep"></span>
+    <span class="k-toolbutton icon-only "><k-icon name="zoom-fit-best" size="16"></k-icon></span><span class="k-toolbutton icon-only "><k-icon name="zoom-out" size="16"></k-icon></span>
+    <span class="k-slider" style="--value:62%; width:88px"><span class="handle"></span></span>
+    <span class="k-toolbutton icon-only "><k-icon name="zoom-in" size="16"></k-icon></span>
+  </div>
+</k-window>
+</div>
+</body></html>

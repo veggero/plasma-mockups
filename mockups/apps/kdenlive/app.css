@@ -1,0 +1,322 @@
+/* Kdenlive 25.x "Editing" layout (data/layouts/editing.json; KDDockWidgets with tabs at the bottom,
+ * no title bars except the Timeline). Timeline colors from timelinecontroller.cpp:
+ * video = KColorScheme LinkText, audio = thumbColor1.darker(150). */
+.kdenlive {
+  /* content colors */
+  --kd-thumb1: #2ac1a0;                      /* KdenliveSettings thumbColor1 (waveform) */
+  --kd-audio: rgb(28 129 107);               /* thumbColor1.darker(150) */
+  --kd-video: var(--view-foreground-link);   /* LinkText */
+  --kd-title: rgb(195 102 115);              /* LinkText + (NegativeText - 128) */
+  --kd-render: rgb(218 68 83);               /* Render action's red dot */
+  --kd-frame-1: linear-gradient(160deg, #6c8fa8 0%, #b9c7cf 38%, #8a6f5b 39%, #4a3a30 100%);           /* person at a desk */
+  --kd-frame-2: linear-gradient(180deg, #2b3640 0%, #3e5566 45%, #c89a63 46%, #7a5636 100%);           /* desk b-roll */
+  --kd-frame-3: linear-gradient(135deg, #1d99f3 0%, #3daee9 30%, #232629 31%, #31363b 100%);           /* screen capture */
+  --kd-frame-4: linear-gradient(180deg, #9cc3e0 0%, #d7e6ef 50%, #6f8f4e 51%, #3f5a2a 100%);           /* outdoor */
+  --kd-frame-title: linear-gradient(180deg, #111 0%, #222 100%);
+  /* timeline palette (timeline QML: lanes between Window and Base, active track = Highlight 20%) */
+  --kd-lane: color-mix(in srgb, var(--window-background-normal), var(--view-background-normal) 50%);
+  --kd-head: color-mix(in srgb, var(--kd-lane), black 5%);
+  --kd-active: color-mix(in srgb, var(--kd-lane), var(--hl) 20%);
+}
+
+.kdenlive .tools { background: var(--bg); }
+.kdenlive .k-menubar { background: var(--bg); padding-right: 0; align-items: stretch; }
+.kdenlive .k-menubar > span:not(.switcher):not(.grow) { display: flex; align-items: center; }
+/* LayoutSwitcher in the menu bar corner: flat checkable buttons on a Highlight-tinted strip */
+.kdenlive .switcher { --strip: color-mix(in srgb, var(--hl) 42%, var(--bg)); display: flex; align-items: stretch; gap: 4px; padding: 2px 4px; background: var(--strip); margin-left: 6px; }
+.kdenlive .switcher > span { display: flex; align-items: center; justify-content: center; width: 76px; border-radius: var(--button-radius); border: 1px solid transparent; }
+.kdenlive .switcher > span.on { background: color-mix(in srgb, var(--strip), var(--fg) 12%); border-color: color-mix(in srgb, var(--strip), var(--fg) 20%); }
+
+.kdenlive .k-toolbar.main { padding: 3px 6px 4px; gap: 2px; min-height: 0; border-bottom: 1px solid var(--separator); }
+.kdenlive .k-toolbar.main .k-toolbutton { height: 30px; padding: 0 8px 0 6px; gap: 7px; }
+.kdenlive .k-toolbar.main .handle { width: 1px; align-self: stretch; margin: 4px 6px 4px 2px; background: var(--separator); }
+.kdenlive .k-toolbar.main .render { margin-left: 18px; }
+.kdenlive .rdot { width: 16px; height: 16px; border-radius: 50%; background: var(--kd-render); }
+.kdenlive .k-toolbutton { height: 26px; min-width: 26px; padding: 0 4px; gap: 4px; }
+.kdenlive .k-toolbutton.off { color: var(--fg-disabled); }
+.kdenlive .k-toolbutton.off k-icon { opacity: .45; }
+.kdenlive .k-toolbutton.drop { min-width: 14px; width: 14px; padding: 0; justify-content: center; }
+.kdenlive .k-toolbutton .k-arrow-down { opacity: .9; }
+.kdenlive .k-toolbutton.checked { background: var(--hl-fill); border-color: var(--hl); }
+.kdenlive .sep { width: 1px; align-self: stretch; margin: 5px 4px; background: var(--separator); flex: none; }
+/* chevrons (Breeze arrows) */
+.kdenlive .chev { width: 16px; height: 16px; flex: none; display: inline-flex; align-items: center; justify-content: center; }
+.kdenlive .chev::before { content: ""; width: 6px; height: 6px; border-right: 1.3px solid currentColor; border-bottom: 1.3px solid currentColor; }
+.kdenlive .chev.r::before { transform: translateX(-2px) rotate(-45deg); }
+.kdenlive .chev.l::before { transform: translateX(2px) rotate(135deg); }
+.kdenlive .chev.u::before { transform: translateY(2px) rotate(-135deg); }
+.kdenlive .chev.more { width: 26px; }
+
+.kdenlive .docks { flex: 1; display: flex; flex-direction: column; min-height: 0; gap: 2px; background: var(--bg); }
+.kdenlive .top { flex: 50 1 0; display: flex; gap: 3px; min-height: 0; }
+.kdenlive .bottom { flex: 50 1 0; display: flex; gap: 3px; min-height: 0; }
+.kdenlive .dock { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--bg); overflow: hidden; }
+/* KIT CANDIDATE: kddw-title. KDDockWidgets title bar (only on docks that are alone in their group) */
+.kdenlive .dtitle { display: flex; align-items: center; height: 24px; padding: 0 4px 0 8px; flex: none; }
+.kdenlive .dbtn { width: 12px; height: 12px; margin-left: 6px; position: relative; border: 1px solid color-mix(in srgb, var(--fg) 50%, transparent); border-radius: 2px; opacity: .6; }
+.kdenlive .dbtn::after { content: ""; position: absolute; inset: 1px; background: currentColor; -webkit-mask: var(--glyph) center / 8px no-repeat; mask: var(--glyph) center / 8px no-repeat; }
+.kdenlive .dbtn.pin { --glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 7h6M4 1v4M2 3l2 2 2-2' fill='none' stroke='black' stroke-width='1'/%3E%3C/svg%3E"); }
+.kdenlive .dbtn.float { --glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1.5 2.5h4v4h-4zM3 1h4v4' fill='none' stroke='black' stroke-width='1'/%3E%3C/svg%3E"); }
+.kdenlive .dbtn.close { --glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath d='M1 1 7 7M1 7 7 1' fill='none' stroke='black' stroke-width='1'/%3E%3C/svg%3E"); }
+/* KIT CANDIDATE: kddw-tabbar. Dock group tabs at the south edge: Breeze QTabBar, inactive tabs
+   shaded with the shadow color, active tab plain Window with the Highlight line */
+.kdenlive .dtabs { flex: none; height: 30px; background: var(--bg); position: relative; overflow: hidden; }
+.kdenlive .dtabs .k-tab { padding: 0 8px; flex: none; min-width: 0; white-space: nowrap; background: color-mix(in srgb, var(--bg), black 17%); }
+[data-scheme="dark"] .kdenlive .dtabs .k-tab { background: color-mix(in srgb, var(--bg), black 15%); }
+.kdenlive .dtabs .k-tab.active { background: color-mix(in srgb, var(--bg), var(--view-background-normal) 35%); }
+.kdenlive .dtabs .k-tab::before { display: none; }
+.kdenlive .dtabs .tscroll { position: absolute; right: 0; top: 0; bottom: 0; display: flex; align-items: center; padding: 0 2px; background: var(--bg); }
+
+/* ---- Project Bin ---- */
+.kdenlive .bin { flex: 31 1 0; }
+.kdenlive .btools { display: flex; align-items: center; gap: 0; padding: 4px 4px; flex: none; }
+.kdenlive .btools .search { width: 118px; height: 28px; margin-left: 4px; }
+.kdenlive .bview { flex: 1; background: var(--bg); overflow: hidden; }
+.kdenlive .bview .k-header .chev { margin-right: 4px; }
+.kdenlive .bi { display: flex; align-items: center; gap: 6px; height: 38px; padding: 0 4px; white-space: nowrap; border-radius: 0; }
+.kdenlive .bi.short { height: 26px; }
+.kdenlive .bi.lvl1 { padding-left: 24px; }
+.kdenlive .bi .citem { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
+.kdenlive .bi .b { font-weight: 700; }
+.kdenlive .bi .dur { color: var(--fg-inactive); font-size: var(--font-size-small); }
+.kdenlive .bi.selected .dur { color: inherit; opacity: .85; }
+.kdenlive .arrow { width: 14px; height: 14px; flex: none; display: inline-flex; align-items: center; justify-content: center; }
+.kdenlive .arrow::before { content: ""; width: 5px; height: 5px; border-right: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; transform: rotate(-45deg); opacity: .8; }
+.kdenlive .arrow.open::before { transform: rotate(45deg) translate(-1px, -1px); }
+.kdenlive .bthumb { width: 52px; height: 30px; flex: none; background: var(--kd-frame-1); border: 1px solid rgb(0 0 0 / .5); }
+.kdenlive .t1 { background: var(--kd-frame-1); } .kdenlive .t2 { background: var(--kd-frame-2); }
+.kdenlive .t3 { background: var(--kd-frame-3); } .kdenlive .t4 { background: var(--kd-frame-4); }
+.kdenlive .bthumb.audio { background: var(--kd-audio); }
+.kdenlive .bthumb.title { background: var(--kd-frame-title); }
+
+/* ---- Monitors ---- */
+.kdenlive .monitor { flex: 34.5 1 0; }
+.kdenlive .screen { flex: 1; min-height: 0; background: black; display: flex; align-items: center; justify-content: center; }
+.kdenlive .frame { height: 100%; aspect-ratio: 16 / 9; max-width: 100%; }
+.kdenlive .frame.t2b { background: var(--kd-frame-2); filter: brightness(1.05) saturate(1.1); }
+/* monitor QML ruler with the zone and the playhead */
+.kdenlive .mruler { height: 14px; flex: none; position: relative; background: var(--bg);
+  background-image: repeating-linear-gradient(90deg, color-mix(in srgb, var(--fg) 45%, transparent) 0 1px, transparent 1px 30px); background-size: 100% 5px; background-repeat: no-repeat; background-position: 0 100%; }
+.kdenlive .mruler .zone { position: absolute; left: 18%; width: 40%; top: 0; height: 4px; background: color-mix(in srgb, var(--hl) 60%, transparent); }
+.kdenlive .mruler .ph { position: absolute; left: 29%; bottom: 0; width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 8px solid var(--fg); }
+.kdenlive .mtools { display: flex; align-items: center; gap: 0; padding: 4px; flex: none; }
+.kdenlive .mtools .res { padding: 0 2px 0 8px; gap: 8px; }
+.kdenlive .tcode { font-family: var(--font-fixed); color: var(--fg-link); padding: 0 2px; }
+.kdenlive .updown { width: 14px; height: 22px; position: relative; color: var(--fg-link); }
+.kdenlive .updown::before, .kdenlive .updown::after { content: ""; position: absolute; left: 4px; width: 5px; height: 5px; border-right: 1.2px solid currentColor; border-bottom: 1.2px solid currentColor; }
+.kdenlive .updown::before { top: 5px; transform: rotate(-135deg); }
+.kdenlive .updown::after { bottom: 5px; transform: rotate(45deg); }
+
+/* ---- Timeline ---- */
+.kdenlive .timeline { flex: 74 1 0; }
+.kdenlive .ttools { display: flex; align-items: center; gap: 0; padding: 4px; flex: none; }
+.kdenlive .ttools .k-toolbutton { height: 30px; min-width: 30px; justify-content: center; }
+.kdenlive .ttools .k-toolbutton.drop { min-width: 14px; }
+.kdenlive .ttools .mode { width: 150px; height: 28px; margin: 0 4px; }
+.kdenlive .tlcode { font-family: var(--font-fixed); padding: 0 6px 0 10px; white-space: nowrap; }
+.kdenlive .tbody { flex: 1; display: flex; min-height: 0; }
+.kdenlive .heads { width: 166px; flex: none; display: flex; flex-direction: column; }
+.kdenlive .corner { height: 38px; flex: none; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: var(--font-size-small); background: var(--bg); }
+.kdenlive .head { height: 50px; flex: none; display: flex; align-items: flex-start; gap: 6px; padding: 6px 12px 0 0; border-bottom: 2px solid var(--bg); background: var(--kd-head); }
+.kdenlive .head.active { background: color-mix(in srgb, var(--kd-head), var(--hl) 20%); }
+.kdenlive .head .collapse { width: 34px; height: 16px; flex: none; display: flex; align-items: center; justify-content: center; }
+.kdenlive .head .collapse::before { content: ""; width: 10px; height: 10px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-3px) rotate(45deg); }
+/* track tag: target-track badge (green when the track is the insert target) */
+.kdenlive .head .ttag { width: 16px; height: 24px; margin-top: -4px; flex: none; display: flex; align-items: center; justify-content: center; font-size: 7pt; background: color-mix(in srgb, var(--fg-positive) 60%, var(--bg)); color: var(--fg); }
+.kdenlive .head k-icon { opacity: .9; margin-left: 6px; }
+.kdenlive .tracks { flex: 1; position: relative; overflow: hidden; background: var(--kd-lane); }
+.kdenlive .ruler { height: 38px; position: relative; background: var(--bg); font-size: 7.5pt; }
+.kdenlive .ruler .tick { position: absolute; top: 15px; width: 1px; height: 3px; background: var(--fg-inactive); }
+.kdenlive .ruler .tick.major { height: 8px; top: 10px; background: var(--fg-inactive); }
+.kdenlive .ruler .tlabel { position: absolute; top: -1px; color: var(--fg); font-family: var(--font-fixed); font-size: 7pt; padding-left: 1px; }
+.kdenlive .ruler .rzone { position: absolute; left: 0; width: 36%; bottom: 8px; height: 6px; background: color-mix(in srgb, var(--hl) 55%, transparent); }
+.kdenlive .lane { height: 50px; position: relative; border-bottom: 2px solid var(--bg); }
+.kdenlive .lane.active { background: var(--kd-active); }
+.kdenlive .clip { position: absolute; top: 0; bottom: 0; border: 2px solid black; overflow: hidden; display: flex; }
+.kdenlive .clip.video { background: var(--kd-video); }
+.kdenlive .clip.audio { background: var(--kd-audio); }
+.kdenlive .clip.title { background: var(--kd-title); }
+.kdenlive .clip.selected { border-color: var(--fg-negative); }
+.kdenlive .clip .thumb { height: 100%; aspect-ratio: 16 / 9; flex: none; }
+.kdenlive .clip .thumb.end { margin-left: auto; }
+.kdenlive .clip .wave { position: absolute; left: 0; top: 0; width: 100%; height: 100%; fill: var(--kd-thumb1); opacity: .9; }
+/* label: '#66000000' box with white smallest-readable text ('#FFCC0000' when selected) */
+.kdenlive .clip .label, .kdenlive .comp .label { position: absolute; left: 0; top: 0; padding: 0 3px; font-size: 8pt; line-height: 14px; color: white; background: rgb(0 0 0 / .4); white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.kdenlive .clip.selected .label { background: rgb(204 0 0); }
+.kdenlive .comp { position: absolute; height: 20px; bottom: -10px; z-index: 2; border-radius: 3px; background: color-mix(in srgb, mediumpurple 80%, black); border: 1px solid black; }
+.kdenlive .playhead { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--fg); z-index: 3; }
+.kdenlive .playhead::before { content: ""; position: absolute; top: 28px; left: -5px; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 8px solid var(--fg); }
+.kdenlive .vscroll { background: var(--kd-lane); }
+.kdenlive .hscroll { height: 12px; flex: none; position: relative; margin-left: 166px; background: var(--bg); }
+.kdenlive .hscroll span { position: absolute; left: 2px; width: 62%; top: 3px; height: 6px; border-radius: 3px; background: var(--scrollbar-handle); }
+
+/* ---- Audio mixer ---- */
+.kdenlive .mixer { flex: 26 1 0; }
+.kdenlive .strips { flex: 1; display: flex; gap: 6px; padding: 4px 4px 0; min-height: 0; }
+.kdenlive .strip { width: 80px; flex: none; display: flex; flex-direction: column; align-items: stretch; gap: 6px; padding: 2px 4px 4px; background: color-mix(in srgb, var(--bg), black 12%); min-height: 0; }
+[data-scheme="dark"] .kdenlive .strip { background: color-mix(in srgb, var(--bg), black 35%); }
+.kdenlive .sname { height: 22px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--fg); background: var(--view-background-normal); }
+.kdenlive .sbtns { display: flex; justify-content: center; gap: 2px; }
+.kdenlive .sbtns k-icon { --size: 16px; }
+.kdenlive .pan { height: 16px; position: relative; }
+.kdenlive .pan::before { content: ""; position: absolute; left: 2px; right: 2px; top: 7px; height: 3px; border-radius: 2px; background: color-mix(in srgb, var(--fg) 25%, transparent); }
+.kdenlive .pan span { position: absolute; left: calc(50% - 4px); top: 1px; width: 8px; height: 14px; border-radius: 2px; background: var(--button-background-normal); border: 1px solid var(--outline); }
+.kdenlive .lr, .kdenlive .dbv { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+.kdenlive .lr .k-spinbox { width: 34px; height: 30px; justify-content: center; padding: 0; }
+.kdenlive .dbv .k-spinbox { width: 50px; height: 30px; padding: 0 6px; }
+.kdenlive .k-spinbox .grow { text-align: center; }
+.kdenlive .sbody { flex: 1; display: flex; gap: 2px; align-items: stretch; min-height: 0; justify-content: center; }
+.kdenlive .mscale { width: 14px; position: relative; font-size: 5.5pt; color: var(--fg-inactive); }
+.kdenlive .mscale i { position: absolute; right: 1px; font-style: normal; transform: translateY(-50%); }
+.kdenlive .mscale.r i { right: auto; left: 1px; }
+.kdenlive .vmeter { width: 5px; position: relative; background: color-mix(in srgb, var(--fg) 30%, black); }
+.kdenlive .vmeter::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: var(--l); background: linear-gradient(0deg, var(--fg-positive) 0 60%, var(--fg-neutral) 85%, var(--fg-negative) 100%); }
+.kdenlive .fader { width: 14px; position: relative; display: flex; justify-content: center; }
+.kdenlive .fader::before { content: ""; width: 4px; height: 100%; border-radius: 2px; background: color-mix(in srgb, var(--fg) 20%, transparent); }
+.kdenlive .fader .knob { position: absolute; left: 0; width: 14px; height: 28px; border-radius: 2px; background: linear-gradient(var(--button-background-normal) 0 45%, var(--fg) 45% 55%, var(--button-background-normal) 55%); border: 1px solid var(--outline); }
+
+.kdenlive .k-statusbar { gap: 2px; min-height: 30px; padding-right: 6px; }
+.kdenlive .k-statusbar .k-slider { margin: 0 4px; }
+.kdenlive .vsep { width: 1px; height: 18px; margin: 0 6px; background: var(--separator); }
+
+/* ---- Empty project (reference): bin hint, monitors without a clip ---- */
+.kdenlive .bview { position: relative; }
+/* ProjectItemModel/bin placeholder: two centred lines in the inactive text color, the add-clip icon inline */
+.kdenlive .binhint { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; color: var(--fg-inactive); font-size: 13.333px; line-height: 30px; }
+.kdenlive .binhint k-icon { vertical-align: -2px; margin: 0 4px; --icon-fg: var(--fg); }
+.kdenlive .screen.noclip { background: rgb(82 82 82); }   /* clip monitor without a clip */
+.kdenlive .screen.black { background: black; position: relative; }
+/* monitor overlay "In Point" label: green box, monospace, bottom left */
+.kdenlive .inpoint { position: absolute; left: 0; bottom: 0; padding: 2px 3px; background: rgb(34 139 34); color: white; font-family: "Noto Sans Mono", monospace; font-size: 12px; line-height: 20px; }
+
+/* ---- Geometry measured on the reference (1280x800 client, empty project) ---- */
+.kdenlive .k-menubar { height: 34px; }
+.kdenlive .k-toolbar.main { height: 46px; padding-top: 0; padding-bottom: 0; }
+.kdenlive .top { flex: none; height: 342px; }
+.kdenlive .screen { margin-top: 1px; }
+.kdenlive .mruler { height: 16px; background-color: var(--view-background-normal); }
+.kdenlive .mtools { height: 44px; padding-top: 0; padding-bottom: 0; }
+.kdenlive .dtabs { height: 31px; }
+.kdenlive .btools { height: 42px; padding-top: 0; padding-bottom: 0; }
+.kdenlive .bview .k-header { height: 30px; }
+.kdenlive .dtitle { height: 29px; border-bottom: 1px solid color-mix(in srgb, var(--bg), var(--fg) 12%); }
+.kdenlive .ttools { height: 47px; padding-top: 0; padding-bottom: 0; border-bottom: 1px solid var(--separator); }
+.kdenlive .ttools .mode { height: 30px; }
+.kdenlive .corner, .kdenlive .ruler { height: 47px; }
+.kdenlive .head, .kdenlive .lane { height: 62px; border-top: 1px solid var(--kd-trackline); border-bottom: 1px solid var(--kd-trackline); }
+.kdenlive .head + .head, .kdenlive .lane + .lane { margin-top: 0; }
+.kdenlive { --kd-trackline: color-mix(in srgb, var(--bg), var(--fg) 42%); }
+.kdenlive .hscroll { height: 10px; }
+.kdenlive .k-statusbar { min-height: 32px; border-top: 1px solid var(--separator); }
+.kdenlive .k-toolbutton.off k-icon { filter: grayscale(1); }
+.kdenlive .k-toolbutton.checked { background: color-mix(in srgb, var(--bg), var(--fg) 12%); border-color: transparent; }
+.kdenlive .switcher { padding: 2px; margin-left: 0; }
+.kdenlive .switcher > span { width: 80px; }
+.kdenlive .binhint { top: calc(50% + 15px); font-size: 17px; }
+.kdenlive .mruler.empty { background-image: none; }
+.kdenlive .mruler.empty .ph { left: 0; top: 0; bottom: auto; border: 0; width: 6px; height: 6px; background: var(--fg); clip-path: polygon(0 0, 100% 0, 0 100%); }
+.kdenlive .inpoint { font-size: 13.5px; line-height: 21px; padding: 2px 3px 2px 2px; }
+.kdenlive .mtools .res { font-size: 11px; }
+.kdenlive .k-toolbar.main .k-toolbutton { gap: 4px; padding: 0 9px 0 5px; }
+.kdenlive .bview .k-header > span.grow { border-right: 0; }
+.kdenlive .bi.short { height: 20px; }
+.kdenlive .bi.lvl0 .arrow { margin-left: 2px; }
+.kdenlive .dtabs .k-tab { min-width: 80px; justify-content: center; }   /* measured: tabs are at least 80px wide */
+
+/* ---- Audio mixer (measured on the reference) ---- */
+.kdenlive .mixer { flex: none; width: 266px; }
+.kdenlive .strips { gap: 0; padding: 2px 0 0 2px; }
+.kdenlive .strip, [data-scheme="dark"] .kdenlive .strip { width: 82px; gap: 0; padding: 0 4px; background: color-mix(in srgb, var(--bg), var(--view-background-normal) 50%); }
+.kdenlive .strip.s-a1 { border-right: 1px solid color-mix(in srgb, var(--bg), var(--fg) 60%); }
+.kdenlive .strip.s-a2 { width: 84px; background: var(--view-background-normal); }
+.kdenlive .strip.s-master { width: 85px; }
+.kdenlive .sname { height: 29px; margin-top: 3px; border: 1px solid color-mix(in srgb, var(--bg), var(--fg) 60%); border-bottom: 3px solid var(--fg); }
+.kdenlive .sbtns { height: 22px; margin-top: 11px; align-items: center; }
+.kdenlive .pan { margin-top: 8px; height: 14px; }
+.kdenlive .pan::before { top: 5px; height: 4px; left: 4px; right: 4px; background: color-mix(in srgb, var(--bg), var(--fg) 12%); border: 1px solid color-mix(in srgb, var(--bg), var(--fg) 25%); box-sizing: border-box; }
+.kdenlive .pan span { top: 0; width: 7px; left: calc(50% - 4px); height: 14px; border-color: color-mix(in srgb, var(--bg), var(--fg) 45%); }
+.kdenlive .lr { margin-top: 8px; }
+.kdenlive .lr .k-spinbox { height: 32px; width: 35px; }
+.kdenlive .sbody { margin-top: 7px; height: 132px; flex: none; gap: 0; justify-content: flex-start; }
+.kdenlive .mscale { width: 17px; font-size: 6px; }
+.kdenlive .meter { display: flex; gap: 2px; padding: 0 0 0 1px; border-top: 6px solid transparent; position: relative; }
+.kdenlive .meter::before { content: ""; position: absolute; left: 1px; right: 0; top: -6px; height: 5px; border: 1px solid color-mix(in srgb, var(--bg), var(--fg) 60%); background: var(--view-background-normal); box-sizing: border-box; }
+.kdenlive .vmeter { width: 7px; background: color-mix(in srgb, var(--view-background-normal), var(--fg) 8%); border: 1px solid color-mix(in srgb, var(--bg), var(--fg) 60%); }
+.kdenlive .mscale.r { width: 14px; margin-left: 6px; }
+.kdenlive .fader { width: 14px; }
+.kdenlive .fader::before { width: 4px; background: color-mix(in srgb, var(--bg), var(--fg) 12%); border: 1px solid color-mix(in srgb, var(--bg), var(--fg) 25%); }
+.kdenlive .fader b { position: absolute; left: 2px; right: 2px; height: 3px; transform: translateY(-50%); background: color-mix(in srgb, var(--bg), var(--fg) 55%); border-radius: 1px; }
+.kdenlive .fader .knob { top: calc(40.5% - 15px); height: 30px; width: 14px; background: linear-gradient(var(--button-background-normal), color-mix(in srgb, var(--button-background-normal), var(--fg) 15%)); border-color: color-mix(in srgb, var(--bg), var(--fg) 55%); }
+.kdenlive .fader .knob::after { content: ""; position: absolute; left: 2px; right: 2px; top: 50%; height: 1px; background: var(--fg); opacity: .6; }
+.kdenlive .dbv { margin-top: 7px; }
+.kdenlive .dbv .k-spinbox { height: 32px; width: 50px; }
+.kdenlive .sname { height: 26px; }
+.kdenlive .sbtns { margin-top: 9px; }
+.kdenlive .sbody { margin-top: 5px; }
+.kdenlive .dbv { margin-top: 9px; }
+.kdenlive .sbody { height: 138px; }
+.kdenlive .meter { border-top-width: 8px; }
+.kdenlive .meter::before { top: -8px; height: 6px; }
+.kdenlive .dbv { margin-top: 6px; }
+
+/* ---- Timeline (measured on the reference) ---- */
+.kdenlive .ttools .k-toolbutton { height: 32px; min-width: 32px; width: 32px; padding: 0; }
+.kdenlive .ttools .k-toolbutton.drop { width: 16px; min-width: 16px; }
+.kdenlive .ttools .mode { width: 154px; margin: 0 6px 0 2px; }
+.kdenlive .tlcode { font-size: 12px; padding: 0 4px 0 12px; }
+.kdenlive .heads { width: 170px; border-right: 1px solid var(--fg); }
+.kdenlive .head { padding: 0 7px 0 0; gap: 0; align-items: flex-start; }
+.kdenlive .head .collapse { margin-left: 26px; width: 17px; height: 26px; }
+.kdenlive .head .collapse::before { width: 11px; height: 11px; border-width: 0 1.3px 1.3px 0; transform: translateY(-4px) rotate(45deg); }
+.kdenlive .head .ttag { margin: 0 0 0 5px; height: 26px; width: 16px; background: rgb(79 209 125); color: white; font-size: 10px; }
+.kdenlive .head k-icon { margin: 2px 0 0 6px; opacity: 1; }
+.kdenlive .head k-icon:first-of-type { opacity: .35; }
+.kdenlive .ruler { font-size: 10.5px; }
+.kdenlive .ruler .tlabel { top: 14px; font-family: var(--font-family); font-size: 10.5px; padding-left: 0; line-height: 14px; }
+.kdenlive .ruler .tick { top: 35px; height: 4px; background: var(--fg); }
+.kdenlive .ruler .tick.major { top: 30px; height: 9px; background: var(--fg); }
+.kdenlive .ruler .rzone { left: 0; width: 44px; bottom: 0; height: 7px; background: color-mix(in srgb, var(--hl) 50%, var(--view-background-normal)); }
+.kdenlive .playhead::before { top: 31px; left: 0; border: 0; width: 8px; height: 8px; background: var(--fg); clip-path: polygon(0 0, 100% 0, 0 100%); }
+.kdenlive .heads { border-right: 0; }
+.kdenlive .head { border-right: 1px solid var(--fg); }
+.kdenlive .corner { border-right: 1px solid transparent; }
+.kdenlive .playhead { background: transparent; }
+.kdenlive .hscroll { height: 10px; margin-left: 170px; background: var(--kd-lane); }
+.kdenlive .hscroll span { left: 0; width: 148px; top: 0; height: 8px; border-radius: 4px; background: color-mix(in srgb, var(--bg), var(--fg) 30%); }
+.kdenlive .ttools { padding-left: 7px; }
+.kdenlive .ttools .k-toolbutton { margin: 0 1px; }
+.kdenlive .ttools .mode { margin: 0 1px 0 2px; }
+.kdenlive .tlcode { font-size: 13px; }
+.kdenlive .tlcode + .drop { margin-left: 8px; }
+.kdenlive .tlcode ~ .sep { margin: 5px 6px; }
+.kdenlive .mtools .k-toolbutton.icon-only { min-width: 28px; width: 28px; padding: 0; justify-content: center; }
+.kdenlive .mtools .k-toolbutton.drop { min-width: 16px; width: 16px; }
+.kdenlive .mtools .res { gap: 16px; padding-left: 10px; }
+.kdenlive .k-statusbar { padding-right: 28px; }
+.kdenlive .k-statusbar .k-toolbutton.icon-only { min-width: 28px; width: 28px; padding: 0; justify-content: center; }
+.kdenlive .k-statusbar .group { display: flex; border-radius: var(--button-radius); background: color-mix(in srgb, var(--bg), var(--fg) 12%); }
+.kdenlive .k-statusbar .group .drop { width: 18px; min-width: 18px; }
+.kdenlive .k-statusbar { gap: 0; padding-right: 22px; }
+/* zoom slider: the filled part is on the right of the handle (inverted appearance, measured) */
+.kdenlive .k-statusbar .k-slider::after { left: auto; right: 2px; width: calc(100% - var(--value)); max-width: none; }
+/* project monitor: black 16:9 frame centred on the monitor's grey background (1px bands in the light reference, 31px in the dark one) */
+.kdenlive .screen.black { background: rgb(83 83 83); }
+.kdenlive .screen.black::before { content: ""; width: 100%; aspect-ratio: 16 / 9; background: black; }
+/* the dark reference was captured with other splitter positions: taller monitors, wider mixer */
+[data-scheme="dark"] .kdenlive .top { height: 402px; }
+[data-scheme="dark"] .kdenlive .mixer { width: 353px; }
+.kdenlive .ttools > * { flex-shrink: 0; }
+.kdenlive .ttools .prv { display: flex; align-items: center; align-self: stretch; }
+.kdenlive .strip { padding-bottom: 7px; }
+.kdenlive .sbody { flex: 1 1 auto; height: auto; max-height: 138px; }
+/* dark reference: narrower timeline (preview-render goes to the overflow menu), shorter mixer meters with every other label */
+[data-scheme="dark"] .kdenlive .ttools .prv { display: none; }
+[data-scheme="dark"] .kdenlive .mscale:not(.r) i:nth-child(even) { display: none; }
+[data-scheme="dark"] .kdenlive .mscale.r i:nth-child(odd):not(:last-child) { display: none; }
+[data-scheme="dark"] .kdenlive .fader b:nth-child(odd) { display: none; }
+.kdenlive .ttools .prv .sep { margin: 5px 6px; }
+[data-scheme="dark"] .kdenlive .sbody { flex: none; height: 70px; }
+/* measured: Render is a MenuButtonPopup QToolButton (arrow in its own sub-control), and the monitor timecode spin box has inner padding and a margin before the toolbar extension */
+.kdenlive .k-toolbar.main .render .k-arrow-down { margin-left: 12px; }
+.kdenlive .tcode { padding-right: 7px; }
+.kdenlive .updown { margin-right: 12px; }

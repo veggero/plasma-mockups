@@ -1,0 +1,167 @@
+/* System Settings (systemsettings/app/qml: SideBarItem, CategoriesPage, SubCategoryPage) and the
+ * KCMs shown in it. Info Center uses the same shell (kinfocenter/app.css imports this file).
+ *
+ * Sizes measured on master (reference/apps/systemsettings-*.png): sidebar 270 px (Kirigami
+ * defaultColumnWidth = 15 gridUnits) + 1 px separator, header 45 px + separator, footer 45 px. */
+
+.ss {
+  --ss-sidebar-w: calc(var(--k-grid-unit) * 15);
+  /* CategoriesPage header: ToolButton height + 2 smallSpacing; measured 45 px + 1 px separator */
+  --ss-header-h: calc(var(--k-grid-unit) * 2 + var(--k-small-spacing) * 2 + 2px);
+  /* The sidebar/page separators are Kirigami.Separators in the Header color set (Main.qml) */
+  --ss-sep: var(--k-separator-header, color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) var(--frame-contrast)));
+}
+.ss .ss-body { flex: 1; display: flex; min-height: 0; }
+
+/* ---- Sidebar (Kirigami.ScrollablePage with the View color set) ------------------------------ */
+.ss .ss-side { width: calc(var(--ss-sidebar-w) + 1px); flex: none; display: flex; flex-direction: column; background: var(--bg); border-right: 1px solid var(--ss-sep); position: relative; }
+.ss .ss-side > .ss-head { height: var(--ss-header-h); flex: none; display: flex; align-items: center; gap: var(--k-small-spacing); padding: 0 var(--k-large-spacing) 0 var(--k-medium-spacing); border-bottom: 1px solid var(--k-separator); background: var(--bg); }
+.ss .ss-side > .ss-head .k-textfield { flex: 1; }
+.ss .ss-side > .ss-head .k-textfield k-icon { opacity: .7; }
+.ss .ss-side > .ss-head .back { flex: 1; justify-content: flex-start; gap: var(--k-medium-spacing); } /* QQC2 ToolButton: measured 6px icon-text */
+/* Short separator between the sidebar header and the page header (Main.qml) */
+.ss .ss-side > .ss-head::after { content: ""; position: absolute; right: 0; top: var(--k-large-spacing); height: calc(var(--ss-header-h) - 2 * var(--k-large-spacing) - 1px); width: 1px; background: var(--ss-sep); }
+.ss .ss-side > .ss-head { position: relative; margin-right: -1px; }
+
+.ss .ss-list { flex: 1; min-height: 0; display: flex; overflow: hidden; }
+.ss .ss-list > .items { flex: 1; min-width: 0; display: flex; flex-direction: column; padding-top: calc(var(--k-small-spacing) - 1px); }
+.ss .ss-list .k-delegate { min-height: calc(var(--k-grid-unit) + 2 * var(--k-small-spacing) + 2px); margin: var(--k-small-spacing); padding: 0 var(--k-medium-spacing); gap: var(--k-medium-spacing); flex: none; white-space: nowrap; }
+.ss .ss-list .k-delegate > .label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.ss .ss-list .k-delegate > .arrow { opacity: .7; }
+.ss .ss-list .k-delegate.sub { padding-left: calc(var(--k-medium-spacing) + var(--k-icon-small-medium) + var(--k-large-spacing)); }
+
+/* ---- Page (KCM area) ------------------------------------------------------------------------ */
+.ss .ss-page { flex: 1; min-width: 0; display: flex; flex-direction: column; background: var(--bg); }
+.ss .ss-page > .k-pageheader { padding-left: var(--k-grid-unit); gap: 0; }
+.ss .ss-page > .k-pageheader .title { line-height: 1; position: relative; top: 1px; } /* measured: Qt hints the 18px heading 1px lower */
+/* measured on systemsettings-colors: text 4px after the icon, 24px from one button's text to the next
+   button's icon (text widths differ, Chromium is ~3% wider), 16px from the last text to the edge */
+.ss .ss-page > .k-pageheader { padding-right: var(--k-medium-spacing); }
+.ss .ss-page > .k-pageheader .k-toolbutton { gap: var(--k-small-spacing); padding: 0 var(--k-medium-spacing); height: calc(var(--k-grid-unit) + 2 * var(--k-medium-spacing) + 2px); }
+.ss .ss-page > .k-pageheader .k-toolbutton + .k-toolbutton { margin-left: 0; }
+.ss .ss-content { flex: 1; min-height: 0; display: flex; position: relative; }
+.ss .ss-content > .scroll { flex: 1; min-width: 0; overflow: hidden; position: relative; }
+/* kcmutils footer: Help / Defaults / Reset … Apply */
+.ss .ss-footer { flex: none; display: flex; align-items: center; gap: var(--k-small-spacing); padding: var(--k-medium-spacing) var(--k-medium-spacing) calc(var(--k-medium-spacing) + 1px) calc(var(--k-medium-spacing) + 1px); border-top: 1px solid var(--k-separator); }
+.ss .ss-footer .spacer { flex: 1; }
+/* measured frames: Help/Reset/Apply 82px (Breeze min width), Defaults 86px, 8px apart */
+.ss .ss-footer { gap: var(--k-large-spacing); }
+.ss .ss-footer .k-button { min-width: calc(var(--breeze-button-min-width) + 2px); padding: 0 var(--breeze-button-margin-width); }
+.ss .k-button.disabled { --icon-fg: var(--fg-disabled); }
+.ss .k-button.disabled k-icon { opacity: .45; filter: grayscale(1); }
+
+/* ---- Kirigami.Form (KCMs): centered column, labels right-aligned, group headings bold ------- */
+.ss-form { --label-w: calc(var(--k-grid-unit) * 8.5); width: calc(var(--k-grid-unit) * 30); margin: 0 auto; display: grid; grid-template-columns: var(--label-w) 1fr; column-gap: var(--k-medium-spacing); row-gap: var(--k-large-spacing); align-items: center; }
+.ss-form > .label { grid-column: 1; display: flex; align-items: center; justify-content: flex-end; text-align: right; white-space: nowrap; }
+.ss-form > .field { grid-column: 2; display: flex; align-items: center; gap: var(--k-small-spacing); min-width: 0; }
+.ss-form > .wide { grid-column: 1 / -1; display: flex; justify-content: center; gap: var(--k-small-spacing); }
+.ss-form > .group { grid-column: 1 / -1; text-align: center; font-weight: 700; font-size: calc(var(--font-size) * var(--k-heading-4)); margin-top: var(--k-large-spacing); }
+.ss-form > .sub { grid-column: 2; font-size: var(--font-size-small); margin-top: calc(var(--k-small-spacing) * -1); padding-left: calc(var(--breeze-check-box-size) + var(--breeze-check-box-item-spacing) + 2px); }
+.ss-form > .sep { grid-column: 1 / -1; height: 1px; background: var(--separator); margin: var(--k-small-spacing) var(--k-large-spacing); }
+
+/* MostUsedIcon: a push button with icon + label, padding largeSpacing */
+.ss .kcm-button { margin: 0 1px; /* QQC2 buttons draw the Breeze frame 1px inside their item */ flex: 1 1 0; height: calc(var(--line-height) + 2 * var(--k-large-spacing) - 3px); gap: var(--k-small-spacing); }
+
+/* ---- Quick Settings (plasma-desktop/kcms/landingpage) --------------------------------------- */
+.ss .landing { padding: calc(var(--k-grid-unit) + var(--k-medium-spacing)) 0 var(--k-large-spacing); }
+.ss .landing .ss-form { row-gap: var(--k-small-spacing); }
+.ss .landing .ss-form > .group { margin-top: var(--k-large-spacing); margin-bottom: var(--k-small-spacing); }
+.ss .landing .ss-form > .group:first-child { margin-top: 0; }
+.ss .landing .themes { gap: var(--k-large-spacing); margin-bottom: 2px; }
+.ss .landing .ss-form > .group.new { margin-top: calc(var(--k-grid-unit) + var(--k-medium-spacing)); }
+.ss .landing .ss-form > .sub { margin-top: 2px; margin-bottom: -2px; }
+.ss .landing .slider-col { display: flex; flex-direction: column; align-self: start; padding-top: 1px; }
+.ss .landing .ss-form > .group.mid { margin-top: calc(var(--k-large-spacing) + var(--k-small-spacing)); }
+.ss .landing .slider-col .k-slider { width: calc(100% + var(--k-small-spacing)); }
+.ss .landing .slider-col .ends { display: flex; justify-content: space-between; margin-top: var(--k-small-spacing); }
+.ss .landing .ss-form > .label.top { align-self: start; padding-top: calc(var(--k-small-spacing) - 2px); }
+
+/* LookAndFeelBox: View-colored button gridUnit*5 high, 1.6:1 preview, arrow indicator, drop shadow */
+.lnf { display: flex; flex-direction: column; align-items: center; gap: var(--k-small-spacing); }
+.lnf .box { --h: calc(var(--k-grid-unit) * 5); display: flex; height: var(--h); background: var(--view-background-normal); border-radius: var(--k-corner-radius); box-shadow: 0 2px 10px rgb(0 0 0 / .3); overflow: hidden; }
+.lnf .box .shot { width: calc(var(--h) * 1.6); padding: var(--k-small-spacing); border-radius: var(--k-corner-radius) 0 0 var(--k-corner-radius); position: relative; }
+/* the checked box follows the mockup's scheme: Breeze in light, Breeze Dark in dark */
+[data-scheme="light"] .lnf.light .box .shot, [data-scheme="dark"] .lnf.dark .box .shot { background: var(--hl); }
+.lnf .box .shot img { display: block; width: 100%; height: 100%; object-fit: fill; }
+.lnf .box .indicator { width: calc(var(--k-icon-small) + 2 * var(--k-small-spacing)); display: flex; align-items: center; justify-content: center; }
+.lnf .box.noindicator .shot { border-radius: var(--k-corner-radius); }
+/* Automatic: SplitView of the two previews with a slanted shutter */
+.lnf .split { position: relative; width: 100%; height: 100%; }
+.lnf .split img { position: absolute; inset: 0; }
+.lnf .split img.dark { clip-path: polygon(58% 0, 100% 0, 100% 100%, 40% 100%); }
+.lnf .split k-icon { position: absolute; top: var(--k-small-spacing); right: var(--k-small-spacing); --icon-fg: white; }
+
+/* ---- Colors KCM (plasma-workspace/kcms/colors) ------------------------------------------------ */
+.ss .colors-head { flex: none; display: flex; flex-direction: column; gap: var(--k-small-spacing); padding: var(--k-medium-spacing); }
+.ss .accent-row { display: flex; align-items: center; justify-content: center; gap: var(--k-small-spacing); }
+.ss .accent-row .swatches { display: flex; align-items: center; gap: var(--k-large-spacing); margin-left: 2px; } /* measured: first swatch 7px after the combo box */
+.ss .accent-row .swatches span { width: round(up, var(--k-grid-unit) * 1.25, 1px); height: round(up, var(--k-grid-unit) * 1.25, 1px); border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(0 0 0 / .15); opacity: .5; flex: none; }
+.ss .accent-row .swatches span.custom { opacity: .5; background: var(--button-background-normal); box-shadow: inset 0 0 0 1px var(--outline); display: flex; align-items: center; justify-content: center; }
+.ss .search-row { display: flex; gap: var(--k-small-spacing); }
+.ss .search-row .k-textfield { flex: 1; }
+.ss .search-row .k-combobox { width: calc(var(--k-grid-unit) * 7.75); }
+.ss .grid-view { border-top: 1px solid var(--k-separator-window, var(--separator)); background: var(--bg); }
+
+/* KIT CANDIDATE: grid-delegate (kcmutils GridDelegate: thumbnail card + caption, actions on hover) */
+/* GridViewInternal: 2px margins, cellWidth = floor(availableWidth / columns) */
+.ss .gridview { display: grid; grid-template-columns: repeat(2, round(down, 50%, 1px)); grid-auto-rows: calc(var(--k-grid-unit) * 13 + 6px); padding: 4px 2px 0; }
+.ss .gridview > .cell { display: flex; flex-direction: column; align-items: center; }
+.ss .gd-thumb { width: calc(var(--k-grid-unit) * 15); /* GridDelegate: min(implicitCellWidth = 15 gridUnits, cell - gridUnit) */ height: calc(var(--k-grid-unit) * 10 + 6px); padding: var(--k-small-spacing); border-radius: var(--k-corner-radius); background: var(--view-background-normal); box-shadow: 0 2px 6px rgb(0 0 0 / .25); /* ShadowedRectangle shadow y 2, size 10, black @ 0.3: measured 223..253 over 5px */ position: relative; }
+.ss .gd-thumb.current { background: var(--hl); }
+.ss .gd-label { margin-top: var(--k-large-spacing); text-align: center; }
+.ss .gd-label.current { font-weight: 700; }
+.ss .gd-actions { position: absolute; right: calc(var(--k-small-spacing) * 2); bottom: calc(var(--k-small-spacing) * 2); display: flex; gap: var(--k-small-spacing); }
+/* QQC2 buttons: frame 1px inside the item (measured: 30px frames 6px apart) */
+.ss .gd-actions .k-button, .scheme .row1 .k-button { margin: 1px; }
+.ss .gd-actions .k-button { min-width: 0; width: calc(var(--k-grid-unit) + 2 * var(--k-medium-spacing)); height: calc(var(--k-grid-unit) + 2 * var(--k-medium-spacing)); padding: 0; }
+
+/* Color scheme preview (main.qml thumbnail). Colors are content: each scheme sets --s-* inline. */
+.scheme { height: 100%; display: flex; flex-direction: column; background: var(--s-window); color: var(--s-text); overflow: hidden; }
+.scheme .t { height: calc(var(--k-grid-unit) * 1.5); flex: none; display: flex; align-items: center; justify-content: center; background: var(--s-title); color: var(--s-title-fg); }
+.scheme .row1 { flex: 1; display: flex; align-items: center; justify-content: space-between; padding: var(--k-small-spacing) var(--k-small-spacing) 0; }
+.scheme .row1 .k-button { --bg: var(--s-button); --fg: var(--s-button-fg); padding: 0 calc(var(--breeze-button-margin-width) + 3px); }
+.scheme .view { flex: none; margin: var(--k-small-spacing); background: var(--s-view); color: var(--s-view-fg); border: 1px solid color-mix(in srgb, var(--s-view-fg) 30%, transparent); padding: 1px; display: flex; flex-direction: column; }
+.scheme .view > div { height: calc(var(--k-grid-unit) + var(--k-medium-spacing)); display: flex; align-items: center; gap: .3em; padding: 0 var(--k-medium-spacing); margin: var(--k-small-spacing); white-space: nowrap; border-radius: calc(var(--k-corner-radius) - 1px); }
+.scheme .view a { text-decoration: underline; color: var(--s-link); }
+.scheme .view a + a { color: var(--s-visited); }
+.scheme .view .hi { background: var(--s-hl); color: var(--s-hl-fg); }
+.scheme .view .hi a { color: var(--s-hl-link); }
+.scheme .view .hi a + a { color: var(--s-hl-visited); }
+.scheme .view .dis { color: var(--s-disabled); }
+
+/* ---- Display Configuration (kscreen/kcm: OutputPanel.qml + Panel.qml global settings) ----------- */
+.ss .display { padding-top: calc(var(--k-large-spacing) + 2px); }
+.ss .display .ss-form { --label-w: calc(var(--k-grid-unit) * 11); width: calc(var(--k-grid-unit) * 27); row-gap: var(--k-medium-spacing); column-gap: var(--k-small-spacing); }
+.ss .display .ss-form > .label, .ss .display .ss-form > .field { min-height: calc(var(--k-grid-unit) + 2 * var(--k-medium-spacing)); }
+/* Kirigami.ContextualHelpButton: flat tool button with help-contextual icon */
+.ss .help-btn { margin-left: var(--k-small-spacing); }
+.ss .display .scale { display: flex; align-items: center; gap: var(--k-small-spacing); flex: 1; }
+.ss .display .scale .slider { flex: 1; display: flex; flex-direction: column; padding-top: var(--breeze-slider-tick-length); }
+.ss .display .k-spinbox { width: 69px; justify-content: space-between; margin-right: -6px; position: relative; top: -2px; } /* measured frame 69x31, centred on the groove */
+/* RotationButton: QQC2 ToolButton, 32px icon + 2 smallSpacing, fillWidth in a RowLayout (spacing 5);
+   frame 1px inside the item; checked = Breeze fill + frame outline (measured 66x38 frames, 73px apart,
+   fill 213,215,216, outline 198,200,201) */
+.ss .display .orient { display: flex; gap: 5px; flex: none; }
+.ss .display .orient .k-toolbutton { margin: 1px; width: calc(var(--k-icon-medium) + 2 * var(--k-small-spacing) + 26px); height: calc(var(--k-icon-medium) + 2 * var(--k-small-spacing) - 2px); padding: 0; justify-content: center; }
+.ss .display .orient .k-toolbutton.checked { border-color: var(--outline); }
+.ss .display .orient k-icon.r90 { transform: rotate(90deg); }
+.ss .display .orient k-icon.r180 { transform: rotate(180deg); }
+.ss .display .orient k-icon.r270 { transform: rotate(270deg); }
+.ss .display .ss-form > .sep { margin: 3px 0 calc(var(--k-small-spacing) + 1px); }
+
+/* QQC2 RadioButton/CheckBox (qqc2-desktop-style): text 23px after the indicator's left edge, 2px less
+   than the QtWidgets Breeze one (measured: systemsettings-home radios, systemsettings-display check box) */
+.ss .k-radio, .ss .k-check { gap: var(--breeze-check-box-item-spacing); }
+/* Kirigami.Form: the field column starts 5px after the label text (measured), not mediumSpacing + 5 */
+.ss .landing .ss-form { column-gap: 1px; }
+/* Quick Settings button rows: frames measured at 492-759 / 766-1033 (light ref), i.e. 4px left of the
+   form's centred 30-gridUnit column and 7px apart (RowLayout smallSpacing + the 1px frame insets) */
+.ss .landing .ss-form > .wide:has(.kcm-button) { margin-left: -4px; gap: calc(var(--k-small-spacing) + 1px); }
+/* measured on systemsettings-display: the orientation row sits 4px closer to the scale row (the
+   slider's tick marks hang into the row gap) */
+.ss .display .ss-form > .orient, .ss .display .ss-form > .orient-label { margin-top: -4px; }
+/* QQC2 ComboBox: as wide as its widest entry (measured 229px), text and arrow 6px inside the frame */
+.ss .accent-row .k-combobox { width: 229px; box-sizing: border-box; padding: 0 calc(var(--breeze-combo-box-frame-width) - 1px); }
+/* text tool buttons: QToolButton/KQuickStyleItem size the text with two extra spaces (~7px at 13px), and Breeze centres
+   icon + 4px + text in that width: 3.5px more on each side */
+.ss .ss-page > .k-pageheader .k-toolbutton:not(.icon-only) { padding: 0 calc(var(--k-medium-spacing) + 3.5px); }

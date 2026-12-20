@@ -1,0 +1,57 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Edit mode with panel settings</title>
+<meta name="mockup-size" content="1280x800">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/plasma/panel-config-dialog.png">
+<link rel="stylesheet" href="../../kit/kit.css">
+<script type="module" src="../../kit/plasma.js"></script>
+</head><body>
+<!-- Edit mode with the panel's settings open (plasma-desktop views/DesktopEditMode.qml,
+     configuration/PanelConfiguration.qml). The desktop is zoomed into the area left of the dialog:
+     scale = 809 / 1280 * 0.9, centred in the available area above the panel. -->
+<p-screen class="editing" watermark>
+  <div class="editmode-card" style="left:41px;top:119px;width:727px">
+    <div class="toolbar">
+      <span class="p-toolbutton"><k-icon name="view-group-symbolic" size="22"></k-icon>Add or Manage Widgets…</span>
+      <span class="p-toolbutton"><k-icon name="list-add" size="22"></k-icon>Add Panel<k-icon name="plasma-arrows-down" size="16"></k-icon></span>
+      <span class="p-toolbutton"><k-icon name="configure-symbolic" size="22"></k-icon>Manage Desktops and Panels…</span>
+      <span class="grow"></span>
+      <span class="p-toolbutton"><k-icon name="dialog-ok-symbolic" size="22"></k-icon>Exit Edit Mode</span>
+    </div>
+    <div class="editmode-desktop" style="height:455px"></div>
+  </div>
+
+  <div class="p-popup p-surface panel-settings" style="right:4px;bottom:66px">
+    <div class="p-heading"><span class="title">Panel Settings</span><span class="p-toolbutton"><k-icon name="list-add-symbolic" size="22"></k-icon>Add New<k-icon name="plasma-arrows-down" size="16"></k-icon></span></div>
+    <div class="grid">
+      <div class="opt"><span class="k-heading l2">Position</span>
+        <span class="pic"><span class="panel"></span><k-icon name="arrow-down" size="32"></k-icon></span>
+        <span class="k-button">Set Position…</span></div>
+      <div class="opt"><span class="k-heading l2">Alignment</span>
+        <span class="pic"><span class="panel"></span><k-icon name="align-horizontal-center" size="32"></k-icon></span>
+        <span class="k-combobox"><span class="label">Center</span><span class="k-arrow-down"></span></span></div>
+      <div class="opt"><span class="k-heading l2">Width</span>
+        <span class="pic"><span class="panel fill"></span><k-icon name="panel-fit-width" size="32"></k-icon></span>
+        <span class="k-combobox"><span class="label">Fill width</span><span class="k-arrow-down"></span></span></div>
+      <div class="opt"><span class="k-heading l2">Visibility</span>
+        <span class="pic"><span class="window"><i></i><i></i><i></i></span><span class="panel"></span></span>
+        <span class="k-combobox wide"><span class="label">Always visible</span><span class="k-arrow-down"></span></span></div>
+      <div class="opt"><span class="k-heading l2">Opacity</span>
+        <span class="pic"><span class="panel adaptive"><span></span></span></span>
+        <span class="k-combobox"><span class="label">Adaptive</span><span class="k-arrow-down"></span></span></div>
+      <div class="opt"><span class="k-heading l2">Floating</span>
+        <span class="pic"><span class="applet"></span><span class="panel floating"></span></span>
+        <span class="k-combobox wide"><span class="label">Panel and applets</span><span class="k-arrow-down"></span></span></div>
+    </div>
+    <div class="fields">
+      <span class="label">Panel Height:</span>
+      <span class="spin focus"><span class="step minus"></span><span class="value">46</span><span class="step plus"></span></span>
+      <span class="label">Focus shortcut:</span>
+      <span class="row gap-m"><span class="k-button shortcut"><k-icon name="configure" size="16"></k-icon>None</span><span class="k-button icon-only disabled"><k-icon name="edit-clear-locationbar-rtl" size="16"></k-icon></span></span>
+    </div>
+    <div class="p-heading footer"><span class="p-toolbutton"><k-icon name="delete" size="22"></k-icon>Delete Panel</span><span class="p-toolbutton"><k-icon name="edit-copy-symbolic" size="22"></k-icon>Clone Panel</span><span class="grow"></span><span class="p-toolbutton"><k-icon name="dialog-ok-symbolic" size="22"></k-icon>Close</span></div>
+  </div>
+  <p-panel floating editing edithover="showdesktop" clock="3:31 PM|12/11/26"></p-panel>
+</p-screen>
+</body></html>

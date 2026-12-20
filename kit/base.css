@@ -1,0 +1,214 @@
+/* Base layer: fonts, color sets, derived colors.
+ *
+ * Color sets work like Kirigami.Theme.colorSet: put .cs-view / .cs-button / .cs-header /
+ * .cs-tooltip / .cs-complementary / .cs-selection on an element and everything inside uses that
+ * set through the generic variables (--bg, --fg, --hl, ...). Derived colors (frame outlines,
+ * hover fills, ...) are written as color-mix() formulas copied from the Breeze source, so
+ * changing a base color in overrides.css updates every derived color too.
+ */
+
+@font-face { font-family: "Noto Sans"; src: url(../assets/fonts/NotoSans-Regular.ttf); font-weight: 400; }
+@font-face { font-family: "Noto Sans"; src: url(../assets/fonts/NotoSans-Medium.ttf); font-weight: 500; }
+@font-face { font-family: "Noto Sans"; src: url(../assets/fonts/NotoSans-SemiBold.ttf); font-weight: 600; }
+@font-face { font-family: "Noto Sans"; src: url(../assets/fonts/NotoSans-Bold.ttf); font-weight: 700; }
+@font-face { font-family: "Noto Sans"; src: url(../assets/fonts/NotoSans-Italic.ttf); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Noto Sans"; src: url(../assets/fonts/NotoSans-BoldItalic.ttf); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Hack"; src: url(../assets/fonts/Hack-Regular.ttf); font-weight: 400; }
+@font-face { font-family: "Hack"; src: url(../assets/fonts/Hack-Bold.ttf); font-weight: 700; }
+
+:root {
+  /* kdeglobals defaults (plasma-integration / kconfig defaults): General font "Noto Sans 10",
+     fixed "Hack 10", small "Noto Sans 8". 10pt at 96 dpi = 13.333px, but Qt (FreeType) renders it at a
+     rounded 13px pixel size: every reference's text widths match Noto Sans advances at 13px, not 13.33
+     (e.g. "Please select a device." 134 vs 138, "Install from File…" 105 vs 108). Text is set with
+     round(); --font-size stays the point size so calc(var(--font-size) * heading factor) still gives
+     Kirigami's 18/16px headings. */
+  --font-family: "Noto Sans", sans-serif;
+  --font-size: 10pt;
+  --font-size-small: round(8pt, 1px);  /* 10.67 -> 11px, see above */
+  --font-fixed: "Hack", "Noto Sans Mono", monospace;
+  /* Kirigami.Theme.defaultFont line height; gridUnit is the font height */
+  --line-height: var(--k-grid-unit);
+  /* Kirigami.Theme.smallFont line height (Noto Sans 8 font height, measured: the 17px Badge with padding 1 in kinfocenter-home) */
+  --line-height-small: 15px;
+
+  /* Screen size for desktop mockups (references are 1280x800 at scale 1) */
+  --screen-w: 1280px;
+  --screen-h: 800px;
+  --wallpaper: url(../assets/wallpapers/next-light.jpg);
+}
+[data-scheme="dark"] { --wallpaper: url(../assets/wallpapers/next-dark.jpg); }
+
+/* KColorScheme colors that are not sRGB mixes (KColorUtils works in HCY, gamma 2.2, Rec. 709 luma), computed with
+   KColorUtils from the Breeze colors (contrast=4, so contrastF 0.4):
+   --shade-dark: QPalette::Dark = KColorScheme::shade(Window, DarkShade) = HCY luma y -> y - y * (0.55 + 0.35 * 0.4)
+   --window/view-background-active: KColorScheme ActiveBackground = KColorUtils::tint(NormalBackground, ActiveText, 0.3) */
+:root, [data-scheme="light"] { --shade-dark: rgb(136,142,147); --window-background-active: rgb(213,234,247); --view-background-active: rgb(236,246,252); }
+[data-scheme="dark"] { --shade-dark: rgb(19,21,22); --window-background-active: rgb(22,51,66); --view-background-active: rgb(18,43,56); }
+
+/* ---- Color sets ------------------------------------------------------------------------ */
+
+:root, .cs-window {
+  --bg: var(--window-background-normal);
+  --bg-alt: var(--window-background-alternate);
+  --bg-active: var(--window-background-active);
+  --fg: var(--window-foreground-normal);
+  --fg-inactive: var(--window-foreground-inactive);
+  --fg-active: var(--window-foreground-active);
+  --fg-link: var(--window-foreground-link);
+  --fg-visited: var(--window-foreground-visited);
+  --fg-negative: var(--window-foreground-negative);
+  --fg-neutral: var(--window-foreground-neutral);
+  --fg-positive: var(--window-foreground-positive);
+  --focus: var(--window-decoration-focus);
+  --hover: var(--window-decoration-hover);
+}
+/* FormCard and FormHeader set Kirigami.Theme.colorSet: View themselves (kirigami-addons formcard) */
+.cs-view, .k-formcard, .k-formheader {
+  --bg: var(--view-background-normal);
+  --bg-alt: var(--view-background-alternate);
+  --bg-active: var(--view-background-active);
+  --fg: var(--view-foreground-normal);
+  --fg-inactive: var(--view-foreground-inactive);
+  --fg-active: var(--view-foreground-active);
+  --fg-link: var(--view-foreground-link);
+  --fg-negative: var(--view-foreground-negative);
+  --fg-neutral: var(--view-foreground-neutral);
+  --fg-positive: var(--view-foreground-positive);
+  --focus: var(--view-decoration-focus);
+  --hover: var(--view-decoration-hover);
+}
+.cs-button {
+  --bg: var(--button-background-normal);
+  --bg-alt: var(--button-background-alternate);
+  --fg: var(--button-foreground-normal);
+  --fg-inactive: var(--button-foreground-inactive);
+  --fg-active: var(--button-foreground-active);
+  --fg-link: var(--button-foreground-link);
+  --fg-negative: var(--button-foreground-negative);
+  --fg-neutral: var(--button-foreground-neutral);
+  --fg-positive: var(--button-foreground-positive);
+  --focus: var(--button-decoration-focus);
+  --hover: var(--button-decoration-hover);
+}
+.cs-header {
+  --bg: var(--header-background-normal);
+  --bg-alt: var(--header-background-alternate);
+  --fg: var(--header-foreground-normal);
+  --fg-inactive: var(--header-foreground-inactive);
+  --fg-active: var(--header-foreground-active);
+  --fg-link: var(--header-foreground-link);
+  --fg-negative: var(--header-foreground-negative);
+  --fg-neutral: var(--header-foreground-neutral);
+  --fg-positive: var(--header-foreground-positive);
+  --focus: var(--header-decoration-focus);
+  --hover: var(--header-decoration-hover);
+}
+/* Selection in the Inactive color group (an item view without focus): KColorScheme with
+   ChangeSelectionColor=true uses the Window colors tinted (KColorUtils::tint, HCY) with the
+   Selection background. Not a linear mix, so the values are measured on master (Dolphin places). */
+:root, [data-scheme="light"] { --selection-background-inactive: rgb(194,224,245); }
+[data-scheme="dark"] { --selection-background-inactive: rgb(27,65,85); }
+.inactive .cs-header, .cs-header.inactive {
+  --bg: var(--header-inactive-background-normal);
+  --bg-alt: var(--header-inactive-background-alternate);
+}
+.cs-tooltip {
+  --bg: var(--tooltip-background-normal);
+  --bg-alt: var(--tooltip-background-alternate);
+  --fg: var(--tooltip-foreground-normal);
+  --fg-inactive: var(--tooltip-foreground-inactive);
+  --fg-link: var(--tooltip-foreground-link);
+}
+.cs-complementary {
+  --bg: var(--complementary-background-normal);
+  --bg-alt: var(--complementary-background-alternate);
+  --fg: var(--complementary-foreground-normal);
+  --fg-inactive: var(--complementary-foreground-inactive);
+  --fg-active: var(--complementary-foreground-active);
+  --fg-link: var(--complementary-foreground-link);
+  --fg-negative: var(--complementary-foreground-negative);
+  --fg-neutral: var(--complementary-foreground-neutral);
+  --fg-positive: var(--complementary-foreground-positive);
+  --focus: var(--complementary-decoration-focus);
+  --hover: var(--complementary-decoration-hover);
+}
+.cs-selection {
+  --bg: var(--selection-background-normal);
+  --bg-alt: var(--selection-background-alternate);
+  --fg: var(--selection-foreground-normal);
+  --fg-inactive: var(--selection-foreground-inactive);
+}
+
+/* Derived colors. Recomputed in every color-set scope because custom properties resolve where
+   they are declared. Formulas from breeze/kstyle/breezehelper.cpp (KColorUtils::mix = sRGB lerp). */
+:root, .cs-window, .cs-view, .cs-button, .cs-header, .cs-tooltip, .cs-complementary, .cs-selection, [data-scheme], .k-formcard, .k-formheader {
+  /* palette Highlight / HighlightedText (always the Selection set) */
+  --hl: var(--selection-background-normal);
+  --hl-fg: var(--selection-foreground-normal);
+  /* Helper::frameOutlineColor: mix(Window, WindowText, frameContrast) */
+  --outline: color-mix(in srgb, var(--bg), var(--fg) var(--frame-contrast));
+  /* Helper::separatorColor: same formula */
+  --separator: color-mix(in srgb, var(--bg), var(--fg) var(--frame-contrast));
+  /* Kirigami.Separator lerps in HSV; kit.js overrides this sRGB fallback per color set and scheme */
+  --k-separator: color-mix(in srgb, var(--bg), var(--fg) var(--frame-contrast));
+  /* Helper::frameBackgroundColor: mix(Window, Base, Blend_Value 0.3) */
+  --frame-bg: color-mix(in srgb, var(--window-background-normal), var(--view-background-normal) 30%);
+  /* Helper::checkBoxIndicatorColor: mix(Window, WindowText, 0.6) */
+  --indicator: color-mix(in srgb, var(--bg), var(--fg) 60%);
+  /* Helper::scrollBarHandleColor: WindowText @ 50% */
+  --scrollbar-handle: color-mix(in srgb, var(--fg) 50%, transparent);
+  /* Helper::shadowColor: black @ 0.125 */
+  --widget-shadow: rgb(0 0 0 / 0.125);
+  /* Hover / pressed fills of flat (tool) buttons: highlight @ Blend_Value 0.3 */
+  --hl-fill: color-mix(in srgb, var(--hl) 30%, transparent);
+  /* Kirigami.Theme.disabledTextColor approximation (ColorEffects:Disabled contrast 0.65) */
+  --fg-disabled: color-mix(in srgb, var(--fg) 35%, transparent);  /* = mix(fg, bg, 0.65): 168 on Window in systemsettings-home Reset, kmenuedit labels 165 */
+  /* Plasma style (libplasma/src/desktoptheme/breeze): popups/panel = Background @ 0.85 + blur */
+  --plasma-surface-opacity: 85%;
+  --plasma-surface: color-mix(in srgb, var(--window-background-normal) var(--plasma-surface-opacity), transparent);
+
+  color: var(--fg);
+}
+
+/* Icon recoloring: same classes Plasma's stylesheet injection uses (KIconLoader / Kirigami.Icon). */
+.k-icon .ColorScheme-Text { color: var(--icon-fg, var(--fg)) !important; }
+.k-icon .ColorScheme-Background { color: var(--bg) !important; }
+.k-icon .ColorScheme-ViewText { color: var(--icon-fg, var(--fg)) !important; }
+.k-icon .ColorScheme-ViewBackground { color: var(--view-background-normal) !important; }
+.k-icon .ColorScheme-ButtonText { color: var(--icon-fg, var(--fg)) !important; }
+.k-icon .ColorScheme-ButtonBackground { color: var(--button-background-normal) !important; }
+.k-icon .ColorScheme-Accent, .k-icon .ColorScheme-Highlight, .k-icon .ColorScheme-ButtonFocus, .k-icon .ColorScheme-ViewFocus { color: var(--hl) !important; }
+.k-icon .ColorScheme-HighlightedText { color: var(--hl-fg) !important; }
+.k-icon .ColorScheme-PositiveText { color: var(--fg-positive) !important; }
+.k-icon .ColorScheme-NeutralText { color: var(--fg-neutral) !important; }
+.k-icon .ColorScheme-NegativeText { color: var(--fg-negative) !important; }
+
+/* ---- Reset ---------------------------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--font-family);
+  font-size: round(var(--font-size), 1px);
+  line-height: var(--line-height);
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+.small { font-size: var(--font-size-small); }
+.dim { color: var(--fg-inactive); }
+.mono { font-family: var(--font-fixed); }
+.ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row { display: flex; align-items: center; }
+.col { display: flex; flex-direction: column; }
+.grow { flex: 1 1 auto; min-width: 0; min-height: 0; }
+.gap-s { gap: var(--k-small-spacing); }
+.gap-m { gap: var(--k-medium-spacing); }
+.gap-l { gap: var(--k-large-spacing); }
+
+/* Custom elements are inline by default */
+p-screen, p-panel, k-window { display: block; }
+k-icon { display: inline-flex; align-items: center; justify-content: center; flex: none; vertical-align: middle; }
+k-icon > svg, k-icon > img { display: block; }

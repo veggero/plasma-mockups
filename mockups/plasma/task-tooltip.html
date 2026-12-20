@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Task manager tooltip</title>
+<meta name="mockup-size" content="1280x800">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/plasma/taskmanager-tooltip.png">
+<link rel="stylesheet" href="../../kit/kit.css">
+<script type="module" src="../../kit/plasma.js"></script>
+</head><body>
+<!-- Hovering the Dolphin task: tooltip with the window preview -->
+<p-screen>
+  <k-embed src="../apps/dolphin/icons.html" x="0" y="0" w="640" h="754" tiled active="false"></k-embed>
+  <k-embed src="../apps/konsole/ls.html" x="640" y="0" w="640" h="754" tiled></k-embed>
+  <p-panel location="bottom" defloated clock="3:30 PM|12/11/26" tasks="plasmadiscover, org.kde.dolphin:running:hover, google-chrome, utilities-terminal:running:active"></p-panel>
+  <div class="task-tooltip p-surface" style="left: 0; bottom: 46px">
+    <div class="head">
+      <div class="col grow"><div class="k-heading l3">Dolphin</div><div class="sub">Home</div></div>
+      <span class="p-toolbutton icon-only"><k-icon name="window-close" size="22"></k-icon></span>
+    </div>
+    <div class="preview"><k-embed src="../apps/dolphin/icons.html" x="91" y="10" w="640" h="754" tiled scale="0.17"></k-embed></div>
+  </div>
+</p-screen>
+</body></html>

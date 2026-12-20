@@ -1,0 +1,58 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Gwenview: Browse mode</title>
+<meta name="mockup-size" content="1164x792">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/gwenview-browse.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="gwenview qtwidgets" title="pictures — Gwenview" icon="org.kde.gwenview" w="1100" h="728">
+  <div class="k-toolbar cs-header">
+    <span class="k-toolbutton icon-only"><k-icon name="go-home" size="22"></k-icon></span>
+    <span class="k-separator v"></span>
+    <span class="k-toolbutton checked"><k-icon name="view-list-icons" size="22"></k-icon>Browse</span>
+    <span class="k-toolbutton"><k-icon name="view-preview" size="22"></k-icon>View</span>
+    <span class="align"></span>
+    <span class="k-toolbutton icon-only"><k-icon name="go-previous" size="22"></k-icon></span>
+    <span class="k-toolbutton icon-only"><k-icon name="go-next" size="22"></k-icon></span>
+    <span class="k-toolbutton"><k-icon name="edit-image" size="22"></k-icon>Show Editing Tools</span>
+    <span class="k-toolbutton"><k-icon name="document-share" size="22"></k-icon>Share<span class="k-arrow-down menu-arrow"></span></span>
+    <span class="spacer"></span>
+    <span class="k-toolbutton icon-only"><k-icon name="view-fullscreen" size="22"></k-icon></span>
+    <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+  </div>
+  <div class="urlstrip">
+    <div class="urlnav">
+      <span class="home"><k-icon name="go-home" size="22"></k-icon></span>
+      <span class="crumb-arrow"><k-icon name="arrow-right" size="16"></k-icon></span>
+      <span>Home</span>
+      <span class="crumb-arrow"><k-icon name="arrow-right" size="16"></k-icon></span>
+      <span>samples</span>
+      <span class="crumb-arrow"><k-icon name="arrow-right" size="16"></k-icon></span>
+      <span><b>pictures</b></span>
+    </div>
+  </div>
+  <div class="thumbs">
+    <div class="thumb selected"><div class="frame"><div class="img photo aurora"></div></div><div class="name">aurora.jpg</div></div>
+    <div class="thumb"><div class="frame"><div class="img photo dusk"></div></div><div class="name">dusk.jpg</div></div>
+    <div class="thumb"><div class="frame"><div class="img photo forest"></div></div><div class="name">forest.jpg</div></div>
+    <div class="thumb"><div class="frame"><div class="img photo meadow"></div></div><div class="name">meadow.jpg</div></div>
+    <div class="thumb"><div class="frame"><div class="img photo ocean"></div></div><div class="name">ocean.jpg</div></div>
+    <div class="thumb"><div class="frame"><div class="img photo sunset"></div></div><div class="name">sunset.jpg</div></div>
+  </div>
+  <div class="gw-status">
+    <span class="k-button icon-only"><k-icon name="sidebar-expand-left" size="16"></k-icon></span>
+    <span class="k-button addfilter">Add Filter<span class="k-arrow-down"></span></span>
+    <span class="count">6 images</span>
+    <span class="zoom">
+      <span class="k-toolbutton icon-only small-btn"><k-icon name="zoom-out" size="16"></k-icon></span>
+      <span class="k-slider" style="--value:10.3%"><span class="handle"></span></span>
+      <span class="k-toolbutton icon-only small-btn"><k-icon name="zoom-in" size="16"></k-icon></span>
+    </span>
+  </div>
+</k-window>
+</div>
+</body></html>

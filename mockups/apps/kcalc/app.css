@@ -1,0 +1,18 @@
+/* KCalc (kcalc.ui, kcalcui.rc, kcalc_display*.cpp, kcalc_statusbar.cpp) in the default Simple mode */
+.kcalc .k-menubar { height: 31px; border-bottom: 1px solid var(--separator); padding: 0 1px; }
+/* MenuBarItem_MarginWidth 10 on each side (measured: "Edit" starts 22px after "File") */
+/* KCalcDisplayFrame: Base background; the input line (expression) is underlined, the result
+   display below it is empty until "=". Its lines are QFrame outlines in the Window palette (198 in the ref) */
+.kcalc { --kcalc-line: color-mix(in srgb, var(--window-background-normal), var(--window-foreground-normal) var(--frame-contrast)); }
+.kcalc .display { flex: none; height: 109px; display: flex; flex-direction: column; border-bottom: 1px solid var(--kcalc-line); }
+.kcalc .display .input { height: 47px; margin: 0 10px; padding: 0 5px 8px; display: flex; align-items: flex-end; justify-content: flex-end; border-bottom: 1px solid var(--kcalc-line); }
+.kcalc .display .result { flex: 1; }
+/* Button pads: numeric pad (4 columns) and the right pad, 54px Breeze push buttons */
+.kcalc .pads { flex: 1; min-height: 0; display: flex; gap: 12px; padding: 15px 11px 8px 9px; }
+.kcalc .pad { display: grid; grid-template-rows: repeat(5, 1fr); gap: 6px; }
+.kcalc .pad.numeric { width: 409px; grid-template-columns: repeat(4, 1fr); }
+.kcalc .pad.right { flex: 1; grid-template-columns: 1fr; }
+.kcalc .pad .k-button { height: auto; min-width: 0; padding: 0; }
+.kcalc .pad .tall { grid-row: span 2; }
+.kcalc .pad .wide { grid-column: span 2; }
+.kcalc .k-statusbar { min-height: 23px; height: 23px; border-top: 1px solid var(--outline); padding: 0 45px 0 0; justify-content: flex-end; }

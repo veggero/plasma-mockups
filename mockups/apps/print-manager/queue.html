@@ -1,0 +1,87 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Print Queue</title>
+<meta name="mockup-size" content="1054x800">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/print-manager-queue.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<!-- src/print-queue/qml/Main.qml + JobView.qml: Kirigami.ApplicationWindow (55x40 grid units),
+     non-modal GlobalDrawer (25 % wide) listing the printers, ScrollablePage with a CardsListView
+     of the jobs of the selected printer (filter "Active"). -->
+<k-window class="printqueue" title="Plasma Print Queue Manager" icon="printer" w="990" h="736">
+  <div class="body">
+    <aside class="drawer">
+      <div class="k-pageheader cs-header">
+        <span class="title">Printers</span>
+        <span class="k-toolbutton icon-only about"><k-icon name="help-about-symbolic" size="22"></k-icon></span>
+      </div>
+      <div class="printers cs-view">
+        <!-- the ActionToolBar beside the 75 %-wide IconTitleSubtitle only has room for its overflow button;
+             Pause goes into that menu -->
+        <div class="k-delegate printer">
+          <k-icon name="printer" size="32"></k-icon>
+          <div class="col grow"><span class="ellipsis">Epson ET-2850 Series</span><span class="sub ellipsis">Idle</span></div>
+          <span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="22"></k-icon></span>
+        </div>
+        <div class="k-delegate selected solid printer">
+          <k-icon name="printer" size="32"></k-icon>
+          <div class="col grow"><span class="ellipsis default">HP LaserJet Pro M404</span><span class="sub ellipsis">In use - 'Sending data to printer.'</span></div>
+          <span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="22"></k-icon></span>
+        </div>
+      </div>
+    </aside>
+    <main class="page">
+      <div class="k-pageheader cs-header">
+        <span class="title">Active Jobs [HP LaserJet Pro M404]</span>
+        <span class="k-toolbutton"><k-icon name="filter-symbolic" size="22"></k-icon>Filter Jobs<span class="k-arrow-down"></span></span>
+        <span class="k-toolbutton icon-only"><k-icon name="view-list-details-symbolic" size="22"></k-icon></span>
+        <span class="k-toolbutton icon-only"><k-icon name="dialog-cancel-symbolic" size="22"></k-icon></span>
+      </div>
+      <div class="jobs cs-view">
+        <div class="job cs-header">
+          <div class="jobhead"><k-icon name="draw-arrow-forward" size="32"></k-icon><span class="name">Quarterly report Q4 2026.pdf</span></div>
+          <div class="jobinfo">
+            <span class="span2">Status: -, Sending data to printer.</span>
+            <span class="faded">Created: 12/11/26 7:06 PM</span><span class="right">1.1 MiB</span>
+            <span class="span2">Processed: 12/11/26 7:06 PM</span>
+          </div>
+          <div class="jobactions">
+            <span class="k-toolbutton"><k-icon name="dialog-cancel-symbolic" size="22"></k-icon>Cancel</span>
+            <span class="k-toolbutton"><k-icon name="media-playback-paused-symbolic" size="22"></k-icon>Hold</span>
+            <span class="k-toolbutton"><k-icon name="transform-move-symbolic" size="22"></k-icon>Move</span>
+          </div>
+        </div>
+        <div class="job cs-header">
+          <div class="jobhead"><k-icon name="chronometer" size="32"></k-icon><span class="name">Boarding pass FLR–BRU.pdf</span></div>
+          <div class="jobinfo">
+            <span class="span2">Status: Pending</span>
+            <span class="faded">Created: 12/11/26 7:06 PM</span><span class="right">245.0 KiB</span>
+          </div>
+          <div class="jobactions">
+            <span class="k-toolbutton"><k-icon name="dialog-cancel-symbolic" size="22"></k-icon>Cancel</span>
+            <span class="k-toolbutton"><k-icon name="media-playback-paused-symbolic" size="22"></k-icon>Hold</span>
+            <span class="k-toolbutton"><k-icon name="transform-move-symbolic" size="22"></k-icon>Move</span>
+          </div>
+        </div>
+        <div class="job cs-header">
+          <div class="jobhead"><k-icon name="media-playback-pause" size="32"></k-icon><span class="name">Untitled 1 — Kate</span></div>
+          <div class="jobinfo">
+            <span class="span2">Status: On hold</span>
+            <span class="faded">Created: 12/11/26 7:06 PM</span><span class="right">31.0 KiB</span>
+          </div>
+          <div class="jobactions">
+            <span class="k-toolbutton"><k-icon name="dialog-cancel-symbolic" size="22"></k-icon>Cancel</span>
+            <span class="k-toolbutton"><k-icon name="media-playback-start-symbolic" size="22"></k-icon>Release</span>
+            <span class="k-toolbutton"><k-icon name="transform-move-symbolic" size="22"></k-icon>Move</span>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</k-window>
+</div>
+</body></html>

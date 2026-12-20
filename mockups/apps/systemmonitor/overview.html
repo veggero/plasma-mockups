@@ -1,0 +1,75 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>System Monitor: Overview</title>
+<meta name="mockup-size" content="1054x794">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/systemmonitor-overview.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window title="Overview — System Monitor" icon="utilities-system-monitor" w="990" h="730">
+  <div class="sm">
+    <aside class="drawer cs-view">
+      <div class="hdr cs-header">
+        <span class="k-toolbutton"><k-icon name="tools-symbolic" size="22"></k-icon>Tools<span class="k-arrow-down"></span></span>
+        <span class="grow"></span>
+        <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+      </div>
+      <div class="dlist">
+        <div class="act selected"><k-icon name="speedometer" size="22"></k-icon>Overview</div>
+        <div class="act"><k-icon name="applications-all-symbolic" size="22"></k-icon>Applications</div>
+        <div class="act"><k-icon name="office-chart-line" size="22"></k-icon>History</div>
+        <div class="act"><k-icon name="view-process-system" size="22"></k-icon>Processes</div>
+      </div>
+    </aside>
+    <div class="main">
+      <div class="hdr cs-header"><span class="title">Overview</span><span class="k-toolbutton"><k-icon name="document-edit" size="22"></k-icon>Edit Page</span></div>
+      <div class="page">
+        <div class="grid">
+          <div class="card cs-view">
+            <div class="face"><div class="ftitle">CPU</div><div class="pie"><svg viewBox="0 0 90 90"><circle class="bg" cx="45" cy="45" r="41"/><circle class="val" cx="45" cy="45" r="41" stroke-dasharray="188.1 257.6"/></svg><div class="label">73.0%</div></div></div>
+            <div class="k-separator v"></div>
+            <div class="face"><div class="ftitle">GPU</div><div class="pie"><svg viewBox="0 0 90 90"><circle class="bg" cx="45" cy="45" r="41"/><circle class="val" cx="45" cy="45" r="41" stroke-dasharray="54.1 257.6"/></svg><div class="label">21%</div></div></div>
+          </div>
+          <div class="card cs-view">
+            <div class="face"><div class="ftitle">Memory</div><div class="pie"><svg viewBox="0 0 90 90"><circle class="bg" cx="45" cy="45" r="41"/><circle class="val" cx="45" cy="45" r="41" stroke-dasharray="121.7 257.6"/></svg><div class="label"><span class="s">Used</span><span>13.8 GiB</span><span class="k-separator h"></span><span>29.2 GiB</span><span class="s">Total</span></div></div></div>
+            <div class="k-separator v"></div>
+            <div class="face"><div class="ftitle">Swap</div><div class="pie"><svg viewBox="0 0 90 90"><circle class="bg" cx="45" cy="45" r="41"/><circle class="val" cx="45" cy="45" r="41" stroke-dasharray="248.0 257.6"/></svg><div class="label"><span class="s">Used</span><span>7.7 GiB</span><span class="k-separator h"></span><span>8.0 GiB</span><span class="s">Total</span></div></div></div>
+          </div>
+          <div class="card cs-view">
+            <div class="face"><div class="ftitle">Disks</div><div class="hbar" style="--value:83.6%"></div><div class="kv"><span>Used</span><span>775.0 GiB</span></div></div>
+          </div>
+          <div class="card cs-view">
+            <div class="face"><div class="ftitle">Networks</div>
+              <div class="group">enel-WiFi_C4BAFFD1</div>
+              <div class="legend">
+                <span style="--c:var(--c1)">Download<b>0 B/s</b></span><span style="--c:var(--c2)">Upload<b>0 B/s</b></span>
+                <span style="--c:var(--c3)">IPv4<b>192.168.1.232</b></span><span style="--c:var(--c4)"><b>fe80::9bf:220c:b477:aa63</b></span>
+              </div>
+            </div>
+          </div>
+          <div class="card cs-view wide">
+            <div class="tface ov">
+              <div class="ttool">
+                <span class="ftitle">Applications</span>
+                <span class="k-textfield"><k-icon name="search" size="16"></k-icon><span class="grow"><span class="placeholder">Search…</span></span></span>
+                <span class="k-toolbutton disabled"><k-icon name="application-exit" size="22"></k-icon>Quit Application</span>
+                <span class="k-toolbutton"><k-icon name="documentinfo" size="22"></k-icon>Show Details Sidebar</span>
+                <span class="k-toolbutton icon-only"><k-icon name="overflow-menu" size="22"></k-icon></span>
+              </div>
+              <div class="thead"><span class="c1">Name</span><span class="c2">CPU</span><span class="c3 sorted">Memory<k-icon name="arrow-down" size="16"></k-icon></span><span class="c4">Read</span><span class="c5">Write</span></div>
+              <div class="tbody">
+                <div class="trow"><span class="c1 name"><k-icon name="preferences-system-services" size="22"></k-icon>Background Services</span><span class="c2"></span><span class="c3">300.0 MiB</span><span class="c4"></span><span class="c5"></span></div>
+                <div class="trow"><span class="c1 name"><k-icon name="blueman" size="22"></k-icon>Blueman Applet</span><span class="c2"></span><span class="c3">54.4 MiB</span><span class="c4"></span><span class="c5"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

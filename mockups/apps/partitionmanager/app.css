@@ -1,0 +1,73 @@
+/* KDE Partition Manager (partitionmanager/src/gui/mainwindowbase.ui, partitionmanagerwidgetbase.ui,
+ * kpmcore/src/gui/partwidget.cpp). Content colors: kpmcore/src/fs/filesystem.cpp defaultColorCode. */
+:root {
+  --pm-unknown: rgb(220 205 175);
+  --pm-ext4: rgb(143 170 210);
+  --pm-swap: rgb(155 155 130);
+  --pm-fat32: rgb(229 201 240);
+  --pm-ntfs: rgb(244 214 255);
+  --pm-btrfs: rgb(173 205 255);
+}
+
+/* Breeze paints menu bar + tool bars ("tools area") in the Header colors with a separator below */
+.pm .tools { background: var(--bg); border-bottom: 1px solid var(--separator); }
+.pm .k-toolbar { padding: 5px 6px 6px 7px; min-height: 45px; }
+.pm .k-toolbutton { height: 30px; }
+.pm .k-toolbutton.off { color: var(--fg-disabled); }
+.pm .k-toolbutton.off k-icon { opacity: .45; filter: grayscale(1); }
+/* dock titles: 30px + a 1px separator (Disabled separator color 214,215,217 measured) */
+.pm .k-docktitle { height: 31px; padding-left: 7px; padding-right: 4px; border-bottom-color: color-mix(in srgb, var(--bg), var(--fg) 12.5%); }
+.pm .k-docktitle .k-dockbutton.float { margin-right: 5px; }
+.pm .k-menubar { padding-left: 0; }
+
+.pm .main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.pm .upper { flex: 1; display: flex; min-height: 0; }
+
+.pm .dock { display: flex; flex-direction: column; min-height: 0; }
+.pm .list { flex: 1; min-height: 0; background: var(--bg); padding: 2px; overflow: hidden; }
+
+/* Devices dock: QListWidget, iconSize 32 */
+.pm .devices { width: 257px; flex: none; border-right: 1px solid var(--separator); }
+.pm .devices .dev { display: flex; align-items: center; gap: 6px; height: 40px; padding: 0 4px; white-space: nowrap; }
+
+/* Central widget: PartTableWidget (fixed 72px, border 3, spacing 2, min width 30) + QTreeWidget */
+.pm .center { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.pm .graph { height: 73px; flex: none; display: flex; gap: 2px; padding: 3px; }
+/* Each partition is a CE_PushButtonBevel in the file system color; used space is a darker(105)
+   bevel drawn over a lighter(120) one; the name and size are centered, black (white when selected) */
+.pm .part {
+  --base: var(--c);
+  --light: color-mix(in srgb, var(--base), white 20%);
+  --dark: color-mix(in srgb, var(--base), black 5%);
+  flex-basis: 0; min-width: 30px; position: relative; display: flex; align-items: center; justify-content: center;
+  border-radius: var(--button-radius); border: 1px solid color-mix(in srgb, var(--light), black 20%);
+  background: var(--light); box-shadow: 0 1px 0 var(--widget-shadow);
+  color: black; text-align: center; white-space: nowrap; overflow: hidden; line-height: 1.35;
+}
+.pm .part::before { content: ""; position: absolute; left: -1px; top: -1px; bottom: 0; width: var(--used); min-width: 8px; border-radius: var(--button-radius); border: 1px solid color-mix(in srgb, var(--dark), black 20%); background: var(--dark); }
+.pm .part.unalloc { background: var(--c); border-color: color-mix(in srgb, var(--c), black 20%); }
+.pm .part.unalloc::before { display: none; }
+.pm .part > span { position: relative; }
+/* narrow partitions don't get a label (text only when it fits inside the border) */
+.pm .part.narrow > span { visibility: hidden; }
+.pm .part.active { --base: color-mix(in srgb, var(--c), black 47%); border-color: var(--hl); color: white; } /* activeColor(): darker(190) */
+.pm .part.active::before { border-color: var(--hl); }
+
+.pm .tree { flex: 1; min-height: 0; background: var(--bg); border-top: 1px solid var(--outline); display: flex; flex-direction: column; }
+.pm .tree .k-header { background: var(--bg); }
+.pm .tree .k-header > span { flex: none; }
+.pm .tree .rows .r { justify-content: flex-end; text-align: right; }
+.pm .rows > .row { display: flex; align-items: center; height: 36px; white-space: nowrap; border-radius: 0; }
+.pm .rows > .row:nth-child(even) { background: var(--bg-alt); }
+.pm .rows > .row.selected.solid { background: var(--hl); }
+.pm .rows > .row > span { display: flex; align-items: center; gap: 6px; padding: 0 var(--breeze-header-margin-width); overflow: hidden; flex: none; }
+.pm .rows > .row.dev > span { font-weight: 700; }
+.pm .fs { width: 14px; height: 14px; flex: none; background: var(--c); border: 1px solid black; display: inline-block; }
+
+/* Pending Operations dock (bottom area spans the whole width) */
+.pm .ops .k-docktitle { height: 30px; }
+.pm .ops { height: 223px; flex: none; border-top: 1px solid var(--separator); }
+.pm .ops .op { display: flex; align-items: center; gap: 6px; height: 24px; padding: 0 4px; white-space: nowrap; }
+.pm .k-statusbar { border-top: 1px solid var(--outline); min-height: 23px; padding-left: 2px; }
+/* QTreeWidget elides long cells (Qt::ElideRight) */
+.pm .rows > .row > span.el { display: block; line-height: 36px; text-overflow: ellipsis; }

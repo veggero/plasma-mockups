@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Add Widgets</title>
+<meta name="mockup-size" content="1280x800">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/plasma/widget-explorer.png">
+<link rel="stylesheet" href="../../kit/kit.css">
+<script type="module" src="../../kit/plasma.js"></script>
+</head><body>
+<!-- Edit mode with the widget explorer open (plasma-desktop explorer/WidgetExplorer.qml,
+     AppletDelegate.qml; views/Desktop.qml: the side panel takes the screen's left edge and the
+     desktop is zoomed by 0.95 into the rest). Previews are the applets' theme icons
+     (PlasmaAppletItemModel: the icon named after the plugin id, else the metadata icon). -->
+<p-screen class="editing" watermark>
+  <div class="editmode-card" style="left:518px;top:114px;width:743px">
+    <div class="toolbar">
+      <span class="p-toolbutton"><k-icon name="view-group-symbolic" size="22"></k-icon>Add or Manage Widgets…</span>
+      <span class="p-toolbutton"><k-icon name="list-add" size="22"></k-icon>Add Panel<k-icon name="plasma-arrows-down" size="16"></k-icon></span>
+      <span class="p-toolbutton"><k-icon name="configure-symbolic" size="22"></k-icon>Manage Desktops and Panels…</span>
+      <span class="grow"></span>
+      <span class="p-toolbutton"><k-icon name="dialog-ok-symbolic" size="22"></k-icon>Exit Edit Mode</span>
+    </div>
+    <div class="editmode-desktop" style="height:464px"></div>
+  </div>
+
+  <div class="widget-explorer p-surface">
+    <div class="p-heading">
+      <div class="row1"><span class="k-heading l1 title">Widgets</span><span class="p-toolbutton"><k-icon name="get-hot-new-stuff" size="22"></k-icon>Get New…</span><span class="p-toolbutton icon-only"><k-icon name="window-close" size="22"></k-icon></span></div>
+      <div class="row2"><span class="p-textfield focus"><k-icon name="search" size="16"></k-icon><span class="placeholder">Search…</span></span><span class="p-toolbutton"><k-icon name="view-filter" size="22"></k-icon>All Widgets<k-icon name="plasma-arrows-down" size="16"></k-icon></span></div>
+    </div>
+    <div class="grid">
+      <div class="w selected"><k-icon name="org.kde.plasma.activitybar" size="128"></k-icon><span class="name">Activity Bar</span><span class="desc">Tab bar to switch activities</span></div>
+      <div class="w"><k-icon name="org.kde.plasma.pager" size="128"></k-icon><span class="name">Activity Pager</span><span class="desc">Switch between activities</span></div>
+      <div class="w"><k-icon name="org.kde.plasma.analogclock" size="128"></k-icon><span class="name">Analog Clock</span><span class="desc">A clock with hands</span></div>
+      <div class="w"><k-icon name="org.kde.plasma.kickerdash" size="128"></k-icon><span class="name">Application Dashboard</span><span class="desc">A fullscreen application launcher</span></div>
+      <div class="w"><k-icon name="org.kde.plasma.kickoff" size="128"></k-icon><span class="name">Application Launcher</span><span class="desc">Launcher to start applications</span></div>
+      <div class="w"><k-icon name="org.kde.plasma.kicker" size="128"></k-icon><span class="name">Application Menu</span><span class="desc">A launcher based on cascading popup menus</span></div>
+      <div class="w"><k-icon name="org.kde.plasma.volume" size="128"></k-icon><span class="name">Audio Volume</span><span class="desc">Adjust the volume of devices and applications</span></div>
+      <div class="w"><k-icon name="kup" size="128"></k-icon><span class="name">Backup Status</span><span class="desc">Displays status of backup</span></div>
+      <div class="w"><k-icon name="org.kde.plasma.binaryclock" size="128"></k-icon><span class="name">Binary Clock</span><span class="desc">Time displayed in binary format</span></div>
+    </div>
+    <div class="p-scrollbar"><span class="handle"></span></div>
+  </div>
+  <p-panel floating editing edithover="showdesktop" clock="3:31 PM|12/11/26"></p-panel>
+</p-screen>
+</body></html>

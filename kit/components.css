@@ -1,0 +1,632 @@
+/* Components: Breeze widgets (QtWidgets and qqc2-desktop-style look the same, both paint with
+ * the Breeze QStyle), Kirigami controls, and the Breeze window decoration.
+ * Every size comes from a token; see kit/tokens/generated.css for the source of each. */
+
+/* ---- Window decoration (breeze/kdecoration) --------------------------------------------- */
+:root {
+  /* KDecoration gridUnit = height of 'M' in the title font, rounded up to even: 10 for Noto Sans 10
+     (kdecoration/src/decorationsettings.cpp); smallSpacing = max(2, gridUnit/4) = 2.
+     Measured on master: title bar 28px, buttons 20px every 24px. */
+  --deco-grid-unit: 10px;
+  --deco-small-spacing: 2px;
+  --deco-button-size: calc(var(--deco-grid-unit) * 2);                /* ButtonDefault */
+  --titlebar-height: calc(var(--deco-button-size) + var(--deco-small-spacing) * (var(--deco-title-bar-top-margin) + var(--deco-title-bar-bottom-margin)));
+  --window-radius: calc(var(--deco-small-spacing) * var(--deco-frame-frame-radius));
+  /* ShadowLarge: (0,12) + {r48 a.8} + {(0,-6) r24 a.2}; tuned to look like the real one */
+  --window-shadow: 0 12px 42px rgb(0 0 0 / 0.30), 0 4px 14px rgb(0 0 0 / 0.14);
+  --window-shadow-inactive: 0 10px 34px rgb(0 0 0 / 0.20), 0 3px 10px rgb(0 0 0 / 0.08);
+  /* Breeze draws a thin outline around windows: frame color mixed toward the text color */
+  --window-outline: color-mix(in srgb, var(--header-background-normal), var(--header-foreground-normal) 20%);
+}
+.k-window {
+  display: flex; flex-direction: column;
+  border-radius: var(--window-radius);
+  box-shadow: 0 0 0 1px var(--window-outline), var(--window-shadow);
+  background: var(--window-background-normal);
+  color: var(--window-foreground-normal);
+  overflow: hidden;
+}
+.k-window.inactive { box-shadow: 0 0 0 1px var(--window-outline), var(--window-shadow-inactive); }
+.k-window.maximized { border-radius: 0; box-shadow: none; }
+/* quick-tiled: square corners, outline and shadow stay (breezedecoration.cpp isTiled) */
+.k-window.tiled { border-radius: 0; }
+.k-titlebar {
+  order: -1;
+  flex: 0 0 var(--titlebar-height);
+  display: flex; align-items: center;
+  padding: 0 calc(var(--deco-small-spacing) * var(--deco-title-bar-side-margin));
+  /* Breeze uses the Header color set for the title bar when the scheme has one (BreezeLight/Dark do),
+     so the title bar and the app's toolbar look like one surface */
+  background: var(--header-background-normal);
+  color: var(--header-foreground-normal);
+  position: relative;
+}
+.k-window.inactive .k-titlebar { background: var(--header-inactive-background-normal); color: var(--header-foreground-inactive); }
+.k-titlebar-right { margin-left: auto; }
+.k-titlebar-left, .k-titlebar-right { display: flex; align-items: center; gap: calc(var(--deco-small-spacing) * var(--deco-title-bar-button-spacing)); z-index: 1; }
+.k-titlebar-caption {
+  /* AlignCenterFullWidth: centered on the whole title bar */
+  position: absolute; left: calc(var(--deco-button-size) * 3 + 16px); right: calc(var(--deco-button-size) * 3 + 16px);
+  text-align: center;
+}
+.k-deco-button {
+  width: var(--deco-button-size); height: var(--deco-button-size);
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.k-deco-button:not(.appicon) svg {
+  /* glyph canvas is 18 of 20 units of the button width */
+  width: calc(var(--deco-button-size) * 0.9); height: calc(var(--deco-button-size) * 0.9);
+  fill: none; stroke: currentColor; stroke-width: 1.05; stroke-linecap: round; stroke-linejoin: miter;
+  border-radius: 50%;
+}
+.k-deco-button.hover svg { background: currentColor; }
+.k-deco-button.hover svg path { stroke: var(--wm-active-background); }
+.k-deco-button.close.hover svg { background: color-mix(in srgb, var(--window-foreground-negative), white 30%); }
+.k-window-body { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; position: relative; }
+
+/* ---- Push button (Helper::renderButtonFrame) ------------------------------------------- */
+:root {
+  --button-height: calc(var(--line-height) + 2 * var(--breeze-button-margin-width) + 2px);
+  --button-radius: var(--breeze-frame-frame-radius);
+}
+.k-button {
+  --bg: var(--button-background-normal);
+  --fg: var(--button-foreground-normal);
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: var(--breeze-button-item-spacing);
+  min-width: var(--breeze-button-min-width);
+  height: var(--button-height);
+  padding: 0 calc(var(--breeze-button-margin-width) + 2px);
+  border-radius: var(--button-radius);
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid color-mix(in srgb, var(--bg), var(--fg) var(--frame-contrast));
+  box-shadow: 0 1px 0 var(--widget-shadow);
+  white-space: nowrap;
+  flex: none;
+}
+.k-button.icon-only { min-width: 0; width: var(--button-height); padding: 0; }
+.k-button.hover, .k-button.focus { border-color: var(--hl); }
+.k-button.down { background: color-mix(in srgb, var(--bg), var(--hl) 30%); border-color: var(--hl); box-shadow: none; }
+.k-button.checked { background: color-mix(in srgb, var(--bg), var(--fg) 12.5%); box-shadow: none; }
+.k-button.default { background: color-mix(in srgb, var(--bg), var(--hl) 20%); border-color: color-mix(in srgb, var(--hl), color-mix(in srgb, var(--bg), var(--fg) var(--frame-contrast)) 50%); }
+/* Disabled palette (BreezeLight/Dark [ColorEffects:Disabled]: IntensityEffect Darken 0.1 = luma x 0.9 in linear
+   light, ContrastAmount 0.65): Button 252 -> 240, frame = mix(that, disabled text, frameContrast) = 226
+   (systemsettings-home Reset/Apply, ktorrent) */
+.k-button.disabled, .k-button[disabled] { --bg: color-mix(in srgb-linear, var(--button-background-normal) 90%, black); color: var(--fg-disabled); border-color: color-mix(in srgb, var(--bg), var(--button-foreground-normal) 7%); box-shadow: none; }
+
+/* Flat tool button (flat: no frame unless hovered/checked/down) */
+.k-toolbutton {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: var(--breeze-tool-button-item-spacing);
+  height: calc(var(--k-icon-small-medium) + 2 * var(--breeze-tool-button-margin-width) - 2px);
+  min-width: calc(var(--k-icon-small-medium) + 2 * var(--breeze-tool-button-margin-width) - 2px);
+  padding: 0 var(--breeze-tool-button-margin-width);
+  border-radius: var(--button-radius);
+  border: 1px solid transparent;
+  white-space: nowrap; flex: none;
+}
+.k-toolbutton.icon-only { padding: 0; }
+/* QtWidgets QToolButton with text (k-window class "qtwidgets"): QToolButton::sizeHint adds two space advances
+   (3px each at 13px) to the text and Breeze centres the contents, so 6 + 3 = 9px from the widget edge to the
+   contents, 8px from the frame Breeze draws 1px inside it (the .k-toolbutton box; .k-toolbar's 2px gap is the two
+   insets). qtbase qtoolbutton.cpp sizeHint, breezestyle.cpp drawToolButtonLabelControl. Kirigami/QQC2 don't. */
+.qtwidgets .k-toolbutton:not(.icon-only) { padding: 0 calc(var(--breeze-tool-button-margin-width) + 1px); }
+.k-toolbutton.hover { border-color: var(--hl); background: color-mix(in srgb, var(--hl) 0%, transparent); }
+.k-toolbutton.down { background: var(--hl-fill); border-color: var(--hl); }
+.k-toolbutton.checked { background: color-mix(in srgb, var(--fg) 12.5%, transparent); }  /* Breeze fills checked tool buttons, no frame */
+.k-toolbutton.disabled { color: var(--fg-disabled); }
+.k-toolbutton .menu-arrow { margin-left: 2px; }  /* full ArrowSize (10px) like other Breeze arrows: gwenview-browse.png Share 538-547 */
+/* .popup: delayed menu (QToolButton::DelayedPopup, e.g. Back/Forward history): a SmallArrowSize down arrow 4px/3px in
+   from the bottom-right corner, no extra width (Style::toolButtonSubControlRect InlineSmall), in arrowColor(WindowText) */
+.k-toolbutton.popup { position: relative; }
+.k-toolbutton.popup::after { content: ""; position: absolute; right: 3px; bottom: 2px; width: 5px; height: 5px; background: color-mix(in srgb, currentColor 85%, var(--bg));
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 5 5'%3E%3Cpath d='M.5 1.5 2.5 3.5 4.5 1.5' fill='none' stroke='black' stroke-width='1.001'/%3E%3C/svg%3E"); }
+
+/* ---- Text fields / search fields (LineEdit_FrameWidth 6) ------------------------------------ */
+.k-textfield {
+  display: inline-flex; align-items: center; gap: var(--k-small-spacing);
+  height: calc(var(--line-height) + 2 * var(--breeze-line-edit-frame-width) + 2px);
+  padding: 0 var(--breeze-line-edit-frame-width);
+  border-radius: var(--breeze-frame-frame-radius);
+  background: var(--view-background-normal);
+  color: var(--view-foreground-normal);
+  border: 1px solid color-mix(in srgb, var(--bg), var(--fg) var(--frame-contrast));
+  min-width: 0;
+}
+.k-textfield.focus { border-color: var(--hl); }  /* Breeze line edit focus: 1px focus-color frame only (refs: systemsettings, discover, systemmonitor, kmenuedit) */
+.k-textfield .placeholder { color: var(--view-foreground-inactive); }
+.k-textfield > .grow { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.k-textfield .caret { display: inline-block; width: 1px; height: 1.1em; background: var(--view-foreground-normal); vertical-align: middle; margin-left: 1px; }
+
+/* ---- Combo box ------------------------------------------------------------------------------- */
+.k-combobox {
+  display: inline-flex; align-items: center; gap: var(--k-small-spacing);
+  height: var(--button-height);
+  padding: 0 var(--breeze-combo-box-frame-width) 0 calc(var(--breeze-combo-box-frame-width) + 2px);
+  border-radius: var(--button-radius);
+  background: var(--button-background-normal);
+  color: var(--button-foreground-normal);
+  border: 1px solid color-mix(in srgb, var(--button-background-normal), var(--button-foreground-normal) var(--frame-contrast));
+  box-shadow: 0 1px 0 var(--widget-shadow);
+  white-space: nowrap;
+}
+.k-combobox > .label { flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; }
+.k-arrow-down { width: var(--breeze-arrow-size); height: var(--breeze-arrow-size); flex: none; }
+/* Helper::renderArrow (ArrowSize 10, ArrowDown): (0.5,3.5)-(5,8)-(9.5,3.5), pen PenWidth::Symbol 1.001 */
+.k-arrow-down::before { content: ""; display: block; width: 100%; height: 100%; background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M.5 3.5 5 8 9.5 3.5' fill='none' stroke='black' stroke-width='1.001'/%3E%3C/svg%3E") center/100% no-repeat; }
+
+/* ---- Spin box -------------------------------------------------------------------------------- */
+.k-spinbox { display: inline-flex; align-items: center; height: calc(var(--line-height) + 2 * var(--breeze-spin-box-frame-width) + 2px); border-radius: var(--breeze-frame-frame-radius); background: var(--view-background-normal); color: var(--view-foreground-normal); border: 1px solid color-mix(in srgb, var(--bg), var(--fg) var(--frame-contrast)); padding-left: var(--breeze-spin-box-frame-width); }
+/* Up/down arrows stacked in a SpinBox_ArrowButtonWidth square at the right, Frame_FrameWidth in (Style::subControlRect
+   SC_SpinBoxUp/Down), each Helper::renderArrow at ArrowSize in arrowColor = mix(Text, Base, 0.15); QQC2 SpinBox
+   draws the same QStyle control. */
+.k-spinbox .arrows { display: flex; flex-direction: column; flex: none; margin-left: auto; width: var(--breeze-spin-box-arrow-button-width); height: var(--breeze-spin-box-arrow-button-width); margin-right: calc(var(--breeze-frame-frame-width) - 1px); }
+.k-spinbox .arrows > span { flex: 1; font-size: 0; background: color-mix(in srgb, currentColor 85%, var(--view-background-normal));
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M.5 6.5 5 2 9.5 6.5' fill='none' stroke='black' stroke-width='1.001'/%3E%3C/svg%3E") center / var(--breeze-arrow-size) no-repeat; }
+.k-spinbox .arrows > span:last-child { mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M.5 3.5 5 8 9.5 3.5' fill='none' stroke='black' stroke-width='1.001'/%3E%3C/svg%3E"); }
+
+/* ---- Check box / radio / switch (CheckBox_Size 20, radius 4) --------------------------------- */
+.k-check, .k-radio {
+  position: relative;
+  display: inline-flex; align-items: center; gap: calc(var(--breeze-check-box-item-spacing) + 2px);
+}
+/* Helper::renderCheckBoxBackground: Button background, 1px separator-color frame, radius 4; when
+   checked a highlight @ Blend_Value overlay and a highlight frame. Mark in the Text color. */
+.k-check::before, .k-radio::before {
+  content: ""; flex: none;
+  width: calc(var(--breeze-check-box-size) - 4px); height: calc(var(--breeze-check-box-size) - 4px);
+  margin: 2px;
+  border: 1px solid var(--separator);
+  border-radius: var(--breeze-check-box-radius);
+  background: var(--button-background-normal);
+}
+.k-radio::before { border-radius: 50%; }
+.k-check.on::before, .k-check.partial::before, .k-radio.on::before {
+  background: color-mix(in srgb, var(--button-background-normal), var(--hl) calc(var(--breeze-blend-value) * 100%));
+  border-color: var(--hl);
+}
+.k-check.on::after, .k-check.partial::after, .k-radio.on::after {
+  content: ""; position: absolute; left: 2px; top: 50%; transform: translateY(-50%);
+  width: calc(var(--breeze-check-box-size) - 4px); height: calc(var(--breeze-check-box-size) - 4px);
+  background: var(--view-foreground-normal);
+}
+/* Helper::renderCheckBox: path (4,8)-(7,11)-(12.5,5.5) in the 16px frame, pen 2px, miter join */
+.k-check.on::after { mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8 7 11 12.5 5.5' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E") center/100% no-repeat; }
+/* partial: three 2x2 dots 4px apart */
+.k-check.partial::after { mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 7h2v2H3zM7 7h2v2H7zM11 7h2v2h-2z'/%3E%3C/svg%3E") center/100% no-repeat; }
+/* Helper::renderRadioButton: dot radius (18 - 12) / 2 = 3 */
+.k-radio.on::after { mask: radial-gradient(circle, black 0 2.6px, transparent 3.2px); }
+.k-check.notext, .k-radio.notext { gap: 0; }
+
+/* Switch: qqc2-desktop-style SwitchIndicator.qml (Button colors): 2x1 gridUnits; track inset
+   floor(h/6) top and bottom, radius h/2, bg tinted 10% with text, 1px border (highlight when on,
+   else mix(bg, text, frameContrast)); highlight @ 0.5 fill from the left up to the handle's right
+   edge; full-height round handle in bg with a mix(bg, text, frameContrast) border. */
+.k-switch { display: inline-flex; align-items: center; gap: var(--k-small-spacing); position: relative;
+  --sw-h: var(--k-grid-unit); --sw-inset: calc(var(--sw-h) / 6); /* floor(18 / 6) = 3 */
+  --sw-border: color-mix(in srgb, var(--button-background-normal), var(--button-foreground-normal) var(--frame-contrast));
+  --sw-fill: var(--sw-h); }
+.k-switch::before {
+  content: ""; flex: none; box-sizing: border-box;
+  width: calc(var(--sw-h) * 2); height: calc(var(--sw-h) - 2 * var(--sw-inset)); margin: var(--sw-inset) 0;
+  border-radius: 999px; border: 1px solid var(--sw-border);
+  background: linear-gradient(color-mix(in srgb, var(--hl) 50%, transparent), color-mix(in srgb, var(--hl) 50%, transparent)) 0 0 / var(--sw-fill) 100% no-repeat border-box,
+              color-mix(in srgb, var(--button-background-normal) 90%, var(--button-foreground-normal));
+}
+.k-switch::after {
+  content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%); box-sizing: border-box;
+  width: var(--sw-h); height: var(--sw-h); border-radius: 50%;
+  background: var(--button-background-normal); border: 1px solid var(--sw-border);
+}
+.k-switch.on { --sw-fill: 100%; }
+.k-switch.on::before { border-color: var(--hl); }
+.k-switch.on::after { left: var(--sw-h); }
+
+/* ---- Slider (groove 6, handle 20) --------------------------------------------------------------- */
+.k-slider { --value: 50%; position: relative; height: var(--breeze-slider-control-thickness); display: flex; align-items: center; min-width: 60px; }
+.k-slider::before { content: ""; position: absolute; left: 0; right: 0; height: var(--breeze-slider-groove-thickness); border-radius: 999px; background: color-mix(in srgb, var(--fg) 20%, transparent); }
+.k-slider::after { content: ""; position: absolute; left: 0; width: var(--value); height: var(--breeze-slider-groove-thickness); border-radius: 999px; background: var(--hl); }
+/* QStyle sliders (Breeze Helper::renderSliderGroove): brush = Window overlaid with the groove colour at 0.7,
+   1px pen of that colour at frameContrast alpha; the groove colour is WindowText at 0.2 (empty part) or Highlight
+   (filled part). The groove is inset by PM_DefaultFrameWidth (2px) and filled up to the handle centre.
+   Measured in reference/apps/kdenlive-main-light.png (210,211,213 / 114,194,235). Plasma sliders
+   (SVG theme) keep the plain look above. */
+k-window .k-slider::before { left: 2px; right: 2px; background: color-mix(in srgb, var(--bg), var(--fg) 14%); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fg) 13%, transparent); }
+k-window .k-slider::after { left: 2px; max-width: calc(100% - 12px); background: color-mix(in srgb, var(--bg), var(--hl) 70%); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--hl) 20%, transparent); }
+.k-slider > .handle {
+  /* travels inside the slider: x = value * (width - 20); Helper::renderSliderHandle draws the circle 1px
+     inside the 20px handle rect, so it is 18px (translate is relative to its own 18px: 20/18 = 1.1111) */
+  position: absolute; left: var(--value); transform: translateX(calc(-1.1111 * var(--value))); z-index: 1;
+  width: calc(var(--breeze-slider-control-thickness) - 2px); height: calc(var(--breeze-slider-control-thickness) - 2px); margin: 1px;
+  border-radius: 50%; background: var(--button-background-normal);
+  border: 1px solid color-mix(in srgb, var(--button-background-normal), var(--button-foreground-normal) var(--frame-contrast));
+  box-shadow: 0 1px 0 var(--widget-shadow);
+}
+
+/* .ticks: tick marks below (Style::drawSliderComplexControl, QSlider::TicksBelow; qqc2-desktop-style
+   Slider with a stepSize). Slider_TickLength + 1px long, Slider_TickMarginWidth below the groove, one per
+   step centered on the handle positions (half a handle in from each end); separatorColor, Highlight up to
+   the value (.on). The control grows by sliderTickMarksLength() = 8 + 2 + (6 - 20) / 2 = 3px.
+   <span class="k-slider ticks"><span class="handle"></span><span class="tickmarks"><i class="on"></i><i></i>…</span></span> */
+.k-slider.ticks { --groove-top: calc((var(--breeze-slider-control-thickness) - var(--breeze-slider-groove-thickness)) / 2); height: calc(var(--breeze-slider-control-thickness) + var(--breeze-slider-tick-margin-width) + var(--breeze-slider-tick-length) - var(--groove-top)); align-items: flex-start; }
+.k-slider.ticks::before, .k-slider.ticks::after { top: var(--groove-top); }
+.k-slider.ticks > .handle { top: 0; }
+.k-slider > .tickmarks {
+  position: absolute; left: calc(var(--breeze-slider-control-thickness) / 2); right: calc(var(--breeze-slider-control-thickness) / 2 - 1px);
+  top: calc(var(--groove-top) + var(--breeze-slider-groove-thickness) + var(--breeze-slider-tick-margin-width) - 1px);
+  height: calc(var(--breeze-slider-tick-length) + 1px);
+  display: flex; justify-content: space-between;
+}
+.k-slider > .tickmarks > i { width: 1px; height: 100%; background: var(--separator); }
+.k-slider > .tickmarks > i.on { background: var(--hl); }
+
+/* ---- Progress bar (thickness 6) ---------------------------------------------------------------- */
+/* Breeze renderProgressBarGroove: opaque fill = Window overlaid with color@0.7 alpha, 1px pen = color@frameContrast alpha
+   (groove color = WindowText@0.2, contents = Highlight) */
+.k-progress { --value: 40%; height: var(--breeze-progress-bar-thickness); border-radius: 999px; box-sizing: border-box; background: color-mix(in srgb, var(--bg), var(--fg) 14%); border: 1px solid color-mix(in srgb, var(--fg) var(--frame-contrast), transparent); position: relative; }
+.k-progress::after { content: ""; position: absolute; inset: -1px auto -1px -1px; width: max(var(--breeze-progress-bar-thickness), calc(var(--value) + 2px)); box-sizing: border-box; background: color-mix(in srgb, var(--bg), var(--hl) 70%); border: 1px solid color-mix(in srgb, var(--hl) var(--frame-contrast), transparent); border-radius: 999px; }
+.k-progress[style*="--value:0%"]::after, .k-progress[style*="--value: 0%"]::after { display: none; }
+
+/* ---- Scroll bar (Breeze: 8px slider, appears on hover in 6.x) ------------------------------- */
+.k-scrollbar { width: var(--breeze-scroll-bar-extend); position: relative; flex: none; }
+.k-scrollbar > .handle { position: absolute; left: 50%; transform: translateX(-50%); width: 3px; border-radius: 999px; background: var(--scrollbar-handle); top: var(--top, 4px); height: var(--len, 40%); }
+.k-scrollbar.hover > .handle { width: var(--breeze-scroll-bar-slider-width); }
+/* .shown: always visible (QtWidgets, or qqc2-desktop-style in mouse mode when the view scrolls).
+   Style::drawScrollBarComplexControl: Text @ frameIntensityBias line on the leading edge;
+   Helper::renderScrollBarHandle: 8px handle = Window + WindowText @ 0.5 x 0.7 (groove not hovered) x 0.5,
+   1px outline (measured 27% on master); top/bottom ScrollBar_NoButtonHeight */
+.k-scrollbar.shown { border-left: 1px solid var(--separator); }
+.k-scrollbar.shown > .handle {
+  left: calc((var(--breeze-scroll-bar-extend) - var(--breeze-scroll-bar-slider-width) - 1px) / 2); transform: none;
+  width: var(--breeze-scroll-bar-slider-width); top: var(--top, var(--breeze-scroll-bar-no-button-height));
+  background: color-mix(in srgb, var(--bg), var(--fg) 17.5%); border: 1px solid color-mix(in srgb, var(--bg), var(--fg) 27%);
+}
+
+/* ---- Frames, separators, group boxes ------------------------------------------------------------ */
+.k-frame { border: 1px solid var(--outline); border-radius: var(--breeze-frame-frame-radius); background: var(--frame-bg); }
+/* QGroupBox (Style::groupBoxSubControlRect, drawGroupBoxComplexControl): the frame (frame background, outline,
+   Frame_FrameRadius) is the whole box; the title (or check box + title) sits centred inside it, GroupBox_TitleMarginWidth
+   below the Frame_FrameWidth inset, the contents another TitleMarginWidth + Layout_ChildMarginWidth below the title. */
+.k-groupbox { display: flex; flex-direction: column; gap: var(--breeze-layout-default-spacing); background: var(--frame-bg); border: 1px solid var(--outline); border-radius: var(--breeze-frame-frame-radius);
+  padding: 0 calc(var(--breeze-frame-frame-width) + var(--breeze-layout-child-margin-width) - 1px) calc(var(--breeze-frame-frame-width) + var(--breeze-layout-child-margin-width) - 1px); }
+.k-groupbox > .title { align-self: center; margin: calc(var(--breeze-frame-frame-width) + var(--breeze-group-box-title-margin-width) - 1px) 0 var(--breeze-group-box-title-margin-width); }
+.k-separator { flex: none; background: var(--separator); }
+.k-separator.h { height: 1px; align-self: stretch; }
+.k-separator.v { width: 1px; align-self: stretch; }
+
+/* ---- Tabs (QTabBar, Breeze 6 "document" tabs) ------------------------------------------------ */
+.k-tabbar { display: flex; align-items: stretch; height: var(--breeze-tab-bar-tab-min-height); }
+.k-tab { display: flex; align-items: center; gap: var(--breeze-tab-bar-tab-item-spacing); padding: 0 var(--breeze-tab-bar-tab-margin-width); min-width: var(--breeze-tab-bar-tab-min-width); position: relative; }
+.k-tab.active::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: var(--breeze-tab-bar-active-effect-size); background: var(--hl); }
+.k-tab + .k-tab::before { content: ""; position: absolute; left: 0; top: 8px; bottom: 8px; width: 1px; background: var(--separator); }
+.k-tab.active + .k-tab::before, .k-tab.active::before { display: none; }
+/* Base line under document-mode tab bars (Style::drawFrameTabBarBasePrimitive: frameOutlineColor) */
+.k-tabbar.document, .k-tabbar.static { position: relative; flex: none; }
+.k-tabbar.document::after, .k-tabbar.static::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--outline); }
+/* .document: closable/movable document-mode tabs (Helper::renderTabBarTab). Unselected tabs: Window.darker(120),
+   only the bar's outer corners rounded; the selected one: Window, frame outline, rounded top, a
+   TabBar_ActiveEffectSize Highlight strip; its neighbours run Frame_FrameRadius under it and every tab
+   reaches 1px further down, so the selected tab covers the base line. Tabs are TabBar_TabMinHeight + 1px. */
+.k-tabbar.document { align-items: flex-end; height: calc(var(--breeze-tab-bar-tab-min-height) + 1px); }
+.k-tabbar.document > .k-tab { flex: none; height: calc(100% - 1px); white-space: nowrap; background: color-mix(in srgb, var(--window-background-normal) 83.333%, black); }
+.k-tabbar.document > .k-tab::before { display: none; }
+.k-tabbar.document > .k-tab:first-child { border-top-left-radius: var(--breeze-frame-frame-radius); }
+.k-tabbar.document > .k-tab:last-child, .k-tabbar.document > .k-tab.last { border-top-right-radius: var(--breeze-frame-frame-radius); }
+.k-tabbar.document > .k-tab.active {
+  height: 100%; z-index: 1; background: var(--window-background-normal);
+  border: 1px solid var(--outline); border-bottom: 0; border-radius: var(--breeze-frame-frame-radius) var(--breeze-frame-frame-radius) 0 0;
+  /* the left neighbour ends where the selected tab starts (kate-editor.png: 101-213 | 214-333, content unchanged) */
+  margin: 0 calc(-1 * var(--breeze-frame-frame-radius)) 0 0; padding: 0 calc(var(--breeze-tab-bar-tab-margin-width) + var(--breeze-frame-frame-radius) - 1px) 0 calc(var(--breeze-tab-bar-tab-margin-width) - 1px);
+}
+.k-tabbar.document > .k-tab.active:first-child { margin-left: 0; padding-left: calc(var(--breeze-tab-bar-tab-margin-width) - 1px); }
+.k-tabbar.document > .k-tab.active:last-child, .k-tabbar.document > .k-tab.active.last { margin-right: 0; padding-right: var(--breeze-tab-bar-tab-margin-width); }
+.k-tabbar.document > .k-tab.active::after { left: -1px; right: -1px; top: -1px; border-radius: var(--breeze-frame-frame-radius) var(--breeze-frame-frame-radius) 0 0; }
+/* Tab close button: PE_IndicatorTabClose = SP_TitleBarCloseButton, the decoration's close glyph
+   (Helper::renderDecorationButton) in mix(Window, WindowText, 0.5) */
+.k-tab-close { width: var(--k-icon-small); height: var(--k-icon-small); flex: none; background: color-mix(in srgb, var(--bg), var(--fg) 50%);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 5 13 13M13 5 5 13' fill='none' stroke='black' stroke-width='1.126' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% no-repeat; }
+/* .static: document-mode tabs that are expanding and neither closable nor movable
+   (Helper::renderStaticTabBarTab): TabBar_StaticTabMinHeight + 1px; unselected tabs Base.darker(102), 1px
+   in from the top and the base line, a separator inset 8px; the selected one Window + Highlight @ 0.2 with an
+   outline mix(fill, WindowText, 0.2) (not on the bar's outer edges) and the Highlight strip on top. */
+.k-tabbar.static { --tab-base: color-mix(in srgb, var(--view-background-normal) 98.04%, black); --tab-sel: color-mix(in srgb, var(--window-background-normal), var(--hl) 20%); height: calc(var(--breeze-tab-bar-static-tab-min-height) + 1px); }
+.k-tabbar.static > .k-tab { flex: 1 1 0; min-width: 0; justify-content: center; margin: 1px 0; background: var(--tab-base); }
+.k-tabbar.static > .k-tab + .k-tab::before { background: color-mix(in srgb, var(--tab-base), var(--fg) var(--frame-contrast)); }
+.k-tabbar.static > .k-tab.active { margin: 0; z-index: 1; background: var(--tab-sel); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tab-sel), var(--fg) var(--frame-contrast)); }
+.k-tabbar.static > .k-tab.active:first-child { box-shadow: inset -1px -1px 0 color-mix(in srgb, var(--tab-sel), var(--fg) var(--frame-contrast)); }
+.k-tabbar.static > .k-tab.active:last-child { box-shadow: inset 1px -1px 0 color-mix(in srgb, var(--tab-sel), var(--fg) var(--frame-contrast)); }
+.k-tabbar.static > .k-tab.active:first-child:last-child { box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--tab-sel), var(--fg) var(--frame-contrast)); }
+
+/* Kirigami NavigationTabBar / QQC2 TabBar in Kirigami apps */
+.k-qtabbar { display: flex; gap: 0; border-bottom: 1px solid var(--separator); }
+.k-qtab { padding: var(--k-medium-spacing) var(--k-large-spacing); position: relative; }
+.k-qtab.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--hl); }
+
+/* ---- Menus (Menu_FrameWidth 0, MenuItem margins 4) ---------------------------------------- */
+.k-menu {
+  --bg: var(--window-background-normal);
+  min-width: 180px;
+  background: var(--bg);
+  border-radius: var(--breeze-frame-frame-radius);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--bg), var(--fg) 25%), 0 6px 18px rgb(0 0 0 / .22);
+  padding: var(--breeze-menu-item-margin-height) 0;
+  position: absolute;
+}
+.k-menuitem {
+  display: flex; align-items: center; gap: var(--breeze-menu-item-text-left-margin);
+  height: calc(var(--line-height) + 2 * var(--breeze-menu-item-margin-height) + 2px);
+  padding: 0 calc(var(--breeze-menu-item-margin-width) + var(--breeze-menu-item-extra-left-margin) + 2px);
+  margin: 0 var(--breeze-menu-item-margin-width);
+  border-radius: calc(var(--breeze-frame-frame-radius) - 1px);
+  white-space: nowrap;
+}
+.k-menuitem > k-icon { flex: none; }
+.k-menuitem .icon-space { width: 16px; flex: none; }
+.k-menuitem .shortcut { margin-left: auto; padding-left: var(--breeze-menu-item-accelerator-space); color: var(--fg-inactive); }
+.k-menuitem.hover { background: var(--hl-fill); box-shadow: inset 0 0 0 1px var(--hl); }
+.k-menuitem.disabled { color: var(--fg-disabled); }
+.k-menuitem .submenu-arrow { margin-left: auto; width: 6px; height: 6px; border-right: 1.2px solid currentColor; border-top: 1.2px solid currentColor; transform: rotate(45deg); opacity: .8; }
+.k-menu-separator { height: 1px; background: var(--separator); margin: var(--k-small-spacing) var(--k-large-spacing); }
+.k-menu-section { padding: var(--k-small-spacing) calc(var(--k-large-spacing) + 4px); font-weight: 700; color: var(--fg-inactive); font-size: 0.92em; }
+
+/* ---- Dock widget title (QDockWidget, Style::drawDockWidgetTitleControl) ----------------------------- */
+/* Title 4px in from the Frame_FrameWidth inset, a separator in the Disabled group's separatorColor at the bottom
+   (frameIntensityBias of the disabled WindowText, which --fg-disabled puts at 45%); float (SP_TitleBarNormalButton)
+   and close buttons are Helper::renderDecorationButton glyphs in mix(Window, WindowText, 0.5). */
+.k-docktitle { display: flex; align-items: center; height: 26px; flex: none; padding: 0 var(--breeze-frame-frame-width) 0 calc(var(--breeze-frame-frame-width) + 4px);
+  border-bottom: 1px solid color-mix(in srgb, var(--bg), var(--fg) calc(var(--frame-contrast) * 0.45)); }
+.k-docktitle > .title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.k-dockbutton { width: var(--k-icon-small); height: var(--k-icon-small); flex: none; margin-left: 2px; background: color-mix(in srgb, var(--bg), var(--fg) 50%); mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 5 13 13M13 5 5 13' fill='none' stroke='black' stroke-width='1.126' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% no-repeat; }
+.k-dockbutton.float { mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4.5 9 9 4.5 13.5 9 9 13.5Z' fill='none' stroke='black' stroke-width='1.126' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+
+/* ---- Menu bar ------------------------------------------------------------------------------------- */
+.k-menubar { display: flex; align-items: center; height: calc(var(--line-height) + 2 * var(--breeze-menu-bar-item-margin-height)); padding: 0 2px; flex: none; }
+.k-menubar > span { padding: 0 var(--breeze-menu-bar-item-margin-width); }
+.k-menubar > span.hover { background: var(--hl-fill); border-radius: 3px; box-shadow: inset 0 0 0 1px var(--hl); }
+
+/* ---- Tool bar (QToolBar: ItemMargin 6) / Kirigami ToolBar header ------------------------------ */
+.k-toolbar { display: flex; align-items: center; gap: 2px; padding: var(--breeze-tool-bar-item-margin) var(--breeze-tool-bar-item-margin); flex: none; min-height: calc(var(--k-grid-unit) * 2 + 8px); }
+.k-toolbar .spacer { flex: 1; }
+.k-toolbar .k-separator.v { margin: 4px var(--k-small-spacing); }
+/* Breeze ToolsAreaManager: the menu bar and top tool bars of a main window paint the Header colors */
+.k-toolbar.cs-header, .k-menubar.cs-header { background: var(--bg); }
+
+/* ---- Tooltip (Breeze QToolTip / Plasma tooltip) ------------------------------------------------ */
+.k-tooltip {
+  --bg: var(--tooltip-background-normal); --fg: var(--tooltip-foreground-normal);
+  position: absolute; padding: var(--k-small-spacing) var(--k-medium-spacing);
+  background: var(--bg); color: var(--fg);
+  border-radius: var(--breeze-frame-frame-radius);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--bg), var(--fg) 20%), 0 4px 12px rgb(0 0 0 / .2);
+  white-space: nowrap;
+}
+
+/* ---- Item views ------------------------------------------------------------------------------- */
+/* Item selection: Breeze PE_PanelItemViewItem. Selected = Highlight; hover = Highlight @ lower alpha */
+.k-item { border-radius: calc(var(--breeze-frame-frame-radius) - 2px); }
+.k-item.hover { background: color-mix(in srgb, var(--hl) 20%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--hl) 60%, transparent); }
+.k-item.selected { background: color-mix(in srgb, var(--hl) 30%, transparent); box-shadow: inset 0 0 0 1px var(--hl); }
+.k-item.selected.solid { background: var(--hl); color: var(--hl-fg); --icon-fg: var(--hl-fg); }
+
+/* Kirigami / QQC2 ItemDelegate (padding = medium+small spacing, icon smallMedium) */
+.k-delegate {
+  display: flex; align-items: center; gap: var(--k-medium-spacing);
+  padding: calc(var(--k-medium-spacing) + var(--k-small-spacing) - var(--k-small-spacing)) calc(var(--k-medium-spacing) + var(--k-small-spacing) - var(--k-small-spacing));
+  margin: var(--k-small-spacing) var(--k-small-spacing) 0;
+  border-radius: calc(var(--breeze-frame-frame-radius) - 2px);
+  min-height: calc(var(--k-grid-unit) + 2 * var(--k-medium-spacing));
+}
+.k-delegate .sub { color: var(--fg-inactive); font-size: var(--font-size-small); line-height: 1.2; }
+.k-delegate.hover { background: color-mix(in srgb, var(--hl) 20%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--hl) 60%, transparent); }
+.k-delegate.selected { background: color-mix(in srgb, var(--hl) 30%, transparent); box-shadow: inset 0 0 0 1px var(--hl); }
+.k-delegate.selected.solid { background: var(--hl); color: var(--hl-fg); --icon-fg: var(--hl-fg); box-shadow: none; }
+.k-delegate.selected.solid .sub { color: inherit; opacity: .85; }
+/* selected under the pointer: highlight lighter(110) (68,191,255 on systemsettings-colors and
+   systemmonitor-processes, where the pointer rests on the selected item) */
+.k-delegate.selected.solid.hover { background: rgb(from var(--hl) calc(r * 1.1) calc(g * 1.1) calc(b * 1.1)); }
+/* Kirigami TitleSubtitle / IconTitleSubtitle (icon mediumSpacing before it): title in textColor, subtitle in smallFont,
+   textColor interpolated 25% to the background; both highlightedTextColor when selected */
+.k-titlesubtitle { display: flex; flex-direction: column; min-width: 0; }
+.k-titlesubtitle > * { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.k-titlesubtitle > .subtitle { font-size: var(--font-size-small); line-height: var(--line-height-small); color: color-mix(in srgb, currentColor 75%, var(--bg)); }
+.selected.solid .k-titlesubtitle > .subtitle { color: inherit; }
+
+/* Tree view rows (QTreeView, Breeze). Measured on kmenuedit master: 26px rows, icon 6px after the
+   indentation, text 8px after the icon. One .k-branch per indentation level (QTreeView indentation 20):
+   Style::drawIndicatorBranchPrimitive draws lines in mix(Base, Text, 0.25) through the cell's center
+   and, for items with children, an ItemView_ArrowSize arrow (Helper::renderArrow, mix(Text, Base, 0.15))
+   with the lines kept arrowSize / 2 + 1 away from it.
+     .k-branch            empty indentation      .line   an ancestor's sibling continues below
+     .item                this row's own cell    .sib    this row has a sibling below
+     .children (.open)    collapsed (expanded) expander
+   <div class="k-treerow"><i class="k-branch line"></i><i class="k-branch item sib"></i><k-icon size="16">Name</div> */
+.k-treerow { display: flex; align-items: center; height: calc(var(--line-height) + 8px); white-space: nowrap; }
+.k-treerow > k-icon { margin: 0 8px 0 6px; }
+.k-branch {
+  --indent: 20px; --gap: 0px; --line: color-mix(in srgb, var(--bg), var(--fg) 25%);
+  --cx: calc(var(--indent) / 2 - 1px);   /* QRect::center() of the cell, pen translated by 0.5 */
+  flex: none; align-self: stretch; width: var(--indent); position: relative;
+}
+.k-branch.children { --gap: calc(var(--breeze-item-view-arrow-size) / 2 + 1px); }
+.k-branch.line { background: linear-gradient(var(--line) 0 0) var(--cx) 0 / 1px 100% no-repeat; }
+.k-branch.item { background:
+  linear-gradient(var(--line) 0 0) var(--cx) 0 / 1px calc(50% - 1px - var(--gap)) no-repeat,
+  linear-gradient(var(--line) 0 0) calc(var(--cx) + var(--gap)) calc(50% - 0.5px) / calc(100% - var(--cx) - var(--gap)) 1px no-repeat; }
+.k-branch.item.sib { background:
+  linear-gradient(var(--line) 0 0) var(--cx) 0 / 1px calc(50% - 1px - var(--gap)) no-repeat,
+  linear-gradient(var(--line) 0 0) calc(var(--cx) + var(--gap)) calc(50% - 0.5px) / calc(100% - var(--cx) - var(--gap)) 1px no-repeat,
+  linear-gradient(var(--line) 0 0) var(--cx) 100% / 1px calc(50% + 1px - var(--gap)) no-repeat; }
+.k-branch.children::before {
+  content: ""; position: absolute;
+  left: calc((var(--indent) - var(--breeze-item-view-arrow-size)) / 2); top: calc(50% - var(--breeze-item-view-arrow-size) / 2);
+  width: var(--breeze-item-view-arrow-size); height: var(--breeze-item-view-arrow-size);
+  background: color-mix(in srgb, var(--fg) 85%, var(--bg));
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3.5 .5 8 5 3.5 9.5' fill='none' stroke='black' stroke-width='1.001' stroke-linecap='square'/%3E%3C/svg%3E") 0 0 / 100% no-repeat;
+}
+.k-branch.children.open::before { mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M.5 3.5 5 8 9.5 3.5' fill='none' stroke='black' stroke-width='1.001' stroke-linecap='square'/%3E%3C/svg%3E"); }
+
+/* Header of a tree/table view (QHeaderView) */
+/* Breeze drawHeaderSectionControl: Button background; bottom line and section separators =
+   WindowText @ frameIntensityBias over it (measured 209,210,210 on Dolphin and Ark) */
+.k-header { --header-line: color-mix(in srgb, var(--button-background-normal), var(--window-foreground-normal) var(--frame-contrast));
+  display: flex; height: calc(var(--line-height) + 2 * var(--breeze-header-margin-width)); background: var(--button-background-normal); border-bottom: 1px solid var(--header-line); flex: none; }
+.k-header > span { display: flex; align-items: center; padding: 0 var(--breeze-header-margin-width); border-right: 1px solid var(--header-line); white-space: nowrap; overflow: hidden; }
+.k-header > span:last-child { border-right: 0; }
+
+/* ---- Kirigami --------------------------------------------------------------------------------- */
+.k-heading { font-weight: 400; line-height: round(up, 1.362em, 1px); margin: 0; } /* Qt Label height: ceil(ascent + descent), Noto Sans hhea 1069 + 293 */
+.k-heading.l1 { font-size: round(calc(var(--font-size) * var(--k-heading-1)), 1px); }
+.k-heading.l2 { font-size: round(calc(var(--font-size) * var(--k-heading-2)), 1px); }
+.k-heading.l3 { font-size: round(calc(var(--font-size) * var(--k-heading-3)), 1px); }
+.k-heading.l4 { font-size: round(calc(var(--font-size) * var(--k-heading-4)), 1px); }
+.k-heading.l5 { font-size: round(var(--font-size), 1px); }
+.k-heading.bold { font-weight: 700; }
+
+/* Kirigami.ListSectionHeader (kirigami/src/controls/ListSectionHeader.qml): an ItemDelegate with no
+   background, top padding large+small, bottom small, sides medium+small (qqc2-desktop-style
+   ItemDelegate.qml); bold level-5 Heading at opacity 0.75, then a Separator filling the row.
+   <div class="k-section-header">[<k-icon size="22">]<span class="label">Text</span></div> */
+/* Qt lays the bold Heading out 2px higher in the same 34px row, with the line 4px below the cap top
+   (measured on systemsettings-home and kinfocenter-home: label and line were 2-3px low here) */
+.k-section-header { display: flex; align-items: center; gap: var(--k-large-spacing); padding: calc(var(--k-large-spacing) + var(--k-small-spacing) - 2px) calc(var(--k-medium-spacing) + var(--k-small-spacing)) calc(var(--k-small-spacing) + 2px); flex: none; white-space: nowrap; }
+.k-section-header > .label { font-weight: 700; opacity: .75; overflow: hidden; text-overflow: ellipsis; }
+.k-section-header::after { content: ""; flex: 1 1 0; height: 1px; background: var(--k-separator); position: relative; top: -1px; }
+
+/* Kirigami NavigationTabBar (header/footer ToolBar, put .cs-header on it): content maximumContentWidth =
+   gridUnit*5*max(count, 5) centred, split evenly between the buttons (set --tabs to the count).
+   NavigationTabButton: gridUnit*3 + smallSpacing insets, icon over label; checked/hover = highlight @ 0.2 with a
+   1px highlight border (checked), radius cornerRadius. */
+.k-navtabbar { display: flex; justify-content: center; flex: none; background: var(--bg); border-bottom: 1px solid var(--k-separator); }
+.k-navtabbar.footer { border-bottom: 0; border-top: 1px solid var(--k-separator); }
+.k-navtab { width: calc(var(--k-grid-unit) * 5 * max(var(--tabs, 5), 5) / var(--tabs, 5)); min-width: 0; height: calc(var(--k-grid-unit) * 3 + 2 * var(--k-small-spacing));
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--k-small-spacing); position: relative; }
+.k-navtab::before { content: ""; position: absolute; inset: var(--k-small-spacing); border-radius: var(--k-corner-radius); border: 1px solid transparent; }
+.k-navtab.checked::before { background: color-mix(in srgb, var(--hl) 20%, transparent); border-color: var(--hl); }
+.k-navtab.hover::before { background: color-mix(in srgb, var(--hl) 20%, transparent); }
+.k-navtab > * { position: relative; }
+
+/* Kirigami UrlButton (LinkButton): link color, underlined; external links get open-link-symbolic at
+   sizeForLabels, smallSpacing after the text */
+.k-urlbutton { display: inline-flex; align-items: center; gap: var(--k-small-spacing); color: var(--fg-link); text-decoration: underline; --icon-fg: var(--fg-link); }
+/* QQC2 PageIndicator (org.kde.desktop): largeSpacing dots and gaps, textColor, 0.33 opacity unless current */
+.k-pageindicator { display: flex; gap: var(--k-large-spacing); padding: var(--k-large-spacing); }
+.k-pageindicator > i { width: var(--k-large-spacing); height: var(--k-large-spacing); border-radius: 50%; background: var(--fg); opacity: .33; }
+.k-pageindicator > i.current { opacity: 1; }
+
+/* Kirigami page header (ToolBar with Header colorset) */
+.k-pageheader { display: flex; align-items: center; gap: var(--k-small-spacing); min-height: calc(var(--k-grid-unit) * 2 + 2 * var(--k-small-spacing) + 2px); /* measured: 45px + 1px line */ padding: 0 var(--k-small-spacing) 0 var(--k-large-spacing); background: var(--bg); border-bottom: 1px solid var(--k-separator); flex: none; }
+/* Kirigami DrawerHandle in the global toolbar (PageRowGlobalToolBarUI left/rightHandleAnchor): a square as tall as
+   the toolbar at each end, the handle's ToolButton centred in it (DrawerHandle.qml) */
+.k-drawerhandle { position: absolute; top: 0; bottom: 0; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; }
+.k-drawerhandle.left { left: 0; }
+.k-drawerhandle.right { right: 0; }
+.k-pageheader .title { font-size: calc(var(--font-size) * var(--k-heading-1)); flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Kirigami.Card / AbstractCard */
+/* DefaultCardBackground: border = linearInterpolation(View bg, View text, frameContrast) (HSV, --k-separator-view), shadow size
+   gridUnit black 5% yOffset 2, plus a same-size "drop shadow" rectangle 1px lower in darker(bg @ 0.6, 1.1) */
+.k-card { background: var(--view-background-normal); color: var(--view-foreground-normal); border-radius: var(--k-corner-radius); box-shadow: 0 0 0 1px var(--k-separator-view, color-mix(in srgb, var(--view-background-normal), var(--view-foreground-normal) var(--frame-contrast))), 0 1px 0 1px color-mix(in srgb, color-mix(in srgb, var(--view-background-normal) 91%, black) 60%, transparent), 0 2px 12px rgb(0 0 0 / .08); padding: var(--k-large-spacing); }
+
+/* Kirigami.InlineMessage */
+.k-inline-message { --tone: var(--hl); display: flex; align-items: center; gap: var(--k-small-spacing); padding: var(--k-small-spacing) var(--k-large-spacing) var(--k-small-spacing) var(--k-small-spacing); border-radius: var(--k-corner-radius); border: 1px solid var(--tone); background: color-mix(in srgb, var(--tone) 20%, var(--bg)); min-height: calc(var(--k-grid-unit) * 2); }
+.k-inline-message.warning { --tone: var(--fg-neutral); }
+.k-inline-message.error { --tone: var(--fg-negative); }
+.k-inline-message.positive { --tone: var(--fg-positive); }
+
+/* Kirigami.Chip / Kirigami.Badge */
+.k-chip { display: inline-flex; align-items: center; gap: var(--k-small-spacing); padding: 2px var(--k-medium-spacing); border-radius: var(--k-corner-radius); border: 1px solid var(--outline); background: var(--button-background-normal); }
+/* Kirigami.Badge (controls/Badge.qml): pill, bold smallFont, padding smallSpacing (+ smallSpacing at the sides),
+   1px border (drawn inside the padding) in the type's text color (default activeTextColor; .positive/.warning/.error), fill = that color
+   tinted 20% into the background, text = textColor mixed 17% into the fill. .custom: customColor --badge-color
+   as the fill, border mix(customColor, textColor, 0.5). Set --badge-padding for a custom padding. */
+.k-badge { --badge-border: var(--fg-active); --badge-bg: color-mix(in srgb, var(--bg), var(--badge-border) 20%); --badge-padding: var(--k-small-spacing);
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--k-small-spacing);
+  padding: calc(var(--badge-padding) - 1px) calc(var(--badge-padding) + var(--k-small-spacing) - 1px); border: 1px solid var(--badge-border); border-radius: 999px;
+  background: var(--badge-bg); color: color-mix(in srgb, var(--fg) 83%, var(--badge-bg)); font-size: var(--font-size-small); font-weight: 700; line-height: var(--line-height-small); white-space: nowrap; }
+.k-badge.positive { --badge-border: var(--fg-positive); }
+.k-badge.warning { --badge-border: var(--fg-neutral); }
+.k-badge.error { --badge-border: var(--fg-negative); }
+.k-badge.custom { --badge-bg: var(--badge-color); --badge-border: color-mix(in srgb, var(--badge-color), var(--fg) 50%); }
+
+/* Kirigami.PlaceholderMessage */
+/* Kirigami/PlasmaExtras PlaceholderMessage (Informational): icon in the text colour and heading (Primary =
+   DemiBold), both at opacity 0.75 */
+.k-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--k-large-spacing); color: var(--fg); text-align: center; }
+.k-placeholder k-icon { opacity: .75; }
+.k-placeholder .k-heading { color: var(--fg); opacity: .75; font-weight: 600; }
+/* type Actionable (a helpfulAction is set): icon, heading and explanation at full opacity; the button has a gridUnit top margin */
+.k-placeholder.actionable k-icon, .k-placeholder.actionable .k-heading, .k-placeholder.actionable .explanation { opacity: 1; }
+.k-placeholder > .k-button { margin-top: var(--k-grid-unit); }
+
+/* Kirigami.FormLayout: labels right-aligned, controls left */
+.k-form { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; column-gap: var(--k-large-spacing); /* FormLayout columnSpacing: largeSpacing */ row-gap: var(--k-small-spacing); }
+.k-form > .label { grid-column: 1; text-align: right; white-space: nowrap; }
+.k-form > .field { grid-column: 2; display: flex; align-items: center; gap: var(--k-small-spacing); flex-wrap: wrap; }
+.k-form > .section { grid-column: 1 / -1; text-align: center; margin-top: var(--k-large-spacing); }
+.k-form > .gap { grid-column: 1 / -1; height: var(--k-large-spacing); }
+
+/* Kirigami Addons FormCard (kirigami-addons/src/formcard). FormCard + private/FormCardBackground.qml:
+   View colors, centered at most 30 gridUnits wide (rounded only then), 1px border mix(bg, text, 0.15)
+   or bg.darker(1.2) on a dark background, shadow text @ 0.1 of size largeSpacing (dark: smallSpacing).
+   <div class="k-formheader">Title</div>
+   <div class="k-formcard"><div class="k-formdelegate">…</div><div class="k-formseparator"></div>…</div> */
+.k-formcard {
+  width: 100%; max-width: calc(var(--k-grid-unit) * 30); margin-left: auto; margin-right: auto; flex: none;
+  background: var(--bg); color: var(--fg);
+  border: 1px solid color-mix(in srgb, var(--bg), var(--fg) 15%);
+  border-radius: var(--k-corner-radius);
+  box-shadow: 0 0 var(--k-large-spacing) color-mix(in srgb, var(--fg) 10%, transparent);
+  overflow: hidden;
+}
+[data-scheme="dark"] .k-formcard { border-color: color-mix(in srgb, var(--bg), black 16.667%); box-shadow: 0 0 var(--k-small-spacing) color-mix(in srgb, var(--fg) 10%, transparent); }
+/* FormHeader.qml: DemiBold label, padding large+small top, small bottom, small at the sides */
+.k-formheader { width: 100%; max-width: calc(var(--k-grid-unit) * 30); margin-left: auto; margin-right: auto; flex: none; font-weight: 600; padding: calc(var(--k-large-spacing) + var(--k-small-spacing)) var(--k-small-spacing) var(--k-small-spacing); }
+/* AbstractFormDelegate: padding large+small (private/FormCardUnits.qml); hover = text @ 0.07
+   (FormDelegateBackground.qml). FormButtonDelegate / FormTextDelegate: [leading, largeSpacing]
+   [icon, largeSpacing] title + description in disabledTextColor, FormArrow (12px
+   arrow-right-symbolic) after smallSpacing, [largeSpacing, trailing].
+   <div class="k-formdelegate">[<k-icon>]<span class="text"><span>Title</span><span class="descr">…</span></span>
+   [<k-icon class="k-formarrow" name="arrow-right-symbolic" size="12">][<span class="trailing">]</div> */
+.k-formdelegate { display: flex; align-items: center; padding: calc(var(--k-large-spacing) + var(--k-small-spacing)); }
+.k-formdelegate > :first-child:not(.text) { margin-right: var(--k-large-spacing); }
+.k-formdelegate > .text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+/* Kirigami.Theme.disabledTextColor = KColorScheme InactiveText (qqc2-desktop-style plasmadesktoptheme.cpp) */
+.k-formdelegate .descr { color: var(--fg-inactive); }
+.k-formdelegate > .k-formarrow { margin-left: var(--k-small-spacing); }
+.k-formdelegate > .trailing { margin-left: var(--k-large-spacing); flex: none; }
+.k-formdelegate.hover { background: color-mix(in srgb, var(--fg) 7%, transparent); }
+/* FormDelegateSeparator: Kirigami.Separator at opacity 0.5, largeSpacing side margins */
+.k-formseparator { height: 1px; margin: 0 var(--k-large-spacing); background: var(--k-separator); opacity: .5; flex: none; }
+/* FormCardPage.qml: background mix(Window, View, 0.5) */
+.k-formcardpage { background: color-mix(in srgb, var(--window-background-normal), var(--view-background-normal) 50%); }
+
+/* Kirigami Addons Avatar (kirigami-addons/src/components/Avatar.qml), initials mode: a 1.25px ring
+   in the avatar color, background tinted with it at 7%, initials in the same color at
+   (size - padding) / 2 px. --avatar comes from NameUtils::colorsFromString (avatarColor() in data.js). */
+.k-avatar {
+  --avatar: #3daee9; --size: 30px;
+  width: var(--size); height: var(--size); border-radius: 50%; flex: none;
+  display: inline-flex; align-items: center; justify-content: center; overflow: hidden;
+  border: 1.25px solid var(--avatar);
+  background: color-mix(in srgb, var(--bg), var(--avatar) 7%);
+  color: var(--avatar); font-weight: 400;
+  font-size: calc((var(--size) - min(var(--k-large-spacing), var(--size) - 2 * var(--k-large-spacing))) / 2);
+}
+
+/* Sidebar (Dolphin places panel / System Settings sidebar list) */
+.k-sidebar { display: flex; flex-direction: column; }
+.k-sidebar .section { padding: var(--k-large-spacing) var(--k-large-spacing) var(--k-small-spacing); color: var(--fg-inactive); font-size: 0.92em; }
+
+/* Status bar */
+.k-statusbar { display: flex; align-items: center; gap: var(--k-large-spacing); padding: 0 var(--k-small-spacing) 0 var(--k-large-spacing); min-height: calc(var(--k-grid-unit) + 2 * var(--k-medium-spacing)); flex: none; }
+
+/* ---- Stage for single-window mockups: the window on the wallpaper with room for its shadow ---- */
+.k-stage { width: var(--screen-w); height: var(--screen-h); background: var(--wallpaper) center / cover no-repeat; position: relative; overflow: hidden; }
+.k-stage > k-window { position: absolute; left: 32px; top: 32px; }
+
+/* Embedded (k-embed): no wallpaper, transparent page */
+html.embedded, html.embedded body { background: transparent; }
+html.embedded .k-stage { background: none; }
+k-embed iframe { color-scheme: normal; }

@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Konsole: Tabs and split view</title>
+<meta name="mockup-size" content="1164x704">
+<meta name="mockup-schemes" content="light dark">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="konsole qtwidgets" title="konsole : bash — Konsole" icon="utilities-terminal" w="1100" h="640">
+  <div class="k-toolbar cs-header">
+    <span class="k-toolbutton popup"><k-icon name="tab-new" size="22"></k-icon>New Tab</span>
+    <span class="k-toolbutton"><k-icon name="view-split-left-right" size="22"></k-icon>Split View<span class="k-arrow-down"></span></span>
+    <span class="spacer"></span>
+    <span class="k-toolbutton disabled"><k-icon name="edit-copy" size="22"></k-icon>Copy</span>
+    <span class="k-toolbutton"><k-icon name="edit-paste" size="22"></k-icon>Paste</span>
+    <span class="k-toolbutton"><k-icon name="edit-find" size="22"></k-icon>Find</span>
+    <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+  </div>
+  <div class="k-tabbar document tabs">
+    <span class="k-tab"><k-icon name="utilities-terminal" size="16"></k-icon><span class="title">~ : bash</span><span class="k-tab-close"></span></span>
+    <span class="k-tab active last"><k-icon name="utilities-terminal" size="16"></k-icon><span class="title">konsole : bash</span><span class="k-tab-close"></span></span>
+    <span class="corner k-toolbutton icon-only"><k-icon name="quickopen" size="16"></k-icon></span>
+  </div>
+  <div class="split">
+    <div class="pane">
+      <div class="hbar unfocused"><span class="ico"><k-icon name="utilities-terminal" size="16"></k-icon></span><span class="ttl">konsole : bash</span><span class="k-toolbutton icon-only"><k-icon name="view-fullscreen" size="16"></k-icon></span><span class="k-toolbutton icon-only"><k-icon name="tab-new" size="16"></k-icon></span><span class="k-toolbutton icon-only"><k-icon name="tab-close" size="16"></k-icon></span></div>
+      <pre class="term"><b class="c2">kdetest@luna</b>:<b class="c4">~/kde/src/konsole</b>$ git log --oneline --graph -16
+* <span class="c3">9821cafd0 (</span><b class="c6">HEAD -&gt; </b><b class="c2">master</b><span class="c3">, </span><b class="c1">origin/master</b><span class="c3">)</span> Keep tab titles opaque
+*   <span class="c3">5d1c2e8a7</span> Merge branch 'work/quick-commands'
+<span class="c1">|</span><span class="c2">\</span>
+<span class="c1">|</span> * <span class="c3">40154248d</span> QuickCommands: save the commands after editing
+<span class="c1">|</span> * <span class="c3">7a1e09c3b</span> QuickCommands: keep the selection after a rename
+* <span class="c2">|</span> <span class="c3">36de97ae6</span> SessionController: hide split actions in shortcuts
+* <span class="c2">|</span> <span class="c3">90529c936</span> Session: start the login shell without a warning
+<span class="c2">|/</span>
+* <span class="c3">30b9661a9</span> GIT_SILENT Sync po/docbooks with svn
+* <span class="c3">1e0a9df8f</span> Fix null-deref crash in updateHamburgerMenu()
+* <span class="c3">2489815b0</span> Fix potential buffer overflow in getCharacterCounts()
+* <span class="c3">4814ec8e2</span> Fix wide-character counts for active screen lines
+* <span class="c3">b264fab4a</span> Fix heap-buffer-underflows on empty selections
+* <span class="c3">6ab4bb0a1</span> FileFilterHotSpot: start the preview job only once
+* <span class="c3">67f1f2251</span> Vt102: Only accept cursor commands
+* <span class="c3">03ba85765</span> Vt102Emulation: fix disabling the kitty keyboard
+<b class="c2">kdetest@luna</b>:<b class="c4">~/kde/src/konsole</b>$ <span class="cursor hollow"></span><span class="sb"><i style="top:3px;height:calc(100% - 6px)"></i></span></pre>
+    </div>
+    <div class="pane">
+      <div class="hbar"><span class="ico"><k-icon name="utilities-terminal" size="16"></k-icon></span><span class="ttl">konsole : bash</span><span class="k-toolbutton icon-only"><k-icon name="view-fullscreen" size="16"></k-icon></span><span class="k-toolbutton icon-only"><k-icon name="tab-new" size="16"></k-icon></span><span class="k-toolbutton icon-only"><k-icon name="tab-close" size="16"></k-icon></span></div>
+      <pre class="term"><b class="c2">kdetest@luna</b>:<b class="c4">~/kde/src/konsole</b>$ cmake --build build
+[4/4] Linking CXX executable bin/konsole
+<b class="c2">kdetest@luna</b>:<b class="c4">~/kde/src/konsole</b>$ git status -s
+ <span class="c1">M</span> src/widgets/TerminalHeaderBar.cpp
+ <span class="c1">M</span> src/widgets/ViewContainer.cpp
+<span class="c1">??</span> src/autotests/TabTitleTest.cpp
+<b class="c2">kdetest@luna</b>:<b class="c4">~/kde/src/konsole</b>$ git diff --stat
+ src/widgets/TerminalHeaderBar.cpp | 12 <span class="c2">+++++++</span><span class="c1">-----</span>
+ src/widgets/ViewContainer.cpp     | 21 <span class="c2">+++++++++++++</span><span class="c1">--------</span>
+ 2 files changed, 20 insertions(+), 13 deletions(-)
+<b class="c2">kdetest@luna</b>:<b class="c4">~/kde/src/konsole</b>$ <span class="cursor"></span><span class="sb"><i style="top:3px;height:calc(100% - 6px)"></i></span></pre>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

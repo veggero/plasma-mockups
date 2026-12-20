@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Plasmoid Viewer: Calendar</title>
+<meta name="mockup-size" content="564x592">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/plasma-sdk-plasmoidviewer.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<!-- plasmoidviewer --applet org.kde.plasma.calendar (default 640x480 view, planar form factor,
+     floating location, containment org.kde.desktopcontainment with the image wallpaper).
+     Shell package plasmoidviewer/qmlpackages/shell: views/Desktop.qml, SdkButtons.qml, FloatingToolBar.qml.
+     Applet: plasma-workspace/applets/calendar + components/calendar (MonthView, MonthViewHeader). -->
+<div class="k-stage">
+<k-window class="plasmoidviewer" title="Plasmoidviewer" icon="plasma" w="500" h="528">
+  <div class="desktop p-screen">
+    <div class="applet p-surface">
+      <div class="cal-head">
+        <span class="month">December</span>
+        <span class="p-toolbutton icon-only"><k-icon name="go-previous" size="22"></k-icon></span>
+        <span class="p-toolbutton today-btn">Today</span>
+        <span class="p-toolbutton icon-only"><k-icon name="go-next" size="22"></k-icon></span>
+      </div>
+      <div class="cal-tabs"><span class="p-tab active below">Days</span><span class="p-tab">Months</span><span class="p-tab">Years</span></div>
+      <div class="days">
+          <span class="dow">Sun</span><span class="dow">Mon</span><span class="dow">Tue</span><span class="dow">Wed</span><span class="dow">Thu</span><span class="dow">Fri</span><span class="dow">Sat</span>
+          <span class="other">29</span><span class="other">30</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span class="today">11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span class="other">1</span><span class="other">2</span><span class="other">3</span><span class="other">4</span><span class="other">5</span><span class="other">6</span><span class="other">7</span><span class="other">8</span><span class="other">9</span>
+      </div>
+    </div>
+    <div class="sdk-buttons p-surface">
+      <span class="k-button icon-only"><k-icon name="view-refresh" size="16"></k-icon></span>
+      <span class="k-button">FormFactors</span>
+      <span class="k-button">Location</span>
+      <span class="k-button icon-only"><k-icon name="ksnapshot" size="16"></k-icon></span>
+      <span class="k-button icon-only"><k-icon name="configure" size="16"></k-icon></span>
+      <span class="k-button">Configure Containment</span>
+      <span class="k-button icon-only"><k-icon name="view-hidden" size="16"></k-icon></span>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

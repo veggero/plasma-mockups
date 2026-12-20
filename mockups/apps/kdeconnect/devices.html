@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>KDE Connect: Devices</title>
+<meta name="mockup-size" content="964x692">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/kdeconnect-app.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window class="kdeconnect" title="KDE Connect" icon="kdeconnect" w="900" h="628">
+  <div class="drawer">
+    <div class="k-pageheader cs-header">
+      <span class="k-heading l1">Devices</span>
+      <span class="k-toolbutton icon-only"><k-icon name="view-refresh-symbolic" size="22"></k-icon></span>
+    </div>
+    <div class="list">
+      <div class="k-section-header"><span class="label">Connected</span></div>
+      <div class="k-delegate"><k-icon name="smartphone-symbolic" size="32"></k-icon><span class="k-titlesubtitle"><span>Pixel 8</span><span class="subtitle">Device trusted and connected</span></span></div>
+      <div class="k-section-header"><span class="label">Remembered</span></div>
+      <div class="k-delegate"><k-icon name="tablet-symbolic" size="32"></k-icon><span class="k-titlesubtitle"><span>Galaxy Tab S9</span><span class="subtitle">Device disconnected</span></span></div>
+      <div class="k-section-header"><span class="label">Available</span></div>
+      <div class="k-delegate"><k-icon name="computer-laptop-symbolic" size="32"></k-icon><span class="k-titlesubtitle"><span>ladybird</span><span class="subtitle">Device not trusted</span></span></div>
+    </div>
+    <div class="k-pageheader footer">
+      <span class="label ellipsis">luna</span>
+      <span class="k-toolbutton icon-only"><k-icon name="settings-configure" size="22"></k-icon></span>
+    </div>
+  </div>
+  <div class="page">
+    <div class="k-pageheader cs-header"></div>
+    <div class="formpage k-formcardpage">
+      <k-icon name="kdeconnect" size="64"></k-icon>
+      <h1 class="k-heading l1">No Device Selected</h1>
+      <p>Make sure to install KDE Connect on your other devices.</p>
+      <div class="k-formheader">KDE Connect Android App</div>
+      <div class="k-formcard">
+        <div class="k-formdelegate"><span class="text">F-Droid</span><k-icon class="k-formarrow" name="arrow-right-symbolic" size="12"></k-icon></div>
+        <div class="k-formseparator"></div>
+        <div class="k-formdelegate"><span class="text">Play Store</span><k-icon class="k-formarrow" name="arrow-right-symbolic" size="12"></k-icon></div>
+      </div>
+      <div class="k-formheader tight">KDE Connect iOS App</div>
+      <div class="k-formcard">
+        <div class="k-formdelegate"><span class="text">Apple Store</span><k-icon class="k-formarrow" name="arrow-right-symbolic" size="12"></k-icon></div>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>

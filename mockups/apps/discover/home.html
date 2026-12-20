@@ -1,0 +1,67 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Discover: Home</title>
+<meta name="mockup-size" content="1000x794">
+<meta name="mockup-schemes" content="light dark">
+<meta name="mockup-reference" content="reference/apps/discover-home.png">
+<link rel="stylesheet" href="../../../kit/kit.css">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="../../../kit/kit.js"></script>
+</head><body>
+<div class="k-stage">
+<k-window title="Home — Discover" icon="plasmadiscover" w="936" h="730">
+  <div class="dsc">
+    <aside class="drawer cs-view">
+      <div class="hdr cs-header">
+        <span class="k-textfield focus"><k-icon name="search" size="16"></k-icon><span class="grow"><span class="caret"></span><span class="placeholder">Search…</span></span></span>
+      </div>
+      <div class="dlist">
+      <div class="act selected"><k-icon name="go-home" size="22"></k-icon><span class="label">Home</span></div>
+      <div class="act"><k-icon name="view-list-details" size="22"></k-icon><span class="label">Installed</span></div>
+      <div class="act"><k-icon name="update-low" size="22"></k-icon><span class="label">Updates</span><span class="badge">146</span></div>
+      <div class="act"><k-icon name="configure" size="22"></k-icon><span class="label">Settings</span></div>
+      <div class="act"><k-icon name="help-about" size="22"></k-icon><span class="label">About</span></div>
+      <div class="k-separator h"></div>
+      <div class="act cat"><k-icon name="applications-all-symbolic" size="22"></k-icon><span class="label">All Applications</span></div>
+      <div class="act cat"><k-icon name="preferences-desktop-accessibility-symbolic" size="22"></k-icon><span class="label">Accessibility</span></div>
+      <div class="act cat"><k-icon name="applications-development-symbolic" size="22"></k-icon><span class="label">Development</span><k-icon class="chev" name="go-next-symbolic" size="16"></k-icon></div>
+      <div class="act cat"><k-icon name="applications-education-symbolic" size="22"></k-icon><span class="label">Education</span></div>
+      <div class="act cat"><k-icon name="applications-games-symbolic" size="22"></k-icon><span class="label">Games</span><k-icon class="chev" name="go-next-symbolic" size="16"></k-icon></div>
+      <div class="act cat"><k-icon name="applications-graphics-symbolic" size="22"></k-icon><span class="label">Graphics</span><k-icon class="chev" name="go-next-symbolic" size="16"></k-icon></div>
+      <div class="act cat"><k-icon name="applications-internet-symbolic" size="22"></k-icon><span class="label">Internet</span><k-icon class="chev" name="go-next-symbolic" size="16"></k-icon></div>
+      <div class="act cat"><k-icon name="applications-multimedia-symbolic" size="22"></k-icon><span class="label">Multimedia</span><k-icon class="chev" name="go-next-symbolic" size="16"></k-icon></div>
+      <div class="act cat"><k-icon name="applications-office-symbolic" size="22"></k-icon><span class="label">Office</span></div>
+      <div class="act cat"><k-icon name="applications-science-symbolic" size="22"></k-icon><span class="label">Science &amp; Math</span><k-icon class="chev" name="go-next-symbolic" size="16"></k-icon></div>
+      <div class="act cat"><k-icon name="applications-system-symbolic" size="22"></k-icon><span class="label">System</span></div>
+      <div class="act cat"><k-icon name="applications-utilities-symbolic" size="22"></k-icon><span class="label">Utilities</span></div>
+      <div class="act cat"><k-icon name="applications-other-symbolic" size="22"></k-icon><span class="label">Application Addons</span><k-icon class="chev" name="go-next-symbolic" size="16"></k-icon></div>
+        <div class="k-scrollbar shown"><div class="handle" style="--len:580px"></div></div>
+      </div>
+    </aside>
+    <div class="main">
+      <div class="hdr cs-header"><span class="title">Home</span></div>
+      <div class="page">
+        <div class="scroll">
+          <div class="cards">
+            <h2 class="k-heading l1">Most Popular</h2>
+            <div class="k-card app"><span class="ic"><k-icon name="vlc" size="48"></k-icon></span><span class="txt"><span class="name">VLC</span><span class="desc l2">VLC media player, the open-source multimedia player</span></span></div>
+            <div class="k-card app"><span class="ic"><k-icon name="steam-installer" size="48"></k-icon></span><span class="txt"><span class="name">Steam (installer)</span><span class="desc l2">Launcher for the Steam software distribution service</span></span></div>
+            <div class="k-card app two"><span class="ic"><k-icon name="gimp" size="48"></k-icon></span><span class="txt"><span class="name l2">GNU Image Manipulation Program</span><span class="desc l2">High-end image creation and manipulation</span></span></div>
+            <div class="k-card app two"><span class="ic"><k-icon name="video-downloader" size="48"></k-icon></span><span class="txt"><span class="name">Video Downloader</span><span class="desc">Download web videos</span></span></div>
+            <span class="k-button">See More<k-icon name="go-next-symbolic" size="16"></k-icon></span>
+            <h2 class="k-heading l1 next">Editor’s Choice</h2>
+            <div class="k-card app"><span class="ic"><k-icon name="kolourpaint" size="48"></k-icon></span><span class="txt"><span class="name">KolourPaint</span><span class="desc">Paint Program</span></span></div>
+            <div class="k-card app"><span class="ic"><k-icon name="kate" size="48"></k-icon></span><span class="txt"><span class="name">Kate</span><span class="desc">Advanced text editor</span></span></div>
+            <div class="k-card app"><span class="ic"><k-icon name="krita" size="48"></k-icon></span><span class="txt"><span class="name">Krita</span><span class="desc l2">Digital Painting, Creative Freedom</span></span></div>
+            <div class="k-card app"><span class="ic"><k-icon name="kpat" size="48"></k-icon></span><span class="txt"><span class="name">KPatience</span><span class="desc">Solitaire card game</span></span></div>
+            <div class="k-card app"><span class="ic"><k-icon name="kmymoney" size="48"></k-icon></span><span class="txt"><span class="name">KMyMoney</span><span class="desc l2">Personal finance manager based on KDE Frameworks</span></span></div>
+            <div class="k-card app"><span class="ic"><k-icon name="kdenlive" size="48"></k-icon></span><span class="txt"><span class="name">Kdenlive</span><span class="desc">Video editor</span></span></div>
+          </div>
+        </div>
+        <div class="k-scrollbar shown"><div class="handle" style="--len:268px"></div></div>
+      </div>
+    </div>
+  </div>
+</k-window>
+</div>
+</body></html>
