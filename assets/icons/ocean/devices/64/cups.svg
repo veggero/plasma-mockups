@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <defs>
+    
+    <linearGradient id="b" x1="32" x2="32" y1="57" y2="7" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A18CD1"/>
+      <stop offset="1" stop-color="#FBC2EB"/>
+    </linearGradient>
+    <linearGradient id="e" x1="29.505" x2="29.505" y1="-4.252" y2="48.946" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D5E3FF"/>
+      <stop offset="1" stop-color="#F6FAFF"/>
+    </linearGradient>
+    <filter id="a" width="56" height="56" x="4" y="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_3849_25599"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3849_25599"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_3849_25599" result="effect2_dropShadow_3849_25599"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_3849_25599" result="shape"/>
+    </filter>
+    <filter id="d" width="46" height="46" x="9" y="11" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_3849_25599"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3849_25599"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_3849_25599" result="effect2_dropShadow_3849_25599"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_3849_25599" result="shape"/>
+    </filter>
+    <radialGradient id="f" cx="0" cy="0" r="1" gradientTransform="matrix(0 48.3998 -122.293 0 29.505 32.11)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c">
+      <path fill="#fff" d="M8 8h48v48H8z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <rect width="50" height="50" x="7" y="7" fill="url(#b)" rx="6"/>
+  </g>
+  <g clip-path="url(#c)" filter="url(#d)">
+    <path fill="url(#e)" d="M46.204 12.01A2 2 0 0 1 48 14v12h2l.204.01A2 2 0 0 1 52 28v14l-.01.204a2 2 0 0 1-1.786 1.785L50 44h-6v6l-.01.204a2 2 0 0 1-1.786 1.785L42 52H22l-.204-.01a2 2 0 0 1-1.785-1.786L20 50v-6h-6l-.204-.01a2 2 0 0 1-1.785-1.786L12 42V28a2 2 0 0 1 1.796-1.99L14 26h2V14a2 2 0 0 1 1.796-1.99L18 12h28zM24 48h16v-4H24zm-8-8h2v-2a2 2 0 0 1 1.796-1.99L20 36h24l.204.01A2 2 0 0 1 46 38v2h2V30H16zm29-8a1 1 0 1 1 0 2h-6l-.102-.005a1 1 0 0 1 0-1.99L39 32zm-25-6h24V16H20zm17.103-3.995a1 1 0 0 1 0 1.99L37 24H23l-.102-.005a1 1 0 0 1 0-1.99L23 22h14zm4-4a1 1 0 0 1 0 1.99L41 20H23l-.102-.005a1 1 0 0 1 0-1.99L23 18h18z"/>
+    <path fill="url(#f)" fill-opacity=".2" d="M46.204 12.01A2 2 0 0 1 48 14v12h2l.204.01A2 2 0 0 1 52 28v14l-.01.204a2 2 0 0 1-1.786 1.785L50 44h-6v6l-.01.204a2 2 0 0 1-1.786 1.785L42 52H22l-.204-.01a2 2 0 0 1-1.785-1.786L20 50v-6h-6l-.204-.01a2 2 0 0 1-1.785-1.786L12 42V28a2 2 0 0 1 1.796-1.99L14 26h2V14a2 2 0 0 1 1.796-1.99L18 12h28zM24 48h16v-4H24zm-8-8h2v-2a2 2 0 0 1 1.796-1.99L20 36h24l.204.01A2 2 0 0 1 46 38v2h2V30H16zm29-8a1 1 0 1 1 0 2h-6l-.102-.005a1 1 0 0 1 0-1.99L39 32zm-25-6h24V16H20zm17.103-3.995a1 1 0 0 1 0 1.99L37 24H23l-.102-.005a1 1 0 0 1 0-1.99L23 22h14zm4-4a1 1 0 0 1 0 1.99L41 20H23l-.102-.005a1 1 0 0 1 0-1.99L23 18h18z"/>
+  </g>
+  
+</svg>

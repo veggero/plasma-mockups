@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h24v24H0z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g clip-path="url(#a)">
+    <mask id="b" fill="#fff">
+      <path d="M22 12a10.001 10.001 0 0 0-20 0h10z"/>
+    </mask>
+    <path stroke="#232629" stroke-width="4" d="M22 12a10.001 10.001 0 0 0-20 0h10z" mask="url(#b)"/>
+  </g>
+  
+</svg>

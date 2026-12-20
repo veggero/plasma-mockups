@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-NegativeText { color: #da4453; }
+    </style>
+  </defs>
+  <circle cx="12" cy="12" r="6" style="fill:currentColor" class="ColorScheme-NegativeText"/>
+</svg>

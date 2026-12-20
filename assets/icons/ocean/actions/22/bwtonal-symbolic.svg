@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <circle cx="9" cy="15" r="6" fill="#000" fill-opacity=".4"/>
+  <circle cx="12" cy="9" r="6" fill="#000" fill-opacity=".6"/>
+  <circle cx="16" cy="15" r="6" opacity=".8" style="fill:currentColor" class="ColorScheme-Text"/>
+</svg>

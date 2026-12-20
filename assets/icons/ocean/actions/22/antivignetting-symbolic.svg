@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    
+    <radialGradient id="a" cx="0" cy="0" r="1" gradientTransform="translate(12 12)scale(8.72727)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B3B3B3"/>
+      <stop offset="1" stop-color="#232629"/>
+    </radialGradient>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <path fill="url(#a)" d="M3.273 4.273a1 1 0 0 1 1-1h15.454a1 1 0 0 1 1 1v15.454a1 1 0 0 1-1 1H4.273a1 1 0 0 1-1-1z"/>
+  
+</svg>

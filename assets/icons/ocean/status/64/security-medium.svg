@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <defs>
+    
+    <filter id="a" width="46.119" height="46.503" x="8.941" y="8.626" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".25"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3827_22940"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_3827_22940" result="shape"/>
+    </filter>
+    <filter id="b" width="58" height="58" x="3" y="3" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_3827_22940" stdDeviation="1.5"/>
+    </filter>
+    <radialGradient id="c" cx="0" cy="0" r="1" gradientTransform="matrix(0 44.5 -147.199 0 32 39.5)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#737373" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#D9D9D9" stop-opacity="0"/>
+    </radialGradient>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <path fill="#EBC253" d="M54 4a6 6 0 0 1 6 6v44a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z"/>
+  <g filter="url(#a)">
+    <path fill="#fff" d="M32.001 8.626s5.37 9.39 11.28 11.376c4.175 1.404 11.267.003 11.28 0-.024.086-4.482 16.397-8.46 22.652l-.221.34C41.182 50.056 32.073 54.097 32 54.128v.001s-9.455-4.174-14.1-11.475c-3.988-6.271-8.46-22.652-8.46-22.652.023.005 7.107 1.403 11.28 0C26.63 18.016 32 8.626 32 8.626m4 38.55c2.475-1.751 5.04-4.023 6.725-6.67 1.689-2.656 3.67-7.856 5.303-12.788.36-1.087.694-2.137.997-3.108-2.166.064-4.775-.062-7.02-.817-2.24-.752-4.272-2.178-6.005-3.746z"/>
+  </g>
+  <g filter="url(#b)" style="mix-blend-mode:plus-darker">
+    <rect width="52" height="52" x="6" y="6" fill="url(#c)" fill-opacity=".4" rx="5"/>
+  </g>
+  
+</svg>

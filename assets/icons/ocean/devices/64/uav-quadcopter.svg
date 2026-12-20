@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <defs>
+    
+    <linearGradient id="b" x1="32" x2="32" y1="57" y2="7" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A18CD1"/>
+      <stop offset="1" stop-color="#FBC2EB"/>
+    </linearGradient>
+    <linearGradient id="d" x1="29.255" x2="29.256" y1="-7.877" y2="50.639" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <filter id="a" width="56" height="56" x="4" y="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_4465_85835"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4465_85835"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_4465_85835" result="effect2_dropShadow_4465_85835"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_4465_85835" result="shape"/>
+    </filter>
+    <filter id="c" width="50" height="49.999" x="7" y="9" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_4465_85835"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4465_85835"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_4465_85835" result="effect2_dropShadow_4465_85835"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_4465_85835" result="shape"/>
+    </filter>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <rect width="50" height="50" x="7" y="7" fill="url(#b)" rx="6"/>
+  </g>
+  <g filter="url(#c)">
+    <path fill="url(#d)" d="M46.696 10.01A7.7 7.7 0 0 1 54 17.7l-.01.396a7.7 7.7 0 0 1-7.69 7.303l-.396-.01a7.696 7.696 0 0 1-1.511-.229l-.884 1.548a10.667 10.667 0 0 0 0 10.584l.883 1.546A7.712 7.712 0 0 1 46.3 38.6l.395.01A7.7 7.7 0 0 1 54 46.3l-.01.395A7.7 7.7 0 0 1 46.3 54l-.396-.01a7.7 7.7 0 0 1-7.294-7.294l-.01-.395c0-.658.083-1.297.238-1.906l-1.546-.884a10.667 10.667 0 0 0-10.585 0l-1.547.883c.156.61.24 1.248.24 1.907l-.01.395A7.7 7.7 0 0 1 17.7 54l-.396-.01a7.7 7.7 0 0 1-7.294-7.294L10 46.3a7.7 7.7 0 0 1 7.7-7.7l.396.01a7.692 7.692 0 0 1 1.51.228l.884-1.546a10.667 10.667 0 0 0 0-10.584l-.884-1.548c-.61.155-1.248.24-1.906.24l-.396-.01a7.7 7.7 0 0 1-7.294-7.294L10 17.7a7.7 7.7 0 0 1 7.7-7.7l.396.01a7.7 7.7 0 0 1 7.303 7.69l-.01.396a7.685 7.685 0 0 1-.229 1.51l1.547.884a10.667 10.667 0 0 0 10.585 0l1.547-.884a7.684 7.684 0 0 1-.229-1.51l-.01-.396a7.7 7.7 0 0 1 7.7-7.7zM17.451 42.608a3.7 3.7 0 0 0 .25 7.391 3.698 3.698 0 0 0 3.689-3.451l-.7.4c-2.358 1.347-4.986-1.28-3.64-3.638zm29.497.703c1.347 2.357-1.28 4.984-3.638 3.637l-.7-.4a3.7 3.7 0 1 0 3.937-3.94zM17.7 14a3.699 3.699 0 0 0-.25 7.39l-.4-.7c-1.346-2.358 1.282-4.986 3.64-3.64l.7.4A3.699 3.699 0 0 0 17.7 14m28.6 0a3.7 3.7 0 0 0-3.69 3.45l.7-.4c2.357-1.346 4.985 1.282 3.638 3.64l-.401.7A3.698 3.698 0 0 0 46.3 14"/>
+  </g>
+  
+</svg>

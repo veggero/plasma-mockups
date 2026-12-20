@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h16v16H0z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g clip-path="url(#a)">
+    <path stroke="#232629" stroke-linejoin="round" d="M15 1 1 5.667 8 8m7-7-4.667 14L8 8m7-7L8 8"/>
+  </g>
+  
+</svg>

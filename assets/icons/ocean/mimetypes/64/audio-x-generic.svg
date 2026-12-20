@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <defs>
+    
+    <filter id="a" width="56" height="56" x="7" y="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="1"/>
+      <feGaussianBlur stdDeviation="1.5"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3633_22086"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_3633_22086" result="shape"/>
+    </filter>
+    <filter id="c" width="56" height="56" x="1" y="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="1"/>
+      <feGaussianBlur stdDeviation="1.5"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3633_22086"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_3633_22086" result="shape"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feComposite in2="hardAlpha" k2="-1" k3="1" operator="arithmetic"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.1 0"/>
+      <feBlend in2="shape" result="effect2_innerShadow_3633_22086"/>
+    </filter>
+    <filter id="d" width="52" height="52" x="3" y="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_3633_22086" stdDeviation="1.5"/>
+    </filter>
+    <filter id="f" width="35" height="33.929" x="11" y="16.071" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="1"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3633_22086"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_3633_22086" result="shape"/>
+    </filter>
+    <radialGradient id="e" cx="0" cy="0" r="1" gradientTransform="matrix(0 37.8654 -71.2481 0 29 38.635)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#461C60"/>
+      <stop offset="1" stop-color="#D9D9D9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g" x1="28.5" x2="28.5" y1="16.071" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#461C60"/>
+      <stop offset="1" stop-color="#903AC6"/>
+    </linearGradient>
+    <clipPath id="b">
+      <circle cx="35" cy="32" r="24"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <circle cx="35" cy="32" r="25" fill="#C1DC8E"/>
+  </g>
+  <g clip-path="url(#b)" data-figma-skip-parse="true">
+    <foreignObject width="2625.27" height="2625.27" x="-1312.64" y="-1312.64" transform="matrix(.0235 .0115 -.0115 .0235 35 31)">
+      <div xmlns="http://www.w3.org/1999/xhtml" style="background:conic-gradient(from 90deg,#6a9714 0deg,rgba(71,101,13,.6) 306deg,rgba(34,49,6,.7) 360deg);height:100%;width:100%;opacity:1"></div>
+    </foreignObject>
+  </g>
+  <circle cx="35" cy="32" r="24" data-figma-gradient-fill="{&quot;type&quot;:&quot;GRADIENT_ANGULAR&quot;,&quot;stops&quot;:[{&quot;color&quot;:{&quot;r&quot;:0.41568627953529358,&quot;g&quot;:0.59215688705444336,&quot;b&quot;:0.078431375324726105,&quot;a&quot;:1.0},&quot;position&quot;:0.0},{&quot;color&quot;:{&quot;r&quot;:0.27933886647224426,&quot;g&quot;:0.39792612195014954,&quot;b&quot;:0.052705444395542145,&quot;a&quot;:0.60000002384185791},&quot;position&quot;:0.85000002384185791},{&quot;color&quot;:{&quot;r&quot;:0.13489158451557159,&quot;g&quot;:0.19215688109397888,&quot;b&quot;:0.025451242923736572,&quot;a&quot;:0.69999998807907104},&quot;position&quot;:1.0}],&quot;stopsVar&quot;:[{&quot;color&quot;:{&quot;r&quot;:0.41568627953529358,&quot;g&quot;:0.59215688705444336,&quot;b&quot;:0.078431375324726105,&quot;a&quot;:1.0},&quot;position&quot;:0.0},{&quot;color&quot;:{&quot;r&quot;:0.27933886647224426,&quot;g&quot;:0.39792612195014954,&quot;b&quot;:0.052705444395542145,&quot;a&quot;:0.60000002384185791},&quot;position&quot;:0.85000002384185791},{&quot;color&quot;:{&quot;r&quot;:0.13489158451557159,&quot;g&quot;:0.19215688109397888,&quot;b&quot;:0.025451242923736572,&quot;a&quot;:0.69999998807907104},&quot;position&quot;:1.0}],&quot;transform&quot;:{&quot;m00&quot;:46.999996185302734,&quot;m01&quot;:-23.0,&quot;m02&quot;:23.000003814697266,&quot;m10&quot;:23.0,&quot;m11&quot;:46.999996185302734,&quot;m12&quot;:-3.9999983310699463},&quot;opacity&quot;:1.0,&quot;blendMode&quot;:&quot;NORMAL&quot;,&quot;visible&quot;:true}"/>
+  <g filter="url(#c)">
+    <rect width="50" height="50" x="4" y="7" fill="#FFF7FC" rx="2"/>
+  </g>
+  <g filter="url(#d)" style="mix-blend-mode:plus-darker">
+    <path fill="url(#e)" fill-opacity=".5" d="M6 11a2 2 0 0 1 2-2h42a2 2 0 0 1 2 2v42a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/>
+  </g>
+  <g filter="url(#f)">
+    <path fill="url(#g)" fill-rule="evenodd" d="M20 18.571a2.5 2.5 0 0 1 2.5-2.5h20a2.5 2.5 0 0 1 2.5 2.5V37.5c0 .062-.003.123-.008.183A6 6 0 1 1 41 32.342V27H24l-.001 14.884L24 42a6 6 0 1 1-4.001-5.659zM24 23h17v-2.929H24z" clip-rule="evenodd"/>
+  </g>
+  
+</svg>

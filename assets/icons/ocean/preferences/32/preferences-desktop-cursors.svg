@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h32v32H0z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <g clip-path="url(#a)">
+    <mask id="b" width="32" height="32" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+      <path fill="#fff" d="M32 0H0v32h32z"/>
+    </mask>
+    <g mask="url(#b)">
+      <mask id="c" width="32" height="32" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+        <path fill="#fff" d="M32 0H0v32h32z"/>
+      </mask>
+      <g mask="url(#c)">
+        <path d="M5.406 7.074a1.334 1.334 0 0 1 1.667-1.667l12.43 3.824 6.2 1.908c.397.122.668.382.814.693.32.684.038 1.613-.84 1.864l-8.606 2.46a1.333 1.333 0 0 0-.916.915l-2.46 8.607-.038.116a1.383 1.383 0 0 1-.156.296l-.021.03a1.427 1.427 0 0 1-.117.137l-.016.015a1.18 1.18 0 0 1-.139.117l-.03.021-.037.025a1.44 1.44 0 0 1-.149.082l-.02.009a1.366 1.366 0 0 1-.157.058l-.029.009a1.364 1.364 0 0 1-.716.008l-.037-.01a1.34 1.34 0 0 1-.143-.05l-.041-.017a1.303 1.303 0 0 1-.348-.23l-.018-.018a1.263 1.263 0 0 1-.12-.135l-.025-.032-.023-.037a1.312 1.312 0 0 1-.135-.252l-.015-.041-.026-.076-2.594-8.43zm4.755 8.653 5.757-5.506-8.23-2.532z" style="fill:currentColor" class="ColorScheme-Text"/>
+      </g>
+    </g>
+  </g>
+  
+</svg>

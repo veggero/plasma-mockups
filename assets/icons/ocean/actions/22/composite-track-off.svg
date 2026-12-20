@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <mask id="a" fill="#fff">
+    <rect width="18" height="18" x="3" y="3" rx="1"/>
+  </mask>
+  <rect width="18" height="18" x="3" y="3" stroke="#232629" stroke-width="4" mask="url(#a)" rx="1"/>
+  <path fill="#626262" d="M5 5h14v14H5z"/>
+</svg>

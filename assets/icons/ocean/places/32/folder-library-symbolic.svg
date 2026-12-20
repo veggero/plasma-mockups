@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    
+    <filter id="a" width="25.266" height="27.416" x="3.5" y="2.6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1" result="effect1_dropShadow_4057_46848"/>
+      <feOffset dy=".1"/>
+      <feGaussianBlur stdDeviation=".25"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4057_46848"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_4057_46848" result="shape"/>
+    </filter>
+  <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <path d="M20.413 4.013a1 1 0 0 1 1.124.728l5.694 21.251.022.1c.075.467-.189.926-.63 1.094l-.099.03-4.346 1.165-.1.022a1.001 1.001 0 0 1-1.094-.631l-.03-.098L17 12.92v14.355l-.005.102a1 1 0 0 1-.893.893l-.102.005h-4l-.102-.005a1 1 0 0 1-.893-.893L11 27.276l-.005.102a1 1 0 0 1-.893.893l-.102.005H6l-.103-.005a1.001 1.001 0 0 1-.892-.893L5 27.276v-22a1 1 0 0 1 .897-.996L6 4.275h4l.102.005a1 1 0 0 1 .898.995 1 1 0 0 1 .898-.995L12 4.275h4l.102.005a1 1 0 0 1 .837.658l3.374-.904zM7 26.276h2v-3H7zm6 0h2v-3h-2zm8.85-2.983.776 2.898 2.415-.647-.776-2.898zm-3.107-11.59 2.589 9.658 2.415-.647-2.589-9.66zM7 21.275h2v-10H7zm6 0h2v-10h-2zm4.45-14.404.776 2.898 2.415-.647-.777-2.898zM7 9.275h2v-3H7zm6 0h2v-3h-2z" style="fill:currentColor" class="ColorScheme-Text"/>
+  </g>
+  
+</svg>

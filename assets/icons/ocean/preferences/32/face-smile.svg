@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h32v32H0z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <g clip-path="url(#a)">
+    <mask id="b" width="32" height="32" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+      <path fill="#fff" d="M32 0H0v32h32z"/>
+    </mask>
+    <g mask="url(#b)">
+      <mask id="c" width="32" height="32" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+        <path fill="#fff" d="M32 0H0v32h32z"/>
+      </mask>
+      <g mask="url(#c)">
+        <path d="M16.345 2.67c7.204.183 12.989 6.081 12.989 13.33l-.005.345C29.146 23.549 23.25 29.334 16 29.334l-.344-.005c-7.09-.18-12.805-5.894-12.985-12.984L2.667 16C2.667 8.636 8.637 2.667 16 2.667zM16 4.668C9.741 4.667 4.667 9.74 4.667 16S9.741 27.334 16 27.334c6.26 0 11.334-5.075 11.334-11.334 0-6.26-5.075-11.333-11.334-11.333m6.292 14c.867 0 1.46.809 1.016 1.553C22.368 21.795 20.287 24 16 24c-4.286 0-6.368-2.205-7.308-3.78-.444-.744.149-1.553 1.016-1.553zM12 9.667a1 1 0 0 1 1 1v4a1 1 0 1 1-2 0v-4a1 1 0 0 1 1-1m8 0a1 1 0 0 1 1 1v4a1 1 0 1 1-2 0v-4a1 1 0 0 1 1-1" style="fill:currentColor" class="ColorScheme-Text"/>
+      </g>
+    </g>
+  </g>
+  
+</svg>

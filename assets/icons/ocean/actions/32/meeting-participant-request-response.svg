@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-NeutralText { color: #f67400; }
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <path d="M23 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2m3 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2m3 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" style="fill:currentColor" class="ColorScheme-NeutralText"/>
+  <path d="M24.001 17a7.001 7.001 0 0 1 0 14 7.001 7.001 0 0 1 0-14m-5.29 1a8.033 8.033 0 0 0-1.638 2H8a4 4 0 0 0-4 4v4h13.073c.436.753.99 1.428 1.638 2H4a2 2 0 0 1-1.99-1.796L2 28v-4a6 6 0 0 1 6-6zm2.532 10.17a5.001 5.001 0 0 0 6.928-6.928zM24.001 19a5 5 0 0 0-4.172 7.757l6.928-6.928A4.978 4.978 0 0 0 24 19M16 2a7 7 0 1 1 0 14 7 7 0 0 1 0-14m0 2a5 5 0 1 0 .001 10.001A5 5 0 0 0 16 4" style="fill:currentColor" class="ColorScheme-Text"/>
+</svg>

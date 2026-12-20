@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <path fill="#1684EE" d="M3 6h9v15H4.5A1.5 1.5 0 0 1 3 19.5z"/>
+  <path fill="#72ADFF" d="M12 6h9v13.5a1.5 1.5 0 0 1-1.5 1.5H12z"/>
+  <path stroke="#72ADFF" stroke-linecap="round" stroke-width="2" d="m5 16 1.5 1m0 0L8 16m-1.5 1v2"/>
+  <path fill="#72ADFF" d="M4.8 3.6A1.5 1.5 0 0 1 6 3h12a1.5 1.5 0 0 1 1.2.6L21 6H3z"/>
+  <path fill="#1684EE" d="M11 6V3h2v3zm2.578 3.371 5.931 3.814c.23.147.23.483 0 .63l-5.931 3.814a.375.375 0 0 1-.578-.316V9.687c0-.297.328-.476.578-.316"/>
+</svg>

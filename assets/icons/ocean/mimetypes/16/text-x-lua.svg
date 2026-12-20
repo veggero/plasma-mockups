@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h16v16H0z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g fill="#232629" clip-path="url(#a)">
+    <circle cx="14" cy="2" r="2"/>
+    <path fill-rule="evenodd" d="M7.25 16a7.25 7.25 0 0 0 6.083-11.196 2.75 2.75 0 1 1-1.255-1.462A7.25 7.25 0 1 0 7.25 16" clip-rule="evenodd"/>
+  </g>
+  
+</svg>

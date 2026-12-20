@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <path stroke="#232629" stroke-linecap="round" stroke-width="2" d="M12 3v9m0 0 3.865 4.295a1 1 0 0 1-.036 1.376l-3.122 3.122a1 1 0 0 1-1.414 0L8.17 17.67a1 1 0 0 1-.036-1.376z"/>
+  <path fill-opacity=".5" d="m12 15 2 2-2 2-2-2z" style="fill:currentColor" class="ColorScheme-Text"/>
+</svg>

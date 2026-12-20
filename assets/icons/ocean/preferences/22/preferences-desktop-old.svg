@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <path stroke="#DA3C34" stroke-linecap="round" stroke-width="2" d="M11 19h9M4 19h3"/>
+  <circle cx="9" cy="19" r="2" stroke="#FF897D" stroke-width="2"/>
+  <path stroke="#DA3C34" stroke-linecap="round" stroke-width="2" d="M4 12h16"/>
+  <circle cx="12" cy="12" r="3" fill="#FF897D"/>
+  <path stroke="#DA3C34" stroke-linecap="round" stroke-width="2" d="M4 5h8m5 0h2.25"/>
+  <circle cx="15" cy="5" r="2" stroke="#FF897D" stroke-width="2"/>
+</svg>

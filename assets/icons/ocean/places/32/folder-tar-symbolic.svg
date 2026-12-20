@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h32v32H0z"/>
+    </clipPath>
+    <clipPath id="b">
+      <path fill="#fff" d="M0 0h32v32H0z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <g clip-path="url(#a)">
+    <g clip-path="url(#b)">
+      <path d="M25.606 4.014A2.667 2.667 0 0 1 28 6.667v18.666l-.014.273a2.668 2.668 0 0 1-2.38 2.38l-.273.014H6.667l-.273-.014a2.668 2.668 0 0 1-2.38-2.38L4 25.333V6.667c0-1.38 1.05-2.517 2.394-2.653L6.667 4h18.666zM6.667 6A.667.667 0 0 0 6 6.667v18.666c0 .368.299.667.667.667h18.666a.667.667 0 0 0 .667-.667V6.667A.667.667 0 0 0 25.333 6zM16 20h-2.667v-2.667H16zm2.667-2.667H16v-2.666h2.667zM16 14.667h-2.667V12H16zM18.667 12H16V9.333h2.667zM16 9.333h-2.667V6.667H16z" style="fill:currentColor" class="ColorScheme-Text"/>
+    </g>
+  </g>
+  
+</svg>

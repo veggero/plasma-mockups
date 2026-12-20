@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <mask id="a" fill="#fff">
+    <path d="M19 3a1 1 0 0 1 1 1v8h8a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-8v8a1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1v-8H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h8V4a1 1 0 0 1 1-1z"/>
+  </mask>
+  <path d="M20 4h2zm0 8h-2a2 2 0 0 0 2 2zm8 0v-2zm0 8v2zm-8 0v-2a2 2 0 0 0-2 2zm0 8h2zm-8 0h-2zm0-8h2a2 2 0 0 0-2-2zm-8 0v2zm0-8v-2zm8 0v2a2 2 0 0 0 2-2zm0-8h-2zm7-1v2a1 1 0 0 1-1-1h4a3 3 0 0 0-3-3zm1 1h-2v8h4V4zm0 8v2h8v-4h-8zm8 0v2a1 1 0 0 1-1-1h4a3 3 0 0 0-3-3zm1 1h-2v6h4v-6zm0 6h-2a1 1 0 0 1 1-1v4a3 3 0 0 0 3-3zm-1 1v-2h-8v4h8zm-8 0h-2v8h4v-8zm0 8h-2a1 1 0 0 1 1-1v4a3 3 0 0 0 3-3zm-1 1v-2h-6v4h6zm-6 0v-2a1 1 0 0 1 1 1h-4a3 3 0 0 0 3 3zm-1-1h2v-8h-4v8zm0-8v-2H4v4h8zm-8 0v-2a1 1 0 0 1 1 1H1a3 3 0 0 0 3 3zm-1-1h2v-6H1v6zm0-6h2a1 1 0 0 1-1 1v-4a3 3 0 0 0-3 3zm1-1v2h8v-4H4zm8 0h2V4h-4v8zm0-8h2a1 1 0 0 1-1 1V1a3 3 0 0 0-3 3zm1-1v2h6V1h-6z" mask="url(#a)" style="fill:currentColor" class="ColorScheme-Text"/>
+</svg>

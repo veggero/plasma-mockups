@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    
+    <filter id="a" width="25.308" height="19.769" x="3.5" y="6.6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1" result="effect1_dropShadow_4057_46886"/>
+      <feOffset dy=".1"/>
+      <feGaussianBlur stdDeviation=".25"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4057_46886"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_4057_46886" result="shape"/>
+    </filter>
+  <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <path d="M5.293 8.293a1 1 0 0 1 1.338-.069l.076.069 7.385 7.385a1 1 0 0 1 0 1.414l-7.385 7.384a1 1 0 0 1-1.414-1.414l6.678-6.678-6.678-6.677-.069-.076a1 1 0 0 1 .069-1.338M26.41 22.774a1 1 0 0 1 0 1.99l-.102.005h-9.231a1 1 0 0 1 0-2h9.23z" style="fill:currentColor" class="ColorScheme-Text"/>
+  </g>
+  
+</svg>

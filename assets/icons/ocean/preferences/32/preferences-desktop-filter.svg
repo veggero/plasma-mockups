@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h32v32H0z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <g clip-path="url(#a)">
+    <mask id="b" width="32" height="32" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+      <path fill="#fff" d="M32 0H0v32h32z"/>
+    </mask>
+    <g mask="url(#b)">
+      <mask id="c" width="32" height="32" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+        <path fill="#fff" d="M32 0H0v32h32z"/>
+      </mask>
+      <g mask="url(#c)">
+        <path fill-rule="evenodd" d="M4 6a2 2 0 0 1 2-2h20a2 2 0 0 1 2 2v2.781c0 .708-.281 1.386-.781 1.886L20 17.885v9.899a1.466 1.466 0 0 1-2.123 1.312l-4.956-2.477A1.667 1.667 0 0 1 12 25.128v-7.243l-7.219-7.218A2.67 2.67 0 0 1 4 8.781zm2.667.667V8.78l7.413 7.414a2.001 2.001 0 0 1 .587 1.414v6.9l2.666 1.334v-8.234c0-.53.211-1.04.587-1.413l7.413-7.416V6.667z" clip-rule="evenodd" style="fill:currentColor" class="ColorScheme-Text"/>
+      </g>
+    </g>
+  </g>
+  
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <path fill="#FFE501" d="M4 5.333C4 4.597 4.597 4 5.333 4H8v24H5.333A1.333 1.333 0 0 1 4 26.667z"/>
+  <path fill="#E97F3E" d="M8 4h4v24H8z"/>
+  <path fill="#4DAB64" d="M12 4h4v24h-4z"/>
+  <path fill="#449885" d="M16 4h4v24h-4z"/>
+  <path fill="#3255A5" d="M20 4h4v24h-4z"/>
+  <path fill="#96439D" d="M24 4h2.667C27.403 4 28 4.597 28 5.333v21.334c0 .736-.597 1.333-1.333 1.333H24z"/>
+</svg>

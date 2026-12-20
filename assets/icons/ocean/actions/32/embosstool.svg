@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <path d="m13 19-2 2V11h10l-2 2h-6z" opacity=".7" style="fill:currentColor" class="ColorScheme-Text"/>
+  <path d="m19 13 2-2v10H11l2-2h6z" opacity=".5" style="fill:currentColor" class="ColorScheme-Text"/>
+  <path d="m5 27-2 2V3h26l-2 2H5z" opacity=".7" style="fill:currentColor" class="ColorScheme-Text"/>
+  <path d="m27 5 2-2v26H3l2-2h22z" opacity=".6" style="fill:currentColor" class="ColorScheme-Text"/>
+  <mask id="a" fill="#fff">
+    <rect width="8" height="8" x="12" y="12" rx="1"/>
+  </mask>
+  <rect width="8" height="8" x="12" y="12" stroke="#232629" stroke-width="4" mask="url(#a)" rx="1"/>
+  <mask id="b" fill="#fff">
+    <rect width="24" height="24" x="4" y="4" rx="1"/>
+  </mask>
+  <rect width="24" height="24" x="4" y="4" stroke="#232629" stroke-width="4" mask="url(#b)" rx="1"/>
+</svg>

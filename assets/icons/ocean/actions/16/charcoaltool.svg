@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16">
+  <defs>
+    
+    <linearGradient id="a" x1="6.001" x2="9.982" y1="5.979" y2="9.979" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".05"/>
+    </linearGradient>
+  <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <path fill-rule="evenodd" d="M14.082 1.916a1.984 1.984 0 0 1 0 2.816l-9.334 9.29c-.414.252-1.414.584-1.414.584s-1.024-.194-1.414-.583c-.39-.389-.586-1.408-.586-1.408s.195-1.019.586-1.408l9.333-9.29a2.006 2.006 0 0 1 2.829 0" clip-rule="evenodd" style="fill:currentColor" class="ColorScheme-Text"/>
+  <path fill="url(#a)" fill-rule="evenodd" d="M14.082 1.916a1.984 1.984 0 0 1 0 2.816l-9.334 9.29-1.414.584s-1.024-.194-1.414-.583c-.39-.389-.586-1.408-.586-1.408s.195-1.019.586-1.408l9.333-9.29a2.006 2.006 0 0 1 2.829 0" clip-rule="evenodd"/>
+  
+</svg>

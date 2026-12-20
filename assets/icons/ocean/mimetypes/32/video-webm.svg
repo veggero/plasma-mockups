@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    
+    <radialGradient id="e" cx="0" cy="0" r="1" gradientTransform="matrix(0 21.3942 -30.3882 0 16 19.606)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4BB9D1"/>
+      <stop offset="1" stop-color="#D9D9D9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g" cx="0" cy="0" r="1" gradientTransform="matrix(0 5.44526 -22.9304 0 13.782 15.762)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h32v32H0z"/>
+    </clipPath>
+    <clipPath id="b">
+      <path fill="#fff" d="M0 0h32v32H0z"/>
+    </clipPath>
+    <filter id="c" width="28" height="28" x="2" y="2.5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".75"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3931_38438"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_3931_38438" result="shape"/>
+    </filter>
+    <filter id="d" width="27" height="27" x="2.5" y="2.5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_3931_38438" stdDeviation=".75"/>
+    </filter>
+    <linearGradient id="f" x1="13.782" x2="13.782" y1="11.671" y2="17.656" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D5E3FF"/>
+      <stop offset="1" stop-color="#F6FAFF"/>
+    </linearGradient>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g clip-path="url(#a)">
+    <g clip-path="url(#b)">
+      <g filter="url(#c)">
+        <path fill="#6BD5ED" d="M27.5 3.5a1 1 0 0 1 1 1v23a1 1 0 0 1-1 1h-23a1 1 0 0 1-1-1v-23a1 1 0 0 1 1-1zm-22 19a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3A.5.5 0 0 0 9 26v-3a.5.5 0 0 0-.5-.5zm18 0a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zM5.5 17a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zm18 0a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zm-18-6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zm18 0a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zm-18-5.5A.5.5 0 0 0 5 6v3a.5.5 0 0 0 .5.5h3A.5.5 0 0 0 9 9V6a.5.5 0 0 0-.5-.5zm18 0a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3A.5.5 0 0 0 27 9V6a.5.5 0 0 0-.5-.5z"/>
+      </g>
+      <g filter="url(#d)" style="mix-blend-mode:plus-darker">
+        <path fill="url(#e)" fill-opacity=".5" d="M27 4a1 1 0 0 1 1 1v22a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zM5.5 22.5a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3A.5.5 0 0 0 9 26v-3a.5.5 0 0 0-.5-.5zm18 0a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zM5.5 17a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zm18 0a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zm-18-6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zm18 0a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5zm-18-5.5A.5.5 0 0 0 5 6v3a.5.5 0 0 0 .5.5h3A.5.5 0 0 0 9 9V6a.5.5 0 0 0-.5-.5zm18 0a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3A.5.5 0 0 0 27 9V6a.5.5 0 0 0-.5-.5z"/>
+      </g>
+      <path fill="url(#f)" d="M13.57 13.505a.5.5 0 0 1 .43.465l-.005.1-.5 3.5a.501.501 0 0 1-.926.182l-.037-.076-.282-.752-.282.752a.5.5 0 0 1-.943-.023l-.02-.083-.5-3.5a.5.5 0 0 1 .99-.14l.223 1.564.064-.17.033-.07a.5.5 0 0 1 .903.07l.063.17.224-1.564.024-.099a.5.5 0 0 1 .541-.326m3.93-.005a.5.5 0 1 1 0 1h-2v.75h1a.5.5 0 1 1 0 1h-1V17h2a.5.5 0 1 1 0 1H15a.5.5 0 0 1-.5-.5V14l.01-.1a.5.5 0 0 1 .49-.4zm3.5 0a1 1 0 0 1 1 1v.513c0 .267-.087.524-.243.737.156.213.243.47.243.737v.596c0 .506-.41.917-.917.917H19.25a.75.75 0 0 1-.746-.673l-.004-.077v-3a.75.75 0 0 1 .75-.75zM19.5 17H21v-.513a.25.25 0 0 0-.039-.135l-.03-.037-.062-.065H19.5zm0-1.75h1.37l.06-.066.031-.037a.25.25 0 0 0 .04-.134V14.5h-1.5z"/>
+      <path fill="url(#g)" fill-opacity=".2" d="M13.57 13.505a.5.5 0 0 1 .43.465l-.005.1-.5 3.5a.501.501 0 0 1-.926.182l-.037-.076-.282-.752-.282.752a.5.5 0 0 1-.943-.023l-.02-.083-.5-3.5a.5.5 0 0 1 .99-.14l.223 1.564.064-.17.033-.07a.5.5 0 0 1 .903.07l.063.17.224-1.564.024-.099a.5.5 0 0 1 .541-.326m3.93-.005a.5.5 0 1 1 0 1h-2v.75h1a.5.5 0 1 1 0 1h-1V17h2a.5.5 0 1 1 0 1H15a.5.5 0 0 1-.5-.5V14l.01-.1a.5.5 0 0 1 .49-.4zm3.5 0a1 1 0 0 1 1 1v.513c0 .267-.087.524-.243.737.156.213.243.47.243.737v.596c0 .506-.41.917-.917.917H19.25a.75.75 0 0 1-.746-.673l-.004-.077v-3a.75.75 0 0 1 .75-.75zM19.5 17H21v-.513a.25.25 0 0 0-.039-.135l-.03-.037-.062-.065H19.5zm0-1.75h1.37l.06-.066.031-.037a.25.25 0 0 0 .04-.134V14.5h-1.5z"/>
+    </g>
+  </g>
+  
+</svg>

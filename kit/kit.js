@@ -3,11 +3,12 @@
 //   <k-icon name="document-save" size="16"></k-icon>
 //   <k-window title="Dolphin" icon="system-file-manager" x="40" y="40" w="900" h="560">…</k-window>
 //
-// Page URL options: ?scheme=dark  ?w=1920&h=1080  (desktop size)
+// Page URL options: ?scheme=dark  ?w=1920&h=1080  (desktop size)  ?style=ocean (Ocean layer, kit/ocean/)
 
 const KIT_ROOT = new URL("..", import.meta.url);           // plasma-mockups/
 const ICON_ROOT = new URL("assets/icons/breeze/", KIT_ROOT);
 const EXTRA_ICON_ROOT = new URL("assets/icons/extra/", KIT_ROOT);
+const OCEAN_ICON_ROOT = new URL("assets/icons/ocean/", KIT_ROOT);
 
 const pending = new Set();
 function track(p) { pending.add(p); p.finally(() => pending.delete(p)); return p; }
@@ -17,6 +18,18 @@ const params = new URLSearchParams(location.search);
 const html = document.documentElement;
 if (params.get("scheme")) html.dataset.scheme = params.get("scheme");
 if (!html.dataset.scheme) html.dataset.scheme = "light";
+// ?style=ocean: KDE's Ocean design (kit/ocean/ocean.css on top of the Breeze kit, Ocean icons first).
+// The layer is loaded before anything else runs, so elements that read CSS values see Ocean's.
+const OCEAN = params.get("style") === "ocean";
+if (OCEAN) {
+  html.dataset.style = "ocean";
+  await new Promise(resolve => {
+    const link = document.createElement("link");
+    link.rel = "stylesheet"; link.href = new URL("kit/ocean/ocean.css", KIT_ROOT).href;
+    link.onload = link.onerror = resolve;
+    document.head.append(link);
+  });
+}
 if (params.get("w")) html.style.setProperty("--screen-w", params.get("w") + "px");
 if (params.get("h")) html.style.setProperty("--screen-h", params.get("h") + "px");
 if (params.has("embed")) html.classList.add("embedded");
@@ -80,6 +93,11 @@ function iconIndex() {
   indexPromise ??= track(fetch(new URL("kit/tokens/icon-index.json", KIT_ROOT)).then(r => r.json()));
   return indexPromise;
 }
+let oceanIndexPromise = null;
+function oceanIconIndex() {
+  oceanIndexPromise ??= track(fetch(new URL("kit/tokens/ocean-icon-index.json", KIT_ROOT)).then(r => r.json()));
+  return oceanIndexPromise;
+}
 let extraIndexPromise = null;
 function extraIndex() {
   // assets/icons/extra/index.json: {"name": "file.svg"} for app icons that are not in Breeze
@@ -106,21 +124,30 @@ function pickEntry(entries, want) {
   return best;
 }
 
-async function resolveIcon(name, size) {
-  const extra = await extraIndex();
-  if (extra[name]) return new URL(extra[name], EXTRA_ICON_ROOT).href;
-  const idx = await iconIndex();
-  // icon theme fallback: "folder-documents-symbolic" -> "folder-documents" -> "folder"
+// icon theme fallback: "folder-documents-symbolic" -> "folder-documents" -> "folder"
+function lookup(idx, root, name, size) {
   let n = name;
   while (n) {
     if (idx[n]) {
-      return new URL(pickEntry(idx[n], size), ICON_ROOT).href;
+      return new URL(pickEntry(idx[n], size), root).href;
     }
     if (n.endsWith("-symbolic")) { n = n.slice(0, -9); continue; }
     const i = n.lastIndexOf("-");
     n = i > 0 ? n.slice(0, i) : "";
   }
   return null;
+}
+
+async function resolveIcon(name, size) {
+  // Ocean: KIconLoaderPrivate::findMatchingIcon tries the name and its fallbacks in each theme in
+  // turn: Ocean, then its parent hicolor (the extra app icons), then Breeze (the fallback theme).
+  if (OCEAN) {
+    const hit = lookup(await oceanIconIndex(), OCEAN_ICON_ROOT, name, size);
+    if (hit) return hit;
+  }
+  const extra = await extraIndex();
+  if (extra[name]) return new URL(extra[name], EXTRA_ICON_ROOT).href;
+  return lookup(await iconIndex(), ICON_ROOT, name, size);
 }
 
 let uid = 0;
@@ -191,13 +218,19 @@ class KWindow extends HTMLElement {
     if (a("z")) style.zIndex = a("z");
     if (!this.hasAttribute("nodeco")) {
       const buttons = (a("buttons") ?? "minimize maximize close").split(/\s+/).filter(Boolean);
+      // Ocean: the Aurorae theme's button SVGs (one per state, kit/ocean/deco/), with the Breeze glyphs
+      // as the dark scheme's buttons (the Aurorae theme only has light artwork)
+      const state = this.classList.contains("inactive") ? "inactive" : "active";
+      const glyph = b => !OCEAN ? DECO_GLYPHS[b] || "" : (AURORAE.includes(b)
+        ? `<img class="aurorae" alt="" src="${new URL(`kit/ocean/deco/${b}-${state}.svg`, KIT_ROOT).href}">` : "") + `<span class="glyph">${DECO_GLYPHS[b] || ""}</span>`;
       const bar = document.createElement("div");
       bar.className = "k-titlebar";
       bar.innerHTML = `
         <span class="k-titlebar-left"><span class="k-deco-button appicon"><k-icon name="${a("icon") || "application-x-executable"}" size="18"></k-icon></span></span>
         <span class="k-titlebar-caption ellipsis">${a("title") || ""}</span>
-        <span class="k-titlebar-right">${buttons.map(b => `<span class="k-deco-button ${b}" title="${b}">${DECO_GLYPHS[b] || ""}</span>`).join("")}</span>`;
+        <span class="k-titlebar-right">${buttons.map(b => `<span class="k-deco-button ${b}" title="${b}">${glyph(b)}</span>`).join("")}</span>`;
       this.appendChild(bar);
+      for (const img of bar.querySelectorAll("img.aurorae")) track(img.decode().catch(() => {}));
     }
     this.appendChild(body);
   }
@@ -211,6 +244,7 @@ const DECO_GLYPHS = {
   keepabove: `<svg viewBox="0 0 18 18"><path d="M4 10 9 5 14 10M4 14 9 9 14 14"/></svg>`,
   help: `<svg viewBox="0 0 18 18"><path d="M5 7a4 4 0 1 1 4 4v2M9 15v.5"/></svg>`,
 };
+const AURORAE = ["close", "minimize", "maximize", "restore", "keepabove", "keepbelow", "alldesktops", "shade"];
 customElements.define("k-window", KWindow);
 
 // ---- Embed another mockup page (e.g. an app window on a desktop) -----------------------------
@@ -226,6 +260,7 @@ class KEmbed extends HTMLElement {
     const url = new URL(a("src"), location.href);
     url.searchParams.set("embed", "1");
     url.searchParams.set("scheme", html.dataset.scheme);
+    if (OCEAN) url.searchParams.set("style", "ocean");
     if (a("active") === "false") url.searchParams.set("inactive", "1");
     if (a("w") && a("h")) url.searchParams.set("win", `${a("w")}x${a("h")}`);
     if (this.hasAttribute("tiled")) url.searchParams.set("tiled", "1");
@@ -256,10 +291,37 @@ class KEmbed extends HTMLElement {
 }
 customElements.define("k-embed", KEmbed);
 
+// ---- Ocean: what Qt does when the larger Ocean controls no longer fit ------------------------------
+// A tool bar that overflows hides its last actions behind an extension button (KToolBar's QToolBar
+// extension, Kirigami ActionToolBar's overflow menu); a menu that would run past the bottom of its
+// window moves up, as QMenu keeps itself on screen.
+function oceanLayout() {
+  for (const bar of document.querySelectorAll(".k-toolbar")) {
+    if (bar.scrollWidth <= bar.clientWidth + 1) continue;
+    const items = [...bar.children].filter(el => !el.classList.contains("spacer"));
+    const more = document.createElement("span");
+    more.className = "k-toolbutton icon-only ocean-overflow";
+    more.innerHTML = `<k-icon name="overflow-menu" size="22"></k-icon>`;
+    bar.append(more);
+    for (let i = items.length - 1; i >= 0 && bar.scrollWidth > bar.clientWidth + 1; i--) items[i].style.display = "none";
+    const shown = items.filter(el => el.style.display !== "none");
+    while (shown.length && shown.at(-1).classList.contains("k-separator")) shown.pop().style.display = "none";
+  }
+  for (const menu of document.querySelectorAll("k-window .k-menu")) {
+    const win = menu.closest(".k-window").getBoundingClientRect(), r = menu.getBoundingClientRect();
+    const over = Math.min(r.bottom - (win.bottom - 4), r.top - (win.top + 4));
+    if (over > 0) { menu.style.top = menu.offsetTop - over + "px"; menu.style.bottom = "auto"; }
+  }
+}
+
 // ---- readiness for the renderer -------------------------------------------------------------
 async function settle() {
   await document.fonts.ready;
   for (let i = 0; i < 50 && pending.size; i++) await Promise.allSettled([...pending]);
+  if (OCEAN) {
+    oceanLayout();
+    for (let i = 0; i < 50 && pending.size; i++) await Promise.allSettled([...pending]);
+  }
   await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
 }
 window.kitReady = new Promise(resolve => {

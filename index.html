@@ -23,6 +23,13 @@
   #q:focus { border-color: var(--hl); }
   label { display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
   #count { color: var(--dim); font-size: 13px; }
+  .seg { display: inline-flex; padding: 2px; gap: 2px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
+  .seg button { font: inherit; color: inherit; background: none; border: 0; padding: 3px 12px; border-radius: 4px; cursor: pointer; }
+  .seg button:hover { background: color-mix(in srgb, var(--hl) 10%, transparent); }
+  .seg button[aria-pressed="true"] { background: var(--hl); color: #fff; }
+  :root.ocean { --hl: #2058c3; }
+  @media (prefers-color-scheme: dark) { :root.ocean:not([data-theme="light"]) { --hl: #5e8cfa; } }
+  .intro a { color: var(--hl); }
   nav { display: flex; flex-wrap: wrap; gap: 4px; padding: 12px 20px 0; }
   nav button { font: inherit; font-size: 13px; color: inherit; background: none; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); cursor: pointer; transition: border-color .12s, background .12s; }
   nav button:hover { border-color: var(--hl); }
@@ -41,29 +48,40 @@
 <header>
   <h1>Plasma mockups</h1>
   <span class="tabs"><a href="./" aria-current="page">Mockups</a><a href="components.html">Components</a></span>
+  <span class="seg" role="group" aria-label="Design"><button type="button" data-style="">Breeze</button><button type="button" data-style="ocean">Ocean</button></span>
   <input id="q" type="search" placeholder="Search mockups" autofocus>
   <label><input type="checkbox" id="dark"> Dark</label>
   <span id="count"></span>
 </header>
-<p class="intro">HTML mockups of KDE Plasma and its apps, built from the real design values of current master.</p>
+<p class="intro" id="intro"></p>
 <nav id="nav"></nav>
 <main class="grid" id="grid"></main>
 <script>
 const $ = s => document.querySelector(s);
 const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-let items = [], group = "";
+let items = [], group = "", style = "";
+const INTRO = {
+  "": "HTML mockups of KDE Plasma and its apps, built from the real design values of current master.",
+  ocean: `The same mockups in <a href="https://invent.kde.org/teams/vdg/issues/-/wikis/Ocean-Design-Concepts-and-Foundations">Ocean</a>, KDE's upcoming design by the VDG (Andy Betts), work in progress: built from the Ocean color schemes, Plasma Style, window decoration and icons, Union's Ocean style and Inter.`,
+};
 const NAMES = { plasma: "Plasma", drkonqi: "DrKonqi", kcalc: "KCalc", kdeconnect: "KDE Connect", kinfocenter: "KInfoCenter", kmenuedit: "KMenuEdit", ktorrent: "KTorrent", partitionmanager: "Partition Manager", "plasma-sdk": "Plasma SDK", "plasma-studio": "Plasma Studio", "print-manager": "Print Manager", systemmonitor: "System Monitor", systemsettings: "System Settings" };
 const label = g => NAMES[g] || g[0].toUpperCase() + g.slice(1);
 
 function render() {
   const dark = $("#dark").checked;
   const words = $("#q").value.toLowerCase().split(/\s+/).filter(Boolean);
-  const shown = items.filter(it => (!group || it.group === group) && words.every(w => it.hay.includes(w)));
-  $("#count").textContent = `${shown.length} of ${items.length}`;
+  const pool = style ? items.filter(it => it.ocean) : items;
+  const shown = pool.filter(it => (!group || it.group === group) && words.every(w => it.hay.includes(w)));
+  document.documentElement.classList.toggle("ocean", style === "ocean");
+  $("#intro").innerHTML = INTRO[style];
+  for (const b of document.querySelectorAll(".seg button")) b.setAttribute("aria-pressed", b.dataset.style === style);
+  $("#count").textContent = `${shown.length} of ${pool.length}`;
   $("#grid").innerHTML = shown.map(it => {
-    const img = (dark ? it.dark : it.light) || it.light || it.dark;
-    return `<a class="card" href="${it.page}${dark ? "?scheme=dark" : ""}">
+    const s = style ? it.ocean : it;
+    const img = (dark ? s.dark : s.light) || s.light || s.dark;
+    const q = [style && "style=" + style, dark && "scheme=dark"].filter(Boolean).join("&");
+    return `<a class="card" href="${it.page}${q ? "?" + q : ""}">
       <div class="img"><img loading="lazy" src="${img}" alt=""></div>
       <div class="meta"><b>${esc(it.title)}</b><span>${it.size}</span></div></a>`;
   }).join("") || `<p class="empty">No mockups match.</p>`;
@@ -71,6 +89,7 @@ function render() {
   const p = new URLSearchParams();
   if ($("#q").value) p.set("q", $("#q").value);
   if (group) p.set("in", group);
+  if (style) p.set("style", style);
   history.replaceState(null, "", p.size ? "?" + p : location.pathname);
 }
 
@@ -82,8 +101,10 @@ fetch("items.json").then(r => r.json()).then(data => {
   const p = new URLSearchParams(location.search);
   $("#q").value = p.get("q") || "";
   group = p.get("in") || "";
+  style = p.get("style") === "ocean" ? "ocean" : "";
   render();
 });
+for (const b of document.querySelectorAll(".seg button")) b.onclick = () => { style = b.dataset.style; render(); };
 $("#dark").checked = store.get("dark") === "1" || (store.get("dark") === null && matchMedia("(prefers-color-scheme: dark)").matches);
 $("#dark").onchange = () => { store.set("dark", $("#dark").checked ? "1" : "0"); render(); };
 $("#q").oninput = render;

@@ -1,0 +1,99 @@
+/* Ocean Plasma shell: the Ocean Plasma Style (ocean-design/Plasma Style/Ocean and OceanDark, v6.10.0)
+ * with the Ocean color schemes and Inter. Elements the style keeps from Breeze (dialogs/background.svg,
+ * lineedit.svg, plasmoidheading.svg, line.svg) keep the kit's Breeze geometry and take Ocean's colors.
+ * Ocean does not design notifications, OSD, KRunner, the lock and logout screens or the Overview; they
+ * are the Plasma 6 layouts drawn with these elements. */
+
+[data-style="ocean"] {
+  --plasma-radius: var(--o-radius);
+  /* applet expanded indicator, focused task line, current tab / desktop: ButtonFocus (Ocean DecorationFocus) */
+  --o-indicator: var(--button-decoration-focus);
+  --o-plasma-fg: var(--window-foreground-normal);
+}
+
+/* ---- Panel (widgets/panel-background.svg: opaque primary98, 1px primary95 edge, 6px corners) ---------------- */
+[data-style="ocean"] .p-panel, [data-style="ocean"] .p-panel.opaque {
+  background: var(--o-panel-fill); backdrop-filter: none;
+  box-shadow: inset 0 0 0 1px var(--o-panel-border), 0 1px 3px rgb(0 0 0 / .12);
+}
+[data-style="ocean"] .p-applet.expanded::after, [data-style="ocean"] .p-tray .item.expanded::after { background: var(--o-indicator); }
+[data-style="ocean"] .p-pager .desk.current { background: color-mix(in srgb, var(--o-indicator) 20%, transparent); border-color: var(--o-indicator); }
+
+/* Tasks (widgets/tasks.svg): a 3px line 26 of 36 wide on the screen edge (as in the Akademy 2026 demo),
+   focus = Text @ .15 + ButtonFocus line, hover = Text @ .1 + ButtonHover line, running = Text @ .38 line,
+   minimized = Text @ .2 line, attention = NeutralText line */
+[data-style="ocean"] .p-task { background: linear-gradient(var(--line) 0 0) center bottom / 72% 3px no-repeat, var(--fill); }
+[data-style="ocean"] .p-panel.top .p-task { background-position: center top, 0 0; }
+[data-style="ocean"] .p-panel.left .p-task { background-size: 3px 72%, auto; background-position: left center, 0 0; }
+[data-style="ocean"] .p-panel.right .p-task { background-size: 3px 72%, auto; background-position: right center, 0 0; }
+[data-style="ocean"] .p-task.running { --fill: color-mix(in srgb, var(--o-plasma-fg) 1%, transparent); --line: color-mix(in srgb, var(--o-plasma-fg) 38%, transparent); }
+[data-style="ocean"] .p-task.minimized { --fill: transparent; --line: color-mix(in srgb, var(--o-plasma-fg) 20%, transparent); }
+[data-style="ocean"] .p-task.active { --fill: color-mix(in srgb, var(--o-plasma-fg) 15%, transparent); --line: var(--button-decoration-focus); }
+[data-style="ocean"] .p-task.hover { --fill: color-mix(in srgb, var(--o-plasma-fg) 10%, transparent); --line: var(--button-decoration-hover); }
+[data-style="ocean"] .p-task.attention { --fill: color-mix(in srgb, var(--fg-neutral) 15%, transparent); --line: var(--fg-neutral); }
+[data-style="ocean"] .p-task.group::before { border-top-color: var(--o-label-muted); }
+
+/* ---- Popups --------------------------------------------------------------------------------------------- */
+[data-style="ocean"] .p-heading .title, [data-style="ocean"] .p-heading.tray .row1 .title { font-weight: 600; }
+/* widgets/button.svg toolbutton-hover: on-surface @ .08, pressed @ .14; no frame line */
+[data-style="ocean"] .p-toolbutton { border: 0; border-radius: var(--o-radius); }
+[data-style="ocean"] .p-toolbutton.hover { background: var(--o-plasma-toolbutton-hover); }
+[data-style="ocean"] .p-toolbutton.checked { background: var(--o-plasma-toolbutton-down); }
+/* widgets/viewitem.svg (PlasmaExtras.Highlight): filled, 1px edge of the same color, 6px corners */
+[data-style="ocean"] .p-listitem.hover::before, [data-style="ocean"] .kickoff .cell.hover::before {
+  border-radius: var(--o-radius); background: var(--o-plasma-hover); box-shadow: none;
+}
+[data-style="ocean"] .p-listitem.selected::before { border-radius: var(--o-radius); background: var(--o-plasma-selected); box-shadow: none; }
+[data-style="ocean"] .p-listitem.selected.hover::before { background: var(--o-plasma-selected-hover); }
+[data-style="ocean"][data-scheme="dark"] .p-listitem.selected { color: var(--o-p90); --icon-fg: var(--o-p90); }
+[data-style="ocean"] .p-section-header .label { font-weight: 600; }
+/* widgets/scrollbar.svg: a 6px round handle, neutral80 (hover neutral70), no groove line */
+[data-style="ocean"] .p-scrollbar { border-left: 0; }
+[data-style="ocean"] .p-scrollbar .handle { border: 0; background: var(--o-plasma-scroll); }
+/* widgets/lineedit.svg as Breeze: View background, Text @ .2 frame, ViewFocus when focused */
+[data-style="ocean"] .p-textfield { border-radius: var(--o-radius-sm); }
+[data-style="ocean"] .p-textfield.focus { border-color: var(--view-decoration-focus); }
+/* widgets/tabbar.svg: the focus-colored line on the current tab */
+[data-style="ocean"] .p-tab.active::before { background: var(--o-indicator); }
+[data-style="ocean"] .p-tab.active { font-weight: 600; }
+/* widgets/switch.svg: 42x24 pill (neutral90 / primary40, dark #BBC5EE), 20px white handle, soft shadow */
+[data-style="ocean"] .p-switch { width: 42px; height: 24px; }
+[data-style="ocean"] .p-switch .track { top: 0; height: 24px; border-radius: 12px; background: var(--o-plasma-switch-off); box-shadow: none; }
+[data-style="ocean"] .p-switch.on .track { background: var(--o-plasma-switch-on); box-shadow: none; }
+[data-style="ocean"] .p-switch .knob { left: 2px; top: 2px; width: 20px; height: 20px; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / .3); }
+[data-style="ocean"] .p-switch.on .knob { left: auto; right: 2px; }
+/* widgets/bar_meter_horizontal.svg is Breeze's (Highlight @ .5), which is the pale Ocean selection color;
+   the bars use the switch/slider blue instead so they read */
+[data-style="ocean"] .p-progress { background: var(--o-track); box-shadow: none; }
+[data-style="ocean"] .p-progress .fill { background: var(--o-plasma-switch-on); box-shadow: none; }
+[data-style="ocean"] .osd .p-progress { background: var(--o-track); box-shadow: none; }
+[data-style="ocean"] .osd .p-progress .fill { background: var(--o-plasma-switch-on); }
+
+/* ---- Kickoff ---------------------------------------------------------------------------------------------- */
+[data-style="ocean"] .kickoff .user .name { font-weight: 600; }
+
+/* ---- Calendar ------------------------------------------------------------------------------------------- */
+[data-style="ocean"] .calendar-popup .days .dow { font-weight: 600; }
+[data-style="ocean"] .calendar-popup .days .d.today::before { background: var(--o-plasma-hover); box-shadow: none; border-radius: var(--o-radius); }
+[data-style="ocean"] .calendar-popup .cal .p-tab.active::before { background: var(--o-indicator); }
+
+/* ---- Notifications, KRunner, Overview, widget explorer, panel settings ---------------------------------------- */
+[data-style="ocean"] .notification .summary { font-weight: 600; }
+[data-style="ocean"] .notification .head .timeout { background: var(--o-indicator); }
+[data-style="ocean"] .tray-popup .notifications .placeholder .text { font-weight: 600; }
+[data-style="ocean"] .krunner .kr-row.selected::before { background: var(--o-plasma-hover); box-shadow: none; border-radius: var(--o-radius); }
+[data-style="ocean"] .overview .desktop.current .thumb { box-shadow: 0 0 0 1px var(--o-indicator), 0 0 0 var(--k-small-spacing) var(--o-indicator); }
+[data-style="ocean"] .widget-explorer .w.selected::before { background: var(--o-plasma-selected); box-shadow: inset 0 0 0 1px var(--o-plasma-hover); border-radius: var(--o-radius); }
+[data-style="ocean"] .panel-settings { --hl: var(--o-indicator); }
+[data-style="ocean"] .panel-settings .spin { border-radius: var(--o-radius-sm); }
+[data-style="ocean"] .lock .pw .go { border-radius: var(--o-radius-sm); }
+
+/* ---- Tool tips (widgets/tooltip.svg: #303034 in both schemes, primary95 edge): Tooltip colors ----------------- */
+[data-style="ocean"] .task-tooltip {
+  --bg: var(--tooltip-background-normal); --fg: var(--tooltip-foreground-normal); --icon-fg: var(--tooltip-foreground-normal);
+  color: var(--tooltip-foreground-normal);
+  background: var(--o-plasma-tooltip); backdrop-filter: none;
+  box-shadow: inset 0 0 0 1px var(--o-plasma-tooltip-border), var(--plasma-shadow);
+}
+[data-style="ocean"] .task-tooltip .k-heading { color: inherit; }
+[data-style="ocean"] .task-tooltip .p-toolbutton.hover { background: rgb(255 255 255 / .14); }

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <mask id="a" width="20" height="20" x="2" y="2" maskUnits="userSpaceOnUse" style="mask-type:alpha">
+    <path fill="#D9D9D9" d="M2 2h20v20H2z"/>
+  </mask>
+  <g fill="#232629" mask="url(#a)">
+    <path d="M19.707 17.707a1 1 0 0 1 .293.707V32a1 1 0 0 1-.898.995L19 33H5l-.103-.005A1 1 0 0 1 4 32V14a1 1 0 0 1 .897-.995L5 13h10zM6 31h12V19h-3l-.102-.005a1 1 0 0 1-.893-.893L14 18v-3H6zM19.707-4.293a1 1 0 0 1 .293.707V10a1 1 0 0 1-.898.995L19 11H5l-.103-.005A1 1 0 0 1 4 10V-8a1 1 0 0 1 .897-.995L5-9h10zM6 9h12V-3h-3l-.102-.005a1 1 0 0 1-.893-.892L14-4v-3H6z"/>
+  </g>
+</svg>

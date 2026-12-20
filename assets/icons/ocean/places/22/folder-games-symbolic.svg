@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <path fill-rule="evenodd" d="M5.318 7.11C4.414 7.843 4 9.23 4 12.466V16.2c0 .982.731 1.667 1.5 1.667.703 0 1.375-.573 1.484-1.422a2.467 2.467 0 0 0 1.78 1.077c-.499 1.347-1.74 2.345-3.264 2.345-1.993 0-3.5-1.704-3.5-3.667v-3.733c0-3.163.336-5.511 2.057-6.91.844-.686 1.926-1.062 3.208-1.277C8.545 4.066 10.114 4 12 4c1.886 0 3.455.066 4.735.28 1.282.215 2.364.591 3.208 1.277C21.663 6.956 22 9.304 22 12.467V16.2c0 1.963-1.507 3.667-3.5 3.667-1.525 0-2.765-.998-3.264-2.345a2.467 2.467 0 0 0 1.78-1.077c.11.849.781 1.422 1.484 1.422.769 0 1.5-.685 1.5-1.667v-3.733c0-3.238-.414-4.623-1.318-5.358-.468-.38-1.168-.67-2.277-.856C15.295 6.067 13.863 6 12 6c-1.864 0-3.295.067-4.405.253-1.11.186-1.809.476-2.277.856" clip-rule="evenodd" style="fill:currentColor" class="ColorScheme-Text"/>
+  <circle cx="15" cy="15.183" r="1.5" style="fill:currentColor" class="ColorScheme-Text"/>
+  <circle cx="16" cy="7.933" r="1" style="fill:currentColor" class="ColorScheme-Text"/>
+  <circle cx="14" cy="9.933" r="1" style="fill:currentColor" class="ColorScheme-Text"/>
+  <circle cx="16" cy="11.933" r="1" style="fill:currentColor" class="ColorScheme-Text"/>
+  <circle cx="18" cy="9.933" r="1" style="fill:currentColor" class="ColorScheme-Text"/>
+  <path stroke="#232629" stroke-linecap="round" stroke-width="2" d="M8 7.933v4m2-2H6"/>
+  <circle cx="9" cy="15.183" r="1.5" style="fill:currentColor" class="ColorScheme-Text"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 16 16">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h16v16H0z"/>
+    </clipPath>
+    <clipPath id="b">
+      <path fill="#fff" d="M0 0h16v16H0z"/>
+    </clipPath>
+    <filter id="c" width="14.833" height="14.667" x=".583" y=".633" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".5" result="effect1_dropShadow_4057_44083"/>
+      <feOffset dy=".05"/>
+      <feGaussianBlur stdDeviation=".125"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4057_44083"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_4057_44083" result="shape"/>
+    </filter>
+  <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <g clip-path="url(#a)">
+    <g clip-path="url(#b)" filter="url(#c)">
+      <path d="M12.872 1.344a2 2 0 0 1 1.794 1.99v7.332l-.01.205a2.001 2.001 0 0 1-1.784 1.785l-.206.01H5.333V14.5L3.5 12.666h-.167l-.204-.01a2 2 0 0 1-1.785-1.785l-.01-.205V3.333a2 2 0 0 1 1.795-1.989l.204-.01h9.333zm-9.538.99a1 1 0 0 0-1 1v7.332a1 1 0 0 0 1 1h9.332a1 1 0 0 0 1-1V3.333a1 1 0 0 0-1-1z" style="fill:currentColor" class="ColorScheme-Text"/>
+    </g>
+  </g>
+  
+</svg>

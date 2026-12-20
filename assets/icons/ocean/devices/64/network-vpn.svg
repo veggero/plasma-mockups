@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <defs>
+    
+    <linearGradient id="b" x1="32" x2="32" y1="57" y2="7" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F09819"/>
+      <stop offset="1" stop-color="#EDDE5D"/>
+    </linearGradient>
+    <linearGradient id="d" x1="29.496" x2="29.496" y1="-4.253" y2="48.947" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <filter id="a" width="56" height="56" x="4" y="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_4529_68763"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4529_68763"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_4529_68763" result="effect2_dropShadow_4529_68763"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_4529_68763" result="shape"/>
+    </filter>
+    <filter id="c" width="45.981" height="46.002" x="8.999" y="11" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_4529_68763"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4529_68763"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_4529_68763" result="effect2_dropShadow_4529_68763"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_4529_68763" result="shape"/>
+    </filter>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <rect width="50" height="50" x="7" y="7" fill="url(#b)" rx="6"/>
+  </g>
+  <g filter="url(#c)">
+    <path fill="url(#d)" d="M30.742 12.64c.579-.854 1.915-.853 2.494 0 1.79 2.639 5.285 7.142 9.016 8.398 2.419.814 5.914.592 8.137.323.982-.119 1.814.791 1.537 1.741-1.256 4.298-4.312 14.17-7.109 18.572-3.595 5.66-10.361 9.258-12.297 10.204a1.196 1.196 0 0 1-1.06 0c-1.936-.946-8.702-4.544-12.298-10.204-2.796-4.402-5.854-14.274-7.11-18.571-.277-.95.556-1.86 1.539-1.742 2.223.27 5.718.491 8.137-.323 3.73-1.256 7.225-5.76 9.014-8.398M32 22.999a5.001 5.001 0 0 0-3.343 8.718L27 40.999h10l-1.658-9.282A5.001 5.001 0 0 0 32 22.999"/>
+  </g>
+  
+</svg>

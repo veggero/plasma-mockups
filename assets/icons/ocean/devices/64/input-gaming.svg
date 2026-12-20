@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <defs>
+    
+    <linearGradient id="b" x1="32" x2="32" y1="57" y2="7" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A18CD1"/>
+      <stop offset="1" stop-color="#FBC2EB"/>
+    </linearGradient>
+    <linearGradient id="d" x1="29.505" x2="29.505" y1="3.107" y2="45.31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="e" x1="37.626" x2="37.626" y1="32.929" y2="40.908" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="f" x1="39.751" x2="39.751" y1="20.241" y2="25.561" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="g" x1="35.751" x2="35.751" y1="24.241" y2="29.561" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="h" x1="39.751" x2="39.751" y1="28.241" y2="33.561" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="i" x1="43.751" x2="43.751" y1="24.241" y2="29.561" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="j" x1="24.438" x2="24.438" y1="20.616" y2="31.256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="k" x1="31.25" x2="20.611" y1="28.304" y2="28.305" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="l" x1="25.626" x2="25.626" y1="32.929" y2="40.908" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <filter id="a" width="56" height="56" x="4" y="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_4465_85622"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4465_85622"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_4465_85622" result="effect2_dropShadow_4465_85622"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_4465_85622" result="shape"/>
+    </filter>
+    <filter id="c" width="46" height="37.733" x="9" y="15" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_4465_85622"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4465_85622"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_4465_85622" result="effect2_dropShadow_4465_85622"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_4465_85622" result="shape"/>
+    </filter>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <rect width="50" height="50" x="7" y="7" fill="url(#b)" rx="6"/>
+  </g>
+  <g filter="url(#c)">
+    <path fill="url(#d)" d="M32 16c3.773 0 6.91.132 9.47.56 2.564.43 4.728 1.182 6.417 2.554C51.327 21.911 52 26.608 52 32.934V40.4c0 3.927-3.014 7.333-7 7.333-3.05 0-5.53-1.995-6.526-4.691 1.459-.146 2.735-.96 3.557-2.154.219 1.7 1.563 2.845 2.969 2.845 1.537 0 3-1.368 3-3.333v-7.466c0-6.475-.828-9.245-2.637-10.715-.936-.761-2.334-1.342-4.553-1.713C38.59 20.134 35.728 20 32 20c-3.727 0-6.59.134-8.81.506-2.219.371-3.617.952-4.553 1.713-1.81 1.47-2.637 4.24-2.637 10.715V40.4c0 1.965 1.463 3.333 3 3.333 1.407 0 2.75-1.146 2.968-2.845.822 1.193 2.099 2.007 3.557 2.154-.997 2.696-3.475 4.691-6.525 4.691-3.985 0-7-3.406-7-7.333v-7.466c0-6.325.672-11.023 4.113-13.82 1.69-1.372 3.853-2.125 6.416-2.553C25.09 16.132 28.227 16 32 16"/>
+    <circle cx="38" cy="38.367" r="3" fill="url(#e)"/>
+    <circle cx="40" cy="23.867" r="2" fill="url(#f)"/>
+    <circle cx="36" cy="27.867" r="2" fill="url(#g)"/>
+    <circle cx="40" cy="31.867" r="2" fill="url(#h)"/>
+    <circle cx="44" cy="27.867" r="2" fill="url(#i)"/>
+    <path stroke="url(#j)" stroke-linecap="round" stroke-width="4" d="M24 23.867v8"/>
+    <path stroke="url(#k)" stroke-linecap="round" stroke-width="4" d="M28 27.867h-8"/>
+    <circle cx="26" cy="38.367" r="3" fill="url(#l)"/>
+  </g>
+  
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <defs>
+    
+    <filter id="a" width="50" height="62" x="7" y="2" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy="1"/>
+      <feGaussianBlur stdDeviation="1.5"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3633_22361"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_3633_22361" result="shape"/>
+    </filter>
+    <filter id="b" width="46" height="58" x="9" y="3" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_3633_22361" stdDeviation="1.5"/>
+    </filter>
+    <filter id="d" width="15" height="15" x="39" y="4" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dx="-2" dy="2"/>
+      <feGaussianBlur stdDeviation="1"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3633_22361"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_3633_22361" result="shape"/>
+    </filter>
+    <filter id="g" width="31" height="31" x="16.5" y="16.6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1" result="effect1_dropShadow_3633_22361"/>
+      <feOffset dy=".1"/>
+      <feGaussianBlur stdDeviation=".25"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3633_22361"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_3633_22361" result="shape"/>
+    </filter>
+    <radialGradient id="c" cx="0" cy="0" r="1" gradientTransform="matrix(0 44.5 -113.23 0 32 39.5)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#737373" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#D9D9D9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="i" cx="0" cy="0" r="1" gradientTransform="scale(85.6045 33.8798)rotate(90 -.297 .65)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="e" x1="48" x2="43.5" y1="10" y2="14.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".346" stop-color="#D1D1D1" stop-opacity=".5"/>
+      <stop offset=".543" stop-color="#D1D1D1" stop-opacity=".5"/>
+      <stop offset=".761" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="h" x1="30.253" x2="30.253" y1="6.624" y2="43.862" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#233E78"/>
+      <stop offset="1" stop-color="#4172DE"/>
+    </linearGradient>
+    <clipPath id="f">
+      <path fill="#fff" d="M16 16h32v32H16z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <path fill="#FAF8FF" d="M10 6a2 2 0 0 1 2-2h31.172a2 2 0 0 1 1.414.586l8.828 8.828A2 2 0 0 1 54 14.828V58a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2z"/>
+    <path stroke="#000" stroke-opacity=".05" d="M12 4.5h31.172a1.5 1.5 0 0 1 .95.34l.11.1 8.828 8.828a1.5 1.5 0 0 1 .44 1.06V58a1.5 1.5 0 0 1-1.5 1.5H12a1.5 1.5 0 0 1-1.5-1.5V6A1.5 1.5 0 0 1 12 4.5Z"/>
+    <g filter="url(#b)" style="mix-blend-mode:plus-darker">
+      <path fill="url(#c)" fill-opacity=".4" d="M12 8a2 2 0 0 1 2-2h28.068a2 2 0 0 1 1.43.6l7.931 8.103A2 2 0 0 1 52 16.102V56a2 2 0 0 1-2 2H14a2 2 0 0 1-2-2z"/>
+    </g>
+    <g filter="url(#d)">
+      <path fill="url(#e)" fill-opacity=".5" d="M43 13V4h.172a2 2 0 0 1 1.414.586l8.828 8.828A2 2 0 0 1 54 14.828V15h-9a2 2 0 0 1-2-2" shape-rendering="crispEdges"/>
+    </g>
+  </g>
+  <g clip-path="url(#f)" filter="url(#g)">
+    <path fill="url(#h)" d="M32.142 18a13.774 13.774 0 0 0-8.865 3.26c-1.382 1.394-2.16 3.35-2.194 5.177 0 4.008 3.216 7.257 7.183 7.257a7.124 7.124 0 0 0 3.114-.719v.001l4.319-2.1a4.16 4.16 0 0 1 .07-.033l.052-.025.002.005a4.543 4.543 0 0 1 1.824-.389c2.53 0 4.583 2.073 4.583 4.63a4.64 4.64 0 0 1-2.222 3.96c-.95.792-3.956.962-4.831-1.237-.585-1.472-.411-3.087 1.47-3.402 3.46-.261 2.604 3.555-.15 1.907-.09-.007 1.48 1.877 2.91 1.026 2.59-1.538.146-5.188-2.597-5.218a3.632 3.632 0 0 0-1.956.561c-4.08 2.504-2.9 8.88 2.888 9.077-2.803 1.72-5.739 1.88-7.648 1.162-4.642-1.747-4.469-4.268-2.777-5.325 1.392-.87 3.245-.007 3.286 2.158 2.567-4.93-6.098-5.82-6.365-.926-.062 1.134.422 2.303 1.572 3.438-1.24-.736-4.622-3.13-4.58-6.106 0 0 .075-2.422 2.194-2.481-1.577-1.46-3.303-.436-3.474 1.76-.665-1.278-1.607-4.792.208-8.615-1.75 3.08-2.074 4.014-2.158 6.243.179 5.288 3.611 9.465 8.368 11.68l.05.022A13.74 13.74 0 0 0 32.143 46C39.795 46 46 39.732 46 32s-6.205-14-13.858-14"/>
+    <path fill="url(#i)" fill-opacity=".2" d="M32.142 18a13.774 13.774 0 0 0-8.865 3.26c-1.382 1.394-2.16 3.35-2.194 5.177 0 4.008 3.216 7.257 7.183 7.257a7.124 7.124 0 0 0 3.114-.719v.001l4.319-2.1a4.16 4.16 0 0 1 .07-.033l.052-.025.002.005a4.543 4.543 0 0 1 1.824-.389c2.53 0 4.583 2.073 4.583 4.63a4.64 4.64 0 0 1-2.222 3.96c-.95.792-3.956.962-4.831-1.237-.585-1.472-.411-3.087 1.47-3.402 3.46-.261 2.604 3.555-.15 1.907-.09-.007 1.48 1.877 2.91 1.026 2.59-1.538.146-5.188-2.597-5.218a3.632 3.632 0 0 0-1.956.561c-4.08 2.504-2.9 8.88 2.888 9.077-2.803 1.72-5.739 1.88-7.648 1.162-4.642-1.747-4.469-4.268-2.777-5.325 1.392-.87 3.245-.007 3.286 2.158 2.567-4.93-6.098-5.82-6.365-.926-.062 1.134.422 2.303 1.572 3.438-1.24-.736-4.622-3.13-4.58-6.106 0 0 .075-2.422 2.194-2.481-1.577-1.46-3.303-.436-3.474 1.76-.665-1.278-1.607-4.792.208-8.615-1.75 3.08-2.074 4.014-2.158 6.243.179 5.288 3.611 9.465 8.368 11.68l.05.022A13.74 13.74 0 0 0 32.143 46C39.795 46 46 39.732 46 32s-6.205-14-13.858-14"/>
+  </g>
+  
+</svg>

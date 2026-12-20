@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h24v24H0z"/>
+    </clipPath>
+    <filter id="b" width="20.173" height="15.327" x="1.875" y="4.95" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".75" result="effect1_dropShadow_4057_44811"/>
+      <feOffset dy=".075"/>
+      <feGaussianBlur stdDeviation=".188"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4057_44811"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_4057_44811" result="shape"/>
+    </filter>
+  <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <g clip-path="url(#a)" filter="url(#b)">
+    <path d="M3.293 6.293a1 1 0 0 1 1.338-.069l.076.069 5.539 5.538a1 1 0 0 1 0 1.414l-5.539 5.539a1 1 0 0 1-1.414-1.414l4.831-4.832-4.83-4.831-.069-.076a1 1 0 0 1 .068-1.338m16.733 10.713a1 1 0 0 1 0 1.99l-.103.005H13a1 1 0 0 1 0-2h6.923z" style="fill:currentColor" class="ColorScheme-Text"/>
+  </g>
+  
+</svg>

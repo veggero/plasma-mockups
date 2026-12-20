@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+      .ColorScheme-Background { color: #fcfcfc; }
+    </style>
+  </defs>
+  <circle cx="12" cy="12" r="10" style="fill:currentColor" class="ColorScheme-Text"/>
+  <path d="M16.293 6.293a1 1 0 1 1 1.414 1.414L13.414 12l4.293 4.293.068.076a1 1 0 0 1-1.406 1.406l-.076-.068L12 13.414l-4.293 4.293-.076.068a1 1 0 0 1-1.406-1.406l.068-.076L10.586 12 6.293 7.707a1 1 0 1 1 1.414-1.414L12 10.586z" style="fill:currentColor" class="ColorScheme-Background"/>
+</svg>

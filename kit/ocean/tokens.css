@@ -1,0 +1,175 @@
+/* Ocean tokens. Sources (newest first):
+ *  - union-ocean, branch work/anditosan/oceanintegration (2026-12-09), src/input/css/styles/ocean/contents/css:
+ *    foundations/*.css (ref tokens: color ramps, radius, type, spacing) and system/*.css (sys tokens)
+ *  - ocean-design (Oct 2026): Color Scheme/Ocean{,Dark}.colors, Plasma Style, Window Decoration, Penpot tokens
+ * Union's Ocean CSS is light only; the dark values below mirror its tonal choices onto OceanDark.colors
+ * (View 19,19,22, Window 48,48,52, text 228,226,230, selection 0,64,160, focus 177,197,255). */
+
+/* Inter 4.1 (rsms/inter, SIL OFL 1.1): "one typeface" in the Ocean foundations */
+@font-face { font-family: "Inter"; src: url(../../assets/fonts/Inter-Regular.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: "Inter"; src: url(../../assets/fonts/Inter-Italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Inter"; src: url(../../assets/fonts/Inter-Medium.woff2) format("woff2"); font-weight: 500; }
+@font-face { font-family: "Inter"; src: url(../../assets/fonts/Inter-SemiBold.woff2) format("woff2"); font-weight: 600; }
+@font-face { font-family: "Inter"; src: url(../../assets/fonts/Inter-Bold.woff2) format("woff2"); font-weight: 700; }
+
+:root[data-style="ocean"] {
+  /* foundations/font.css: Inter; body text is text-sm (14px), small text text-xs (12px) */
+  --font-family: "Inter", "Noto Sans", sans-serif;
+  --font-size: 10.5pt;               /* 14px */
+  --font-size-small: 12px;
+  --line-height-small: 16px;
+
+  /* ---- ref tokens (foundations/color.css) ---- */
+  --o-p10: #001847; --o-p20: #002c72; --o-p30: #0040a0; --o-p40: #2058c3; --o-p50: #4172de; --o-p60: #5e8cfa;
+  --o-p70: #88a9ff; --o-p80: #b1c5ff; --o-p90: #dae2ff; --o-p95: #eef0ff; --o-p98: #faf8ff;
+  --o-n10: #1b1b1f; --o-n20: #303034; --o-n30: #46464a; --o-n40: #5e5e62; --o-n50: #77777a; --o-n60: #919094;
+  --o-n70: #acaaaf; --o-n80: #c7c6ca; --o-n87: #dbd9dd; --o-n90: #e4e2e6; --o-n92: #e9e7ec; --o-n94: #efedf1;
+  --o-n95: #f2f0f4; --o-n96: #f5f3f7; --o-n98: #fbf8fd;
+  --o-nv30: #44464f; --o-nv50: #757780; --o-nv60: #8f909a; --o-nv80: #c5c6d0; --o-nv98: #faf8ff;
+  --o-error: #da3c34; --o-success: #5b8211; --o-warning: #a56921;
+  /* corner.css / Penpot tokens: "ms" 6px is the base rounding for Ocean */
+  --o-radius: 6px; --o-radius-sm: 4px; --o-radius-lg: 12px;
+  /* system/shadow.css */
+  --o-shadow-xs: 0 2px 6px -1px rgb(0 0 0 / .17);
+  --o-shadow-sm: 0 5px 14px -2px rgb(0 0 0 / .35);
+  --o-shadow-md: 0 15px 36px -8px rgb(0 0 0 / .52);
+  --o-shadow-lg: 0 32px 56px -6px rgb(0 0 0 / .5);
+  --o-shadow-xl: 0 55px 106px 3px rgb(0 0 0 / .56);
+}
+
+/* ---- semantic tokens, light (system/color.css and the component files) ---- */
+[data-style="ocean"], [data-style="ocean"] [data-scheme="light"] {
+  --o-surface: #fff;                        /* surface-container-lowest: buttons, fields, menus, cards, panes */
+  --o-control: #fff;
+  --o-elevated: #fff;                       /* menus, popups, dialogs */
+  --o-card: #fff;
+  --o-on-surface: var(--o-n10);
+  --o-label: var(--o-n30);                  /* typography.css label, button label */
+  --o-label-strong: var(--o-n20);           /* button label when hovered */
+  --o-label-muted: var(--o-n50);            /* tool button, flat button, tab label, secondary heading */
+  --o-label-disabled: var(--o-n70);
+  --o-control-border: var(--o-n95);
+  --o-combo-border: var(--o-n80);
+  --o-hover: var(--o-n95);                  /* button / tool button hovered */
+  --o-pressed: var(--o-n90);
+  --o-delegate-hover: var(--o-n96);         /* itemdelegate hovered */
+  --o-outline: var(--o-nv50);               /* text field border, chip border */
+  --o-outline-variant: var(--o-nv80);       /* header and card hairlines, inline message border */
+  --o-divider: var(--o-n90);                /* menu separator, header separator */
+  --o-hairline: var(--o-n95);               /* table cell lines, pane borders */
+  --o-accent: var(--o-p50);                 /* primary button, checked indicators */
+  --o-accent-hover: var(--o-p30);
+  --o-on-accent: var(--o-p98);
+  --o-accent-fill: var(--o-p40);            /* slider / progress fill, Plasma Style switch */
+  --o-focus-border: var(--o-p70);
+  --o-focus-ring: #e9ebf8;
+  --o-check-bg: var(--o-p98);
+  --o-indicator-border: var(--o-n70);
+  --o-track: var(--o-n90);                  /* switch and progress tracks */
+  --o-groove: var(--o-n80);                 /* slider groove */
+  --o-select-bg: var(--o-p95);              /* itemviewitem selected / chip checked */
+  --o-select-fg: var(--o-p30);
+  /* menu item hover is primary98 in Union, which does not show on white at all; the pressed
+     primary95 stands in for it so a hovered item is visible in a still mockup */
+  --o-menu-hover: var(--o-p95);
+  --o-tab-track: var(--o-n98);
+  --o-tab-checked: #fff;
+  --o-header-cell: var(--o-n98);            /* headerview background */
+  --o-scroll-handle: var(--o-n80);
+  --o-scroll-handle-hover: var(--o-n70);
+  --o-scrim: rgb(0 0 0 / .3);
+  /* Plasma Style (ocean-design/Plasma Style/Ocean) */
+  --o-panel-fill: #faf8ff;                  /* widgets/panel-background.svg */
+  --o-panel-border: #eef0ff;
+  --o-plasma-hover: #c4d1ee;                /* widgets/viewitem.svg hover */
+  --o-plasma-selected: #eef0ff;             /* viewitem selected */
+  --o-plasma-selected-hover: #bbc5ee;
+  --o-plasma-toolbutton-hover: rgb(27 27 31 / .08);   /* widgets/button.svg toolbutton-hover */
+  --o-plasma-toolbutton-down: rgb(27 27 31 / .14);
+  --o-plasma-tooltip: #303034;              /* widgets/tooltip.svg */
+  --o-plasma-tooltip-border: #eef0ff;
+  --o-plasma-groove: #d9d9d9;               /* widgets/slider.svg */
+  --o-plasma-switch-off: #e4e2e6;           /* widgets/switch.svg */
+  --o-plasma-switch-on: #2058c3;
+  --o-plasma-scroll: #c7c6ca;               /* widgets/scrollbar.svg */
+  /* Aurorae Ocean (Window Decoration/Ocean): decoration.svg #FBFCFE frame, title 20,20,20 / 40,40,40 */
+  --o-deco-bg: #fbfcfe;
+  --o-deco-fg: rgb(20 20 20);
+  --o-deco-fg-inactive: rgb(40 40 40);
+  --o-window-shadow: 0 0 11px rgb(0 0 0 / .32);   /* decoration.svg: 10px shadow, black .30 -> 0 */
+}
+
+/* ---- semantic tokens, dark (mirrored onto OceanDark.colors) ---- */
+[data-style="ocean"][data-scheme="dark"], [data-style="ocean"] [data-scheme="dark"] {
+  --o-surface: rgb(19 19 22);               /* View */
+  --o-control: #3a3a3f;                     /* a step above Window 48,48,52, as white is above Window in light */
+  --o-elevated: #38383d;
+  --o-card: #222226;
+  --o-on-surface: var(--o-n90);
+  --o-label: var(--o-n90);
+  --o-label-strong: #f2f0f4;
+  --o-label-muted: var(--o-n70);
+  --o-label-disabled: var(--o-n50);
+  --o-control-border: #48484d;
+  --o-combo-border: #55555a;
+  --o-hover: #46464b;
+  --o-pressed: #525257;
+  --o-delegate-hover: rgb(255 255 255 / .06);
+  --o-outline: var(--o-nv60);
+  --o-outline-variant: var(--o-nv30);
+  --o-divider: #3e3e43;
+  --o-hairline: #2c2c31;
+  --o-accent: var(--o-p40);
+  --o-accent-hover: var(--o-p50);
+  --o-on-accent: #fff;
+  --o-accent-fill: var(--o-p80);
+  --o-focus-border: var(--o-p80);
+  --o-focus-ring: rgb(177 197 255 / .28);
+  --o-check-bg: var(--o-p20);
+  --o-indicator-border: var(--o-n60);
+  --o-track: #46464b;
+  --o-groove: var(--o-n40);
+  --o-select-bg: var(--o-p30);
+  --o-select-fg: var(--o-p90);
+  --o-menu-hover: rgb(177 197 255 / .16);
+  --o-tab-track: rgb(19 19 22);
+  --o-tab-checked: #46464b;
+  --o-header-cell: #222226;
+  --o-scroll-handle: var(--o-n40);
+  --o-scroll-handle-hover: var(--o-n50);
+  --o-scrim: rgb(0 0 0 / .5);
+  /* OceanDark Plasma Style: panel #303034 with a #BBC5EE rim (drawn at 40% here); viewitem is #BBC5EE for
+     every state, which turns light text unreadable, so the selection blue of OceanDark.colors stands in */
+  --o-panel-fill: #303034;
+  --o-panel-border: rgb(187 197 238 / .4);
+  --o-plasma-hover: rgb(177 197 255 / .22);
+  --o-plasma-selected: rgb(0 64 160 / .75);
+  --o-plasma-selected-hover: rgb(0 64 160);
+  --o-plasma-toolbutton-hover: rgb(255 255 255 / .12);
+  --o-plasma-toolbutton-down: rgb(255 255 255 / .2);
+  --o-plasma-tooltip: #303034;
+  --o-plasma-tooltip-border: rgb(187 197 238 / .4);
+  --o-plasma-groove: #5e5e62;
+  --o-plasma-switch-off: #5e5e62;
+  --o-plasma-switch-on: #bbc5ee;
+  --o-plasma-scroll: #77777a;
+  /* the Aurorae theme has light artwork only; dark windows use the OceanDark WM colors */
+  --o-deco-bg: var(--wm-active-background);
+  --o-deco-fg: var(--wm-active-foreground);
+  --o-deco-fg-inactive: var(--wm-inactive-foreground);
+  --o-window-shadow: 0 0 11px rgb(0 0 0 / .55);
+}
+
+/* Kit variables that Breeze derives from its QStyle helpers, replaced by Ocean's tokens. Declared in
+   every color-set scope like base.css does, so they resolve against the local tokens. */
+[data-style="ocean"], [data-style="ocean"] :is(.cs-window, .cs-view, .cs-button, .cs-header, .cs-tooltip, .cs-complementary, .cs-selection, [data-scheme], .k-formcard, .k-formheader) {
+  --outline: var(--o-outline-variant);
+  --separator: var(--o-divider);
+  --scrollbar-handle: var(--o-scroll-handle);
+  --widget-shadow: rgb(0 0 0 / .08);
+  --hl-fill: var(--o-menu-hover);
+}
+
+/* Icon recoloring: the accent classes follow Ocean's focus/accent blue (DecorationFocus), not the pale
+   Selection background */
+[data-style="ocean"] .k-icon :is(.ColorScheme-Accent, .ColorScheme-Highlight, .ColorScheme-ButtonFocus, .ColorScheme-ViewFocus) { color: var(--o-accent-fill) !important; }

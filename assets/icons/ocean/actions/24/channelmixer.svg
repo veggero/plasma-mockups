@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-NegativeText { color: #da4453; }
+      .ColorScheme-Accent { color: #3daee9; }
+    </style>
+  </defs>
+  <circle cx="9" cy="15" r="6" style="fill:currentColor" class="ColorScheme-NegativeText"/>
+  <circle cx="12" cy="9" r="6" style="fill:currentColor" class="ColorScheme-Accent"/>
+  <circle cx="16" cy="15" r="6" fill="#FDBC4B"/>
+</svg>

@@ -1,0 +1,59 @@
+/* Ocean: app pages whose own CSS (mockups/apps/<app>/app.css) draws Breeze details the kit rules can't reach. */
+
+/* KColorScheme colors base.css measured or computed for Breeze */
+[data-style="ocean"], [data-style="ocean"] [data-scheme="light"] { --selection-background-inactive: var(--o-select-bg); --shade-dark: #c9cad1; }
+[data-style="ocean"][data-scheme="dark"], [data-style="ocean"] [data-scheme="dark"] { --selection-background-inactive: var(--o-select-bg); --shade-dark: #0e0e10; }
+
+/* ---- Dolphin ---- */
+/* KUrlNavigator: frame[shape=panel] (pane.css): white, neutral95 hairline, radius 6, crumbs as flat buttons */
+[data-style="ocean"] .dolphin .urlnav { height: 40px; margin: 0 0 0 4px; padding: 0 8px 0 6px; gap: 6px; background: var(--o-surface); border: 1px solid var(--o-control-border); border-radius: var(--o-radius); box-shadow: var(--o-shadow-xs); }
+[data-style="ocean"] .dolphin .urlnav b { font-weight: 600; }
+[data-style="ocean"] .dolphin .body { border-top: 0; }
+[data-style="ocean"] .dolphin .places { background: var(--o-surface); border-right-color: var(--o-divider); }
+[data-style="ocean"] .dolphin .places .section { font-size: 12px; font-weight: 600; color: var(--o-label-muted); padding-left: 8px; }
+[data-style="ocean"] .dolphin .places .k-item { margin: 0 6px; padding: 0 6px; gap: 6px; border-radius: var(--o-radius); }
+[data-style="ocean"] .dolphin .places .k-item.selected { background-color: var(--o-select-bg); color: var(--o-select-fg); --icon-fg: var(--o-select-fg); }
+[data-style="ocean"] .dolphin .places .k-item.hover { background-color: var(--o-delegate-hover); }
+[data-style="ocean"] .dolphin .places .cap { background: var(--o-track); }
+[data-style="ocean"] .dolphin .places .cap::after { background: var(--o-accent-fill); }
+/* itemviewitem: radius 6, selected primary95 / primary30, hovered neutral98; current = focus border */
+[data-style="ocean"] .dolphin .view { --focus-ring: var(--o-focus-border); }
+[data-style="ocean"] .dolphin .view .k-item { border-radius: var(--o-radius); }
+[data-style="ocean"] .dolphin .view .k-item.hover { background: var(--o-delegate-hover); }
+[data-style="ocean"] .dolphin .view .k-item.selected, [data-style="ocean"] .dolphin .view .k-item.selected.hover { background: var(--o-select-bg); color: var(--o-select-fg); }
+[data-style="ocean"] .dolphin .details .k-header { background: var(--o-header-cell); --bg: var(--o-header-cell); color: var(--o-label-muted); }
+[data-style="ocean"] .dolphin .details .r:nth-child(even) { background: var(--o-surface); }
+[data-style="ocean"] .dolphin .details .r { border-bottom: 1px solid var(--o-hairline); }
+[data-style="ocean"] .dolphin .status { background: var(--o-surface); border-color: var(--o-divider); }
+[data-style="ocean"] .dolphin .info { background: var(--o-surface); border-left-color: var(--o-divider); }
+
+/* ---- Kate: the document tab bar holds Ocean's 38px tabs (tabs.css), so its row grows to the tab track ---- */
+[data-style="ocean"] .kate .tabrow { height: 48px; align-items: center; gap: 4px; padding: 0 4px; }
+[data-style="ocean"] .kate .tabrow .hist, [data-style="ocean"] .kate .tabrow .rbtn { width: 36px; height: 36px; padding: 0; justify-content: center; }
+[data-style="ocean"] .kate .tabrow .k-tab .label, [data-style="ocean"] .kate .tabrow .k-tab-close { top: 0; }
+
+/* ---- KDE Menu Editor: BasicTab's label column takes its widest label in Inter, with 40px line edits; the
+   splitter gives the tree 200px (enough for its items in Inter) so the form keeps its line edits ---- */
+[data-style="ocean"] .kme .left { width: 200px; }
+[data-style="ocean"] .kme .page { padding: 4px 6px; grid-template-columns: max-content 88px minmax(0, 1fr) 36px; grid-template-rows: repeat(6, 40px) 24px 24px; column-gap: 8px; row-gap: 3px; }
+[data-style="ocean"] .kme .page > .k-textfield { height: 40px; padding: 0 8px; }
+[data-style="ocean"] .kme .page > .urlbtn { width: 36px; height: 36px; margin-left: 0; }
+[data-style="ocean"] .kme .page > .iconbtn { top: 28px; right: 6px; width: 36px; height: 36px; }
+[data-style="ocean"] .kme .page > .check { white-space: nowrap; }
+[data-style="ocean"] .kme .page > .check:first-of-type { margin-top: 0; }
+
+/* ---- Okular: the editable zoom combo keeps "Fit Width" on one line ---- */
+[data-style="ocean"] .okular .tools .zoom { width: 116px; height: 36px; white-space: nowrap; padding: 0 4px 0 10px; }
+
+/* ---- Spectacle: the capture dialog sizes itself to its content (DialogPage implicit size), so with Inter it
+   is wider; the page keeps the stage's 16px edge */
+[data-style="ocean"] .k-stage > k-window.spectacle-dialog { left: 16px; top: 16px; width: 512px !important; height: 383px !important; }
+[data-style="ocean"] .spectacle-dialog .page { gap: 16px; padding: 16px 12px 16px 16px; }
+[data-style="ocean"] .spectacle-dialog .k-heading.l3 { white-space: nowrap; margin-bottom: 8px; }
+[data-style="ocean"] .spectacle-dialog .settings .k-check { height: 28px; }
+[data-style="ocean"] .spectacle-dialog .delay { width: 128px; height: 40px; border-color: var(--o-outline); }
+[data-style="ocean"] .spectacle-dialog .settings .k-button { padding: 0 10px; }
+[data-style="ocean"] .spectacle-dialog .k-navtabbar { height: 72px; }
+
+/* ---- System Settings, Display: the scale spin box takes its Ocean width (arrow column included) ---- */
+[data-style="ocean"] .ss .display .k-spinbox { width: 92px; margin-right: 0; top: 0; }

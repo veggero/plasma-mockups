@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <defs>
+    
+    <linearGradient id="b" x1="32" x2="32" y1="57" y2="7" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A18CD1"/>
+      <stop offset="1" stop-color="#FBC2EB"/>
+    </linearGradient>
+    <linearGradient id="d" x1="30.004" x2="30.004" y1="-5.312" y2="51.236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <filter id="a" width="56" height="56" x="4" y="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_4529_68387"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4529_68387"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_4529_68387" result="effect2_dropShadow_4529_68387"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_4529_68387" result="shape"/>
+    </filter>
+    <filter id="c" width="38.002" height="48.519" x="12.999" y="10.964" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_4529_68387"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4529_68387"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_4529_68387" result="effect2_dropShadow_4529_68387"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_4529_68387" result="shape"/>
+    </filter>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <rect width="50" height="50" x="7" y="7" fill="url(#b)" rx="6"/>
+  </g>
+  <g filter="url(#c)">
+    <path fill="url(#d)" d="M42 11.996c3.369.335 6 3.178 6 6.635V31.98l.001.02-.001.02v5.96l.001.02-.001.02v5.96l.001.02-.001.02v2.277a6.667 6.667 0 0 1-6.667 6.667h-.395a1.998 1.998 0 0 1-3.876 0h-10.12a2 2 0 0 1-3.878 0h-.397A6.668 6.668 0 0 1 16 46.297v-2.278L15.999 44l.001-.02v-5.96l-.001-.02.001-.02v-5.96l-.001-.02.001-.02V18.63a6.67 6.67 0 0 1 6-6.634v-.032h20zM22 16.05c-1.15.296-2 1.339-2 2.58V30h.999a2 2 0 0 1 0 4H20v2h.999a2 2 0 0 1 0 4H20v2h.999a2 2 0 0 1 0 4H20v.297c0 1.38 1.05 2.516 2.394 2.653l.273.014h18.666A2.667 2.667 0 0 0 44 46.297V46h-.999a2.001 2.001 0 0 1 0-4H44v-2h-.999a2.001 2.001 0 0 1 0-4H44v-2h-.999a2.001 2.001 0 0 1 0-4H44V18.63c0-1.241-.85-2.282-2-2.578v7.245a6.667 6.667 0 0 1-6.667 6.667h-6.666A6.668 6.668 0 0 1 22 23.297zm10.367 17.935c.354-.57 1.233-.319 1.233.352v3.371c0 .368.298.667.667.667H36.8c.523 0 .842.575.566 1.019l-4.734 7.62c-.354.57-1.233.32-1.233-.35v-3.372a.667.667 0 0 0-.667-.667H28.2a.667.667 0 0 1-.566-1.019zM26 23.297c0 1.38 1.05 2.516 2.394 2.653l.273.014h6.666A2.667 2.667 0 0 0 38 23.297v-7.333H26zM29 22a1 1 0 1 1 0 2 1 1 0 0 1 0-2m4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2m1.5-5a1.5 1.5 0 0 1 0 3h-5a1.5 1.5 0 0 1 0-3z"/>
+  </g>
+  
+</svg>

@@ -1,0 +1,242 @@
+/* Ocean app controls: Union's Ocean style (union-ocean src/input/css/styles/ocean/contents/css/components),
+ * which styles QQC2 and QtWidgets apps alike, and the Ocean Aurorae window decoration.
+ * Selectors are prefixed with [data-style="ocean"] so they outrank the Breeze kit rules. */
+
+[data-style="ocean"] {
+  --k-corner-radius: var(--o-radius);
+  --breeze-frame-frame-radius: var(--o-radius);
+  --button-radius: var(--o-radius);
+  --button-height: 36px;
+  /* Aurorae Ocean (Oceanrc): 18px buttons 8px apart, TitleEdgeTop 8 + 18 + TitleEdgeBottom 2 */
+  --titlebar-height: 28px;
+  --deco-button-size: 18px;
+  --window-radius: 6px;
+  --o-arrow-down: url(../../assets/icons/ocean/actions/16/arrow-down-symbolic.svg);
+  --o-arrow-up: url(../../assets/icons/ocean/actions/16/arrow-up-symbolic.svg);
+  --o-arrow-right: url(../../assets/icons/ocean/actions/16/arrow-right-symbolic.svg);
+  --o-close: url(../../assets/icons/ocean/actions/16/window-close-symbolic.svg);
+  /* images/checkmark.svg and images/radio.svg (BSD-2-Clause, Arjen Hiemstra) */
+  --o-checkmark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 8 3 3 6-6' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+/* ---- Window decoration (Window Decoration/Ocean: Oceanrc, decoration.svg, <button>.svg) ---------- */
+/* decoration.svg: #FBFCFE frame, 6px corners, 2px borders left/right/bottom, a 10px shadow and no outline */
+[data-style="ocean"] .k-window { border: 2px solid var(--o-deco-bg); border-top: 0; box-shadow: var(--o-window-shadow); }
+[data-style="ocean"] .k-window.inactive { box-shadow: var(--o-window-shadow); }
+[data-style="ocean"] .k-window.maximized { border: 0; box-shadow: none; }
+[data-style="ocean"] .k-window[nodeco] { border: 0; }
+[data-style="ocean"] .k-titlebar { background: var(--o-deco-bg); color: var(--o-deco-fg); padding: 8px 6px 2px; }
+[data-style="ocean"] .k-window.inactive .k-titlebar { background: var(--o-deco-bg); color: var(--o-deco-fg-inactive); }
+[data-style="ocean"] .k-titlebar-left, [data-style="ocean"] .k-titlebar-right { gap: 8px; }
+[data-style="ocean"] .k-titlebar-caption { font-size: 13px; font-weight: 500; }
+[data-style="ocean"] .k-deco-button img.aurorae { display: block; width: var(--deco-button-size); height: var(--deco-button-size); }
+[data-style="ocean"] .k-deco-button .glyph { display: none; }
+[data-style="ocean"][data-scheme="dark"] .k-deco-button img.aurorae { display: none; }
+[data-style="ocean"][data-scheme="dark"] .k-deco-button .glyph { display: contents; }
+
+/* ---- Push button (button.css) ------------------------------------------------------------------------- */
+[data-style="ocean"] .k-button {
+  height: 36px; min-width: 0; padding: 0 14px; gap: 8px;
+  border-radius: var(--o-radius); border: 1px solid var(--o-control-border);
+  background: var(--o-control); color: var(--o-label); --icon-fg: var(--o-label);
+  box-shadow: var(--o-shadow-xs); font-weight: 600;
+}
+[data-style="ocean"] .k-button.icon-only { width: 36px; padding: 0; }
+[data-style="ocean"] .k-button.hover, [data-style="ocean"] .k-button.focus { background: var(--o-hover); border-color: var(--o-hover); color: var(--o-label-strong); }
+[data-style="ocean"] .k-button.focus { outline: 2px solid var(--o-focus-ring); }
+[data-style="ocean"] .k-button.down, [data-style="ocean"] .k-button.checked { background: var(--o-pressed); border-color: var(--o-pressed); box-shadow: none; color: var(--o-label-strong); }
+/* accept / default button: primary */
+[data-style="ocean"] .k-button.default { background: var(--o-accent); border-color: var(--o-accent); color: var(--o-on-accent); --icon-fg: var(--o-on-accent); }
+[data-style="ocean"] .k-button.default.hover { background: var(--o-accent-hover); border-color: var(--o-accent-hover); }
+[data-style="ocean"] .k-button.disabled, [data-style="ocean"] .k-button[disabled] { background: var(--o-control); border-color: var(--o-n98); color: var(--o-label-disabled); --icon-fg: var(--o-label-disabled); box-shadow: none; }
+[data-style="ocean"][data-scheme="dark"] :is(.k-button.disabled, .k-button[disabled]) { border-color: var(--o-control-border); background: color-mix(in srgb, var(--o-control) 60%, transparent); }
+[data-style="ocean"] .k-button.default.disabled { background: var(--o-p80); border-color: var(--o-p80); color: var(--o-n40); }
+
+/* ---- Tool button / flat button (toolbutton.css) ------------------------------------------------------- */
+[data-style="ocean"] .k-toolbutton {
+  height: 36px; min-width: 36px; padding: 0 14px; gap: 8px;
+  border-radius: var(--o-radius); border: 1px solid transparent;
+  color: var(--o-label-muted); --icon-fg: var(--o-label); font-weight: 500;
+}
+[data-style="ocean"] .k-toolbutton.icon-only, [data-style="ocean"] .qtwidgets .k-toolbutton.icon-only { padding: 0; }
+[data-style="ocean"] .qtwidgets .k-toolbutton:not(.icon-only) { padding: 0 14px; }
+[data-style="ocean"] .k-toolbutton.hover { background: var(--o-hover); border-color: var(--o-hover); color: var(--o-n40); }
+[data-style="ocean"][data-scheme="dark"] .k-toolbutton.hover { color: var(--o-label-strong); }
+[data-style="ocean"] .k-toolbutton.down { background: var(--o-pressed); border-color: var(--o-pressed); }
+[data-style="ocean"] .k-toolbutton.checked { background: var(--o-hover); border-color: transparent; }
+[data-style="ocean"] .k-toolbutton.disabled { color: var(--o-label-disabled); --icon-fg: var(--o-label-disabled); }
+[data-style="ocean"] .k-toolbutton.disabled > k-icon { opacity: .55; }
+
+/* ---- Tool bar, menu bar, application header (application.css) --------------------------------------------- */
+[data-style="ocean"] .k-toolbar { gap: 8px; padding: 8px 16px; min-height: 52px; }
+[data-style="ocean"] .k-toolbar .k-separator.v { margin: 6px 0; background: var(--o-divider); }
+[data-style="ocean"] .k-toolbar.cs-header { border-bottom: 1px solid var(--o-outline-variant); }
+[data-style="ocean"] .k-menubar { height: 36px; padding: 0 8px; gap: 2px; }
+[data-style="ocean"] .k-menubar.cs-header { border-bottom: 1px solid var(--o-divider); }
+[data-style="ocean"] .k-menubar > span { padding: 0 10px; line-height: 28px; border-radius: var(--o-radius); }
+[data-style="ocean"] .k-menubar > span.hover { background: var(--o-menu-hover); box-shadow: none; border-radius: var(--o-radius); }
+[data-style="ocean"] .k-pageheader { border-bottom-color: var(--o-outline-variant); }
+[data-style="ocean"] .k-pageheader .title { font-size: 20px; font-weight: 600; color: var(--o-on-surface); }
+
+/* ---- Text field, combo box, spin box (textfield.css, combobox.css) ---------------------------------------- */
+[data-style="ocean"] .k-textfield {
+  height: 40px; padding: 0 14px; gap: 8px;
+  border-radius: var(--o-radius); border: 1px solid var(--o-outline);
+  background: var(--o-surface); color: var(--o-on-surface); box-shadow: var(--o-shadow-xs);
+}
+[data-style="ocean"] .k-textfield.focus { border-color: var(--o-focus-border); outline: 2px solid var(--o-focus-ring); }
+[data-style="ocean"] .k-textfield .placeholder { color: var(--o-label-muted); }
+[data-style="ocean"] .k-textfield .caret { background: var(--o-on-surface); }
+[data-style="ocean"] .k-combobox {
+  height: 40px; padding: 0 12px 0 14px; gap: 8px;
+  border-radius: var(--o-radius); border: 1px solid var(--o-combo-border);
+  background: var(--o-control); color: var(--o-on-surface); box-shadow: var(--o-shadow-xs);
+}
+[data-style="ocean"] .k-arrow-down { width: 16px; height: 16px; }
+[data-style="ocean"] .k-arrow-down::before { background: var(--o-label); mask: var(--o-arrow-down) center / 16px no-repeat; }
+[data-style="ocean"] .k-spinbox {
+  height: 40px; padding-left: 14px; border-radius: var(--o-radius); border: 1px solid var(--o-outline);
+  background: var(--o-surface); color: var(--o-on-surface); box-shadow: var(--o-shadow-xs); overflow: hidden;
+}
+/* constrained spin box: a trailing column with the up/down chevrons, outline dividers */
+[data-style="ocean"] .k-spinbox .arrows { width: 22px; height: 100%; margin: 0 0 0 8px; border-left: 1px solid var(--o-outline); }
+[data-style="ocean"] .k-spinbox .arrows > span { background: var(--o-label); mask: var(--o-arrow-up) center / 14px no-repeat; }
+[data-style="ocean"] .k-spinbox .arrows > span:last-child { mask-image: var(--o-arrow-down); border-top: 1px solid var(--o-outline); }
+
+/* ---- Check box, radio button, switch (checkbox.css, switch.css) ----------------------------------------- */
+[data-style="ocean"] :is(.k-check, .k-radio) { gap: 12px; }
+[data-style="ocean"] :is(.k-check, .k-radio).notext { gap: 0; }
+[data-style="ocean"] :is(.k-check, .k-radio)::before {
+  width: 20px; height: 20px; margin: 0; border-radius: var(--o-radius-sm);
+  border: 1px solid var(--o-indicator-border); background: var(--o-control);
+}
+[data-style="ocean"] .k-radio::before { border-radius: 50%; }
+[data-style="ocean"] :is(.k-check.on, .k-check.partial, .k-radio.on)::before { background: var(--o-check-bg); border-color: var(--o-accent-fill); }
+[data-style="ocean"] :is(.k-check.on, .k-check.partial, .k-radio.on)::after { left: 0; width: 20px; height: 20px; background: var(--o-accent-fill); }
+[data-style="ocean"] .k-check.on::after { mask: var(--o-checkmark) center / 16px no-repeat; }
+[data-style="ocean"] .k-radio.on::after { mask: radial-gradient(circle, black 0 3.6px, transparent 4.2px); }
+[data-style="ocean"] .k-switch { gap: 8px; --sw-h: 24px; }
+[data-style="ocean"] .k-switch::before { width: 44px; height: 24px; margin: 0; border: 0; border-radius: 12px; background: var(--o-track); }
+[data-style="ocean"] .k-switch.on::before { background: var(--o-accent); }
+[data-style="ocean"] .k-switch::after { width: 20px; height: 20px; left: 2px; border: 0; background: #fff; box-shadow: var(--o-shadow-xs); }
+[data-style="ocean"] .k-switch.on::after { left: 22px; }
+
+/* ---- Slider and progress bar (bars.css; Plasma sliders: Plasma Style widgets/slider.svg) ------------------ */
+[data-style="ocean"] .k-slider { height: 24px; }
+[data-style="ocean"] .k-slider::before { height: 4px; border-radius: 2px; background: var(--o-plasma-groove); box-shadow: none; }
+[data-style="ocean"] .k-slider::after { height: 4px; border-radius: 2px; background: var(--o-accent-fill); box-shadow: none; }
+[data-style="ocean"] k-window .k-slider::before { left: 0; right: 0; height: 8px; border-radius: 4px; background: var(--o-groove); box-shadow: none; }
+[data-style="ocean"] k-window .k-slider::after { left: 0; max-width: none; height: 8px; border-radius: 4px; background: var(--o-accent-fill); box-shadow: none; }
+[data-style="ocean"] .k-slider > .handle {
+  width: 24px; height: 24px; margin: 0; transform: translateX(calc(-1 * var(--value)));
+  border-radius: 50%; background: #fff; border: 1px solid var(--o-p40); box-shadow: var(--o-shadow-xs);
+}
+[data-style="ocean"][data-scheme="dark"] .k-slider > .handle { background: var(--o-n90); border-color: var(--o-p80); }
+[data-style="ocean"] .k-slider.ticks { --groove-top: 8px; height: 34px; }
+[data-style="ocean"] .k-slider.ticks > .handle { top: 0; }
+[data-style="ocean"] .k-slider > .tickmarks { left: 12px; right: 12px; top: 26px; height: 6px; }
+[data-style="ocean"] .k-slider > .tickmarks > i { background: var(--o-n80); }
+[data-style="ocean"] .k-slider > .tickmarks > i.on { background: var(--o-accent-fill); }
+[data-style="ocean"] .k-progress { height: 8px; border: 0; border-radius: 4px; background: var(--o-track); }
+[data-style="ocean"] .k-progress::after { inset: 0 auto 0 0; width: max(8px, var(--value)); border: 0; border-radius: 4px; background: var(--o-accent-fill); }
+
+/* ---- Scroll bar (bars.css: 16px, 8px handle) --------------------------------------------------------------------- */
+[data-style="ocean"] .k-scrollbar { width: 16px; }
+[data-style="ocean"] .k-scrollbar > .handle { width: 4px; background: var(--o-scroll-handle); }
+[data-style="ocean"] .k-scrollbar.hover > .handle { width: 8px; background: var(--o-scroll-handle-hover); }
+[data-style="ocean"] .k-scrollbar.shown { border-left: 0; }
+[data-style="ocean"] .k-scrollbar.shown > .handle { left: 4px; width: 8px; border: 0; border-radius: 4px; background: var(--o-scroll-handle); }
+
+/* ---- Frames, group boxes, separators (pane.css, widgets.css) --------------------------------------------------- */
+[data-style="ocean"] .k-frame { border-color: var(--o-hairline); background: var(--o-surface); }
+[data-style="ocean"] .k-groupbox { background: var(--o-surface); border-color: var(--o-hairline); }
+[data-style="ocean"] .k-groupbox > .title { font-weight: 600; }
+
+/* ---- Tabs (tabs.css): a segmented bar, the current tab raised in white ------------------------------------------- */
+[data-style="ocean"] .k-tabbar[class] { height: auto; padding: 4px; gap: 4px; align-items: center; background: var(--o-tab-track); border-radius: var(--o-radius); }
+[data-style="ocean"] .k-tabbar[class]::after { content: none; }
+[data-style="ocean"] .k-tabbar[class] > .k-tab[class] {
+  height: 38px; margin: 0; padding: 0 12px; gap: 8px; border: 0; border-radius: var(--o-radius);
+  background: transparent; box-shadow: none !important; color: var(--o-label-muted); --icon-fg: var(--o-label-muted); font-weight: 600;
+}
+[data-style="ocean"] .k-tabbar[class] > .k-tab[class]::before, [data-style="ocean"] .k-tabbar[class] > .k-tab[class]::after { content: none; }
+[data-style="ocean"] .k-tabbar[class] > .k-tab.hover[class] { background: var(--o-hover); }
+[data-style="ocean"] .k-tabbar[class] > .k-tab.active[class] { background: var(--o-tab-checked); color: var(--o-label); --icon-fg: var(--o-label); box-shadow: var(--o-shadow-sm) !important; }
+[data-style="ocean"] .k-tab-close { background: var(--o-label-muted); mask: var(--o-close) center / 16px no-repeat; }
+/* Kirigami / QQC2 TabBar */
+[data-style="ocean"] .k-qtabbar { gap: 4px; padding: 4px; border-bottom: 0; background: var(--o-tab-track); border-radius: var(--o-radius); }
+[data-style="ocean"] .k-qtab { height: 38px; display: flex; align-items: center; padding: 0 12px; border-radius: var(--o-radius); color: var(--o-label-muted); font-weight: 600; }
+[data-style="ocean"] .k-qtab.active { background: var(--o-tab-checked); color: var(--o-label); box-shadow: var(--o-shadow-sm); }
+[data-style="ocean"] .k-qtab.active::after { content: none; }
+
+/* ---- Menus (popup.css) --------------------------------------------------------------------------------------- */
+[data-style="ocean"] .k-menu {
+  --bg: var(--o-elevated);
+  background: var(--o-elevated); color: var(--o-label); border-radius: var(--o-radius); padding: 4px 0;
+  box-shadow: 0 0 0 1px var(--o-divider), var(--o-shadow-md);
+}
+[data-style="ocean"] .k-menuitem { height: 36px; padding: 0 10px; margin: 0 6px; gap: 8px; border-radius: var(--o-radius); font-weight: 500; }
+[data-style="ocean"] .k-menuitem.hover { background: var(--o-menu-hover); box-shadow: none; }
+[data-style="ocean"] .k-menuitem.disabled { color: var(--o-n80); }
+[data-style="ocean"][data-scheme="dark"] .k-menuitem.disabled { color: var(--o-n50); }
+[data-style="ocean"] .k-menuitem .shortcut { margin-left: auto; padding: 1px 4px; font-size: 12px; line-height: 16px; font-weight: 500; color: var(--o-n70); border: 1px solid var(--o-outline-variant); border-radius: var(--o-radius-sm); }
+[data-style="ocean"] .k-menuitem .shortcut:empty { display: none; }
+[data-style="ocean"] .k-menu-separator { margin: 4px 0; background: var(--o-divider); }
+[data-style="ocean"] .k-menu-section { font-size: 12px; font-weight: 600; color: var(--o-label-muted); }
+
+/* ---- Tool tip (popup.css tooltip) ------------------------------------------------------------------------------- */
+[data-style="ocean"] .k-tooltip { --bg: var(--o-n10); --fg: #fff; background: var(--o-n10); color: #fff; padding: 8px 12px; border-radius: var(--o-radius); font-size: 12px; font-weight: 600; line-height: 16px; box-shadow: var(--o-shadow-lg); }
+[data-style="ocean"][data-scheme="dark"] .k-tooltip { box-shadow: 0 0 0 1px #46464b, var(--o-shadow-lg); }
+
+/* ---- Item views (tables.css itemviewitem, itemdelegate.css) ------------------------------------------------------- */
+[data-style="ocean"] .k-item { border-radius: var(--o-radius); }
+[data-style="ocean"] .k-item.hover { background: var(--o-delegate-hover); box-shadow: none; }
+[data-style="ocean"] .k-item.selected, [data-style="ocean"] .k-item.selected.solid { background: var(--o-select-bg); color: var(--o-select-fg); box-shadow: none; }
+[data-style="ocean"] .k-delegate {
+  min-height: 40px; padding: 8px 12px; margin: 2px 8px 0; gap: 8px; border-radius: var(--o-radius);
+  color: var(--o-on-surface);
+}
+[data-style="ocean"] .k-delegate.hover { background: var(--o-delegate-hover); box-shadow: none; }
+[data-style="ocean"] .k-delegate.selected, [data-style="ocean"] .k-delegate.selected.solid, [data-style="ocean"] .k-delegate.selected.solid.hover {
+  background: var(--o-select-bg); color: var(--o-select-fg); --icon-fg: var(--o-select-fg); box-shadow: none;
+}
+[data-style="ocean"] .k-delegate .sub { color: var(--o-label-muted); }
+[data-style="ocean"] .k-delegate.selected .sub { color: var(--o-select-fg); opacity: .8; }
+/* tree indicator: arrow-right / arrow-down-symbolic 16px in neutral30, indentation 24, no branch lines */
+[data-style="ocean"] .k-branch { --line: transparent; }
+[data-style="ocean"] .k-branch.line, [data-style="ocean"] .k-branch.item, [data-style="ocean"] .k-branch.item.sib { background: none; }
+[data-style="ocean"] .k-branch.children::before { left: calc((var(--indent) - 16px) / 2); top: calc(50% - 8px); width: 16px; height: 16px; background: var(--o-label); mask: var(--o-arrow-right) 0 0 / 16px no-repeat; }
+[data-style="ocean"] .k-branch.children.open::before { mask-image: var(--o-arrow-down); }
+/* header view: neutral98, label neutral50 12px medium, hairlines */
+[data-style="ocean"] .k-header { --header-line: var(--o-divider); height: 36px; background: var(--o-header-cell); color: var(--o-label-muted); font-size: 12px; font-weight: 500; }
+[data-style="ocean"] .k-header > span { padding: 0 12px; }
+
+/* ---- Kirigami ------------------------------------------------------------------------------------------------- */
+/* typography.css: headings in on-surface, semibold, 24/20/18/16/14 */
+[data-style="ocean"] .k-heading { font-weight: 600; color: var(--o-on-surface); line-height: 1.3; }
+[data-style="ocean"] .k-heading.l1 { font-size: 24px; }
+[data-style="ocean"] .k-heading.l2 { font-size: 20px; }
+[data-style="ocean"] .k-heading.l3 { font-size: 18px; }
+[data-style="ocean"] .k-heading.l4 { font-size: 16px; }
+[data-style="ocean"] .k-heading.l5 { font-size: 14px; }
+[data-style="ocean"] .k-heading.bold { font-weight: 700; }
+[data-style="ocean"] .k-section-header > .label { font-weight: 600; opacity: 1; color: var(--o-label-muted); }
+[data-style="ocean"] .k-sidebar .section { font-size: 12px; font-weight: 600; color: var(--o-label-muted); }
+/* navigation.css: NavigationTabBar white with an outline-variant hairline; buttons inset 2, radius 6,
+   text under the icon in 12px; the current one in the pale primary with primary text */
+[data-style="ocean"] .k-navtabbar { background: var(--o-surface); border-color: var(--o-outline-variant); }
+[data-style="ocean"] .k-navtab { height: 64px; font-size: 12px; font-weight: 600; color: var(--o-label-muted); }
+[data-style="ocean"] .k-navtab::before { inset: 2px; border: 0; border-radius: var(--o-radius); }
+[data-style="ocean"] .k-navtab.hover::before { background: var(--o-delegate-hover); }
+[data-style="ocean"] .k-navtab.checked { color: var(--o-select-fg); --icon-fg: var(--o-select-fg); }
+[data-style="ocean"] .k-navtab.checked::before { background: var(--o-select-bg); }
+/* cards.css: white, radius 12, neutral95 hairline, shadow xs */
+[data-style="ocean"] .k-card { background: var(--o-card); color: var(--o-label); border-radius: var(--o-radius-lg); box-shadow: 0 0 0 1px var(--o-hairline), var(--o-shadow-xs); }
+/* inlinemessage.css: white, outline-variant border, radius 12, padding/spacing 16, shadow xs */
+[data-style="ocean"] .k-inline-message { gap: 16px; padding: 12px 16px; border-radius: var(--o-radius-lg); border: 1px solid var(--o-outline-variant); background: var(--o-surface); color: var(--o-on-surface); box-shadow: var(--o-shadow-xs); }
+/* chip.css: 24px, radius 6, outline border, label neutral10 medium; checked primary95 / primary30 */
+[data-style="ocean"] .k-chip { min-height: 24px; padding: 2px 8px; gap: 4px; border-radius: var(--o-radius); border-color: var(--o-outline); background: var(--o-control); color: var(--o-on-surface); font-weight: 500; }
+[data-style="ocean"] .k-chip.checked { background: var(--o-select-bg); color: var(--o-select-fg); }
+[data-style="ocean"] .k-badge { font-weight: 600; }
+[data-style="ocean"] .k-formheader { font-weight: 600; color: var(--o-label-muted); }
+[data-style="ocean"] .k-placeholder .k-heading { font-weight: 600; }

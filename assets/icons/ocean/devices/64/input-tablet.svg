@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <defs>
+    
+    <linearGradient id="b" x1="32" x2="32" y1="57" y2="7" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A18CD1"/>
+      <stop offset="1" stop-color="#FBC2EB"/>
+    </linearGradient>
+    <linearGradient id="d" x1="29.255" x2="29.255" y1="-2.642" y2="45.25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF0FF"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <filter id="a" width="56" height="56" x="4" y="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_4465_85663"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4465_85663"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_4465_85663" result="effect2_dropShadow_4465_85663"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_4465_85663" result="shape"/>
+    </filter>
+    <filter id="c" width="50" height="42.011" x="7" y="10.989" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" radius="1" result="effect1_dropShadow_4465_85663"/>
+      <feOffset dy="2"/>
+      <feGaussianBlur stdDeviation="2"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.08 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4465_85663"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".5"/>
+      <feColorMatrix values="0 0 0 0 0.0627451 0 0 0 0 0.0941176 0 0 0 0 0.156863 0 0 0 0.1 0"/>
+      <feBlend in2="effect1_dropShadow_4465_85663" result="effect2_dropShadow_4465_85663"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow_4465_85663" result="shape"/>
+    </filter>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <rect width="50" height="50" x="7" y="7" fill="url(#b)" rx="6"/>
+  </g>
+  <g filter="url(#c)">
+    <path fill="url(#d)" d="M34.224 20H14v24h36V20h-.226l3.52-3.522c.432.366.706.912.706 1.522v28a2 2 0 0 1-1.796 1.99L52 48H12a2 2 0 0 1-2-2V18a2 2 0 0 1 2-2h26.223zM18 36a2 2 0 0 1 2 2v2a2 2 0 0 1-4 0v-2a2 2 0 0 1 2-2m14.231-14a1 1 0 0 0-.231.639v6.36a1 1 0 0 0 1 1l6.364.001c.265 0 .52-.106.707-.293L47.775 22H48v20H22V22zm-4.287 8.001c-.026 0-.06.003-.101.006a3.457 3.457 0 0 0-1.29.349 2.754 2.754 0 0 0-1.073.933c-.308.463-.48 1.036-.48 1.711s.172 1.248.48 1.711c.305.457.704.75 1.073.934a3.458 3.458 0 0 0 1.391.354l.035.001h.02L28 35v1h13.99l.025.001a1.46 1.46 0 0 1 .538.144.759.759 0 0 1 .302.253c.067.1.145.277.145.602 0 .325-.078.502-.145.602a.759.759 0 0 1-.302.254 1.46 1.46 0 0 1-.538.143l-.026.001H28a1 1 0 0 0 0 2h14v-1l.001 1h.055l.101-.007a3.458 3.458 0 0 0 1.29-.349 2.755 2.755 0 0 0 1.073-.933c.308-.463.48-1.036.48-1.711s-.172-1.248-.48-1.71a2.754 2.754 0 0 0-1.073-.934A3.457 3.457 0 0 0 42.056 34H42l-.001.515V34H27.985a1.513 1.513 0 0 1-.538-.145.759.759 0 0 1-.302-.253c-.067-.1-.145-.277-.145-.602 0-.325.078-.502.145-.602a.759.759 0 0 1 .302-.253 1.46 1.46 0 0 1 .538-.144l.026-.001H28a1 1 0 1 0 0-2v.515L27.999 30h-.02zM18 30a2 2 0 1 1 0 4 2 2 0 0 1 0-4m13 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2m-13-8a2 2 0 0 1 2 2v2a2 2 0 0 1-4 0v-2a2 2 0 0 1 2-2m27.597-9.718a1 1 0 0 1 1.415 0l2.688 2.692a1 1 0 0 1 0 1.413l-11.306 11.32a1 1 0 0 1-.707.292H35a1 1 0 0 1-1-1v-2.692a1 1 0 0 1 .293-.706zm-7.495 10.865.746.747 7.457-7.466-.746-.747z"/>
+  </g>
+  
+</svg>

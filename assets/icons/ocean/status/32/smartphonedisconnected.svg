@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <path fill-rule="evenodd" d="M10 4.5h12a1 1 0 0 1 1 1v11.062a8.069 8.069 0 0 1 2 0V5.5a3 3 0 0 0-3-3H10a3 3 0 0 0-3 3v22a3 3 0 0 0 3 3h8.708a8.034 8.034 0 0 1-1.638-2H10a1 1 0 0 1-1-1v-22a1 1 0 0 1 1-1m6.062 21c.087.699.264 1.37.52 2H13a1 1 0 1 1 0-2zM12 6.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0m16.707 13.293a1 1 0 0 0-1.414 0L24 23.086l-3.293-3.293a1 1 0 0 0-1.414 1.414l3.293 3.293-3.293 3.293a1 1 0 0 0 1.414 1.414L24 25.914l3.293 3.293a1 1 0 0 0 1.414-1.414L25.414 24.5l3.293-3.293a1 1 0 0 0 0-1.414" clip-rule="evenodd" style="fill:currentColor" class="ColorScheme-Text"/>
+</svg>

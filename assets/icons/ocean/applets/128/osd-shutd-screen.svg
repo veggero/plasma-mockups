@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 128 128">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <path d="M84 31.89c6.627 0 12 5.373 12 12v48c0 6.628-5.373 12.001-12 12.001H63.945V112h3.996a4 4 0 0 1 0 8h-36a4 4 0 0 1 0-8h4.004v-8.109H20c-6.627 0-12-5.373-12-12v-48c0-6.628 5.373-12 12-12zM43.945 112h12v-8.109h-12zM20 39.89a4 4 0 0 0-4 4v48a4 4 0 0 0 4 4h64a4 4 0 0 0 4-4v-48a4 4 0 0 0-4-4zM72 84a4 4 0 0 1 0 8H24a4 4 0 0 1 0-8zm48-16c0 6.627-5.373 12-12 12h-8v-8h8a4 4 0 0 0 4-4v-6h8zM26 56a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zm0-12a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zm16 0a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zm78 6h-8V38h8zM52 16h-8a4 4 0 0 0-4 4v6h-8v-6c0-6.627 5.373-12 12-12h8zm56-8c6.627 0 12 5.373 12 12v6h-8v-6a4 4 0 0 0-4-4h-8V8zm-24 8H68V8h16z" style="fill:currentColor" class="ColorScheme-Text"/>
+</svg>

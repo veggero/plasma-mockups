@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    
+    <filter id="a" width="19.07" height="20.593" x="2.875" y="1.918" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feMorphology in="SourceAlpha" operator="dilate" radius=".75" result="effect1_dropShadow_4057_44778"/>
+      <feOffset dy=".075"/>
+      <feGaussianBlur stdDeviation=".188"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_4057_44778"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_4057_44778" result="shape"/>
+    </filter>
+  <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <g filter="url(#a)">
+    <path d="M15.68 2.977a.75.75 0 0 1 .843.546l4.27 15.939.018.075a.75.75 0 0 1-.473.82l-.074.023-3.381.906-.075.016a.75.75 0 0 1-.82-.473l-.023-.073L14 13.423v6.827l-.004.077a.75.75 0 0 1-.669.669L13.25 21h-3.5l-.077-.004a.75.75 0 0 1-.67-.669L9 20.25l-.004.077a.75.75 0 0 1-.669.669L8.25 21h-3.5l-.077-.004a.75.75 0 0 1-.67-.669L4 20.25V3.75a.75.75 0 0 1 .673-.746L4.75 3h3.5l.077.004A.75.75 0 0 1 9 3.75a.75.75 0 0 1 .673-.746L9.75 3h3.5l.077.004c.27.027.496.2.604.437l1.675-.448zm1.505 14.605.388 1.448.966-.259-.389-1.448zM6 19h1v-1H6zm5 0h1v-1h-1zm-5-3h1V9H6zm5 0h1V9h-1zm3.855-7.112 1.812 6.761.966-.259-1.812-6.76zM6 7h1V5H6zm5 0h1V5.959l-.257-.96H11zm3-1.506v.202l.338 1.26.966-.259-.389-1.448z" style="fill:currentColor" class="ColorScheme-Text"/>
+  </g>
+  
+</svg>

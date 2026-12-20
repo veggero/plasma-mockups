@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    
+    <linearGradient id="a" x1="16.5" x2="16.5" y1="2.5" y2="26.5" gradientUnits="userSpaceOnUse">
+      <stop stop-opacity=".8"/>
+      <stop offset="1" stop-opacity="0"/>
+    </linearGradient>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <path fill="url(#a)" stroke="#232629" stroke-width="2" d="M27 5v22H5V5z"/>
+  
+</svg>

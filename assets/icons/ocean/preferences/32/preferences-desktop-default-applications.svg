@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h32v32H0z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g clip-path="url(#a)">
+    <mask id="b" width="32" height="32" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+      <path fill="#fff" d="M32 0H0v32h32z"/>
+    </mask>
+    <g mask="url(#b)">
+      <mask id="c" width="32" height="32" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+        <path fill="#fff" d="M32 0H0v32h32z"/>
+      </mask>
+      <g mask="url(#c)">
+        <mask id="d" width="32" height="32" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:luminance">
+          <path fill="#fff" d="M32 0H0v32h32z"/>
+        </mask>
+        <g fill="#232629" mask="url(#d)">
+          <path d="M25.606 4.014A2.667 2.667 0 0 1 28 6.667v18.666l-.014.273a2.668 2.668 0 0 1-2.38 2.38l-.273.014H6.667l-.273-.014a2.668 2.668 0 0 1-2.38-2.38L4 25.333V6.667c0-1.38 1.05-2.517 2.394-2.653L6.667 4h18.666zM6 10.667v14.666c0 .368.299.667.667.667h18.666a.667.667 0 0 0 .667-.667V10.667z"/>
+          <path d="M15.682 12.236a.333.333 0 0 1 .636 0l1.18 3.834c.043.14.172.237.318.237h3.85c.319 0 .456.407.202.602l-3.14 2.41a.338.338 0 0 0-.118.366l1.194 3.878c.096.312-.262.565-.52.367l-3.082-2.365a.332.332 0 0 0-.404 0l-3.082 2.365c-.258.198-.616-.055-.52-.367l1.194-3.878a.338.338 0 0 0-.118-.367l-3.14-2.409c-.254-.195-.117-.602.202-.602h3.85a.334.334 0 0 0 .318-.237z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  
+</svg>

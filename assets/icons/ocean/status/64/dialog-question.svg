@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <defs>
+    
+    <filter id="a" width="27.057" height="45.006" x="18.428" y="9.994" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/>
+      <feOffset dy=".5"/>
+      <feGaussianBlur stdDeviation=".25"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow_3827_22906"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_3827_22906" result="shape"/>
+    </filter>
+    <filter id="b" width="58" height="58" x="3" y="3" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur result="effect1_foregroundBlur_3827_22906" stdDeviation="1.5"/>
+    </filter>
+    <radialGradient id="c" cx="0" cy="0" r="1" gradientTransform="matrix(0 44.5 -147.199 0 32 39.5)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#737373" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#D9D9D9" stop-opacity="0"/>
+    </radialGradient>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <path fill="#9365AD" d="M54 4a6 6 0 0 1 6 6v44a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z"/>
+  <g filter="url(#a)">
+    <path fill="#fff" d="M32.147 47a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7m-.192-37.006c7.2 0 13.028 5.851 13.028 13.057 0 6.204-4.318 11.4-10.113 12.728l-.565.116a.586.586 0 0 0-.31.158.199.199 0 0 0-.039.054v6.846a2 2 0 0 1-4 0v-6.846c0-2.28 1.817-3.815 3.63-4.146l.392-.081a9.056 9.056 0 0 0 7.005-8.83c0-5.006-4.047-9.056-9.028-9.056-4.98 0-9.027 4.05-9.027 9.057a2 2 0 0 1-4 0c0-7.206 5.828-13.057 13.027-13.057"/>
+  </g>
+  <g filter="url(#b)" style="mix-blend-mode:plus-darker">
+    <rect width="52" height="52" x="6" y="6" fill="url(#c)" fill-opacity=".4" rx="5"/>
+  </g>
+  
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+  <defs>
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text { color: #232629; }
+    </style>
+  </defs>
+  <path d="M25 12H14a2 2 0 0 0-2 2v11H7V12a5 5 0 0 1 5-5h13z" style="fill:currentColor" class="ColorScheme-Text"/>
+  <mask id="a" fill="#fff">
+    <path d="M7 24a1 1 0 1 1 0 2 1 1 0 0 1 0-2m5 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2m1-12a1 1 0 1 1 0 2 1 1 0 0 1 0-2m12-1a1 1 0 1 1 0 2 1 1 0 0 1 0-2M8 7a1 1 0 1 1 0 2 1 1 0 0 1 0-2m17-1a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+  </mask>
+  <path fill-opacity=".5" d="M7 24v-2zm1 1 2 .001zm-1 1v2zm-1-1H4v.001zm6-1v-2zm1 1 2 .001zm-1 1v2zm-1-1H9v.001zm2-13v-2zm1 1 2 .001zm-1 1v2zm-1-1h-2v.001zm13-2V9zm1 1 2 .001zm-1 1v2zm-1-1h-2v.001zM8 7V5zm1 1 2 .001zM8 9v2zM7 8H5v.001zm18-2V4zm1 1 2 .001zm-1 1v2zm-1-1h-2v.001zM7 24v2a1 1 0 0 1-1-1h4a3 3 0 0 0-3-3zm1 1H6a1 1 0 0 1 1-1v4a3 3 0 0 0 3-2.999zm-1 1v-2a1 1 0 0 1 1 1H6l-2 .001a3 3 0 0 0 3 3zm-1-1h2a1 1 0 0 1-1 1v-4a3 3 0 0 0-3 3zm6-1v2a1 1 0 0 1-1-1h4a3 3 0 0 0-3-3zm1 1h-2a1 1 0 0 1 1-1v4a3 3 0 0 0 3-2.999zm-1 1v-2a1 1 0 0 1 1 1h-2l-2 .001a3 3 0 0 0 3 3zm-1-1h2a1 1 0 0 1-1 1v-4a3 3 0 0 0-3 3zm2-13v2a1 1 0 0 1-1-1h4a3 3 0 0 0-3-3zm1 1h-2a1 1 0 0 1 1-1v4a3 3 0 0 0 3-2.999zm-1 1v-2a1 1 0 0 1 1 1h-2l-2 .001a3 3 0 0 0 3 3zm-1-1h2a1 1 0 0 1-1 1v-4a3 3 0 0 0-3 3zm13-2v2a1 1 0 0 1-1-1h4a3 3 0 0 0-3-3zm1 1h-2a1 1 0 0 1 1-1v4a3 3 0 0 0 3-2.999zm-1 1v-2a1 1 0 0 1 1 1h-2l-2 .001a3 3 0 0 0 3 3zm-1-1h2a1 1 0 0 1-1 1V9a3 3 0 0 0-3 3zM8 7v2a1 1 0 0 1-1-1h4a3 3 0 0 0-3-3zm1 1H7a1 1 0 0 1 1-1v4a3 3 0 0 0 3-2.999zM8 9V7a1 1 0 0 1 1 1H7l-2 .001a3 3 0 0 0 3 3zM7 8h2a1 1 0 0 1-1 1V5a3 3 0 0 0-3 3zm18-2v2a1 1 0 0 1-1-1h4a3 3 0 0 0-3-3zm1 1h-2a1 1 0 0 1 1-1v4a3 3 0 0 0 3-2.999zm-1 1V6a1 1 0 0 1 1 1h-2l-2 .001a3 3 0 0 0 3 3zm-1-1h2a1 1 0 0 1-1 1V4a3 3 0 0 0-3 3z" mask="url(#a)" style="fill:currentColor" class="ColorScheme-Text"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+  <defs>
+    
+    <clipPath id="a">
+      <path fill="#fff" d="M0 0h24v24H0z"/>
+    </clipPath>
+  <style type="text/css" id="current-color-scheme">
+
+    </style>
+  </defs>
+  <g fill="#232629" fill-rule="evenodd" clip-path="url(#a)" clip-rule="evenodd">
+    <path d="M5 5v14h7.083c.12.718.368 1.393.72 2H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v8.803a5.958 5.958 0 0 0-2-.72V5zm12.616 7.012L18.6 10.7l-2-1.5-.8-.6-.6.8-3.88 5.175-1.696-1.356-.698-.559-.633.633-2.5 2.5 1.414 1.414 1.867-1.867 1.801 1.44.806.645.428-.57a6.009 6.009 0 0 1 3.142-4.19l.95-1.265.89.668a6 6 0 0 1 .525-.056M11 8.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/>
+    <path d="M19 15a1 1 0 1 0-2 0v2h-2a1 1 0 1 0 0 2h2v2a1 1 0 1 0 2 0v-2h2a1 1 0 1 0 0-2h-2z"/>
+  </g>
+  
+</svg>

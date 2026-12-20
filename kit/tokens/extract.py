@@ -24,6 +24,8 @@ from pathlib import Path
 
 SRC = Path.home() / "kde/src"
 ICONS = Path.home() / "kde/usr-master/share/icons/breeze"
+# Ocean icon pack (VDG, ocean-design repo), used by ?style=ocean; served as assets/icons/ocean.
+OCEAN_ICONS = Path.home() / "kde/ocean-src/ocean-design/Icon Pack/Ocean"
 OUT = Path(__file__).resolve().parent
 
 
@@ -91,19 +93,21 @@ def panel_thickness(grid):
     return int(eval(expr)), m.group(0).strip()
 
 
-def icon_index():
+def icon_index(root=ICONS):
     """name -> [[path, min, max], ...] in index.theme directory order.
 
     Only directories listed in index.theme's Directories= count (KIconTheme ignores the rest, e.g.
     apps/24). min/max is the size range the directory serves without scaling: Fixed = Size,
     Scalable = MinSize..MaxSize, Threshold = Size +- Threshold (kiconthemes/src/kicontheme.cpp).
     """
-    theme = (ICONS / "index.theme").read_text()
+    theme = (root / "index.theme").read_text()
     dirs = re.search(r"^Directories=(.*)$", theme, re.M).group(1).split(",")
     index = {}
     for d in dirs:
         sec = re.search(r"^\[" + re.escape(d) + r"\]\n((?:[^\[].*\n?)*)", theme, re.M)
-        keys = dict(re.findall(r"^(\w+)=(.*)$", sec.group(1), re.M)) if sec else {}
+        if not sec:
+            continue  # no [section]: KIconThemeDir gets Size 0 and is invalid (the Ocean pack has a few)
+        keys = dict(re.findall(r"^(\w+)=(.*)$", sec.group(1), re.M))
         size = int(keys.get("Size", 0))
         kind = keys.get("Type", "Threshold")
         if kind == "Fixed":
@@ -113,7 +117,7 @@ def icon_index():
         else:
             t = int(keys.get("Threshold", 2))
             lo, hi = size - t, size + t
-        ddir = ICONS / d
+        ddir = root / d
         if not ddir.is_dir():
             continue
         for f in sorted(os.listdir(ddir)):
@@ -180,7 +184,15 @@ def main():
     idx = icon_index()
     (OUT / "icon-index.json").write_text(json.dumps(idx, separators=(",", ":")))
     print(f"generated.css: {len(L)} lines; icon-index.json: {len(idx)} icons")
+    ocean_index()
+
+
+def ocean_index():
+    idx = icon_index(OCEAN_ICONS)
+    (OUT / "ocean-icon-index.json").write_text(json.dumps(idx, separators=(",", ":")))
+    print(f"ocean-icon-index.json: {len(idx)} icons")
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    ocean_index() if "--ocean-icons" in sys.argv else main()
