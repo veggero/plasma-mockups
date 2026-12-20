@@ -75,6 +75,7 @@ function render() {
   const shown = pool.filter(it => (!group || it.group === group) && words.every(w => it.hay.includes(w)));
   document.documentElement.classList.toggle("ocean", style === "ocean");
   $("#intro").innerHTML = INTRO[style];
+  $('.tabs a[href^="components.html"]').href = "components.html" + (style ? "?style=" + style : "");
   for (const b of document.querySelectorAll(".seg button")) b.setAttribute("aria-pressed", b.dataset.style === style);
   $("#count").textContent = `${shown.length} of ${pool.length}`;
   $("#grid").innerHTML = shown.map(it => {

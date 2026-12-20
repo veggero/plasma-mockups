@@ -30,6 +30,10 @@
   .g-tabs a { color: inherit; text-decoration: none; padding: 4px 10px; border-radius: 4px; }
   .g-tabs a[aria-current] { background: color-mix(in srgb, var(--g-hl) 18%, transparent); }
   .g-tabs a:hover { background: color-mix(in srgb, var(--g-hl) 10%, transparent); }
+  .g-seg { display: inline-flex; padding: 2px; gap: 2px; border: 1px solid var(--g-line); border-radius: 6px; background: var(--g-card); }
+  .g-seg button { font: inherit; color: inherit; background: none; border: 0; padding: 3px 12px; border-radius: 4px; cursor: pointer; }
+  .g-seg button:hover { background: color-mix(in srgb, var(--g-hl) 10%, transparent); }
+  .g-seg button[aria-pressed="true"] { background: var(--g-hl); color: #fff; }
   #q { flex: 1 1 240px; max-width: 420px; font: inherit; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 4px; background: var(--g-card); color: var(--g-fg); outline: none; }
   #q:focus { border-color: var(--g-hl); }
   header label { display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
@@ -64,6 +68,7 @@
 <header>
   <h1>Plasma mockups</h1>
   <span class="g-tabs"><a href="./">Mockups</a><a href="components.html" aria-current="page">Components</a></span>
+  <span class="g-seg" role="group" aria-label="Design"><button type="button" data-style="">Breeze</button><button type="button" data-style="ocean">Ocean</button></span>
   <input id="q" type="search" placeholder="Search components">
   <label><input type="checkbox" id="dark"> Dark</label>
   <span id="count"></span>
@@ -495,6 +500,16 @@ const params = new URLSearchParams(location.search);
 const q = document.getElementById("q"), dark = document.getElementById("dark");
 q.value = params.get("q") || "";
 dark.checked = params.get("scheme") === "dark";
+const style = params.get("style") === "ocean" ? "ocean" : "";
+document.querySelector('.g-tabs a[href="./"]').href = "./" + (style ? "?style=" + style : "");
+for (const b of document.querySelectorAll(".g-seg button")) {
+  b.setAttribute("aria-pressed", b.dataset.style === style);
+  b.onclick = () => {
+    const p = new URLSearchParams(location.search);
+    if (b.dataset.style) p.set("style", b.dataset.style); else p.delete("style");
+    location.search = p.size ? "?" + p : "";
+  };
+}
 function filter() {
   const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
   let shown = 0;
