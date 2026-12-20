@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Plasma Mockups: Components</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Every reusable component of the Plasma mockups kit, rendered live with the kit, with the markup to use it.">
+<script>
+  // The kit reads ?scheme=dark when it loads. Without a scheme in the URL, follow the gallery's Dark setting.
+  (() => {
+    const p = new URLSearchParams(location.search);
+    let stored = null;
+    try { stored = localStorage.getItem("dark"); } catch {}
+    if (!p.has("scheme") && (stored === "1" || (stored === null && matchMedia("(prefers-color-scheme: dark)").matches))) {
+      p.set("scheme", "dark");
+      location.replace("?" + p + location.hash);
+    }
+    document.documentElement.dataset.theme = p.get("scheme") === "dark" ? "dark" : "light";
+  })();
+</script>
+<link rel="stylesheet" href="kit/kit.css">
+<script type="module" src="kit/plasma.js"></script>
+<style>
+  /* Page chrome (same look as the mockups gallery). Kit variables (--bg, --fg, --hl…) are left to the kit. */
+  :root { --g-bg: #eff0f1; --g-fg: #232629; --g-dim: #707d8a; --g-card: #fff; --g-line: #d1d3d5; --g-hl: #3daee9; color-scheme: light; }
+  :root[data-theme="dark"] { --g-bg: #141618; --g-fg: #fcfcfc; --g-dim: #a1a9b1; --g-card: #202326; --g-line: #3a3e42; color-scheme: dark; }
+  body { margin: 0; background: var(--g-bg); color: var(--g-fg); font: 14px/1.4 "Noto Sans", system-ui, sans-serif; -webkit-font-smoothing: auto; }
+  header { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 20px; background: color-mix(in srgb, var(--g-bg) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--g-line); }
+  h1 { font-size: 18px; font-weight: 600; margin: 0; display: flex; align-items: center; gap: 8px; line-height: 1.4; }
+  h1::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--g-hl); }
+  .g-tabs { display: flex; gap: 2px; }
+  .g-tabs a { color: inherit; text-decoration: none; padding: 4px 10px; border-radius: 4px; }
+  .g-tabs a[aria-current] { background: color-mix(in srgb, var(--g-hl) 18%, transparent); }
+  .g-tabs a:hover { background: color-mix(in srgb, var(--g-hl) 10%, transparent); }
+  #q { flex: 1 1 240px; max-width: 420px; font: inherit; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 4px; background: var(--g-card); color: var(--g-fg); outline: none; }
+  #q:focus { border-color: var(--g-hl); }
+  header label { display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
+  #count { color: var(--g-dim); font-size: 13px; }
+  .g-intro { color: var(--g-dim); margin: 0; padding: 14px 20px 0; max-width: 70ch; }
+  main { padding: 0 20px 32px; }
+  section > h2 { font-size: 16px; font-weight: 600; margin: 24px 0 10px; line-height: 1.4; }
+  .g-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .g-card { display: flex; flex-direction: column; min-width: 0; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 8px; overflow: hidden; box-shadow: 0 1px 2px rgb(0 0 0 / .06); }
+  .g-card.wide { grid-column: 1 / -1; }
+  .g-card[hidden], section[hidden] { display: none; }
+  .g-meta { padding: 8px 12px 10px; border-top: 1px solid var(--g-line); }
+  .g-meta b { font-weight: 600; display: block; }
+  .g-meta pre { margin: 6px 0 0; padding: 6px 8px; border-radius: 4px; background: color-mix(in srgb, var(--g-line) 30%, var(--g-card)); font: 12px/1.45 "Hack", "Noto Sans Mono", monospace; white-space: pre-wrap; overflow-wrap: break-word; color: var(--g-fg); }
+  .g-empty { color: var(--g-dim); padding: 16px 0; }
+
+  /* Live demo surface: the Window color set (or the one named on it), kit text metrics */
+  .g-demo { flex: 1 0 auto; display: flex; flex-wrap: wrap; align-items: center; align-content: center; gap: 12px; padding: 16px; min-height: 76px;
+    background: var(--bg); color: var(--fg); overflow-x: auto;
+    font-family: var(--font-family); font-size: round(var(--font-size), 1px); line-height: var(--line-height); -webkit-font-smoothing: antialiased; }
+  .g-demo > * { flex-shrink: 0; }
+  .g-demo.col { flex-direction: column; align-items: flex-start; flex-wrap: nowrap; }
+  .g-demo.stretch { flex-direction: column; align-items: stretch; flex-wrap: nowrap; }
+  .g-demo.flush { padding: 0; align-content: flex-start; }
+  .g-demo.wall { background: var(--wallpaper) center / cover no-repeat; }
+  .g-demo.win { padding: 24px; }
+  .g-demo.screen { padding: 0; align-content: flex-start; }
+  .g-demo.screen > *, .g-demo.win > * { margin-inline: auto; }
+  .g-demo.list { gap: 0; padding: 8px 12px 12px; }
+</style></head>
+<body>
+<header>
+  <h1>Plasma mockups</h1>
+  <span class="g-tabs"><a href="./">Mockups</a><a href="components.html" aria-current="page">Components</a></span>
+  <input id="q" type="search" placeholder="Search components">
+  <label><input type="checkbox" id="dark"> Dark</label>
+  <span id="count"></span>
+</header>
+<p class="g-intro">Every reusable component of the kit, rendered live with <code>kit/kit.css</code> and <code>kit/plasma.js</code>, with the markup to use it.</p>
+<main id="main"></main>
+<script>
+const I = (name, size = 16, cls = "") => `<k-icon${cls ? ` class="${cls}"` : ""} name="${name}" size="${size}"></k-icon>`;
+// Tool button helpers for Plasma
+const ptb = (name, label = "", cls = "") => `<span class="p-toolbutton${label ? "" : " icon-only"}${cls ? " " + cls : ""}">${I(name, 22)}${label ? `<span>${label}</span>` : ""}</span>`;
+
+// [section, name, search keys, demo HTML, code (defaults to the demo), options {cls: demo classes, wide}]
+const S = [];
+let sec = "";
+const section = s => { sec = s; };
+const add = (name, keys, demo, code, opt = {}) => S.push({ sec, name, keys, demo, code: code ?? demo, ...opt });
+
+// ---- Buttons -------------------------------------------------------------------------------
+section("Buttons");
+add("Push button", "k-button", `<span class="k-button">Button</span>`);
+add("Push button states", "k-button hover down focus",
+`<span class="k-button hover">Hovered</span>
+<span class="k-button down">Pressed</span>`);
+add("Default button", "k-button default", `<span class="k-button default">OK</span>`);
+add("Checked button", "k-button checked toggle", `<span class="k-button checked">Checked</span>`);
+add("Disabled button", "k-button disabled", `<span class="k-button disabled">Disabled</span>`);
+add("Button with icon", "k-button k-icon", `<span class="k-button">${I("document-save")}Save</span>`);
+add("Icon-only button", "k-button icon-only", `<span class="k-button icon-only">${I("configure")}</span>`);
+add("Tool button", "k-toolbutton text icon", `<span class="k-toolbutton">${I("edit-copy-symbolic", 22)}Copy</span>`);
+add("Icon-only tool button", "k-toolbutton icon-only", `<span class="k-toolbutton icon-only">${I("view-list-icons", 22)}</span>`);
+add("Tool button states", "k-toolbutton hover down checked disabled",
+`<span class="k-toolbutton icon-only hover">${I("edit-cut", 22)}</span>
+<span class="k-toolbutton icon-only down">${I("edit-copy", 22)}</span>
+<span class="k-toolbutton icon-only checked">${I("edit-paste", 22)}</span>
+<span class="k-toolbutton icon-only disabled">${I("edit-undo", 22)}</span>`);
+add("Tool button with delayed menu", "k-toolbutton popup history arrow",
+`<span class="k-toolbutton icon-only popup">${I("go-previous", 22)}</span>
+<span class="k-toolbutton icon-only popup disabled">${I("go-next", 22)}</span>`);
+add("Tool button with menu arrow", "k-toolbutton menu-arrow k-arrow-down",
+`<span class="k-toolbutton">${I("document-share", 22)}Share<span class="k-arrow-down menu-arrow"></span></span>`);
+
+// ---- Text input ----------------------------------------------------------------------------
+section("Text input");
+add("Text field", "k-textfield line edit", `<span class="k-textfield" style="width:200px"><span class="grow">Alex Doe</span></span>`,
+`<span class="k-textfield"><span class="grow">Alex Doe</span></span>`);
+add("Text field with placeholder", "k-textfield placeholder", `<span class="k-textfield" style="width:200px"><span class="grow placeholder">Name</span></span>`,
+`<span class="k-textfield"><span class="grow placeholder">Name</span></span>`);
+add("Search field", "k-textfield search icon", `<span class="k-textfield" style="width:200px">${I("search")}<span class="grow placeholder">Search…</span></span>`,
+`<span class="k-textfield">${I("search")}<span class="grow placeholder">Search…</span></span>`);
+add("Focused text field", "k-textfield focus caret", `<span class="k-textfield focus" style="width:200px"><span class="grow">Report<span class="caret"></span></span></span>`,
+`<span class="k-textfield focus"><span class="grow">Report<span class="caret"></span></span></span>`);
+add("Combo box", "k-combobox k-arrow-down dropdown select", `<span class="k-combobox" style="width:160px"><span class="label">Last hour</span><span class="k-arrow-down"></span></span>`,
+`<span class="k-combobox"><span class="label">Last hour</span><span class="k-arrow-down"></span></span>`);
+add("Spin box", "k-spinbox arrows up down number", `<span class="k-spinbox" style="width:110px"><span class="grow">100%</span><span class="arrows"><span class="up"></span><span class="down"></span></span></span>`,
+`<span class="k-spinbox"><span class="grow">100%</span><span class="arrows"><span class="up"></span><span class="down"></span></span></span>`);
+
+// ---- Selection -----------------------------------------------------------------------------
+section("Selection");
+add("Check box", "k-check on partial notext checkbox",
+`<span class="k-check">Off</span>
+<span class="k-check on">On</span>
+<span class="k-check partial">Partial</span>
+<span class="k-check on notext"></span>`, undefined, { cls: "col" });
+add("Radio button", "k-radio on",
+`<span class="k-radio">Opens them</span>
+<span class="k-radio on">Selects them</span>`, undefined, { cls: "col" });
+add("Switch", "k-switch on toggle",
+`<span class="k-switch"></span>
+<span class="k-switch on"></span>`);
+
+// ---- Sliders & progress --------------------------------------------------------------------
+section("Sliders & progress");
+add("Slider (in an app window)", "k-slider value handle qstyle k-window",
+`<k-window title="Slider" icon="elisa" w="280" h="80" buttons="close"><div style="padding:14px 16px"><span class="k-slider" style="--value:60%"><span class="handle"></span></span></div></k-window>`,
+`<k-window …>
+  <span class="k-slider" style="--value:60%"><span class="handle"></span></span>
+</k-window>`, { cls: "win" });
+add("Slider with tick marks (in an app window)", "k-slider ticks tickmarks k-window",
+`<k-window title="Slider" icon="elisa" w="280" h="84" buttons="close"><div style="padding:14px 16px"><div class="k-slider ticks" style="--value:50%"><span class="handle"></span><span class="tickmarks"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div></div></k-window>`,
+`<div class="k-slider ticks" style="--value:50%"><span class="handle"></span>
+  <span class="tickmarks"><i class="on"></i><i class="on"></i><i></i>…</span></div>`, { cls: "win" });
+add("Slider (Plasma)", "k-slider plasma value handle",
+`<span class="k-slider" style="--value:65%; width:220px"><span class="handle"></span></span>`,
+`<span class="k-slider" style="--value:65%"><span class="handle"></span></span>`);
+add("Progress bar", "k-progress value",
+`<span class="k-progress" style="--value:40%; width:220px"></span>`,
+`<span class="k-progress" style="--value:40%"></span>`);
+add("Scroll bar", "k-scrollbar handle hover shown top len",
+`<div class="cs-view" style="display:flex; justify-content:flex-end; width:70px; height:120px; background:var(--bg); border:1px solid var(--outline)"><div class="k-scrollbar" style="--len:50px"><div class="handle"></div></div></div>
+<div class="cs-view" style="display:flex; justify-content:flex-end; width:70px; height:120px; background:var(--bg); border:1px solid var(--outline)"><div class="k-scrollbar hover" style="--len:50px"><div class="handle"></div></div></div>
+<div class="cs-view" style="display:flex; justify-content:flex-end; width:70px; height:120px; background:var(--bg); border:1px solid var(--outline)"><div class="k-scrollbar shown" style="--top:3px; --len:50px"><div class="handle"></div></div></div>`,
+`<div class="k-scrollbar" style="--len:50px"><div class="handle"></div></div>
+<div class="k-scrollbar hover" style="--len:50px"><div class="handle"></div></div>
+<div class="k-scrollbar shown" style="--top:3px; --len:50px"><div class="handle"></div></div>`);
+
+// ---- Frames --------------------------------------------------------------------------------
+section("Frames & separators");
+add("Group box", "k-groupbox title qgroupbox",
+`<div class="k-groupbox" style="width:260px"><span class="title">Options</span><span class="k-check on">Preserve paths</span><span class="k-check">Close after extraction</span></div>`,
+`<div class="k-groupbox">
+  <span class="title">Options</span>
+  <span class="k-check on">Preserve paths</span>
+  <span class="k-check">Close after extraction</span>
+</div>`);
+add("Frame", "k-frame", `<div class="k-frame" style="width:200px; height:72px; padding:6px 8px">Frame contents</div>`,
+`<div class="k-frame">Frame contents</div>`);
+add("Separator", "k-separator h v line",
+`<div class="col" style="width:120px; gap:8px"><span>Above</span><div class="k-separator h"></div><span>Below</span></div>
+<div class="row" style="height:40px; gap:8px"><span>Left</span><div class="k-separator v"></div><span>Right</span></div>`,
+`<div class="k-separator h"></div>
+<div class="k-separator v"></div>`);
+
+// ---- Tabs ----------------------------------------------------------------------------------
+section("Tabs");
+add("Tab bar", "k-tabbar k-tab active",
+`<div class="k-tabbar"><span class="k-tab active">Clip Monitor</span><span class="k-tab">Library</span><span class="k-tab">Notes</span></div>`, undefined, { cls: "flush" });
+add("Document tabs", "k-tabbar document k-tab k-tab-close closable last",
+`<div class="k-tabbar document"><span class="k-tab">${I("text-x-python")}<span class="label">hello.py</span><span class="k-tab-close"></span></span><span class="k-tab active last">${I("text-x-c++src")}<span class="label">main.cpp</span><span class="k-tab-close"></span></span></div>`,
+`<div class="k-tabbar document">
+  <span class="k-tab">${I("text-x-python")}<span class="label">hello.py</span><span class="k-tab-close"></span></span>
+  <span class="k-tab active last">${I("text-x-c++src")}<span class="label">main.cpp</span><span class="k-tab-close"></span></span>
+</div>`, { cls: "flush" });
+add("Static tabs", "k-tabbar static k-tab expanding",
+`<div class="k-tabbar static" style="width:100%"><span class="k-tab active">General</span><span class="k-tab">Advanced</span></div>`,
+`<div class="k-tabbar static"><span class="k-tab active">General</span><span class="k-tab">Advanced</span></div>`, { cls: "flush" });
+add("QQC2 tab bar", "k-qtabbar k-qtab active",
+`<div class="k-qtabbar" style="width:100%"><span class="k-qtab active">Overview</span><span class="k-qtab">Details</span><span class="k-qtab">History</span></div>`,
+`<div class="k-qtabbar"><span class="k-qtab active">Overview</span><span class="k-qtab">Details</span></div>`, { cls: "flush" });
+add("Navigation tab bar", "k-navtabbar k-navtab checked hover tabs kirigami",
+`<div class="k-navtabbar cs-header" style="--tabs:3; width:100%"><div class="k-navtab checked">${I("camera-photo", 22)}<span>Screenshot</span></div><div class="k-navtab">${I("camera-video", 22)}<span>Recording</span></div><div class="k-navtab hover">${I("configure", 22)}<span>Settings</span></div></div>`,
+`<div class="k-navtabbar cs-header" style="--tabs:3">
+  <div class="k-navtab checked">${I("camera-photo", 22)}<span>Screenshot</span></div>
+  <div class="k-navtab">${I("camera-video", 22)}<span>Recording</span></div>
+  …
+</div>`, { cls: "flush", wide: true });
+
+// ---- Menus & bars --------------------------------------------------------------------------
+section("Menus & bars");
+add("Menu", "k-menu k-menuitem shortcut hover icon",
+`<div class="k-menu" style="position:relative; min-width:220px">
+  <div class="k-menuitem">${I("edit-cut")}Cut<span class="shortcut">Ctrl+X</span></div>
+  <div class="k-menuitem hover">${I("edit-copy")}Copy<span class="shortcut">Ctrl+C</span></div>
+  <div class="k-menuitem">${I("edit-paste")}Paste<span class="shortcut">Ctrl+V</span></div>
+</div>`,
+`<div class="k-menu">
+  <div class="k-menuitem">${I("edit-cut")}Cut<span class="shortcut">Ctrl+X</span></div>
+  <div class="k-menuitem hover">${I("edit-copy")}Copy<span class="shortcut">Ctrl+C</span></div>
+</div>`, { cls: "win" });
+add("Menu section and separator", "k-menu k-menu-section k-menu-separator icon-space",
+`<div class="k-menu" style="position:relative; min-width:220px">
+  <div class="k-menu-section">Sort By</div>
+  <div class="k-menuitem"><span class="icon-space"></span>Name</div>
+  <div class="k-menuitem"><span class="icon-space"></span>Size</div>
+  <div class="k-menu-separator"></div>
+  <div class="k-menuitem">${I("view-refresh")}Reload<span class="shortcut">F5</span></div>
+</div>`,
+`<div class="k-menu-section">Sort By</div>
+<div class="k-menuitem"><span class="icon-space"></span>Name</div>
+<div class="k-menu-separator"></div>`, { cls: "win" });
+add("Submenu and disabled items", "k-menuitem submenu-arrow disabled",
+`<div class="k-menu" style="position:relative; min-width:220px">
+  <div class="k-menuitem">${I("system-run")}Open With<span class="submenu-arrow"></span></div>
+  <div class="k-menuitem">${I("document-share")}Share<span class="submenu-arrow"></span></div>
+  <div class="k-menuitem disabled">${I("edit-rename")}Rename…<span class="shortcut">F2</span></div>
+</div>`,
+`<div class="k-menuitem">${I("system-run")}Open With<span class="submenu-arrow"></span></div>
+<div class="k-menuitem disabled">${I("edit-rename")}Rename…<span class="shortcut">F2</span></div>`, { cls: "win" });
+add("Menu bar", "k-menubar hover cs-header",
+`<div class="k-menubar cs-header" style="width:100%"><span>File</span><span class="hover">Edit</span><span>View</span><span>Go</span><span>Settings</span><span>Help</span></div>`,
+`<div class="k-menubar cs-header"><span>File</span><span class="hover">Edit</span><span>View</span>…</div>`, { cls: "flush" });
+add("Tool bar", "k-toolbar spacer k-separator cs-header",
+`<div class="k-toolbar cs-header" style="width:100%"><span class="k-toolbutton icon-only popup">${I("go-previous", 22)}</span><span class="k-toolbutton icon-only popup disabled">${I("go-next", 22)}</span><span class="k-separator v"></span><span class="k-toolbutton icon-only">${I("view-list-icons", 22)}</span><span class="spacer"></span><span class="k-toolbutton">${I("view-split-left-right", 22)}Split</span></div>`,
+`<div class="k-toolbar cs-header">
+  <span class="k-toolbutton icon-only popup">${I("go-previous", 22)}</span>
+  <span class="k-separator v"></span>
+  <span class="spacer"></span>
+  <span class="k-toolbutton">${I("view-split-left-right", 22)}Split</span>
+</div>`, { cls: "flush", wide: true });
+add("Status bar", "k-statusbar",
+`<div class="k-statusbar" style="width:100%; border-top:1px solid var(--separator)"><span>3 folders, 12 files (4.2 MiB)</span><span class="grow"></span><span class="dim">48 GiB free</span></div>`,
+`<div class="k-statusbar"><span>3 folders, 12 files (4.2 MiB)</span></div>`, { cls: "flush" });
+add("Tooltip", "k-tooltip",
+`<div class="k-tooltip" style="position:relative">Show hidden files</div>`,
+`<div class="k-tooltip">Show hidden files</div>`);
+add("Dock title", "k-docktitle k-dockbutton float close dock widget",
+`<div class="k-docktitle" style="width:240px"><span class="title">Devices</span><span class="k-dockbutton float"></span><span class="k-dockbutton close"></span></div>`,
+`<div class="k-docktitle"><span class="title">Devices</span><span class="k-dockbutton float"></span><span class="k-dockbutton close"></span></div>`);
+
+// ---- Item views ----------------------------------------------------------------------------
+section("Item views");
+const itemStyle = `style="display:inline-flex; flex-direction:column; align-items:center; gap:4px; width:96px; padding:6px 4px 4px"`;
+add("Item", "k-item hover selected solid icon view",
+`<div class="k-item" ${itemStyle}>${I("folder-documents", 48)}<span>Documents</span></div>
+<div class="k-item hover" ${itemStyle}>${I("folder-music", 48)}<span>Music</span></div>
+<div class="k-item selected" ${itemStyle}>${I("folder-pictures", 48)}<span>Pictures</span></div>
+<div class="k-item selected solid" ${itemStyle}>${I("folder-download", 48)}<span>Downloads</span></div>`,
+`<div class="k-item">…</div>
+<div class="k-item hover">…</div>
+<div class="k-item selected">…</div>
+<div class="k-item selected solid">…</div>`, { cls: "cs-view" });
+add("Tree rows", "k-treerow k-branch line item sib children open tree",
+`<div style="width:220px">
+<div class="k-treerow"><i class="k-branch item children open"></i>${I("folder")}project</div>
+<div class="k-treerow"><i class="k-branch"></i><i class="k-branch item sib children open"></i>${I("folder")}docs</div>
+<div class="k-treerow"><i class="k-branch"></i><i class="k-branch line"></i><i class="k-branch item sib"></i>${I("text-plain")}notes.txt</div>
+<div class="k-treerow"><i class="k-branch"></i><i class="k-branch line"></i><i class="k-branch item"></i>${I("application-pdf")}report.pdf</div>
+<div class="k-treerow"><i class="k-branch"></i><i class="k-branch item children"></i>${I("folder")}src</div>
+</div>`,
+`<div class="k-treerow"><i class="k-branch item children open"></i>${I("folder")}project</div>
+<div class="k-treerow"><i class="k-branch"></i><i class="k-branch item sib children open"></i>${I("folder")}docs</div>
+<div class="k-treerow"><i class="k-branch"></i><i class="k-branch line"></i><i class="k-branch item"></i>${I("application-pdf")}report.pdf</div>
+<div class="k-treerow"><i class="k-branch"></i><i class="k-branch item children"></i>${I("folder")}src</div>`, { cls: "cs-view" });
+add("Header", "k-header table column",
+`<div class="k-header" style="width:100%"><span style="flex:1">Name</span><span style="width:80px">Size</span><span style="width:110px">Modified</span></div>`,
+`<div class="k-header"><span>Name</span><span>Size</span><span>Modified</span></div>`, { cls: "cs-view flush" });
+
+// ---- Kirigami ------------------------------------------------------------------------------
+section("Kirigami");
+add("Delegate", "k-delegate hover selected solid list item",
+`<div class="k-delegate">${I("preferences-desktop-wallpaper", 22)}<span>Wallpaper</span></div>
+<div class="k-delegate hover">${I("preferences-desktop-theme", 22)}<span>Colors &amp; Themes</span></div>
+<div class="k-delegate selected">${I("preferences-desktop-display", 22)}<span>Display</span></div>
+<div class="k-delegate selected solid">${I("preferences-system-bluetooth", 22)}<span>Bluetooth</span></div>`, undefined, { cls: "stretch list cs-view" });
+add("Title and subtitle", "k-titlesubtitle subtitle k-delegate",
+`<div class="k-delegate">${I("smartphone-symbolic", 32)}<span class="k-titlesubtitle"><span>Pixel 8</span><span class="subtitle">Device trusted and connected</span></span></div>
+<div class="k-delegate selected solid">${I("tablet-symbolic", 32)}<span class="k-titlesubtitle"><span>Galaxy Tab S9</span><span class="subtitle">Device disconnected</span></span></div>`,
+`<span class="k-titlesubtitle"><span>Pixel 8</span><span class="subtitle">Device trusted and connected</span></span>`, { cls: "stretch list cs-view" });
+add("Section header", "k-section-header label listsectionheader",
+`<div class="k-section-header" style="width:100%"><span class="label">Network</span></div>`,
+`<div class="k-section-header"><span class="label">Network</span></div>`, { cls: "flush" });
+add("Page header", "k-pageheader title cs-header",
+`<div class="k-pageheader cs-header" style="width:100%"><span class="title">About this System</span><span class="k-toolbutton">${I("edit-copy-symbolic", 22)}Copy Details</span></div>`,
+`<div class="k-pageheader cs-header">
+  <span class="title">About this System</span>
+  <span class="k-toolbutton">${I("edit-copy-symbolic", 22)}Copy Details</span>
+</div>`, { cls: "flush" });
+add("Drawer handle", "k-drawerhandle left right k-pageheader global drawer",
+`<div class="k-pageheader cs-header" style="width:100%; position:relative; padding-left:52px"><span class="k-drawerhandle left"><span class="k-toolbutton icon-only">${I("application-menu", 22)}</span></span><span class="title">Inbox</span></div>`,
+`<span class="k-drawerhandle left"><span class="k-toolbutton icon-only">${I("application-menu", 22)}</span></span>`, { cls: "flush" });
+add("Headings", "k-heading l1 l2 l3 l4 l5 bold",
+`<span class="k-heading l1">Heading 1</span>
+<span class="k-heading l2">Heading 2</span>
+<span class="k-heading l3">Heading 3</span>
+<span class="k-heading l4">Heading 4</span>
+<span class="k-heading l5">Heading 5</span>
+<span class="k-heading l5 bold">Heading 5, bold</span>`, undefined, { cls: "col" });
+add("Inline message", "k-inline-message warning error positive information",
+`<div class="k-inline-message">${I("dialog-information", 22)}<span class="grow">Updates are available.</span><span class="k-button">Update</span></div>
+<div class="k-inline-message warning">${I("dialog-warning", 22)}<span class="grow">The disk is almost full.</span></div>
+<div class="k-inline-message error">${I("dialog-error", 22)}<span class="grow">Could not connect.</span></div>
+<div class="k-inline-message positive">${I("dialog-positive", 22)}<span class="grow">Settings saved.</span></div>`, undefined, { cls: "stretch" });
+add("Chip", "k-chip tag",
+`<span class="k-chip">${I("tag")}Holiday</span>
+<span class="k-chip">Work${I("window-close-symbolic")}</span>`);
+add("Badge", "k-badge positive warning error custom badge-color",
+`<span class="k-badge">3</span>
+<span class="k-badge positive">New</span>
+<span class="k-badge warning">Beta</span>
+<span class="k-badge error">Failed</span>
+<span class="k-badge custom" style="--badge-color: var(--bg-active); --badge-padding: 1px">integrated</span>`);
+add("Avatar", "k-avatar initials size",
+`<span class="k-avatar" style="--avatar:#3daee9">AD</span>
+<span class="k-avatar" style="--avatar:#e93a9a; --size:48px">AB</span>`);
+add("Card", "k-card",
+`<div class="k-card" style="width:240px"><div class="k-heading l3">Firefox</div><div class="dim">Web Browser</div><div class="row" style="margin-top:12px; justify-content:flex-end"><span class="k-button">Install</span></div></div>`,
+`<div class="k-card">…</div>`, { cls: "cs-view" });
+add("Form layout", "k-form label field section formlayout",
+`<div class="k-form" style="width:100%">
+  <span class="label">Name:</span><span class="field"><span class="k-textfield" style="width:170px"><span class="grow">Alex Doe</span></span></span>
+  <span class="label">Theme:</span><span class="field"><span class="k-combobox" style="width:170px"><span class="label">Breeze</span><span class="k-arrow-down"></span></span></span>
+  <span class="section k-heading l3">Startup</span>
+  <span class="label">Session:</span><span class="field"><span class="k-check on">Restore windows</span></span>
+</div>`,
+`<div class="k-form">
+  <span class="label">Name:</span><span class="field">…</span>
+  <span class="section k-heading l3">Startup</span>
+  <span class="label">Session:</span><span class="field">…</span>
+</div>`, { wide: true });
+add("Form card", "k-formcardpage k-formheader k-formcard k-formdelegate k-formseparator k-formarrow text descr trailing hover kirigami addons",
+`<div class="k-formcardpage" style="width:100%; padding:4px 16px 20px">
+  <div class="k-formheader">Account</div>
+  <div class="k-formcard">
+    <div class="k-formdelegate">${I("user", 22)}<span class="text"><span>Name</span><span class="descr">Alex Doe</span></span>${I("arrow-right-symbolic", 12, "k-formarrow")}</div>
+    <div class="k-formseparator"></div>
+    <div class="k-formdelegate hover"><span class="text"><span>Email</span><span class="descr">alex@example.org</span></span><span class="k-toolbutton icon-only trailing">${I("edit-copy")}</span></div>
+  </div>
+</div>`,
+`<div class="k-formheader">Account</div>
+<div class="k-formcard">
+  <div class="k-formdelegate">${I("user", 22)}<span class="text"><span>Name</span><span class="descr">Alex Doe</span></span>${I("arrow-right-symbolic", 12, "k-formarrow")}</div>
+  <div class="k-formseparator"></div>
+  <div class="k-formdelegate"><span class="text">…</span><span class="k-toolbutton icon-only trailing">…</span></div>
+</div>`, { cls: "flush", wide: true });
+add("Placeholder message", "k-placeholder explanation empty",
+`<div class="k-placeholder" style="width:100%; padding:8px 0">${I("view-media-playlist", 96)}<span class="k-heading l1">Playlist is empty</span><span class="explanation">Add some songs to get started.</span></div>`,
+`<div class="k-placeholder">${I("view-media-playlist", 96)}<span class="k-heading l1">Playlist is empty</span><span class="explanation">…</span></div>`);
+add("Actionable placeholder", "k-placeholder actionable explanation k-button",
+`<div class="k-placeholder actionable" style="width:100%; padding:8px 0">${I("network-wireless", 96)}<span class="k-heading l1">Not connected</span><span class="explanation">Connect to a network to continue.</span><span class="k-button">Connect</span></div>`,
+`<div class="k-placeholder actionable">…<span class="k-button">Connect</span></div>`);
+add("Page indicator", "k-pageindicator current dots",
+`<span class="k-pageindicator"><i></i><i class="current"></i><i></i><i></i></span>`);
+add("URL button", "k-urlbutton link",
+`<span class="k-urlbutton">Learn more about the KDE community${I("open-link-symbolic")}</span>`);
+add("Sidebar", "k-sidebar section places",
+`<div class="k-sidebar" style="width:220px"><div class="section">Places</div><div class="k-delegate selected solid">${I("user-home", 22)}<span>Home</span></div><div class="k-delegate">${I("user-desktop", 22)}<span>Desktop</span></div><div class="k-delegate">${I("folder-download", 22)}<span>Downloads</span></div></div>`,
+`<div class="k-sidebar">
+  <div class="section">Places</div>
+  <div class="k-delegate selected solid">${I("user-home", 22)}<span>Home</span></div>
+  …
+</div>`);
+
+// ---- Window --------------------------------------------------------------------------------
+section("Window");
+add("Window", "k-window titlebar decoration active title icon buttons",
+`<k-window title="Kate" icon="kate" w="280" h="150"><div style="padding:10px 12px">Window contents</div></k-window>`, undefined, { cls: "win" });
+add("Inactive window", "k-window inactive active false",
+`<k-window title="Kate" icon="kate" w="280" h="150" active="false"><div style="padding:10px 12px">Window contents</div></k-window>`, undefined, { cls: "win" });
+add("Icon", "k-icon size breeze",
+`${I("folder-documents", 16)}
+${I("folder-documents", 22)}
+${I("folder-documents", 32)}
+${I("folder-documents", 48)}
+${I("folder-documents", 64)}
+${I("edit-copy-symbolic", 16)}
+${I("edit-copy-symbolic", 22)}`);
+add("Embedded mockup", "k-embed src scale iframe",
+`<div style="position:relative; width:284px; height:181px"><k-embed src="mockups/apps/konsole/ls.html" x="16" y="16" scale="0.45"></k-embed></div>`,
+`<k-embed src="../apps/konsole/ls.html" x="16" y="16" scale="0.45"></k-embed>`, { cls: "win" });
+
+// ---- Plasma shell --------------------------------------------------------------------------
+section("Plasma shell");
+const scr = (w, h, inner, extra = "") => `<p-screen${extra} style="--screen-w:${w}px; --screen-h:${h}px">${inner}</p-screen>`;
+add("Screen", "p-screen watermark desktop wallpaper",
+scr(560, 200, ``, " watermark"), `<p-screen watermark></p-screen>`, { cls: "screen", wide: true });
+add("Panel", "p-panel floating tasks tray clock",
+scr(760, 62, `<p-panel floating clock="3:27 PM|12/11/26"></p-panel>`),
+`<p-panel floating clock="3:27 PM|12/11/26"></p-panel>`, { cls: "screen", wide: true });
+add("Panel with labels and pager", "p-panel labels pager tasks location",
+scr(1040, 46, `<p-panel labels pager="2" tasks="org.kde.dolphin:active:label=Documents — Dolphin, kate:running:label=main.cpp — Kate, plasmadiscover" tray="audio-volume-high, network-wireless, battery" clock="3:27 PM|12/11/26"></p-panel>`),
+`<p-panel labels pager="2" tasks="org.kde.dolphin:active:label=Documents — Dolphin, kate:running:label=main.cpp — Kate, plasmadiscover"></p-panel>`, { cls: "screen", wide: true });
+add("Kickoff", "p-kickoff launcher application menu page tab",
+scr(680, 600, `<p-kickoff page="favorites" marks="item:0=on"></p-kickoff><p-panel floating expanded="kickoff" clock="3:27 PM|12/11/26"></p-panel>`),
+`<p-kickoff page="favorites"></p-kickoff>
+<p-panel floating expanded="kickoff"></p-panel>`, { cls: "screen", wide: true });
+add("System tray popup", "p-tray-popup page grid notifications network battery clipboard volume",
+scr(640, 520, `<p-tray-popup page="grid"></p-tray-popup><p-panel floating expanded="tray" clock="3:27 PM|12/11/26"></p-panel>`),
+`<p-tray-popup page="grid"></p-tray-popup>
+<p-panel floating expanded="tray"></p-panel>`, { cls: "screen", wide: true });
+add("Calendar popup", "p-calendar-popup clock month",
+scr(640, 540, `<p-calendar-popup></p-calendar-popup><p-panel floating expanded="clock" clock="3:27 PM|12/11/26"></p-panel>`),
+`<p-calendar-popup month="December" today="11"></p-calendar-popup>
+<p-panel floating expanded="clock"></p-panel>`, { cls: "screen", wide: true });
+add("Notification", "p-notification app summary body image timeout actions",
+scr(600, 270, `<p-notification app="Firefox" summary="Download complete" body="report.pdf has been saved to Downloads" image="firefox" timeout="31"></p-notification><p-panel floating clock="3:27 PM|12/11/26"></p-panel>`),
+`<p-notification app="Firefox" summary="Download complete" body="report.pdf has been saved to Downloads" image="firefox" timeout="31"></p-notification>`, { cls: "screen", wide: true });
+add("OSD", "p-osd icon value volume",
+scr(600, 210, `<p-osd icon="audio-volume-high" value="65"></p-osd><p-panel floating clock="3:27 PM|12/11/26"></p-panel>`),
+`<p-osd icon="audio-volume-high" value="65"></p-osd>`, { cls: "screen", wide: true });
+add("KRunner", "p-krunner query search",
+scr(640, 250, `<p-krunner query="sys"></p-krunner>`),
+`<p-krunner query="sys"></p-krunner>`, { cls: "screen", wide: true });
+
+// Plasma style widgets (kit/plasma.css), shown on a Plasma dialog surface over the wallpaper
+const surf = (inner, w = 300, pad = "8px") => `<div class="p-surface" style="width:${w}px; padding:${pad}">${inner}</div>`;
+add("Plasma surface and heading", "p-surface p-heading title dialog plasmoidheading",
+surf(`<div class="p-heading"><span class="title">Networks</span>${ptb("configure")}${ptb("window-pin")}</div><div style="height:60px"></div>`, 300, "0; overflow:hidden"),
+`<div class="p-surface">
+  <div class="p-heading"><span class="title">Networks</span>${ptb("configure")}</div>
+</div>`, { cls: "wall" });
+add("Plasma tool button", "p-toolbutton icon-only hover checked disabled",
+surf(`<div class="row gap-s" style="flex-wrap:wrap">${ptb("system-reboot", "Restart")}${ptb("system-shutdown", "Shut Down", "hover")}${ptb("configure", "", "checked")}${ptb("window-pin", "", "disabled")}</div>`),
+`<span class="p-toolbutton">${I("system-reboot", 22)}<span>Restart</span></span>
+<span class="p-toolbutton icon-only hover">…</span>
+<span class="p-toolbutton icon-only checked">…</span>
+<span class="p-toolbutton icon-only disabled">…</span>`, { cls: "wall" });
+add("Plasma text field", "p-textfield focus placeholder search",
+surf(`<div class="col gap-s"><span class="p-textfield">${I("search")}<span class="placeholder">Search…</span></span><span class="p-textfield focus">${I("search")}<span>report</span></span></div>`),
+`<span class="p-textfield">${I("search")}<span class="placeholder">Search…</span></span>
+<span class="p-textfield focus">…</span>`, { cls: "wall" });
+add("Plasma tabs", "p-tabbar p-tab active below",
+surf(`<div class="p-tabbar" style="height:36px"><span class="p-tab active below">Devices</span><span class="p-tab">Applications</span></div>`),
+`<div class="p-tabbar"><span class="p-tab active below">Devices</span><span class="p-tab">Applications</span></div>`, { cls: "wall" });
+add("Plasma switch", "p-switch on track knob",
+surf(`<div class="row gap-m"><span class="p-switch"><span class="track"></span><span class="knob"></span></span><span class="p-switch on"><span class="track"></span><span class="knob"></span></span></div>`, 160),
+`<span class="p-switch on"><span class="track"></span><span class="knob"></span></span>`, { cls: "wall" });
+add("Plasma progress bar", "p-progress fill value",
+surf(`<span class="p-progress" style="--value:60%"><span class="fill"></span></span>`, 260, "14px 12px"),
+`<span class="p-progress" style="--value:60%"><span class="fill"></span></span>`, { cls: "wall" });
+add("Plasma list item", "p-listitem hover selected inactive sub highlight",
+surf(`<div class="p-listitem">${I("notifications", 32)}<span>Notifications</span></div><div class="p-listitem hover">${I("plasmavault-symbolic", 32)}<span>Vaults</span></div><div class="p-listitem hover inactive">${I("device-notifier-symbolic", 32)}<span>Disks &amp; Devices</span></div>`, 260, "4px"),
+`<div class="p-listitem">${I("notifications", 32)}<span>Notifications</span></div>
+<div class="p-listitem hover">…</div>
+<div class="p-listitem hover inactive">…</div>`, { cls: "wall" });
+add("Plasma section header", "p-section-header label line",
+surf(`<div class="p-section-header"><span class="label">Connected</span><span class="line"></span></div>`, 280, "10px 12px"),
+`<div class="p-section-header"><span class="label">Connected</span><span class="line"></span></div>`, { cls: "wall" });
+add("Plasma scroll bar", "p-scrollbar handle sb-h",
+surf(`<div style="position:relative; height:110px"><span class="p-scrollbar" style="--sb-h:40px"><span class="handle"></span></span></div>`, 160, "0; overflow:hidden"),
+`<span class="p-scrollbar" style="--sb-h:40px"><span class="handle"></span></span>`, { cls: "wall" });
+
+// ---- render --------------------------------------------------------------------------------
+const dedent = s => {
+  const lines = s.replace(/^\n+|\s+$/g, "").split("\n");
+  const ind = Math.min(...lines.filter(l => l.trim()).map(l => l.match(/^ */)[0].length));
+  return lines.map(l => l.slice(ind)).join("\n");
+};
+const main = document.getElementById("main");
+const sections = [...new Set(S.map(c => c.sec))];
+for (const name of sections) {
+  const el = document.createElement("section");
+  el.innerHTML = `<h2>${name}</h2><div class="g-cards"></div>`;
+  const grid = el.querySelector(".g-cards");
+  for (const c of S.filter(c => c.sec === name)) {
+    const card = document.createElement("article");
+    card.className = "g-card" + (c.wide ? " wide" : "");
+    card.dataset.hay = `${c.name} ${c.keys} ${c.sec}`.toLowerCase();
+    card.innerHTML = `<div class="g-demo ${c.cls || ""}">${c.demo}</div><div class="g-meta"><b></b><pre><code></code></pre></div>`;
+    card.querySelector("b").textContent = c.name;
+    card.querySelector("code").textContent = dedent(c.code);
+    grid.append(card);
+  }
+  main.append(el);
+}
+const empty = document.createElement("p");
+empty.className = "g-empty"; empty.textContent = "No components match."; empty.hidden = true;
+main.append(empty);
+
+const params = new URLSearchParams(location.search);
+const q = document.getElementById("q"), dark = document.getElementById("dark");
+q.value = params.get("q") || "";
+dark.checked = params.get("scheme") === "dark";
+function filter() {
+  const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+  let shown = 0;
+  for (const card of document.querySelectorAll(".g-card")) {
+    const ok = words.every(w => card.dataset.hay.includes(w));
+    card.hidden = !ok; shown += ok;
+  }
+  for (const s of document.querySelectorAll("main > section")) s.hidden = !s.querySelector(".g-card:not([hidden])");
+  empty.hidden = shown > 0;
+  document.getElementById("count").textContent = `${shown} of ${S.length}`;
+  const p = new URLSearchParams(location.search);
+  if (q.value) p.set("q", q.value); else p.delete("q");
+  history.replaceState(null, "", p.size ? "?" + p : location.pathname);
+}
+q.oninput = filter;
+dark.onchange = () => {
+  try { localStorage.setItem("dark", dark.checked ? "1" : "0"); } catch {}
+  const p = new URLSearchParams(location.search);
+  if (dark.checked) p.set("scheme", "dark"); else p.delete("scheme");
+  location.search = p.size ? "?" + p : "";
+};
+filter();
+</script>
+</body></html>
