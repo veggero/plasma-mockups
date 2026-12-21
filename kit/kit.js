@@ -4,8 +4,7 @@
 //   <k-window title="Dolphin" icon="system-file-manager" x="40" y="40" w="900" h="560">…</k-window>
 //
 // Page URL options: ?scheme=dark  ?wall=flow (kit/wallpapers.json)  ?w=1920&h=1080  (desktop size)  ?style=ocean (Ocean layer, kit/ocean/)
-//                   ?style=vellum (Vellum layer, kit/vellum/)  ?style=haze (Haze layer, kit/haze/)
-//                   ?style=blueocean (Blue Ocean layer, kit/blueocean/)  ?style=tokamak (Tokamak layer, kit/tokamak/)
+//                   ?style=tokamak (Tokamak layer, kit/tokamak/)
 
 const KIT_ROOT = new URL("..", import.meta.url);           // plasma-mockups/
 const ICON_ROOT = new URL("assets/icons/breeze/", KIT_ROOT);
@@ -28,15 +27,9 @@ if (WALL && WALL !== "next") html.dataset.wall = WALL;
 // ?style=ocean: KDE's Ocean design (kit/ocean/ocean.css on top of the Breeze kit, Ocean icons first).
 // The layer is loaded before anything else runs, so elements that read CSS values see Ocean's.
 const OCEAN = params.get("style") === "ocean";
-// ?style=vellum: the Vellum design (kit/vellum/vellum.css on top of the Breeze kit, Breeze icons).
-const VELLUM = params.get("style") === "vellum";
-// ?style=haze: the Haze design (kit/haze/haze.css: Breeze refined, with blur-behind translucency).
-const HAZE = params.get("style") === "haze";
-// ?style=blueocean: the 2020 VDG "Blue Ocean" Breeze proposal (kit/blueocean/blueocean.css, Breeze icons).
-const BLUEOCEAN = params.get("style") === "blueocean";
 // ?style=tokamak: the Tokamak design (kit/tokamak/tokamak.css: Breeze in four materials, pastel, frosted glass, veil, glaze).
 const TOKAMAK = params.get("style") === "tokamak";
-const LAYER = OCEAN ? "ocean" : VELLUM ? "vellum" : HAZE ? "haze" : BLUEOCEAN ? "blueocean" : TOKAMAK ? "tokamak" : null;
+const LAYER = OCEAN ? "ocean" : TOKAMAK ? "tokamak" : null;
 if (LAYER) {
   html.dataset.style = LAYER;
   await new Promise(resolve => {
@@ -311,10 +304,10 @@ class KEmbed extends HTMLElement {
         this.style.width = w * scale + "px"; this.style.height = h * scale + "px";
         for (let i = 0; i < 100 && !frame.contentWindow.kitReady; i++) await new Promise(r => setTimeout(r, 20));
         await frame.contentWindow.kitReady;
-        // Haze: KWin's blur-behind. A page in an iframe can't blur what lies behind the iframe, so the
+        // Tokamak: KWin's blur-behind. A page in an iframe can't blur what lies behind the iframe, so the
         // embedding page puts a blurring layer under the embedded window, shaped like it; the window's
         // translucent areas then show the wallpaper and the windows under it, blurred.
-        const win = (HAZE || TOKAMAK) && doc.querySelector(".k-window");
+        const win = TOKAMAK && doc.querySelector(".k-window");
         if (win) {
           const r = win.getBoundingClientRect(), at = v => off + (v - off) * scale;
           const back = document.createElement("div");
@@ -948,7 +941,7 @@ async function lookSwitcher() {
 async function settle() {
   await document.fonts.ready;
   for (let i = 0; i < 50 && pending.size; i++) await Promise.allSettled([...pending]);
-  if (OCEAN || VELLUM || HAZE || BLUEOCEAN || TOKAMAK) {
+  if (OCEAN || TOKAMAK) {
     oceanLayout();
     for (let i = 0; i < 50 && pending.size; i++) await Promise.allSettled([...pending]);
   }
