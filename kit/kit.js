@@ -530,18 +530,61 @@ function anchorTooltips() {
   }
 }
 
-// ---- Tokamak: the veil (C) behind a tooltip covers everything but the tooltip and what it belongs to ------------
+// ---- Tokamak: the veil (C) fades out around what has focus ------------------------------------------------------
+// Around an open popup or menu, a tooltip, the active window and a dialog's parent window, never over the whole
+// screen. The blur's strength itself fades (no blurred copy faded over a sharp one): n thin veils are stacked, each
+// blurring by C/√n and masked to a soft rounded rect a little wider than the last, so next to the thing they add up
+// to all of C and further out fewer and fewer of them are left: the blur falls off to none at `reach`. (Chrome
+// skips a blur under ~0.8px and rounds small ones, so each veil blurs by 1px or more: C's 1.5px is two veils.)
+function tokamakHalo(host, before, rect, reach, { radius = 9, hole = null, z = 0 } = {}) {
+  const c = getComputedStyle(html).getPropertyValue("--tk-c-filter");
+  const blur = parseFloat(/blur\(([\d.]+)px\)/.exec(c)?.[1] ?? 1.5), sat = parseFloat(/saturate\(([\d.]+)%\)/.exec(c)?.[1] ?? 88) / 100;
+  const n = Math.min(12, Math.max(1, Math.floor(blur * blur)));
+  const filter = `blur(${(blur / Math.sqrt(n)).toFixed(3)}px) saturate(${(100 * sat ** (1 / n)).toFixed(2)}%)`;
+  const hr = host.getBoundingClientRect(), W = Math.ceil(hr.width), H = Math.ceil(hr.height);
+  const [x0, y0, x1, y1] = [rect.left - hr.left, rect.top - hr.top, rect.right - hr.left, rect.bottom - hr.top];
+  const soft = reach / n * .5;
+  const out = [];
+  for (let k = 1; k <= n; k++) {
+    const g = reach * (1 - Math.sqrt((k - .5) / n));   // k of the n veils reach out to g
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><filter id="f" filterUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><feGaussianBlur stdDeviation="${soft.toFixed(2)}"/></filter>`
+      + (hole ? `<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#fff"/><path d="${hole}"/></mask><g mask="url(#m)">` : "<g>")
+      + `<rect x="${(x0 - g).toFixed(1)}" y="${(y0 - g).toFixed(1)}" width="${(x1 - x0 + 2 * g).toFixed(1)}" height="${(y1 - y0 + 2 * g).toFixed(1)}" rx="${(radius + g).toFixed(1)}" filter="url(#f)"/></g></svg>`;
+    const v = document.createElement("div");
+    v.className = "tk-veil";
+    const mask = `url("data:image/svg+xml,${encodeURIComponent(svg)}") 0 0 / ${W}px ${H}px no-repeat`;
+    Object.assign(v.style, { zIndex: z, backdropFilter: filter, webkitMask: mask, mask });
+    host.insertBefore(v, before);
+    out.push(v);
+  }
+  return out;
+}
+const roundRect = (x0, y0, x1, y1, r) =>
+  `M${x0 + r} ${y0}H${x1 - r}Q${x1} ${y0} ${x1} ${y0 + r}V${y1 - r}Q${x1} ${y1} ${x1 - r} ${y1}H${x0 + r}Q${x0} ${y1} ${x0} ${y1 - r}V${y0 + r}Q${x0} ${y0} ${x0 + r} ${y0}Z`;
+const radiusOf = el => parseFloat(getComputedStyle(el).borderTopLeftRadius) || 0;
+
 function tokamakVeils() {
+  if (html.classList.contains("embedded")) return;   // (the page that embeds this one veils around it)
+  // windows: the active one, or, under a dialog, its whole parent window
+  for (const stage of document.querySelectorAll(".p-screen, .k-stage")) {
+    const wins = [...stage.children].filter(w => /^K-(EMBED|WINDOW)$/.test(w.tagName) && w.getClientRects().length);
+    const dialog = wins.find(w => w.classList.contains("dialog"));
+    for (const w of wins) {
+      if (w === dialog) continue;
+      if (!dialog && w.getAttribute("active") === "false") continue;
+      tokamakHalo(stage, dialog ?? w, w.getBoundingClientRect(), 120, { radius: radiusOf(w) || 9, z: dialog ? 1 : 0 });
+    }
+  }
+  // an open popup or menu (KRunner too); the panel, which opened it, stays sharp over its veil
+  for (const pop of document.querySelectorAll(".p-screen > :is(.p-popup:not(.notification, .osd), .k-menu)"))
+    tokamakHalo(pop.parentElement, pop, pop.getBoundingClientRect(), 120, { radius: radiusOf(pop) });
+  // a tooltip: not over what it belongs to
   for (const tip of document.querySelectorAll("[anchor]")) {
     const a = document.querySelector(tip.getAttribute("anchor")), host = tip.parentElement;
     if (!a || !host) continue;
-    const hr = host.getBoundingClientRect(), ar = a.getBoundingClientRect(), r = Math.min(parseFloat(getComputedStyle(a).borderTopLeftRadius) || 0, ar.height / 2);
-    const [x0, y0, x1, y1] = [ar.left - hr.left, ar.top - hr.top, ar.right - hr.left, ar.bottom - hr.top];
-    const hole = `M${x0 + r} ${y0}H${x1 - r}Q${x1} ${y0} ${x1} ${y0 + r}V${y1 - r}Q${x1} ${y1} ${x1 - r} ${y1}H${x0 + r}Q${x0} ${y1} ${x0} ${y1 - r}V${y0 + r}Q${x0} ${y0} ${x0 + r} ${y0}Z`;
-    const veil = document.createElement("div");
-    veil.className = "tk-veil";
-    veil.style.clipPath = `path(evenodd, "M0 0H${hr.width}V${hr.height}H0Z${hole}")`;
-    host.insertBefore(veil, tip);
+    const hr = host.getBoundingClientRect(), ar = a.getBoundingClientRect(), r = Math.min(radiusOf(a), ar.height / 2);
+    const hole = roundRect(ar.left - hr.left, ar.top - hr.top, ar.right - hr.left, ar.bottom - hr.top, r);
+    tip.tkVeils = tokamakHalo(host, tip, tip.getBoundingClientRect(), 64, { radius: radiusOf(tip), hole, z: 5 });
     tip.classList.add("tk-over-veil");
   }
 }
@@ -598,8 +641,7 @@ function tokamakGlaze() {
   // [data-highlight] marks a highlight drawn with .hover that isn't the pointer (Plasma's current item): it stays
   const statics = [...document.querySelectorAll(".hover:not([data-highlight])")];
   const tips = [...document.querySelectorAll("[anchor]")].map(tip => {
-    const veil = tip.previousElementSibling?.classList.contains("tk-veil") ? tip.previousElementSibling : null;
-    return { a: document.querySelector(tip.getAttribute("anchor")), els: [tip, veil].filter(Boolean) };
+    return { a: document.querySelector(tip.getAttribute("anchor")), els: [tip, ...(tip.tkVeils || [])] };
   }).filter(t => t.a);
   const showTip = (t, on) => t.els.forEach(el => el.style.visibility = on ? "" : "hidden");
   // the glazes are drawn on a layer of their own over the page, one box per lit element, so no page CSS meets them

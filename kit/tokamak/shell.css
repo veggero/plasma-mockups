@@ -508,22 +508,9 @@
 [data-style="tokamak"] .logout .action.focus .circle { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
 
 /* ===== C: the focus veil ======================================================================================= */
-/* windows without focus sit under the veil */
-[data-style="tokamak"] .p-screen > k-embed[active="false"],
-[data-style="tokamak"] .k-stage > k-embed[active="false"] { filter: var(--tk-c-filter); }
-/* an open popup or menu veils the desktop and its windows; the panel, which opened it, stays sharp */
-[data-style="tokamak"] .p-screen:has(> .p-popup:not(.notification, .osd), > .k-menu)::after {
-  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
-  backdrop-filter: var(--tk-c-filter); background: rgb(15 18 24 / .03);
-}
+/* around the active window, a dialog's parent, an open popup or menu and a tooltip, fading out with distance
+   (kit.js tokamakVeils); the panel, which opened a popup, stays sharp over it */
+[data-style="tokamak"] .tk-veil { position: absolute; inset: 0; pointer-events: none; }
 [data-style="tokamak"] .p-screen:has(> .p-popup:not(.notification, .osd), > .k-menu) > :is(.p-panel, .p-popup, .k-menu) { z-index: 1; }
-/* a modal dialog veils its parent window and everything else under it */
-[data-style="tokamak"] .k-stage:has(> k-window.dialog)::after {
-  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  backdrop-filter: var(--tk-c-filter); background: rgb(15 18 24 / .03);
-}
 [data-style="tokamak"] .k-stage > k-window.dialog { z-index: 2; }
-[data-style="tokamak"] .k-stage:has(> k-window.dialog) > k-embed { filter: none; }
-/* a tooltip veils everything but itself and what it belongs to (kit.js cuts that out of the veil) */
-[data-style="tokamak"] .tk-veil { position: absolute; inset: 0; z-index: 5; pointer-events: none; backdrop-filter: var(--tk-c-filter); background: rgb(15 18 24 / .03); }
 [data-style="tokamak"] .tk-over-veil { z-index: 6; }

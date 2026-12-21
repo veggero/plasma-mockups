@@ -7,7 +7,7 @@
  *
  * The frame is the window's own background; A is painted under the content by kit.js (tokamakSurfaces), which
  * also cuts strips of B under selectors that sit in the body and the notch of each one's current item.
- * Windows behind the active one wear the veil (C).
+ * The active window, and a dialog's parent, wear the veil (C) around them (kit.js tokamakVeils).
  */
 
 /* ---- The A layer (kit.js), under everything a surface holds ---------------------------------------------- */
