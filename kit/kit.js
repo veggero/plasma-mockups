@@ -606,6 +606,8 @@ function tokamakGlaze() {
     g.className = "tk-glaze" + (el.matches(SET) ? " set" : el.matches(ACCENT) ? "" : " neutral") + (framed(el) ? " norim" : "");
     g.shape = shapeOf(el);
     g.style.borderRadius = g.shape.radius;
+    const o = g.shape.hole;
+    if (o) g.style.mask = `radial-gradient(circle at ${o.x}px ${o.y}px, transparent ${o.r}px, #000 ${o.r + .6}px)`;
     for (const p of INK) g.style.setProperty(p, cs.getPropertyValue(p));
     layer.appendChild(g); lit.set(el, g);
     return g;
@@ -621,20 +623,38 @@ function tokamakGlaze() {
   const partShape = el => {
     if (!el.matches(PART)) return null;
     // Plasma's switch: its track is an element of its own
-    const track = el.matches(".p-switch") && el.querySelector(":scope > .track");
-    if (track) { const r = el.getBoundingClientRect(), t = track.getBoundingClientRect();
-      return { dx: t.left - r.left, dy: t.top - r.top, w: t.width, h: t.height, radius: getComputedStyle(track).borderRadius }; }
+    const track = el.matches(".p-switch") && el.querySelector(":scope > .track"), knob = track && el.querySelector(":scope > .knob");
+    if (track) { const r = el.getBoundingClientRect(), t = track.getBoundingClientRect(), k = knob?.getBoundingClientRect();
+      return { dx: t.left - r.left, dy: t.top - r.top, w: t.width, h: t.height, radius: getComputedStyle(track).borderRadius,
+               hole: k && { x: k.left + k.width / 2 - t.left, y: k.top + k.height / 2 - t.top, r: k.width / 2 } }; }
     const cs = getComputedStyle(el, "::before"), ecs = getComputedStyle(el), f = (c, k) => parseFloat(c[k]) || 0;
     if (cs.content === "none") return null;
     const { w, h } = outer(cs);
-    if (/absolute|fixed/.test(cs.position)) return { dx: f(ecs, "borderLeftWidth") + f(cs, "left"), dy: f(ecs, "borderTopWidth") + f(cs, "top"), w, h, radius: cs.borderRadius };
-    // the first item of a row that centres its items
-    const inner = el.getBoundingClientRect().height - f(ecs, "borderTopWidth") - f(ecs, "borderBottomWidth") - f(ecs, "paddingTop") - f(ecs, "paddingBottom");
-    return { dx: f(ecs, "borderLeftWidth") + f(ecs, "paddingLeft") + f(cs, "marginLeft"),
-             dy: f(ecs, "borderTopWidth") + f(ecs, "paddingTop") + (inner - h - f(cs, "marginTop") - f(cs, "marginBottom")) / 2 + f(cs, "marginTop"), w, h, radius: cs.borderRadius };
+    let shape;
+    if (/absolute|fixed/.test(cs.position)) shape = { dx: f(ecs, "borderLeftWidth") + f(cs, "left"), dy: f(ecs, "borderTopWidth") + f(cs, "top"), w, h, radius: cs.borderRadius };
+    else {
+      // the first item of a row that centres its items
+      const inner = el.getBoundingClientRect().height - f(ecs, "borderTopWidth") - f(ecs, "borderBottomWidth") - f(ecs, "paddingTop") - f(ecs, "paddingBottom");
+      shape = { dx: f(ecs, "borderLeftWidth") + f(ecs, "paddingLeft") + f(cs, "marginLeft"),
+                dy: f(ecs, "borderTopWidth") + f(ecs, "paddingTop") + (inner - h - f(cs, "marginTop") - f(cs, "marginBottom")) / 2 + f(cs, "marginTop"), w, h, radius: cs.borderRadius };
+    }
+    // a switch's knob (its ::after) stays clear of the glaze
+    const kn = el.matches(".k-switch") && getComputedStyle(el, "::after");
+    if (kn && kn.content !== "none" && /absolute/.test(kn.position)) {
+      const kw = outer(kn).w, kh = outer(kn).h, m = kn.transform.match(/matrix\(([^)]+)\)/)?.[1].split(",").map(parseFloat) || [];
+      shape.hole = { x: f(ecs, "borderLeftWidth") + f(kn, "left") + (m[4] || 0) + kw / 2 - shape.dx,
+                     y: f(ecs, "borderTopWidth") + f(kn, "top") + (m[5] || 0) + kh / 2 - shape.dy, r: kw / 2 };
+    }
+    return shape;
+  };
+  // a slider's knob: a halo around it, never a wash over it
+  const knobShape = el => {
+    if (!el.matches(".k-slider > .handle")) return null;
+    const r = el.getBoundingClientRect(), H = 4;
+    return { dx: -H, dy: -H, w: r.width + 2 * H, h: r.height + 2 * H, radius: "50%", hole: { x: r.width / 2 + H, y: r.height / 2 + H, r: r.width / 2 } };
   };
   const shapeOf = el => {
-    const part = partShape(el);
+    const part = partShape(el) || knobShape(el);
     if (part) return part;
     html.classList.add("tk-measuring");
     const pseudo = ["::before", "::after"], had = el.classList.contains("hover");

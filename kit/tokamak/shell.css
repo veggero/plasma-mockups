@@ -102,10 +102,9 @@
 [data-style="tokamak"] .p-panel:is(.left, .right) .p-task:is(.running, .active, .attention, .minimized)::after { width: 2.5px; height: 12px; }
 [data-style="tokamak"] .p-task:is(.running, .active) { --line: hsl(var(--tk-hue) 80% 56%); }
 [data-style="tokamak"] .p-task.minimized { --line: rgb(var(--tk-ink) / .3); }
-[data-style="tokamak"] .p-task.active::after { width: 20px; }
-[data-style="tokamak"] .p-panel:is(.left, .right) .p-task.active::after { height: 20px; }
-/* the active window is the selection: the accent fill, its dash and label white */
-[data-style="tokamak"] .p-task.active { --line: rgb(255 255 255 / .9); color: #fff; --fg: #fff; }
+[data-style="tokamak"] .p-task.active::after { content: none; }   /* the accent fill says it; no line under it */
+/* the active window is the selection: the accent fill, its label white */
+[data-style="tokamak"] .p-task.active { color: #fff; --fg: #fff; }
 [data-style="tokamak"] .p-task.active::before { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
 [data-style="tokamak"] .p-task.attention { --line: var(--window-foreground-neutral); }
 [data-style="tokamak"] .p-task.attention::before { background: color-mix(in srgb, var(--window-foreground-neutral) 16%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--window-foreground-neutral) 40%, transparent); }
