@@ -690,6 +690,8 @@ function tokamakGlaze() {
     if (!(parseFloat(shape.radius) >= 1)) shape.radius = "var(--tk-r-item, 8px)";
     return shape;
   };
+  window.tkShapeOf = shapeOf;   // for the shape checks (tools)
+
   // inside something that already draws an outline close around it (a form card, a framed list), no second rim
   const framed = el => {
     const r = el.getBoundingClientRect();
