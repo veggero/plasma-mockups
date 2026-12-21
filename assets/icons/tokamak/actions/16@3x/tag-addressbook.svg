@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <clipPath id="cut1"><path d="M0 0H16V16H0ZM8 6H14.5A2 2 0 0 1 16.5 8V14.5A2 2 0 0 1 14.5 16.5H8A2 2 0 0 1 6 14.5V8A2 2 0 0 1 8 6Z" clip-rule="evenodd"/></clipPath>
  </defs>
- <path d="M5.5 9.5L5.5 10.817C5.5 11.085 5.726 11.5 5.458 11.5L4.987 11.5L4.5 11.788L4.5 11.906L4.5 12.039C4.5 12.827 5.325 13.5 6.114 13.5L6.719 13.5M13.5 5.512L13.5 3.94C13.5 3.144 12.891 2.5 12.142 2.5L5.344 2.5C5.031 2.5 4.5 3.05 4.5 3.383L4.5 3.5L5.42 3.5C5.678 3.5 5.5 4.196 5.5 4.47L5.5 5.688C5.5 5.962 5.678 6.5 5.42 6.5L4.967 6.5L4.5 6.681L4.5 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M2.5 4.5L2.5 5.471" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
- <path d="M2.5 9.5L2.5 10.355" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
- <path d="M8.872 11.5L8.502 9.742C8.472 9.52 8.554 9.298 8.724 9.144L11.09 6.893C11.641 6.369 12.535 6.369 13.087 6.893C13.638 7.418 13.638 8.268 13.087 8.792L10.572 11.184C10.374 11.362 10.105 11.522 9.833 11.5L8.872 11.5ZM10.384 10.5L9.122 11.942C8.826 12.205 8.435 12.533 8.041 12.5L7.5 12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <g clip-path="url(#cut1)">
+  <path d="M2.5 3.5V7.5L8.5 13.5L13.5 8.5L7.5 2.5H3.5A1 1 0 0 0 2.5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+  <path d="M2.5 3.5V7.5L8.5 13.5L13.5 8.5L7.5 2.5H3.5A1 1 0 0 0 2.5 3.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4.5 5.5A1 1 0 1 0 6.5 5.5A1 1 0 1 0 4.5 5.5Z" class="ColorScheme-Text" fill="currentColor"/>
+ </g>
+ <path d="M9 9A1.5 1.5 0 1 0 12 9A1.5 1.5 0 1 0 9 9Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.5 14A3 2.5 0 0 1 13.5 14" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

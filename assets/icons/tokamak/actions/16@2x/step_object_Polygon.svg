@@ -2,6 +2,7 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M8.345 12.5L3.5 9.937L4.479 3.517L10.659 2.5L13.5 8.291L9.707 12.231" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.726 12.5L9.684 12.5L9.967 12.775L9.967 13.681L9.673 13.967L8.793 13.967L8.5 13.681L8.5 12.72L8.726 12.5L8.726 12.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M8 2.5L13.5 6.5L11.5 13.5H4.5L2.5 6.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M8 2.5L13.5 6.5L11.5 13.5H4.5L2.5 6.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 13.5A1 1 0 1 0 12.5 13.5A1 1 0 1 0 10.5 13.5Z" class="ColorScheme-Highlight" fill="currentColor"/>
 </svg>

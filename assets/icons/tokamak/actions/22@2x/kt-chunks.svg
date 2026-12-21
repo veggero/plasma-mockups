@@ -2,7 +2,6 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M3.5 6.5L6.5 6.5L6.5 15.5L3.5 15.5L3.5 6.5ZM9.5 6.5L11.5 6.5L11.5 15.5L9.5 15.5L9.5 6.5ZM15.5 6.5L18.5 6.5L18.5 15.5L15.5 15.5L15.5 6.5Z" class="ColorScheme-Highlight" fill="currentColor" fill-opacity=".3"/>
- <path d="M4.382 6.5L17.618 6.5C18.105 6.5 18.5 6.907 18.5 7.409L18.5 15.591C18.5 16.093 18.105 16.5 17.618 16.5L4.382 16.5C3.895 16.5 3.5 16.093 3.5 15.591L3.5 7.409C3.5 6.907 3.895 6.5 4.382 6.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor"/>
- <path d="M6.5 6.5L6.5 15.5M9.5 6.5L9.5 15.5M12.5 6.5L12.5 15.5M14.5 6.5L14.5 15.5" class="ColorScheme-Text" fill="none" stroke="currentColor"/>
+ <path d="M3 3H6V6H3ZM7 3H10V6H7ZM11 3H14V6H11ZM3 7H6V10H3ZM11 7H14V10H11ZM7 11H10V14H7ZM3 15H6V18H3Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M15 3H18V6H15ZM7 7H10V10H7ZM15 7H18V10H15ZM3 11H6V14H3ZM11 11H14V14H11ZM15 11H18V14H15ZM7 15H10V18H7ZM11 15H14V18H11ZM15 15H18V18H15Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
 </svg>

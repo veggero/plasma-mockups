@@ -2,9 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M8.1 8.5L3.7 8.5C3.037 8.5 2.5 7.94 2.5 7.25L2.5 4.75C2.5 4.06 3.037 3.5 3.7 3.5L9.3 3.5C9.963 3.5 10.5 4.06 10.5 4.75L10.5 7.5L8.5 7.5L8.5 8.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
- <path d="M8.1 8.5L3.7 8.5C3.037 8.5 2.5 7.94 2.5 7.25L2.5 4.75C2.5 4.06 3.037 3.5 3.7 3.5L9.3 3.5C9.963 3.5 10.5 4.06 10.5 4.75L10.5 7.667" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.5 10.857L9.5 9.679C9.5 9.028 10.028 8.5 10.679 8.5C11.329 8.5 11.857 9.028 11.857 9.679L11.857 10.857" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.917 10.5L13.083 10.5L13.5 10.833L13.5 12.167L13.083 12.5L8.917 12.5L8.5 12.167L8.5 10.833L8.917 10.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".25"/>
- <path d="M8.917 10.5L13.083 10.5L13.5 10.833L13.5 12.167L13.083 12.5L8.917 12.5L8.5 12.167L8.5 10.833L8.917 10.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 3.5L10.5 3.5A1 1 0 0 1 11.5 4.5L11.5 7A4.5 4.5 0 0 0 7.469 9.5L3.5 9.5A1 1 0 0 1 2.5 8.5L2.5 4.5A1 1 0 0 1 3.5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M3.5 3.5L10.5 3.5A1 1 0 0 1 11.5 4.5L11.5 6.5M7.586 9.5L3.5 9.5A1 1 0 0 1 2.5 8.5L2.5 4.5A1 1 0 0 1 3.5 3.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10 10.5L13 10.5A0.5 0.5 0 0 1 13.5 11L13.5 13A0.5 0.5 0 0 1 13 13.5L10 13.5A0.5 0.5 0 0 1 9.5 13L9.5 11A0.5 0.5 0 0 1 10 10.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M10 10.5L13 10.5A0.5 0.5 0 0 1 13.5 11L13.5 13A0.5 0.5 0 0 1 13 13.5L10 13.5A0.5 0.5 0 0 1 9.5 13L9.5 11A0.5 0.5 0 0 1 10 10.5ZM10.5 10.5L10.5 9.5A1 1 0 0 1 12.5 9.5L12.5 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

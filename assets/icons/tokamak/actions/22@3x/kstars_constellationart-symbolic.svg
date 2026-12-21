@@ -2,12 +2,6 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M4.5 3.5L8.5 10.967L6.5 17.5M16.5 3.5L13.5 10L17.5 16.5M8.5 11.5L13.5 10.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" opacity="0.72"/>
- <path d="M6.228 4.114C6.228 4.729 5.729 5.228 5.114 5.228C4.499 5.228 4 4.729 4 4.114C4 3.499 4.499 3 5.114 3C5.729 3 6.228 3.499 6.228 4.114Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M16.928 3.964C16.928 4.477 16.477 4.928 15.964 4.928C15.451 4.928 15 4.477 15 3.964C15 3.451 15.451 3 15.964 3C16.477 3 16.928 3.451 16.928 3.964Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M9.928 10.964C9.928 11.477 9.477 11.928 8.964 11.928C8.451 11.928 8 11.477 8 10.964C8 10.451 8.451 10 8.964 10C9.477 10 9.928 10.451 9.928 10.964Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M11.928 10.964C11.928 11.477 11.477 11.928 10.964 11.928C10.451 11.928 10 11.477 10 10.964C10 10.451 10.451 10 10.964 10C11.477 10 11.928 10.451 11.928 10.964Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M13.928 9.964C13.928 10.477 13.477 10.928 12.964 10.928C12.451 10.928 12 10.477 12 9.964C12 9.451 12.451 9 12.964 9C13.477 9 13.928 9.451 13.928 9.964Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M7.928 17.964C7.928 18.477 7.477 18.928 6.964 18.928C6.451 18.928 6 18.477 6 17.964C6 17.451 6.451 17 6.964 17C7.477 17 7.928 17.451 7.928 17.964Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M18.228 17.114C18.228 17.729 17.729 18.228 17.114 18.228C16.499 18.228 16 17.729 16 17.114C16 16.499 16.499 16 17.114 16C17.729 16 18.228 16.499 18.228 17.114Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M5.5 4.5L9 10.5L13 10.5L16.5 4.5M9 10.5L6.5 17.5M13 10.5L15.5 17.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.1 4.5A1.4 1.4 0 1 0 6.9 4.5A1.4 1.4 0 1 0 4.1 4.5ZM7.6 10.5A1.4 1.4 0 1 0 10.4 10.5A1.4 1.4 0 1 0 7.6 10.5ZM11.6 10.5A1.4 1.4 0 1 0 14.4 10.5A1.4 1.4 0 1 0 11.6 10.5ZM15.1 4.5A1.4 1.4 0 1 0 17.9 4.5A1.4 1.4 0 1 0 15.1 4.5ZM5.1 17.5A1.4 1.4 0 1 0 7.9 17.5A1.4 1.4 0 1 0 5.1 17.5ZM14.1 17.5A1.4 1.4 0 1 0 16.9 17.5A1.4 1.4 0 1 0 14.1 17.5Z" class="ColorScheme-Highlight" fill="currentColor"/>
 </svg>

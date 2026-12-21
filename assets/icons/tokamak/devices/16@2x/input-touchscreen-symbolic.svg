@@ -2,8 +2,11 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M3.769 2.5L12.231 2.5C12.932 2.5 13.5 3.068 13.5 3.769L13.5 12.231C13.5 12.932 12.932 13.5 12.231 13.5L3.769 13.5C3.068 13.5 2.5 12.932 2.5 12.231L2.5 3.769C2.5 3.068 3.068 2.5 3.769 2.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
- <path d="M3.769 2.5L12.231 2.5C12.932 2.5 13.5 3.068 13.5 3.769L13.5 12.231C13.5 12.932 12.932 13.5 12.231 13.5L3.769 13.5C3.068 13.5 2.5 12.932 2.5 12.231L2.5 3.769C2.5 3.068 3.068 2.5 3.769 2.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5.5 8.5C5.5 6.843 6.843 5.5 8.5 5.5C10.157 5.5 11.5 6.843 11.5 8.5C11.5 10.157 10.157 11.5 8.5 11.5C6.843 11.5 5.5 10.157 5.5 8.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".5"/>
- <path d="M7 8.269C7 7.568 7.568 7 8.269 7C8.97 7 9.538 7.568 9.538 8.269C9.538 8.97 8.97 9.538 8.269 9.538C7.568 9.538 7 8.97 7 8.269Z" class="ColorScheme-Highlight" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M4 2.5H12A1.5 1.5 0 0 1 13.5 4V12A1.5 1.5 0 0 1 12 13.5H4A1.5 1.5 0 0 1 2.5 12V4A1.5 1.5 0 0 1 4 2.5Z" fill="currentColor" fill-opacity=".1"/>
+  <path class="ColorScheme-Text" d="M4 2.5H12A1.5 1.5 0 0 1 13.5 4V12A1.5 1.5 0 0 1 12 13.5H4A1.5 1.5 0 0 1 2.5 12V4A1.5 1.5 0 0 1 4 2.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M5.5 8A2.5 2.5 0 0 1 10.5 8A2.5 2.5 0 0 1 5.5 8Z" fill="currentColor" fill-opacity=".3"/>
+  <path class="ColorScheme-Highlight" d="M5.5 8A2.5 2.5 0 0 1 10.5 8A2.5 2.5 0 0 1 5.5 8Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M7 8A1 1 0 0 1 9 8A1 1 0 0 1 7 8Z" fill="currentColor"/>
+ </g>
 </svg>

@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M4.382 4.5L17.618 4.5C18.105 4.5 18.5 4.879 18.5 5.346L18.5 14.654C18.5 15.121 18.105 15.5 17.618 15.5L4.382 15.5C3.895 15.5 3.5 15.121 3.5 14.654L3.5 5.346C3.5 4.879 3.895 4.5 4.382 4.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5.5 7.5L9.029 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
- <path d="M5.5 13.5L8.25 11.1L10.083 12.7L13.75 9.5L16.5 11.1" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M17 5.5L17.388 5.551L17.75 5.701L18.061 5.939L18.299 6.25L18.449 6.612L18.5 7L18.5 15L18.449 15.388L18.299 15.75L18.061 16.061L17.75 16.299L17.388 16.449L17 16.5L5 16.5L4.612 16.449L4.25 16.299L3.939 16.061L3.701 15.75L3.551 15.388L3.5 15L3.5 7L3.551 6.612L3.701 6.25L3.939 5.939L4.25 5.701L4.612 5.551L5 5.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M17 5.5L17.388 5.551L17.75 5.701L18.061 5.939L18.299 6.25L18.449 6.612L18.5 7L18.5 15L18.449 15.388L18.299 15.75L18.061 16.061L17.75 16.299L17.388 16.449L17 16.5L5 16.5L4.612 16.449L4.25 16.299L3.939 16.061L3.701 15.75L3.551 15.388L3.5 15L3.5 7L3.551 6.612L3.701 6.25L3.939 5.939L4.25 5.701L4.612 5.551L5 5.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5.5 13.5L8.5 10.5M8.5 10.5L10.5 12.5M10.5 12.5L14.5 8.5M14.5 8.5L16.5 10.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5.5 7.5L8.5 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
 </svg>

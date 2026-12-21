@@ -2,9 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; } .ColorScheme-PositiveText { color:#27ae60; } .ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <path d="M8.5 6.5L8.5 13.7Q8.5 14.5 9.3 14.5L16.5 14.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5.5 16.409L8.409 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M18.75 13.625C18.75 14.246 18.246 14.75 17.625 14.75C17.004 14.75 16.5 14.246 16.5 13.625C16.5 13.004 17.004 12.5 17.625 12.5C18.246 12.5 18.75 13.004 18.75 13.625Z" class="ColorScheme-NegativeText" fill="currentColor" stroke="currentColor" fill-opacity=".15"/>
- <path d="M9.75 4.625C9.75 5.246 9.246 5.75 8.625 5.75C8.004 5.75 7.5 5.246 7.5 4.625C7.5 4.004 8.004 3.5 8.625 3.5C9.246 3.5 9.75 4.004 9.75 4.625Z" class="ColorScheme-PositiveText" fill="currentColor" stroke="currentColor" fill-opacity=".15"/>
- <path d="M5.75 17.625C5.75 18.246 5.246 18.75 4.625 18.75C4.004 18.75 3.5 18.246 3.5 17.625C3.5 17.004 4.004 16.5 4.625 16.5C5.246 16.5 5.75 17.004 5.75 17.625Z" class="ColorScheme-Highlight" fill="currentColor" stroke="currentColor" fill-opacity=".15"/>
+ <path d="M9.5 12.5L9.5 6.5M9.5 12.5L15.5 12.5M9.5 12.5L6.5 15.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M8 5A1.5 1.5 0 1 0 11 5A1.5 1.5 0 1 0 8 5Z" class="ColorScheme-PositiveText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M15.5 12.5A1.5 1.5 0 1 0 18.5 12.5A1.5 1.5 0 1 0 15.5 12.5Z" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.9 16.6A1.5 1.5 0 1 0 6.9 16.6A1.5 1.5 0 1 0 3.9 16.6Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

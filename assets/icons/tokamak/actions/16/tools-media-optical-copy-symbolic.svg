@@ -1,8 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <clipPath id="cut1"><path d="M0 0H16V16H0ZM6 10.5A4.5 4.5 0 1 0 15 10.5A4.5 4.5 0 1 0 6 10.5Z" clip-rule="evenodd"/></clipPath>
  </defs>
- <path d="M5.184 10.5C3.351 9.846 2.229 7.98 2.5 6.039C2.771 4.098 4.362 2.618 6.303 2.5C8.245 2.382 10 3.659 10.5 5.554M7.302 6.5C6.859 6.5 6.5 6.859 6.5 7.302C6.5 7.745 6.859 8.104 7.302 8.104" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M13.5 10C13.5 11.933 11.933 13.5 10 13.5C8.067 13.5 6.5 11.933 6.5 10C6.5 8.067 8.067 6.5 10 6.5C11.933 6.5 13.5 8.067 13.5 10Z" class="ColorScheme-Highlight" fill="currentColor" stroke="currentColor" stroke-linecap="round" fill-opacity=".08"/>
- <path d="M11.104 10.302C11.104 10.745 10.745 11.104 10.302 11.104C9.859 11.104 9.5 10.745 9.5 10.302C9.5 9.859 9.859 9.5 10.302 9.5C10.745 9.5 11.104 9.859 11.104 10.302Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <g clip-path="url(#cut1)">
+  <path d="M2 6.5A4.5 4.5 0 1 0 11 6.5A4.5 4.5 0 1 0 2 6.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M5.5 6.5A1 1 0 1 0 7.5 6.5A1 1 0 1 0 5.5 6.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <path d="M7 10.5A3.5 3.5 0 1 0 14 10.5A3.5 3.5 0 1 0 7 10.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M7 10.5A3.5 3.5 0 1 0 14 10.5A3.5 3.5 0 1 0 7 10.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.5 10.5A1 1 0 1 0 11.5 10.5A1 1 0 1 0 9.5 10.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

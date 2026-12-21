@@ -2,7 +2,5 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M7 13A1 1 0 0 1 9 13A1 1 0 0 1 7 13Z" fill="currentColor"/>
- </g>
+ <path d="M7.6 11H8.4A0.6 0.6 0 0 1 9 11.6V12.4A0.6 0.6 0 0 1 8.4 13H7.6A0.6 0.6 0 0 1 7 12.4V11.6A0.6 0.6 0 0 1 7.6 11Z" class="ColorScheme-Text" fill="currentColor"/>
 </svg>

@@ -1,20 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
-  <radialGradient id="alpha" gradientUnits="userSpaceOnUse" cx="21.588661" cy="22.386066" r="15" fx="21.588661" fy="22.386066" gradientTransform="matrix(1.1924044,0,0,1.1924044,-3.9542041,-4.3071783)">
-   <stop class="ColorScheme-Text" offset=".5" stop-color="currentColor" stop-opacity=".48"/>
-   <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity=".04"/>
-  </radialGradient>
+  <clipPath id="cut1"><path d="M2.5 8A5.5 5.5 0 1 0 13.5 8A5.5 5.5 0 1 0 2.5 8Z"/></clipPath>
  </defs>
- <path d="M3.87 3L12.13 3C12.71 3 13 3.29 13 3.87L13 12.13C13 12.71 12.71 13 12.13 13L3.87 13C3.29 13 3 12.71 3 12.13L3 3.87C3 3.29 3.29 3 3.87 3ZM12 10.531C12 14.489 12.048 13.983 9.115 13.983C7.522 13.983 7 13.358 7 11.452C7 9.545 8.291 8 9.885 8C11.047 8 12 8.69 12 8.987C12 9.264 12 10.016 12 10.531Z" fill="url(#alpha)" fill-rule="evenodd"/>
- <path d="M11.212 3.606C11.212 3.723 10.723 4.212 10.606 4.212C10.489 4.212 10 3.723 10 3.606C10 3.489 10.489 3 10.606 3C10.723 3 11.212 3.489 11.212 3.606Z" class="ColorScheme-Highlight" fill="currentColor" stroke="none" opacity="0.85"/>
- <path d="M12.212 3.606C12.212 3.723 11.723 4.212 11.606 4.212C11.489 4.212 11 3.723 11 3.606C11 3.489 11.489 3 11.606 3C11.723 3 12.212 3.489 12.212 3.606Z" class="ColorScheme-Highlight" fill="currentColor" stroke="none" opacity="0.55"/>
- <path d="M12.923 3.712L12.712 3.923L12.5 3.712L12.712 3.5L12.923 3.712Z" class="ColorScheme-Highlight" fill="currentColor" stroke="none" opacity="0.25"/>
- <path d="M12.923 4.712L12.712 4.923L12.5 4.712L12.712 4.5L12.923 4.712Z" class="ColorScheme-Highlight" fill="currentColor" stroke="none" opacity="0.3"/>
- <path d="M13.212 5.606C13.212 5.723 12.723 6.212 12.606 6.212C12.489 6.212 12 5.723 12 5.606C12 5.489 12.489 5 12.606 5C12.723 5 13.212 5.489 13.212 5.606Z" class="ColorScheme-Highlight" fill="currentColor" stroke="none" opacity="0.6"/>
- <path d="M13.212 5.606C13.212 5.723 12.723 6.212 12.606 6.212C12.489 6.212 12 5.723 12 5.606C12 5.489 12.489 5 12.606 5C12.723 5 13.212 5.489 13.212 5.606Z" class="ColorScheme-Highlight" fill="currentColor" stroke="none" opacity="0.85"/>
- <path d="M8.504 13.5C7.273 12.246 7.15 10.127 8.227 8.706C9.303 7.284 11.192 7.072 12.5 8.225" class="ColorScheme-Text" fill="none" stroke="currentColor"/>
- <path d="M10.5 3.5L4.375 3.5C3.892 3.5 3.5 3.877 3.5 4.342L3.5 7.5M3.5 8.5L3.5 11.738C3.5 12.159 3.889 12.5 4.37 12.5L12.63 12.5C13.111 12.5 13.5 12.159 13.5 11.738L13.5 9.262M12.5 8.404L12.5 6.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M2.712 7.5L3.558 7.5L3.769 7.712L3.769 8.558L3.558 8.769L2.712 8.769L2.5 8.558L2.5 7.712L2.712 7.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor"/>
- <path d="M12.712 8.5L13.558 8.5L13.769 8.712L13.769 9.558L13.558 9.769L12.712 9.769L12.5 9.558L12.5 8.712L12.712 8.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor"/>
+ <g clip-path="url(#cut1)">
+  <path d="M5.5 5.5H9.5V14H5.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.2"/>
+  <path d="M9.5 5.5H14V14H9.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.5"/>
+ </g>
+ <path d="M2.5 8A5.5 5.5 0 1 0 13.5 8A5.5 5.5 0 1 0 2.5 8Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7 1.5h2v2h-2zM1.5 7h2v2h-2z" class="ColorScheme-Text" fill="currentColor"/>
 </svg>

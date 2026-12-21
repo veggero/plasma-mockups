@@ -2,7 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <path d="M9.816 16.5L4.684 16.5C4.03 16.5 3.5 15.963 3.5 15.3L3.5 10.1C3.5 9.216 4.207 8.5 5.079 8.5L7.289 8.5C7.813 8.5 8.5 8.07 8.5 7.54L8.5 5.7C8.5 5.037 8.767 4.5 9.421 4.5L16.921 4.5C17.793 4.5 18.5 5.216 18.5 6.1L18.5 7.3M9.5 8.5L17.109 8.5C17.877 8.5 18.5 9.109 18.5 9.86L18.5 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M14.657 14.292L16.257 12.679Q16.558 12.376 16.859 12.679L17.397 13.222L17.397 13.636L15.702 15.345L15.702 15.648L17.384 17.343L17.384 17.785L16.831 18.341L16.284 18.341L14.671 16.715L14.343 16.715L12.688 18.383L12.223 18.383L11.589 17.743L11.589 17.385L13.325 15.634L13.325 15.359L11.589 13.608L11.589 13.25L12.21 12.624L12.702 12.624L14.356 14.292L14.657 14.292Z" class="ColorScheme-NegativeText" fill="currentColor" opacity="0.1"/>
- <path d="M16.12 12.817L16.257 12.679Q16.558 12.376 16.859 12.679L17.397 13.222L17.397 13.636L15.702 15.345L15.702 15.648L17.384 17.343L17.384 17.785L16.831 18.341L16.284 18.341L14.671 16.715L14.343 16.715L12.688 18.383L12.223 18.383L11.589 17.743L11.589 17.385L13.325 15.634L13.325 15.359L11.589 13.608L11.589 13.25L12.21 12.624L12.702 12.624L14.356 14.292L14.657 14.292L15.573 13.369" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 17.5L3.5 4.5L10.5 4.5L10.5 7.5L18.5 7.5L18.5 17.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M9.7 17.5L3.5 17.5L3.5 4.5L10.5 4.5L10.5 7.5L18.5 7.5L18.5 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 14.5A4 4 0 1 0 18.5 14.5A4 4 0 1 0 10.5 14.5Z" class="ColorScheme-NegativeText" fill="currentColor" opacity="0.25"/>
+ <path d="M10.5 14.5A4 4 0 1 0 18.5 14.5A4 4 0 1 0 10.5 14.5Z" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M12.75 12.75L16.25 16.25M16.25 12.75L12.75 16.25" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

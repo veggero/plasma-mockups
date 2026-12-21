@@ -2,9 +2,11 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M4.5 3.5L14.625 3.5C15.661 3.5 16.5 4.384 16.5 5.474L16.5 17.316C16.5 17.97 15.996 18.5 15.375 18.5L4.5 18.5L4.5 3.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".05"/>
- <path d="M4.5 15.342L4.5 3.5L14.625 3.5C15.661 3.5 16.5 4.384 16.5 5.474L16.5 17.316C16.5 17.97 15.996 18.5 15.375 18.5L4.5 18.5L4.5 16.921" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.5 5.5L5.5 8.5L8.5 11.5M12.5 5.5L15.5 8.5L12.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.5 5.5L9.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6"/>
- <path d="M9.821 13.964Q9.821 13.5 9.047 13.5L8.274 13.5Q7.5 13.5 7.5 14.274L7.5 15.821Q7.5 16.547 8.274 16.5L9.047 16.5Q9.661 16.547 9.5 15.821L9.5 15.5L8.738 15.5M11.5 13.5L11.5 16.5L12.661 16.5Q13.661 16.547 13.5 15.434L13.5 14.661Q13.661 13.5 12.661 13.5L11.5 13.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M4.5 3.5H15A2.5 2.5 0 0 1 17.5 6V17A1.5 1.5 0 0 1 16 18.5H4.5Z" fill="currentColor" fill-opacity=".05"/>
+  <path class="ColorScheme-Text" d="M4.5 14.5V3.5H15A2.5 2.5 0 0 1 17.5 6V17A1.5 1.5 0 0 1 16 18.5H4.5V16.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M9 5.5L6.5 8L9 10.5M13 5.5L15.5 8L13 10.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M12.125 5.5L9.875 10.5" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+  <path class="ColorScheme-Text" d="M9.5 13.1Q9.5 12.5 8.833 12.5H8.167Q7.5 12.5 7.5 13.5V15.5Q7.5 16.5 8.167 16.5H8.833Q9.5 16.5 9.5 15.5V14.5H8.567M11.5 12.5V16.5H12.5Q13.5 16.5 13.5 15V14Q13.5 12.5 12.5 12.5Z" fill="none" stroke="currentColor"/>
+ </g>
 </svg>

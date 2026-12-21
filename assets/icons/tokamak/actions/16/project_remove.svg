@@ -1,10 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+  <clipPath id="cut1"><path d="M0 0H16V16H0ZM8 6H14.5A2 2 0 0 1 16.5 8V14.5A2 2 0 0 1 14.5 16.5H8A2 2 0 0 1 6 14.5V8A2 2 0 0 1 8 6Z" clip-rule="evenodd"/></clipPath>
  </defs>
- <path d="M3.967 13.5Q2.5 13.5 2.5 11.944L2.5 9.222Q2.5 8.278 3.6 8.5L5.433 8.5Q6.167 8.278 6.167 7.278Q6.167 6.5 6.9 6.5L12.4 6.5Q13.5 6.5 13.5 7.667L13.5 9.5L8.513 9.5Q6.9 9.361 6.9 11.167Q6.9 13.306 8.513 13.5L12.913 13.5Q12.473 13.694 11.813 13.5L3.967 13.5Z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.1"/>
- <path d="M3.981 13.5Q2.5 13.5 2.5 11.944L2.5 9.222Q2.5 8.278 3.611 8.5L5.463 8.5Q6.204 8.278 6.204 7.278Q6.204 6.5 6.944 6.5L12.5 6.5M12.313 13.5L8.5 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M2.5 8.129L2.5 4.163C2.5 3.797 2.791 3.5 3.15 3.5L7.82 3.5C8.179 3.5 8.418 3.825 8.418 4.342C8.418 4.733 8.943 4.5 9.441 4.5L12.529 4.5C13.065 4.5 13.5 5.443 13.5 5.99L13.5 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M4.527 9.5L3.5 10.6L4.527 11.7M5.5 9.5L6.673 10.6L5.5 11.7" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M7.833 10.5L11.833 10.5C12.202 10.5 12.5 10.724 12.5 11L12.5 11.25L12.167 11.5L7.833 11.5L7.5 11.25L7.5 10.75L7.833 10.5Z" class="ColorScheme-NegativeText" fill="currentColor" stroke="currentColor" stroke-linejoin="round" fill-opacity=".1"/>
+ <g clip-path="url(#cut1)">
+  <path d="M2.5 4A1 1 0 0 1 3.5 3H6.5L8 4.5H12.5A1 1 0 0 1 13.5 5.5V12.5A1 1 0 0 1 12.5 13.5H3.5A1 1 0 0 1 2.5 12.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+  <path d="M2.5 4A1 1 0 0 1 3.5 3H6.5L8 4.5H12.5A1 1 0 0 1 13.5 5.5V12.5A1 1 0 0 1 12.5 13.5H3.5A1 1 0 0 1 2.5 12.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.5 6.5H13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <path d="M7.5 10.5H13.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

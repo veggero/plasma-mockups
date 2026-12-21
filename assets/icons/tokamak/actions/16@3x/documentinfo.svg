@@ -2,7 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M6.361 12.053L6.494 12.213C6.692 12.451 6.73 12.777 6.591 13.051C6.452 13.326 6.161 13.5 5.841 13.5L3.252 13.5C2.837 13.5 2.5 13.179 2.5 12.784L2.5 2.5L10.897 2.5C11.782 2.5 12.5 3.184 12.5 4.027L12.5 5.014" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.5 7.589C8.501 6.987 8.989 6.5 9.591 6.5C10.189 6.503 10.672 6.991 10.668 7.589C10.667 8.19 10.18 8.677 9.578 8.677C8.979 8.675 8.496 8.187 8.5 7.589L8.5 7.589ZM8.5 13.417L8.5 11.084C8.501 10.476 8.904 9.984 9.499 9.984C10.091 9.987 10.503 10.479 10.5 11.084L10.5 12.481C10.498 13.532 10.809 13.684 11.388 13.343C12.46 12.71 13.5 11.668 13.5 9.678L13.5 9.638C13.5 7.353 11.758 5.5 9.52 5.5L9.48 5.5C7.242 5.5 5.5 7.353 5.5 9.638L5.5 9.678C5.5 10.684 5.777 11.529 6.256 12.176" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
- <path d="M8.5 7.533C8.501 6.962 8.964 6.5 9.535 6.5C10.103 6.503 10.561 6.966 10.557 7.533C10.557 8.104 10.094 8.566 9.523 8.566C8.955 8.564 8.497 8.101 8.5 7.533L8.5 7.533ZM8.5 13.121L8.5 10.912C8.501 10.497 9.099 10.162 9.502 10.162C9.903 10.163 10.502 10.499 10.5 10.912L10.5 12.691C10.499 13.409 10.526 13.626 10.991 13.434C12.12 12.968 13.5 11.763 13.5 9.636L13.5 9.597C13.5 7.334 11.718 5.5 9.519 5.5L9.481 5.5C7.282 5.5 5.5 7.334 5.5 9.597L5.5 9.636C5.5 10.632 5.843 11.469 6.314 12.109C6.847 12.836 7.545 13.31 8.089 13.48" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1" stroke-opacity="0"/>
+ <path d="M3.5 2.5H10.5L12.5 4.5V13.5H3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M10.5 2.5H4.5A1 1 0 0 0 3.5 3.5V12.5A1 1 0 0 0 4.5 13.5H11.5A1 1 0 0 0 12.5 12.5V4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7 7H9V11.5H7Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M7 5A1 1 0 1 0 9 5A1 1 0 1 0 7 5Z" class="ColorScheme-Text" fill="currentColor"/>
 </svg>

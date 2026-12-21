@@ -2,8 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M12.658 11.079C12.658 11.951 11.951 12.658 11.079 12.658C10.207 12.658 9.5 11.951 9.5 11.079C9.5 10.207 10.207 9.5 11.079 9.5C11.951 9.5 12.658 10.207 12.658 11.079Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" fill-opacity=".1"/>
- <path d="M14.5 11.5C14.5 13.709 12.709 15.5 10.5 15.5C8.291 15.5 6.5 13.709 6.5 11.5C6.5 9.291 8.291 7.5 10.5 7.5C12.709 7.5 14.5 9.291 14.5 11.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" opacity="0.55"/>
- <path d="M17.5 11.5C17.5 15.366 14.366 18.5 10.5 18.5C6.634 18.5 3.5 15.366 3.5 11.5C3.5 7.634 6.634 4.5 10.5 4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-dasharray="1 3" opacity="0.5"/>
- <path d="M18.658 5.079C18.658 5.951 17.951 6.658 17.079 6.658C16.207 6.658 15.5 5.951 15.5 5.079C15.5 4.207 16.207 3.5 17.079 3.5C17.951 3.5 18.658 4.207 18.658 5.079Z" class="ColorScheme-Highlight" fill="currentColor" stroke="currentColor" stroke-linecap="round" fill-opacity=".1"/>
+ <path d="M8 12A2 2 0 1 0 12 12A2 2 0 1 0 8 12Z" class="ColorScheme-Text" fill="currentColor" opacity="0.6"/>
+ <path d="M8 12A2 2 0 1 0 12 12A2 2 0 1 0 8 12Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5.5 12A4.5 4.5 0 1 0 14.5 12A4.5 4.5 0 1 0 5.5 12Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+ <path d="M16.5 12A6.5 6.5 0 0 1 16.242 13.813M15.259 15.821A6.5 6.5 0 0 1 13.984 17.136M12.009 18.182A6.5 6.5 0 0 1 10.204 18.497M7.991 18.182A6.5 6.5 0 0 1 6.346 17.376M4.741 15.821A6.5 6.5 0 0 1 3.884 14.202M3.5 12A6.5 6.5 0 0 1 3.758 10.187M4.741 8.179A6.5 6.5 0 0 1 6.016 6.864M7.991 5.818A6.5 6.5 0 0 1 9.796 5.503M12.009 5.818A6.5 6.5 0 0 1 13.654 6.624M15.259 8.179A6.5 6.5 0 0 1 16.116 9.798" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+ <path d="M16.5 3.5L16.5 7.5M14.5 5.5L18.5 5.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

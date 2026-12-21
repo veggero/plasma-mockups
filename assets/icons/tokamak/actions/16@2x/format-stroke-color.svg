@@ -2,7 +2,6 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M3.6 2.5L11.3 2.5C12.515 2.5 13.5 3.485 13.5 4.7L13.5 12.4C13.5 13.008 13.008 13.5 12.4 13.5L3.6 13.5C2.992 13.5 2.5 13.008 2.5 12.4L2.5 3.6C2.5 2.992 2.992 2.5 3.6 2.5ZM5.591 3.5L10.682 3.5C11.686 3.5 12.5 4.314 12.5 5.318L12.5 10.409C12.5 11.012 12.012 11.5 11.409 11.5L5.591 11.5C4.988 11.5 4.5 11.012 4.5 10.409L4.5 4.591C4.5 3.988 4.988 3.5 5.591 3.5Z" class="ColorScheme-Highlight" fill="currentColor" fill-rule="evenodd" fill-opacity=".1"/>
- <path d="M3.6 2.5L11.3 2.5C12.515 2.5 13.5 3.485 13.5 4.7L13.5 12.4C13.5 13.008 13.008 13.5 12.4 13.5L3.6 13.5C2.992 13.5 2.5 13.008 2.5 12.4L2.5 3.6C2.5 2.992 2.992 2.5 3.6 2.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linejoin="round"/>
- <path d="M5.591 3.5L10.682 3.5C11.686 3.5 12.5 4.314 12.5 5.318L12.5 10.409C12.5 11.012 12.012 11.5 11.409 11.5L5.591 11.5C4.988 11.5 4.5 11.012 4.5 10.409L4.5 4.591C4.5 3.988 4.988 3.5 5.591 3.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linejoin="round" opacity="0.6"/>
+ <path d="M2 2H14V14H2ZM4 4V12H12V4Z" class="ColorScheme-Highlight" fill="currentColor" fill-rule="evenodd"/>
+ <path d="M4 4H12V12H4Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
 </svg>

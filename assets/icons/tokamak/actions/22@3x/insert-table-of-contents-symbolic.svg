@@ -2,9 +2,6 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M5.5 6.129L5.5 3.5L16.376 3.5C17.549 3.5 18.5 4.432 18.5 5.583L18.5 8.078L18.5 16.217L18.5 16.872C18.5 17.771 17.757 18.5 16.84 18.5L5.5 18.5L5.5 12.888" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M3.5 14.5L3.5 12.563C3.5 11.671 4.244 10.5 5.162 10.5L11.938 10.5L10.96 11.873C10.629 12.186 10.633 12.705 10.96 13.022L11.347 13.397C11.671 13.712 12.198 13.705 12.514 13.382L15.257 10.405C15.58 10.074 15.581 9.556 15.259 9.224L12.512 6.24C12.198 5.916 11.67 5.909 11.346 6.223L10.96 6.598C10.634 6.915 10.635 7.43 10.964 7.745L11.956 8.5L7.459 8.5C6.541 8.5 5.5 7.975 5.5 7.083L5.5 4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M16.5 6.698L16.783 6.542L17.12 6.548L17.288 6.842L17.288 8.908" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M16.5 10.13L16.5 10.102C16.5 9.769 16.769 9.5 17.1 9.5C17.421 9.5 17.682 9.769 17.681 10.101L17.681 10.111C17.681 10.404 17.503 10.8 17.284 10.994L16.555 11.639L16.522 11.771L16.633 11.85L17.681 11.863" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M16.5 13.762C16.675 13.509 16.839 13.493 17.273 13.5L17.5 13.993L17.5 14.066L17.272 14.5L16.752 14.5L17.272 14.5L17.5 15.041L17.5 15.523L17.284 16.016C16.809 16.025 16.748 16.02 16.5 15.777" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 3.5H12.5M6.5 8.5H12.5M6.5 13.5H12.5M3.5 18.5H12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M16.5 3.5H18.5M16.5 8.5H18.5M16.5 13.5H18.5M16.5 18.5H18.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

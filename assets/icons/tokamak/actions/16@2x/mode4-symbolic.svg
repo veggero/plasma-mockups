@@ -2,5 +2,7 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M14.5 10.5L12.722 10.5C9.611 10.5 9.611 4.5 6.5 4.5M4.5 1.5L2.5 4L4.5 6.5M14.5 4.5L12.682 4.5Q11.409 4.5 10.5 5.5M8.069 9.5Q7.238 10.7 6.5 10.7M4.5 8.5L2.5 11L4.5 13.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <g transform="matrix(-1 0 0 1 16 0)">
+ <path d="M2.5 4.5H4.5C7.5 4.5 8.5 11.5 11.5 11.5H13.5M11.5 9.5L13.5 11.5L11.5 13.5M2.5 11.5H4.5C5.5 11.5 6.2 10.7 6.8 9.8M9.2 6.2C9.8 5.3 10.5 4.5 11.5 4.5H13.5M11.5 2.5L13.5 4.5L11.5 6.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
 </svg>

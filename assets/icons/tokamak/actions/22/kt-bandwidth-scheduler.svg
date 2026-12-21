@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M5.5 3.5L15.18 3.5Q16.5 3.5 16.5 4.883L16.5 10.5M10.5 16.5L4.833 16.5Q3.5 16.5 3.5 15.2L3.5 4.8Q3.5 3.5 4.833 3.5M6.5 5.5L14.079 5.5Q14.5 5.5 14.5 5.947L14.5 10.5M10.5 14.5L8.63 14.5L8.5 14.05L8.5 13.15Q8.341 12.6 7.735 12.5L6.841 12.5L6.394 12.25Q6.394 11.8 5.947 11.8Q5.5 11.8 5.5 11.35L5.5 5.95Q5.5 5.5 5.947 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M7.5 7.5L7.5 9.265" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M9.5 7.5L9.5 9.265" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M10.5 7.5L10.5 9.265" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M12.5 7.5L12.5 9.265" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M18.5 15C18.5 16.933 16.933 18.5 15 18.5C13.067 18.5 11.5 16.933 11.5 15C11.5 13.067 13.067 11.5 15 11.5C16.933 11.5 18.5 13.067 18.5 15Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M13.684 11.758C12.006 12.439 11.118 14.289 11.633 16.032C12.147 17.775 13.896 18.84 15.673 18.493C17.45 18.146 18.674 16.5 18.5 14.69C18.326 12.881 17.31 11.5 15.5 11.5L15.5 14.676Q15.251 15.029 15.283 15.241L16.935 16.441" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <clipPath id="cut3">
+  <path d="M0 0H22V22H0ZM12 9H20V20H12Z" clip-rule="evenodd"/>
+ </clipPath>
+ <g clip-path="url(#cut3)">
+  <path d="M10.5 3.5A7 7 0 0 1 10.5 17.5A7 7 0 0 1 10.5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ </g>
+ <path d="M11.5 17.428A7 7 0 1 1 10.5 3.5A7 7 0 0 1 17.208 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 6.5V10.5H7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M15.5 18.5V12.5M13.5 14.5L15.5 12.5L17.5 14.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

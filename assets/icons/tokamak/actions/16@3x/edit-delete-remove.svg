@@ -2,6 +2,5 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <path d="M8.279 5.79L11.228 2.818Q11.761 2.28 12.295 2.818L13.318 3.849Q13.682 4.215 13.318 4.582L10.199 7.725L10.199 8.263L13.294 11.381Q13.682 11.772 13.294 12.163L12.246 13.219Q11.761 13.708 11.276 13.219L8.303 10.222L7.721 10.222L4.675 13.292Q4.263 13.708 3.851 13.292L2.658 12.09Q2.342 11.772 2.658 11.455L5.849 8.238L5.849 7.75L2.658 4.533Q2.342 4.215 2.658 3.898L3.826 2.72Q4.263 2.28 4.699 2.72L7.745 5.79L8.279 5.79Z" class="ColorScheme-NegativeText" fill="currentColor" opacity="0.1"/>
- <path d="M10.905 3.144L11.228 2.818Q11.761 2.28 12.295 2.818L13.318 3.849Q13.682 4.215 13.318 4.582L10.199 7.725L10.199 8.263L13.294 11.381Q13.682 11.772 13.294 12.163L12.246 13.219Q11.761 13.708 11.276 13.219L8.303 10.222L7.721 10.222L4.675 13.292Q4.263 13.708 3.851 13.292L2.658 12.09Q2.342 11.772 2.658 11.455L5.849 8.238L5.849 7.75L2.658 4.533Q2.342 4.215 2.658 3.898L3.826 2.72Q4.263 2.28 4.699 2.72L7.745 5.79L8.279 5.79L9.87 4.186" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3 3L13 13M13 3L3 13" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

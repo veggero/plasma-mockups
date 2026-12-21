@@ -2,9 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M15.5 8.5L15.5 12.319C15.5 12.741 14.741 13.5 14.319 13.5L10.5 13.5L10.5 14.5L14.319 14.5C14.741 14.5 15.5 15.259 15.5 15.681L15.5 19.5L16.5 19.5L16.5 15.681C16.5 15.259 17.259 14.5 17.681 14.5L21.5 14.5L21.5 13.5L17.681 13.5C17.259 13.5 16.5 12.741 16.5 12.319L16.5 8.5L15.083 8.5Z" class="ColorScheme-Highlight" fill="currentColor" fill-opacity=".088442"/>
- <path d="M20.5 13.423L20.5 13.153C20.5 12.368 19.862 11.5 19.075 11.5L16.57 11.5L16.5 11.426L16.5 8.08C16.5 7.76 16.01 7.5 15.689 7.5L14.313 7.5C13.991 7.499 13.5 7.759 13.5 8.08L13.5 11.426L13.426 11.5L10.08 11.5C9.759 11.5 9.499 11.991 9.5 12.312L9.5 13.678C9.5 13.999 9.76 14.5 10.08 14.5L13.426 14.5L13.5 14.567L13.5 17.92C13.5 18.241 13.991 18.501 14.313 18.5L15.678 18.5C15.999 18.5 16.5 18.24 16.5 17.92L16.5 14.693L16.692 14.5L19.92 14.5C20.24 14.5 20.5 14.008 20.5 13.687L20.5 13.412" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M24.101 24.394L25.939 26.23C26.777 27.067 28.071 25.784 27.228 24.943L25.226 22.944C24.945 22.663 24.488 22.663 24.206 22.944L24.154 22.995L23.989 22.995L22.76 21.769C22.416 21.426 22.42 20.873 22.73 20.5M25.5 14.5C25.496 12.198 24.569 9.897 22.717 8.14C20.244 5.794 16.747 5.011 13.591 5.793C12.013 6.184 10.519 6.967 9.282 8.14C7.432 9.896 6.504 12.196 6.5 14.498M8.5 20.5C9.67 21.84 11.083 22.734 12.576 23.181C14.89 23.874 17.398 23.495 19.5 22.044" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M10.5 17.5L4.5 17.5M6.5 15.5L4.5 17.5L6.5 19.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M20.5 17.5L26.5 17.5M24.5 15.5L26.5 17.5L24.5 19.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 14.5A10 10 0 1 0 24.5 14.5A10 10 0 1 0 4.5 14.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M20.43 22.552L24.753 26.874A1.5 1.5 0 0 0 26.874 24.753L22.552 20.43Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M4.5 14.5A10 10 0 1 0 24.5 14.5A10 10 0 1 0 4.5 14.5ZM20.43 22.552L24.753 26.874A1.5 1.5 0 0 0 26.874 24.753L22.552 20.43" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M14.5 11.5V17.5M8.5 14.5H20.5M10.5 12.5L8.5 14.5L10.5 16.5M18.5 12.5L20.5 14.5L18.5 16.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

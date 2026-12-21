@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M9.988 17.5L9.264 17.5C8.97 17.5 8.712 17.299 8.631 17.006L8.453 16.36C8.366 16.044 8.163 15.775 7.887 15.61L7.26 15.236C6.985 15.071 6.658 15.024 6.349 15.104L5.719 15.267C5.434 15.341 5.136 15.21 4.989 14.947L4.583 14.22C4.436 13.956 4.476 13.624 4.68 13.406L5.132 12.923C5.353 12.687 5.5 12.37 5.5 12.041L5.5 11.293L5.5 8.167C5.5 5.589 7.497 3.5 9.988 3.5C12.48 3.5 14.5 5.589 14.5 8.167L14.5 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M10.5 5.5L10.5 7.868" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M9.875 14.5C8.981 14.179 8.417 13.305 8.5 12.369C8.583 11.433 9.292 10.669 10.229 10.506C11.167 10.343 12.098 10.822 12.5 11.673" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M17.5 15.5C17.5 17.157 16.157 18.5 14.5 18.5C12.843 18.5 11.5 17.157 11.5 15.5C11.5 13.843 12.843 12.5 14.5 12.5C16.157 12.5 17.5 13.843 17.5 15.5Z" class="ColorScheme-NegativeText" fill="currentColor" stroke="currentColor" stroke-linecap="round" fill-opacity=".1"/>
- <path d="M12.5 15.5L15.658 15.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M6.5 3.5V16.5L9.5 13.5L11.5 17.5L13.5 16.5L11.5 12.5H15.5L6.5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M15.328 12.5H15.5L6.5 3.5V3.672M6.5 9.328V16.5L9.5 13.5L11.5 17.5L13.5 16.5L13.328 16.157" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M14.5 5.5A2 2 0 1 0 18.5 5.5A2 2 0 1 0 14.5 5.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.4"/>
+ <path d="M4.5 4.5L18.5 18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

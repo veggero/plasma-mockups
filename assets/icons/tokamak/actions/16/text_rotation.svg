@@ -2,9 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M4.37 7.5L3.602 7.5C2.993 7.5 2.5 7.53 2.5 8.138C2.501 8.746 2.994 9.501 3.602 9.5L3.609 9.5C4.515 9.5 5.5 8.501 5.5 7.595L5.5 6.325C5.5 5.869 4.881 5.5 4.425 5.5L3.401 5.5C3.084 5.5 2.889 5.666 2.775 5.83" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5.5 9.15L5.5 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.056 5.929L12.836 6.218C13.454 6.448 13.707 7.099 13.333 7.801C13.009 8.403 12.209 8.673 11.437 8.385C10.664 8.098 10.25 7.304 10.66 6.536L12.281 3.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.5 9.007L10.171 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M13.885 11.5Q12.615 13.615 10.5 12.769M11.192 11.5L9.5 11.5L9.5 13.192" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M2.5 10.5A2 2 0 1 0 6.5 10.5A2 2 0 1 0 2.5 10.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M6.5 8.5V12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M8.5 13.5H13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.5 11.5A2 2 0 1 0 13.5 11.5A2 2 0 1 0 9.5 11.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M8.5 2.5A5 5 0 0 1 13.5 6.5M12 5.5L13.5 7L15 5.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

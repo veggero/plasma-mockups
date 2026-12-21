@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M5.5 5.256C5.902 4.777 6.495 4.5 7.12 4.5C7.746 4.5 8.339 4.777 8.741 5.256M4.5 4.5C5.244 3.232 6.342 2.5 7.5 2.5C8.658 2.5 9.756 3.232 10.5 4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.7 5.5L8.3 5.5C8.963 5.5 9.5 6.097 9.5 6.833L9.5 12.167C9.5 12.903 8.963 13.5 8.3 13.5L6.7 13.5C6.037 13.5 5.5 12.903 5.5 12.167L5.5 6.833C5.5 6.097 6.037 5.5 6.7 5.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".05"/>
- <path d="M6.7 5.5L8.3 5.5C8.963 5.5 9.5 6.097 9.5 6.833L9.5 12.167C9.5 12.903 8.963 13.5 8.3 13.5L6.7 13.5C6.037 13.5 5.5 12.903 5.5 12.167L5.5 6.833C5.5 6.097 6.037 5.5 6.7 5.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.5 8.346C6.5 7.879 6.879 7.5 7.346 7.5C7.813 7.5 8.192 7.879 8.192 8.346C8.192 8.813 7.813 9.192 7.346 9.192C6.879 9.192 6.5 8.813 6.5 8.346Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.5 11.5L8.192 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M7 2.5H9A1.5 1.5 0 0 1 10.5 4V12A1.5 1.5 0 0 1 9 13.5H7A1.5 1.5 0 0 1 5.5 12V4A1.5 1.5 0 0 1 7 2.5Z" fill="currentColor" fill-opacity=".1"/>
+  <path class="ColorScheme-Text" d="M7 2.5H9A1.5 1.5 0 0 1 10.5 4V12A1.5 1.5 0 0 1 9 13.5H7A1.5 1.5 0 0 1 5.5 12V4A1.5 1.5 0 0 1 7 2.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M6.9 5A1.1 1.1 0 0 1 9.1 5A1.1 1.1 0 0 1 6.9 5Z" fill="currentColor"/>
+  <path class="ColorScheme-Text" d="M7 8.5H9M7 10.5H9" fill="none" stroke="currentColor"/>
+ </g>
 </svg>

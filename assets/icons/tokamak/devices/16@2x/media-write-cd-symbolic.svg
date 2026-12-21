@@ -1,8 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+  <clipPath id="cut1"><path d="M0 0H16V16H0ZM6 10.5A4.5 4.5 0 1 0 15 10.5A4.5 4.5 0 1 0 6 10.5Z" clip-rule="evenodd"/></clipPath>
  </defs>
- <path d="M7.39 11.5C5.533 11.669 3.762 10.683 2.931 9.017C2.1 7.351 2.379 5.346 3.633 3.969C4.887 2.591 6.86 2.124 8.6 2.791C10.341 3.459 11.492 5.125 11.5 6.986" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M8.615 7.558C8.615 8.142 8.142 8.615 7.558 8.615C6.974 8.615 6.5 8.142 6.5 7.558C6.5 6.974 6.974 6.5 7.558 6.5C8.142 6.5 8.615 6.974 8.615 7.558Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M11.5 13.5C10.395 13.5 9.5 12.639 9.5 11.577Q9.5 10.654 10.5 9.731Q10.5 10.5 11.06 10.615Q11.78 9.846 11.5 8.5Q13.5 9.885 13.5 11.577C13.5 12.639 12.605 13.5 11.5 13.5Z" class="ColorScheme-NegativeText" fill="currentColor" stroke="currentColor" stroke-linejoin="round" fill-opacity=".12"/>
+ <g clip-path="url(#cut1)">
+  <path d="M2.5 8A5.5 5.5 0 1 0 13.5 8A5.5 5.5 0 1 0 2.5 8ZM6.5 8A1.5 1.5 0 1 0 9.5 8A1.5 1.5 0 1 0 6.5 8Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1" fill-rule="evenodd"/>
+  <path d="M2.5 8A5.5 5.5 0 1 0 13.5 8A5.5 5.5 0 1 0 2.5 8Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M6.5 8A1.5 1.5 0 1 0 9.5 8A1.5 1.5 0 1 0 6.5 8Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <path d="M10.5 7.5C11 9 13.5 10 13.5 11.5A3 2.5 0 0 1 7.5 11.5C7.5 10 9 9.5 10.5 7.5Z" class="ColorScheme-NegativeText" fill="currentColor" opacity="0.25"/>
+ <path d="M10.5 7.5C11 9 13.5 10 13.5 11.5A3 2.5 0 0 1 7.5 11.5C7.5 10 9 9.5 10.5 7.5Z" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

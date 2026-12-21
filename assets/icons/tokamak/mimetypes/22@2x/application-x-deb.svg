@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-NegativeText { color:#da4453; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
  </defs>
- <path d="M11.401 7.271C12.133 7.271 12.726 7.872 12.726 8.614C12.726 9.357 12.133 9.958 11.401 9.958C10.669 9.958 10.076 9.357 10.076 8.614C9.037 8.006 8.53 6.766 8.841 5.591C9.151 4.417 10.201 3.6 11.401 3.6C12.601 3.6 13.651 4.417 13.961 5.591C14.272 6.766 13.765 8.006 12.726 8.614C12.535 10.655 11.063 12.336 9.086 12.768C7.11 13.2 5.085 12.284 4.082 10.504C3.078 8.724 3.328 6.49 4.699 4.983C6.069 3.475 8.245 3.042 10.076 3.911C13.204 3.372 16.317 4.946 17.773 7.805C19.23 10.663 18.695 14.148 16.452 16.423C14.208 18.698 10.771 19.24 7.952 17.763C5.133 16.286 3.58 13.13 4.112 9.958" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M4.5 3.5H15A2.5 2.5 0 0 1 17.5 6V17A1.5 1.5 0 0 1 16 18.5H4.5Z" fill="currentColor" fill-opacity=".05"/>
+  <path class="ColorScheme-Text" d="M4.5 14.5V3.5H15A2.5 2.5 0 0 1 17.5 6V17A1.5 1.5 0 0 1 16 18.5H4.5V16.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M6.5 7.5L7.5 5.5H14.5L15.5 7.5Z" fill="currentColor" fill-opacity=".3"/>
+  <path class="ColorScheme-Text" d="M6.5 7.5L7.5 5.5H14.5L15.5 7.5V10.5H6.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M6.5 7.5L15.5 7.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M11.5 5.5L11.5 9" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M5.5 12.5V16.5H6.5Q7.5 16.5 7.5 15V14Q7.5 12.5 6.5 12.5ZM11.5 12.5L9.5 12.5L9.5 16.5L11.5 16.5M9.5 14.5L11.167 14.5M13.5 14.5H14.833Q15.5 14.5 15.5 15.5Q15.5 16.5 14.833 16.5H13.5V12.5H14.7Q15.367 12.5 15.367 13.5Q15.367 14.5 14.7 14.5" fill="none" stroke="currentColor"/>
+ </g>
 </svg>

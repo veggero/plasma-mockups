@@ -30,7 +30,7 @@ export const menu = (x, y, hover = "", items = MENU, w = 200) => `<div class="k-
   : `<div class="k-menuitem${m[1] === hover ? " hover" : ""}"${m[1] === hover ? " data-highlight" : ""}><k-icon name="${m[0]}" size="16"></k-icon>${m[1]}</div>`).join("")}</div>`;
 
 // the pointer, tip at (x, y)
-export const pointer = (x, y) => `<svg class="pointer" viewBox="0 0 18 26" style="position: absolute; left: ${x - 1.5}px; top: ${y - 1.5}px; width: 18px; height: 26px; z-index: 9; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .3))"><path d="M1.5 1.5v19.5l5-5 3.8 8 3.4-1.6-3.7-7.8h7.2Z" fill="#fff" stroke="#16181d" stroke-width="1.4" stroke-linejoin="round"/></svg>`;
+export const pointer = (x, y) => `<svg class="pointer" viewBox="0 0 18 26" style="position: absolute; left: ${x - 1.5}px; top: ${y - 1.5}px; width: 18px; height: 26px; z-index: 9; pointer-events: none; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .3))"><path d="M1.5 1.5v19.5l5-5 3.8 8 3.4-1.6-3.7-7.8h7.2Z" fill="#fff" stroke="#16181d" stroke-width="1.4" stroke-linejoin="round"/></svg>`;
 
 // A bento: tiles at x y w h, each a region (from at[0], at[1]) of a 2x render in renders-tokamak-2x/ (img), or of
 // a mockup page on its own wallpaper (page, for pages that have no backdrop blur), or kit markup on a stage.
@@ -60,6 +60,7 @@ export async function bento(tiles, after = () => {}) {
   for (const f of frames) {
     for (let i = 0; i < 500 && !f.contentWindow?.kitReady; i++) await new Promise(r => setTimeout(r, 20));
     await f.contentWindow.kitReady;
+    f.contentDocument.querySelectorAll(".p-watermark").forEach(w => w.remove());   // the preview banner isn't part of the shell
   }
   await after();
   await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));

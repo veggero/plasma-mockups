@@ -2,7 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M16.5 11C16.5 13.485 13.59 15.5 10 15.5C6.41 15.5 3.5 13.485 3.5 11C3.5 8.515 6.41 6.5 10 6.5C13.59 6.5 16.5 8.515 16.5 11Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
- <path d="M15.964 9.5L17.934 9.5C18.254 9.5 18.5 9.753 18.5 10.065L18.5 11.924C18.5 12.248 18.244 12.5 17.911 12.5L16.103 12.5C15.77 12.5 15.5 12.248 15.5 11.924L15.5 9.952C15.5 9.702 15.708 9.5 15.964 9.5L15.964 9.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.725 5.5L10.682 5.5L10.964 5.775L10.964 6.678L10.671 6.964L9.793 6.964L9.5 6.678L9.5 5.72L9.725 5.5L9.725 5.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 11.5A7 5 0 1 0 17.5 11.5A7 5 0 1 0 3.5 11.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M3.5 11.5A7 5 0 1 0 17.5 11.5A7 5 0 1 0 3.5 11.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10 5.5L11 5.5C11.276 5.5 11.5 5.724 11.5 6L11.5 7C11.5 7.276 11.276 7.5 11 7.5L10 7.5C9.724 7.5 9.5 7.276 9.5 7L9.5 6C9.5 5.724 9.724 5.5 10 5.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M10 5.5L11 5.5C11.276 5.5 11.5 5.724 11.5 6L11.5 7C11.5 7.276 11.276 7.5 11 7.5L10 7.5C9.724 7.5 9.5 7.276 9.5 7L9.5 6C9.5 5.724 9.724 5.5 10 5.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M16.5 10L18.5 10C18.776 10 19 10.224 19 10.5L19 12.5C19 12.776 18.776 13 18.5 13L16.5 13C16.224 13 16 12.776 16 12.5L16 10.5C16 10.224 16.224 10 16.5 10Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M16.5 10L18.5 10C18.776 10 19 10.224 19 10.5L19 12.5C19 12.776 18.776 13 18.5 13L16.5 13C16.224 13 16 12.776 16 12.5L16 10.5C16 10.224 16.224 10 16.5 10Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

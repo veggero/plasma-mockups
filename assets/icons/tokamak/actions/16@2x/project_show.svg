@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <clipPath id="cut1"><path d="M0 0H16V16H0ZM8 6H14.5A2 2 0 0 1 16.5 8V14.5A2 2 0 0 1 14.5 16.5H8A2 2 0 0 1 6 14.5V8A2 2 0 0 1 8 6Z" clip-rule="evenodd"/></clipPath>
  </defs>
- <path d="M6.533 13.5L3.967 13.5Q2.5 13.5 2.5 11.944L2.5 9.222Q2.5 8.278 3.6 8.5L5.433 8.5Q6.167 8.278 6.167 7.278Q6.167 6.5 6.9 6.5L12.4 6.5Q13.5 6.5 13.5 7.667L13.5 8.756Q9.487 7.511 6.5 12.333L6.5 13.5Z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.1"/>
- <path d="M6.574 13.5L3.981 13.5Q2.5 13.5 2.5 11.944L2.5 9.222Q2.5 8.278 3.611 8.5L5.463 8.5Q6.204 8.278 6.204 7.278Q6.204 6.5 6.944 6.5L12.5 6.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M2.5 8.188L2.5 4.171C2.5 3.801 2.791 3.5 3.15 3.5L7.82 3.5C8.179 3.5 8.418 3.829 8.418 4.353C8.418 4.748 8.943 5.5 9.441 5.5L12.529 5.5C13.065 5.5 13.5 5.468 13.5 6.022L13.5 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M4.527 9.5L3.5 10.6L4.527 11.7M5.5 9.5L6.673 10.6L5.5 11.7" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.783 10.895C8.258 11.154 7.812 11.532 7.5 12C8.118 12.928 9.262 13.5 10.5 13.5C11.738 13.5 12.882 12.928 13.5 12C12.882 11.072 11.738 10.5 10.5 10.5C9.863 10.5 9.346 10.947 9.346 11.498C9.346 12.05 9.863 12.497 10.5 12.497C11.138 12.497 11.655 12.05 11.655 11.498" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
- <path d="M10.165 10C9.712 10 9 10.67 9 11.123C9 11.577 9.672 12.249 10.125 12.248C10.578 12.248 11.249 11.576 11.248 11.123C11.248 10.942 10.622 10.923 10.511 10.78L10.532 10.855L10.387 11.001L10.243 10.856L10.387 10.711C10.473 10.711 10.744 10.192 10.816 10.238C10.672 10.126 10.347 10 10.165 10L10.165 10Z" class="ColorScheme-Text" fill="currentColor"/>
+ <g clip-path="url(#cut1)">
+  <path d="M2.5 4A1 1 0 0 1 3.5 3H6.5L8 4.5H12.5A1 1 0 0 1 13.5 5.5V12.5A1 1 0 0 1 12.5 13.5H3.5A1 1 0 0 1 2.5 12.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+  <path d="M2.5 4A1 1 0 0 1 3.5 3H6.5L8 4.5H12.5A1 1 0 0 1 13.5 5.5V12.5A1 1 0 0 1 12.5 13.5H3.5A1 1 0 0 1 2.5 12.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.5 6.5H13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <path d="M7 10.5C7.8 8.8 9.1 8 10.5 8S13.2 8.8 14 10.5C13.2 12.2 11.9 13 10.5 13S7.8 12.2 7 10.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.5 10.5A1 1 0 1 0 11.5 10.5A1 1 0 1 0 9.5 10.5Z" class="ColorScheme-Text" fill="currentColor"/>
 </svg>

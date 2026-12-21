@@ -2,9 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M6.278 16.936C3.308 14.607 2.523 10.457 4.438 7.214C6.353 3.972 10.382 2.631 13.875 4.074C17.368 5.517 19.255 9.301 18.294 12.938C17.333 16.574 13.82 18.949 10.065 18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M14.715 8.095C13.53 6.486 11.355 5.997 9.606 6.948C7.857 7.899 7.063 10.001 7.74 11.887C8.418 13.773 10.363 14.871 12.308 14.468C14.254 14.064 15.613 12.281 15.5 10.278" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" opacity="0.55"/>
- <path d="M8.916 17.958C8.916 18.464 8.464 18.916 7.958 18.916C7.452 18.916 7 18.464 7 17.958C7 17.452 7.452 17 7.958 17C8.464 17 8.916 17.452 8.916 17.958Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M15.916 8.958C15.916 9.464 15.464 9.916 14.958 9.916C14.452 9.916 14 9.464 14 8.958C14 8.452 14.452 8 14.958 8C15.464 8 15.916 8.452 15.916 8.958Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M12.416 10.958C12.416 11.764 11.764 12.416 10.958 12.416C10.153 12.416 9.5 11.764 9.5 10.958C9.5 10.153 10.153 9.5 10.958 9.5C11.764 9.5 12.416 10.153 12.416 10.958Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" fill-opacity=".1"/>
+ <path d="M18.133 8.682A7.5 7.5 0 1 1 11 3.5A7.5 7.5 0 0 1 13.318 3.867" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.004 10.832A4 4 0 0 1 11 7A4 4 0 0 1 13.734 8.08M13.92 8.266A4 4 0 0 1 11.168 14.996" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M9.25 11A1.75 1.75 0 1 0 12.75 11A1.75 1.75 0 1 0 9.25 11Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M14.8 5.7A1.5 1.5 0 1 0 17.8 5.7A1.5 1.5 0 1 0 14.8 5.7ZM7 13.8A1.2 1.2 0 1 0 9.4 13.8A1.2 1.2 0 1 0 7 13.8Z" class="ColorScheme-Highlight" fill="currentColor"/>
 </svg>

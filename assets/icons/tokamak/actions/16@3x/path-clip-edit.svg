@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <clipPath id="cut1"><path d="M2.5 8A5.5 5.5 0 1 0 13.5 8A5.5 5.5 0 1 0 2.5 8Z"/></clipPath>
  </defs>
- <path d="M5.97 5.5L12.067 5.5C12.961 7.383 12.573 9.625 11.099 11.099C9.625 12.573 7.383 12.961 5.5 12.067L5.5 5.97Q5.5 5.5 5.97 5.5Z" class="ColorScheme-Text" fill="currentColor" fill-opacity="0.2"/>
- <path d="M12.5 5.5L6 5.5Q5.5 5.5 5.5 6L5.5 12.5" class="ColorScheme-Text" fill="none" stroke="currentColor"/>
- <path d="M8.5 2.5C10.796 2.859 12.5 4.989 12.5 7.5C12.5 10.011 10.796 12.141 8.5 12.5M6.5 12.5C4.204 12.141 2.5 10.011 2.5 7.5C2.5 4.989 4.204 2.859 6.5 2.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M6.788 2.5L7.652 2.5L7.94 2.788L7.94 3.652L7.652 3.94L6.788 3.94L6.5 3.652L6.5 2.788L6.788 2.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M6.788 11.5L7.652 11.5L7.94 11.788L7.94 12.652L7.652 12.94L6.788 12.94L6.5 12.652L6.5 11.788L6.788 11.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M5.5 13.009L5.5 13.755C5.5 14.167 5.836 14.5 6.251 14.5L14 14.5C14.333 14.5 14.5 14.328 14.5 13.997L14.5 6.246C14.5 5.834 14.164 5.5 13.749 5.5L12.255 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" opacity="0.114"/>
+ <g clip-path="url(#cut1)">
+  <path d="M5.5 5.5H14V14H5.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+  <path d="M5.5 5.5H14V14H5.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <path d="M2.5 8A5.5 5.5 0 1 0 13.5 8A5.5 5.5 0 1 0 2.5 8Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7 1.5h2v2h-2zM1.5 7h2v2h-2z" class="ColorScheme-Text" fill="currentColor"/>
 </svg>

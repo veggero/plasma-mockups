@@ -10,8 +10,8 @@
     if (p.get("style") !== "tokamak") { p.set("style", "tokamak"); location.replace("?" + p + location.hash); }
   })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1797878007">
-<script type="module" src="kit/plasma.js?v=1797878007"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1797879417">
+<script type="module" src="kit/plasma.js?v=1797879417"></script>
 <style>
   html, body { margin: 0; }
   html { background: var(--tk-a); }
@@ -26,8 +26,8 @@
   .crumb { padding: 24px 0 0; font-size: 14px; color: var(--muted); }
   .crumb a { color: inherit; text-decoration: none; }
   .crumb a:hover { color: var(--tk-a-fg); text-decoration: underline; }
-  h1 { font-size: 40px; line-height: 1.1; letter-spacing: -.02em; font-weight: 600; margin: 40px 0 14px; }
-  .lead { font-size: 19px; line-height: 1.55; margin: 0 0 32px; max-width: 720px; }
+  h1 { font-size: 40px; line-height: 1.1; letter-spacing: -.02em; font-weight: 600; margin: 40px 0 0; }
+  h3 { font-size: 19px; font-weight: 600; margin: 36px 0 6px; }
   h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.012em; font-weight: 600; margin: 64px 0 12px; padding-top: 28px; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
   main > p { margin: 0 0 14px; }
 
@@ -48,7 +48,6 @@
   @media (max-width: 600px) {
     .doc { padding: 0 16px 56px; }
     h1 { font-size: 32px; margin-top: 28px; }
-    .lead { font-size: 17.5px; margin-bottom: 24px; }
     h2 { font-size: 24px; margin-top: 48px; }
     html body { font-size: 16px; }
     .fig { margin-top: 22px; }
@@ -59,7 +58,6 @@
   <header>
     <div class="crumb"><a href="./?style=tokamak">Plasma mockups</a> / Tokamak</div>
     <h1>Materials</h1>
-    <p class="lead">Tokamak draws every surface in Plasma with one of four materials: Pastel, Frost, Veil and Glaze. Each has one job.</p>
     <div class="fig hero">
       <picture class="l"><source media="(max-width: 600px)" srcset="renders-tokamak/materials/hero-grid.png" width="496" height="696"><img src="renders-tokamak/materials/hero.png" width="1008" height="340" alt="Pastel, Frost, Veil and Glaze side by side on the same piece of the wallpaper"></picture>
       <picture class="d"><source media="(max-width: 600px)" srcset="renders-tokamak/materials/hero-grid-dark.png" width="496" height="696"><img src="renders-tokamak/materials/hero-dark.png" width="1008" height="340" alt="Pastel, Frost, Veil and Glaze side by side on the same piece of the wallpaper" loading="lazy"></picture>
@@ -68,23 +66,31 @@
 
   <main>
     <h2 id="pastel">Pastel</h2>
-    <p>Pastel is the material for content: the inside of a window and its side bars. It is opaque, so text always sits on a calm colour that doesn't change behind it. It is tinted 10% toward the hue of the wallpaper, so a window belongs to its desktop without letting the desktop through.</p>
-    <p>Fields, slider tracks and grouped cards are wells: one step deeper than the pastel, with a hairline and a soft inner shadow.</p>
+    <p>Pastel is for the surfaces that are always there and that you don't act on directly: the inside of a window and its side bars.</p>
+    <p>It is opaque, so text always sits on a calm colour that doesn't change behind it. It is tinted 10% toward the hue of the wallpaper, so a window belongs to its desktop without letting the desktop through.</p>
     <div class="fig">
-      <img class="l" src="renders-tokamak/materials/pastel.png" width="960" height="642" loading="lazy" alt="Dolphin, System Settings, Kate and Okular, each on a different wallpaper">
-      <img class="d" src="renders-tokamak/materials/pastel-dark.png" width="960" height="642" loading="lazy" alt="Dolphin, System Settings, Kate and Okular, each on a different wallpaper">
+      <img class="l" src="renders-tokamak/materials/pastel.png" width="960" height="681" loading="lazy" alt="System Settings, Dolphin and Kate, each on a different wallpaper">
+      <img class="d" src="renders-tokamak/materials/pastel-dark.png" width="960" height="681" loading="lazy" alt="System Settings, Dolphin and Kate, each on a different wallpaper">
+    </div>
+
+    <h3 id="wells">Wells</h3>
+    <p>Wells group things and hold input inside the pastel: grouped cards, fields and slider tracks. A well is one step deeper than the pastel, with a hairline and a soft inner shadow.</p>
+    <div class="fig">
+      <img class="l" src="renders-tokamak/materials/wells.png" width="960" height="210" loading="lazy" alt="The Behavior card in System Settings with its slider track, and the search field in Okular's side bar">
+      <img class="d" src="renders-tokamak/materials/wells-dark.png" width="960" height="210" loading="lazy" alt="The Behavior card in System Settings with its slider track, and the search field in Okular's side bar">
     </div>
 
     <h2 id="frost">Frost</h2>
-    <p>Frost is glass. It frames content (title bars, tool bars, status bars and the panel) and carries everything that comes and goes: popups, menus, tooltips, dialogs, notifications and OSDs.</p>
+    <p>Frost is for the surfaces that come and go, mostly with the pointer, and that may cover content: popups, menus, tooltips, dialogs, notifications and OSDs. It also makes the panel, and the title bars, tool bars and status bars around a window's content.</p>
     <p>It blurs what is behind it by 27px, then pushes the colour back up (saturation 215%, contrast 128%, brightness 96%), so the wallpaper glows through instead of turning grey. An 88% tint on top keeps text readable on any wallpaper.</p>
     <div class="fig">
-      <img class="l" src="renders-tokamak/materials/frost.png" width="960" height="702" loading="lazy" alt="A notification over the panel, Okular's title bar and tool bars, the volume OSD and the Volume popup">
-      <img class="d" src="renders-tokamak/materials/frost-dark.png" width="960" height="702" loading="lazy" alt="A notification over the panel, Okular's title bar and tool bars, the volume OSD and the Volume popup">
+      <img class="l" src="renders-tokamak/materials/frost.png" width="960" height="702" loading="lazy" alt="Okular's title bar and tool bars, a notification over the panel, the volume OSD and the Volume popup, each on a different wallpaper">
+      <img class="d" src="renders-tokamak/materials/frost-dark.png" width="960" height="702" loading="lazy" alt="Okular's title bar and tool bars, a notification over the panel, the volume OSD and the Volume popup, each on a different wallpaper">
     </div>
 
     <h2 id="veil">Veil</h2>
-    <p>The veil lies around whatever has focus: an open popup or menu, KRunner, the active window. It blurs what is behind by 2px, takes a little colour out (saturation 88%) and fades to nothing 200px out, or 110px around a tooltip. A dialog veils its whole parent window.</p>
+    <p>Veil is a helper surface: it brings the eye to the thing that has focus.</p>
+    <p>It lies around an open popup or menu, KRunner and the active window. It blurs what is behind by 2px, takes a little colour out (saturation 88%) and fades to nothing 200px out, or 110px around a tooltip. A dialog veils its whole parent window.</p>
     <p>Nothing is dimmed and nothing is hidden. The rest of the screen just steps back a little.</p>
     <div class="fig">
       <img class="l" src="renders-tokamak/materials/veil.png" width="960" height="1004" loading="lazy" alt="KRunner, Kate's Close Document dialog over its window, the desktop menu and a task tooltip">
@@ -92,7 +98,8 @@
     </div>
 
     <h2 id="glaze">Glaze</h2>
-    <p>Glaze is light from the pointer, and the only material that reacts. At rest it isn't there. On the thing under the pointer it draws a 1px rim, lit from the pointer's side, and a soft bloom under it; things within 80px catch a faint rim.</p>
+    <p>Glaze is for the things that react directly to input and that you change with a click or a touch: buttons, items, menu items, tabs and toggles.</p>
+    <p>It is light from the pointer. At rest it isn't there. On the thing under the pointer it draws a 1px rim, lit from the pointer's side, and a soft bloom under it; things within 80px catch a faint rim.</p>
     <p>Toggles and selection glaze in the accent colour; one-shot actions glaze in neutral ink.</p>
     <div class="fig">
       <img class="l" src="renders-tokamak/materials/glaze.png" width="960" height="612" loading="lazy" alt="A hovered button in a dialog, a hovered menu item, a hovered and a selected place in Dolphin, and switches, radio buttons and a check box">

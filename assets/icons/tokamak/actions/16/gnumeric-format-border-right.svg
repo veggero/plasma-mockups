@@ -2,9 +2,6 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M2.125 4.5L5.875 4.5C6.22 4.5 6.5 4.752 6.5 5.062L6.5 6.938C6.5 7.248 6.22 7.5 5.875 7.5L2.125 7.5C1.78 7.5 1.5 7.248 1.5 6.938L1.5 5.062C1.5 4.752 1.78 4.5 2.125 4.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.2"/>
- <path d="M2.125 8.5L5.875 8.5C6.22 8.5 6.5 8.752 6.5 9.062L6.5 10.938C6.5 11.248 6.22 11.5 5.875 11.5L2.125 11.5C1.78 11.5 1.5 11.248 1.5 10.938L1.5 9.062C1.5 8.752 1.78 8.5 2.125 8.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.2"/>
- <path d="M8.125 4.5L11.875 4.5C12.22 4.5 12.5 4.752 12.5 5.062L12.5 6.938C12.5 7.248 12.22 7.5 11.875 7.5L8.125 7.5C7.78 7.5 7.5 7.248 7.5 6.938L7.5 5.062C7.5 4.752 7.78 4.5 8.125 4.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.2"/>
- <path d="M8.125 8.5L11.875 8.5C12.22 8.5 12.5 8.752 12.5 9.062L12.5 10.938C12.5 11.248 12.22 11.5 11.875 11.5L8.125 11.5C7.78 11.5 7.5 11.248 7.5 10.938L7.5 9.062C7.5 8.752 7.78 8.5 8.125 8.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.2"/>
- <path d="M12.5 3.5L12.5 12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3 3H7V7H3ZM8 3H12V7H8ZM3 8H7V12H3ZM8 8H12V12H8Z" class="ColorScheme-Text" fill="currentColor" opacity="0.25"/>
+ <path d="M12.5 2.5V12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

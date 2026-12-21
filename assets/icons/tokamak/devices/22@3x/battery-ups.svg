@@ -2,10 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-PositiveText { color:#27ae60; }</style>
  </defs>
- <path d="M8.136 3.5L13.864 3.5C14.767 3.5 15.5 4.207 15.5 5.079L15.5 16.921C15.5 17.793 14.767 18.5 13.864 18.5L8.136 18.5C7.233 18.5 6.5 17.793 6.5 16.921L6.5 5.079C6.5 4.207 7.233 3.5 8.136 3.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
- <path d="M8.136 3.5L13.864 3.5C14.767 3.5 15.5 4.207 15.5 5.079L15.5 16.921C15.5 17.793 14.767 18.5 13.864 18.5L8.136 18.5C7.233 18.5 6.5 17.793 6.5 16.921L6.5 5.079C6.5 4.207 7.233 3.5 8.136 3.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.143 6.5L8.5 10.5L11.5 10.5L10.643 13.5L14.5 9.5L11.607 9.5L12.143 6.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
- <path d="M12.143 6.5L8.5 10.5L11.5 10.5L10.643 13.5L14.5 9.5L11.607 9.5L12.143 6.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.5 16.5L10.868 16.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M13 16.796C13 16.469 13.469 16 13.796 16C14.123 16 14.592 16.469 14.592 16.796C14.592 17.123 14.123 17.592 13.796 17.592C13.469 17.592 13 17.123 13 16.796Z" class="ColorScheme-PositiveText" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M7 3.5H15A1.5 1.5 0 0 1 16.5 5V17A1.5 1.5 0 0 1 15 18.5H7A1.5 1.5 0 0 1 5.5 17V5A1.5 1.5 0 0 1 7 3.5Z" fill="currentColor" fill-opacity=".1"/>
+  <path class="ColorScheme-Text" d="M7 3.5H15A1.5 1.5 0 0 1 16.5 5V17A1.5 1.5 0 0 1 15 18.5H7A1.5 1.5 0 0 1 5.5 17V5A1.5 1.5 0 0 1 7 3.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M12 6L8.5 11.5H13.5L10 16" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-PositiveText" d="M14 15H15V16H14Z" fill="currentColor"/>
+ </g>
 </svg>

@@ -2,7 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M2.5 6.485L2.5 2.5C5.7 1.97 6.022 5.262 8.5 5.329C7.878 8.188 3.869 4.709 3.362 6.5" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M2.5 9.5L2.5 2.5C5.7 1.992 6.022 5.15 8.5 5.215C7.878 7.958 3.869 4.62 3.362 6.339" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5.5 13.5L11.1 13.5C12.425 13.5 13.5 12.349 13.5 10.929L13.5 8.357C13.5 7.884 13.142 7.5 12.7 7.5M11.987 5.5L10.64 6.847C10.453 7.033 10.453 7.335 10.64 7.521L11.987 8.868" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 9V2.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 2.5H8L7 4L8 5.5H3.5" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M3.5 2.5H8L7 4L8 5.5H3.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 6.5A3.5 3.5 0 0 1 10.5 13.5H6.5M7.914 12.086L6.5 13.5L7.914 14.914" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

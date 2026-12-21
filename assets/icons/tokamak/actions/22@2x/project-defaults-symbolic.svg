@@ -2,15 +2,11 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M18.5 11.296L18.5 6.976C18.5 5.609 17.425 4.5 16.1 4.5L4.4 4.5C3.903 4.5 3.5 4.916 3.5 5.429L3.5 16.571C3.5 17.084 3.903 17.5 4.4 17.5L11.96 17.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M12.7 6.5L11.5 6.5L12.7 6.5ZM9.7 6.5L8.5 6.5L9.7 6.5ZM5.7 6.5L4.5 6.5L5.7 6.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M16.04 6.5L15.5 6.5L16.04 6.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.463 8.596L10.17 10.901C10.61 11.175 10.61 11.825 10.17 12.099L6.463 14.404C6.041 14.667 5.5 14.358 5.5 13.855L5.5 9.145C5.5 8.642 6.041 8.333 6.463 8.596Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M9.7 15.5L8.5 15.5M5.7 15.5L4.5 15.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.5 14.5C12.983 12.418 15.903 11.741 17.5 13.212" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M18.5 13.859L18.5 12.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M18.5 15.5C18.017 17.582 15.097 18.259 13.5 16.788" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.5 16.5L12.5 17.859" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.5 16.5L13.264 17.36" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M18.264 14.36L17.5 13.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 3.5L18.5 3.5L18.5 8.5L9.5 8.5L9.5 17.5L3.5 17.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M18.5 8.5L18.5 5C18.5 4.172 17.828 3.5 17 3.5L5 3.5C4.172 3.5 3.5 4.172 3.5 5L3.5 16C3.5 16.828 4.172 17.5 5 17.5L8.5 17.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M6.5 5.5L7.5 5.5M10.5 5.5L11.5 5.5M14.5 5.5L15.5 5.5M6.5 15.5L6.5 15.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+ <path d="M6.5 8.5L10 11L6.5 13.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M6.5 8.5L10 11L6.5 13.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M15.088 11.441L15.562 12.604C15.625 12.758 15.81 12.892 15.975 12.904L18.481 13.087C18.646 13.1 18.677 13.196 18.551 13.303L16.631 14.924C16.505 15.031 16.434 15.249 16.474 15.409L17.073 17.849C17.113 18.01 17.031 18.07 16.89 17.982L14.755 16.658C14.614 16.571 14.386 16.571 14.245 16.658L12.11 17.982C11.969 18.07 11.887 18.01 11.927 17.849L12.526 15.409C12.566 15.249 12.495 15.031 12.369 14.924L10.449 13.303C10.323 13.196 10.354 13.1 10.519 13.087L13.025 12.904C13.19 12.892 13.375 12.758 13.438 12.604L14.387 10.278C14.449 10.124 14.551 10.124 14.613 10.278Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M15.088 11.441L15.562 12.604C15.625 12.758 15.81 12.892 15.975 12.904L18.481 13.087C18.646 13.1 18.677 13.196 18.551 13.303L16.631 14.924C16.505 15.031 16.434 15.249 16.474 15.409L17.073 17.849C17.113 18.01 17.031 18.07 16.89 17.982L14.755 16.658C14.614 16.571 14.386 16.571 14.245 16.658L12.11 17.982C11.969 18.07 11.887 18.01 11.927 17.849L12.526 15.409C12.566 15.249 12.495 15.031 12.369 14.924L10.449 13.303C10.323 13.196 10.354 13.1 10.519 13.087L13.025 12.904C13.19 12.892 13.375 12.758 13.438 12.604L14.387 10.278C14.449 10.124 14.551 10.124 14.613 10.278Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -2,7 +2,7 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <path d="M7.5 2.5C10.261 2.5 12.5 4.739 12.5 7.5C12.5 10.261 10.261 12.5 7.5 12.5C4.739 12.5 2.5 10.261 2.5 7.5C2.5 4.739 4.739 2.5 7.5 2.5L7.5 2.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M8 2C4.784 2 2 4.784 2 8C2 11.216 4.784 14 8 14C11.216 14 14 11.216 14 8C14 4.784 11.216 2 8 2L8 2ZM8 3C10.859 3 13 5.141 13 8C13 10.859 10.859 13 8 13C5.141 13 3 10.859 3 8C3 5.141 5.141 3 8 3L8 3Z" class="ColorScheme-Text" fill="currentColor" opacity="0.7"/>
- <path d="M10 7.5C10 8.881 8.881 10 7.5 10C6.119 10 5 8.881 5 7.5C5 6.119 6.119 5 7.5 5C8.881 5 10 6.119 10 7.5Z" class="ColorScheme-NegativeText" fill="currentColor" stroke-linejoin="bevel" fill-rule="evenodd"/>
+ <path d="M2.5 8A5.5 5.5 0 1 0 13.5 8A5.5 5.5 0 1 0 2.5 8Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M2.5 8A5.5 5.5 0 1 0 13.5 8A5.5 5.5 0 1 0 2.5 8Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5 8A3 3 0 1 0 11 8A3 3 0 1 0 5 8Z" class="ColorScheme-NegativeText" fill="currentColor"/>
 </svg>

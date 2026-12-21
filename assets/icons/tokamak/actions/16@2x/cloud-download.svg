@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M10.5 5.611C10.29 3.833 9.087 2.5 7.43 2.5C5.905 2.5 4.669 3.782 4.669 5.5L4.275 5.5C1.908 5.5 1.908 9.5 4.275 9.5L8.819 9.5L8.634 8.262C8.55 7.761 9.738 8.185 9.797 7.699L9.949 6.5L10.5 6.389L10.5 5.611" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M10.622 5.885C10.41 3.951 9.188 2.5 7.506 2.5C5.958 2.5 4.703 3.631 4.703 5.5L4.302 5.5C1.899 5.5 1.899 10.5 4.302 10.5L8.07 10.5C8.603 10.5 9.105 10.389 9.426 10.853L11.034 13.38L11.346 13.38L14.3 9.794C14.784 9.258 14.349 8.5 13.598 8.5L12.822 8.5L12.5 8.157L12.5 7.238C12.5 6.958 12.241 6.5 12.006 6.5L10.374 6.5C10.139 6.5 9.5 6.958 9.5 7.238L9.5 8.157L9.696 8.5L9.196 8.5L8.728 8.769" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.5 8.608L8.986 8.5L9.507 8.5L9.5 7.974L9.5 7.025C9.5 6.735 9.967 6.5 10.211 6.5L11.907 6.5C12.152 6.5 12.5 6.735 12.5 7.025L12.5 7.974L12.756 8.5L13.563 8.5C14.343 8.5 14.795 9.113 14.292 9.667L11.221 13.375L10.897 13.375L8.695 10" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" fill-opacity="1" opacity="0.2"/>
+ <path d="M5 11.5A2.5 2.5 0 0 1 4.8 6.5A3.6 3.6 0 0 1 11.6 5.8A2.85 2.85 0 0 1 11.5 11.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M6.5 11.5H5A2.5 2.5 0 0 1 4.8 6.5A3.6 3.6 0 0 1 11.6 5.8A2.85 2.85 0 0 1 11.5 11.5H10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M8.5 7.5V13.5M6.5 11.5L8.5 13.5L10.5 11.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

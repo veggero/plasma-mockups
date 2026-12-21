@@ -2,7 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
  </defs>
- <path d="M13.445 8.804C13.559 8.616 13.771 8.5 14 8.5C14.229 8.5 14.441 8.616 14.555 8.804L18.41 15.43C18.537 15.655 18.53 15.927 18.391 16.146C18.252 16.365 18.002 16.499 17.731 16.5L10.269 16.5C9.998 16.499 9.748 16.365 9.609 16.146C9.47 15.927 9.463 15.655 9.59 15.43L13.445 8.804Z" class="ColorScheme-NeutralText" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
- <path d="M13.5 11.5L13.5 13.263M13.496 15.5L13.504 15.5" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M7.14 3.676C6.59 3.264 5.5 3.598 5.5 4.243L5.5 5.634C5.5 5.868 5.673 6.5 5.433 6.5L4.078 6.5L3.5 6.621L3.5 8.379L4.078 8.5L5.433 8.5C5.673 8.5 5.5 9.132 5.5 9.366L5.5 10.757C5.5 11.402 6.59 11.736 7.14 11.324L11.288 7.942L11.5 7.5L11.288 7.058L7.14 3.676Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+ <path d="M5.5 3.5L10.5 8.5L5.5 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M16.75 14.5L18.608 17.803C18.824 18.188 18.642 18.5 18.2 18.5L10.8 18.5C10.358 18.5 10.176 18.188 10.392 17.803L14.108 11.197C14.324 10.812 14.676 10.812 14.892 11.197Z" class="ColorScheme-NeutralText" fill="currentColor" opacity="0.25"/>
+ <path d="M16.75 14.5L18.608 17.803C18.824 18.188 18.642 18.5 18.2 18.5L10.8 18.5C10.358 18.5 10.176 18.188 10.392 17.803L14.108 11.197C14.324 10.812 14.676 10.812 14.892 11.197Z" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M14.5 13.5L14.5 15" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M13.9 16.75A0.6 0.6 0 1 0 15.1 16.75A0.6 0.6 0 1 0 13.9 16.75Z" class="ColorScheme-NeutralText" fill="currentColor"/>
 </svg>

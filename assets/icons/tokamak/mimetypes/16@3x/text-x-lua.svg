@@ -2,9 +2,11 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M3.5 2.5L11.962 2.5C12.811 2.5 13.5 3.157 13.5 3.967L13.5 12.767C13.5 13.172 13.156 13.5 12.731 13.5L3.5 13.5L3.5 2.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".05"/>
- <path d="M3.5 11.3L3.5 2.5L11.962 2.5C12.811 2.5 13.5 3.157 13.5 3.967L13.5 12.767C13.5 13.172 13.156 13.5 12.731 13.5L3.5 13.5L3.5 12.767" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M7.333 3.5L5.5 5.333L7.333 7.167M9.5 3.5L11.333 5.333L9.5 7.167" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.15 3.5L7.5 7.167" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6"/>
- <path d="M4.5 9.5L4.5 12.5L5.967 12.5M7.5 9.5L7.5 11.7Q7.5 12.467 7.989 12.5L8.478 12.5Q8.733 12.467 8.5 11.7L8.5 9.5M10.5 12.433L10.5 10.38Q10.5 9.5 11.233 9.5Q11.733 9.5 11.5 10.38L11.5 12.433M10.5 11.5L11.967 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M4.5 2.5H11.5A2 2 0 0 1 13.5 4.5V12.5A1 1 0 0 1 12.5 13.5H4.5Z" fill="currentColor" fill-opacity=".05"/>
+  <path class="ColorScheme-Text" d="M4.5 7.5V2.5H11.5A2 2 0 0 1 13.5 4.5V11.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M8 4.5L6.5 6L8 7.5M10 4.5L11.5 6L10 7.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M9.675 4.5L8.325 7.5" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+  <path class="ColorScheme-Text" d="M1.5 9.5L1.5 13.5L3.5 13.5M5.5 9.5V12.5Q5.5 13.5 6.167 13.5H6.833Q7.5 13.5 7.5 12.5V9.5M9.5 13.5V10.7Q9.5 9.5 10.5 9.5Q11.5 9.5 11.5 10.7V13.5M9.5 12L11.5 12" fill="none" stroke="currentColor"/>
+ </g>
 </svg>

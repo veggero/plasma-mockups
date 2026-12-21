@@ -2,9 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M7.833 3.5L12.278 3.5C13.505 3.5 14.5 4.488 14.5 5.706L14.5 15.853C14.5 17.315 13.306 18.5 11.833 18.5L8.278 18.5C7.296 18.5 6.5 17.71 6.5 16.735L6.5 4.824C6.5 4.093 7.097 3.5 7.833 3.5Z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" opacity="0.1"/>
- <path d="M6.5 10.5L11.214 10.5C11.924 10.5 12.5 11.172 12.5 12C12.5 12.828 11.924 13.5 11.214 13.5L6.5 13.5L6.5 10.5Z" class="ColorScheme-Highlight" fill="currentColor" stroke="none" stroke-linecap="round" opacity="0.1"/>
- <path d="M6.5 8.794L6.5 4.824C6.5 4.093 7.097 3.5 7.833 3.5L12.278 3.5C13.505 3.5 14.5 4.488 14.5 5.706L14.5 15.853C14.5 17.315 13.306 18.5 11.833 18.5L8.278 18.5C7.296 18.5 6.5 17.71 6.5 16.735L6.5 11.882C6.5 11.151 7.097 10.5 7.833 10.5L11.389 10.5C12.125 10.5 12.722 11.151 12.722 11.882C12.722 12.613 12.125 13.5 11.389 13.5L8.278 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M8.5 7.5L10.344 5.572L10.656 5.572L12.5 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M8.5 15.5L10.344 17.428L10.656 17.428L12.5 15.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M9 3.5H13A1.5 1.5 0 0 1 14.5 5V17A1.5 1.5 0 0 1 13 18.5H9A1.5 1.5 0 0 1 7.5 17V5A1.5 1.5 0 0 1 9 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M9 3.5H13A1.5 1.5 0 0 1 14.5 5V17A1.5 1.5 0 0 1 13 18.5H9A1.5 1.5 0 0 1 7.5 17V5A1.5 1.5 0 0 1 9 3.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.5 7.5L11 6L12.5 7.5M9.5 14.5L11 16L12.5 14.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10 9.5H12A0.5 0.5 0 0 1 12.5 10V12A0.5 0.5 0 0 1 12 12.5H10A0.5 0.5 0 0 1 9.5 12V10A0.5 0.5 0 0 1 10 9.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M10 9.5H12A0.5 0.5 0 0 1 12.5 10V12A0.5 0.5 0 0 1 12 12.5H10A0.5 0.5 0 0 1 9.5 12V10A0.5 0.5 0 0 1 10 9.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

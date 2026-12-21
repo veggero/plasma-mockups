@@ -1,16 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M3.5 4.5L16.5 4.5L16.5 6.5L3.5 6.5L3.5 4.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M10.5 11.5L17.5 11.5L17.5 13.5L10.5 13.5L10.5 11.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M3.5 8.5L3.5 16.6Q3.5 17.5 4.529 17.5L9.5 17.5M17.5 9.5L17.5 5.75Q17.5 4.5 16.333 4.5L15.011 4.5L14.389 5.5L12.833 5.5L12.211 4.5L8.789 4.5L8.167 5.5L6.611 5.5L5.989 4.5L4.667 4.5Q3.5 4.5 3.5 5.75L3.5 6.583Q3.5 7.667 4.667 7.5L15.944 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.5 3.5L8.079 3.5M12.5 3.5L14.079 3.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M10.5 13.7L10.5 17.3Q10.5 18.5 11.7 18.5L17.3 18.5Q18.5 18.5 18.5 17.3L18.5 11.78Q18.5 10.5 17.3 10.5L11.7 10.5Q10.5 10.5 10.5 11.7L10.5 11.94Q10.5 12.7 11.46 12.5L16.9 12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.5 9.5L13.289 9.5M15.5 9.5L16.289 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M11.816 14.5L12.763 14.5L13.079 14.816L13.079 15.763L12.763 16.079L11.816 16.079L11.5 15.763L11.5 14.816L11.816 14.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M14.816 14.5L15.763 14.5L16.079 14.816L16.079 15.763L15.763 16.079L14.816 16.079L14.5 15.763L14.5 14.816L14.816 14.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M11.816 16.5L12.763 16.5L13.079 16.816L13.079 17.763L12.763 18.079L11.816 18.079L11.5 17.763L11.5 16.816L11.816 16.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M14.816 16.5L15.763 16.5L16.079 16.816L16.079 17.763L15.763 18.079L14.816 18.079L14.5 17.763L14.5 16.816L14.816 16.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M5.5 10.289L6.289 11.079L7.868 9.5M5.5 14.289L6.289 15.079L7.868 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5.5 3.5L18.5 3.5L18.5 9L9 9L9 18.5L5.5 18.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M8.5 18.5L7 18.5C6.172 18.5 5.5 17.828 5.5 17L5.5 5C5.5 4.172 6.172 3.5 7 3.5L17 3.5C17.828 3.5 18.5 4.172 18.5 5L18.5 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 5.5L7.5 5.5M3.5 9.5L7.5 9.5M3.5 12.5L7.5 12.5M3.5 16.5L7.5 16.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.5 7L10.5 8L12.5 6" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M14.5 7.5L16.5 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+ <path d="M12.5 11.5L17.5 11.5C18.052 11.5 18.5 11.948 18.5 12.5L18.5 17.5C18.5 18.052 18.052 18.5 17.5 18.5L12.5 18.5C11.948 18.5 11.5 18.052 11.5 17.5L11.5 12.5C11.5 11.948 11.948 11.5 12.5 11.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M12.5 11.5L17.5 11.5C18.052 11.5 18.5 11.948 18.5 12.5L18.5 17.5C18.5 18.052 18.052 18.5 17.5 18.5L12.5 18.5C11.948 18.5 11.5 18.052 11.5 17.5L11.5 12.5C11.5 11.948 11.948 11.5 12.5 11.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M13.5 15L14.5 16L16.5 14" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

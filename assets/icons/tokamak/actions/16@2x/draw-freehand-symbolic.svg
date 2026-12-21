@@ -2,10 +2,7 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M4.943 12.5C2.738 10.906 3.247 7.781 5.101 6.82C5.549 6.587 6.019 6.492 6.5 6.5M10.5 9.63C11.671 10.427 12.616 10.813 13.085 9.72C13.366 9.065 13.309 8.293 13.01 7.5M9.5 3.781C7.393 2.138 4.938 1.768 3.5 4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M3.792 2.5L2.794 2.5L2.5 2.795L2.5 3.766L2.805 4.073L3.722 4.073L4.027 3.766L4.027 2.736L3.792 2.5L3.792 2.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.803 7.5C5.976 8.565 3.575 12.418 3.575 12.418C3.228 13.067 3.963 13.754 4.655 13.43L9.5 10.027L7.918 8.545" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.675 9.5L7.5 7.322L11.069 3.756C11.41 3.415 11.962 3.415 12.302 3.756L13.245 4.7C13.585 5.04 13.585 5.593 13.245 5.934L9.675 9.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5.391 11.5L4.5 12.404" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M11.5 4.5L12.138 5.137C12.469 5.468 12.469 6.003 12.138 6.334" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M2.5 11.5C4 9.5 5 13.5 6.5 11.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.5 13.5L8 11.5L12 7.5A1.06 1.06 0 0 1 13.5 9L9.5 13Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M7.5 13.5L8 11.5L12 7.5A1.06 1.06 0 0 1 13.5 9L9.5 13ZM8 11.5L9.5 13M11 8.5L12.5 10" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

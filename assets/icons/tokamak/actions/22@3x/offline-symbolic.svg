@@ -2,8 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M16.042 14.5C16.898 12.561 16.653 10.102 15.304 8.472L14.5 7.5M13.5 6.587C12.901 6.387 12.212 6.525 11.734 7.002L7.002 11.716C6.517 12.199 6.381 12.898 6.594 13.5M7.5 14.5L8.503 15.355C10.308 16.896 13.103 17.082 15.156 15.916C15.642 15.641 16.308 15.63 16.72 15.981L18.5 17.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M7.5 3.5L9.481 5.481" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M3.5 7.5L5.481 9.481" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M18.492 3L18.255 3.135L3 18.261C2.814 18.446 2.814 18.815 3 19C3.186 19.185 3.559 19.185 3.745 19L19 3.874C19.186 3.689 19.186 3.319 19 3.135C18.88 3.016 18.164 2.956 18 3L18 3Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M3.5 11.5H4.5M17.5 11.5H18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5.5 7.5H7.5A1 1 0 0 1 8.5 8.5V14.5A1 1 0 0 1 7.5 15.5H5.5A1 1 0 0 1 4.5 14.5V8.5A1 1 0 0 1 5.5 7.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M5.5 7.5H7.5A1 1 0 0 1 8.5 8.5V14.5A1 1 0 0 1 7.5 15.5H5.5A1 1 0 0 1 4.5 14.5V8.5A1 1 0 0 1 5.5 7.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M14.5 7.5H16.5A1 1 0 0 1 17.5 8.5V14.5A1 1 0 0 1 16.5 15.5H14.5A1 1 0 0 1 13.5 14.5V8.5A1 1 0 0 1 14.5 7.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M14.5 7.5H16.5A1 1 0 0 1 17.5 8.5V14.5A1 1 0 0 1 16.5 15.5H14.5A1 1 0 0 1 13.5 14.5V8.5A1 1 0 0 1 14.5 7.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 9.5H13.5M10.5 13.5H13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

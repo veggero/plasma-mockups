@@ -2,9 +2,11 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M4.5 3.5L15.469 3.5C16.591 3.5 17.5 4.384 17.5 5.474L17.5 17.316C17.5 17.97 16.954 18.5 16.281 18.5L4.5 18.5L4.5 3.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".05"/>
- <path d="M4.5 15.342L4.5 3.5L15.469 3.5C16.591 3.5 17.5 4.384 17.5 5.474L17.5 17.316C17.5 17.97 16.954 18.5 16.281 18.5L4.5 18.5L4.5 16.921" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.5 5.5L6.5 8.5L9.5 11.5M12.5 5.5L15.5 8.5L12.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.5 5.5L9.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6"/>
- <path d="M7.868 13.5L6.289 13.5Q5.5 13.5 5.5 14.289L5.5 15.868Q5.5 16.579 6.289 16.5L7.868 16.5M11.868 13.5L10.289 13.5Q9.5 13.5 9.5 14.289Q9.5 15.289 10.289 15.5L11.079 15.5Q11.868 15.289 11.868 15.868Q11.868 16.579 11.079 16.5L9.5 16.5M15.868 13.5L14.289 13.5Q13.5 13.5 13.5 14.289Q13.5 15.289 14.289 15.5L15.079 15.5Q15.868 15.289 15.868 15.868Q15.868 16.579 15.079 16.5L13.5 16.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M4.5 3.5H15A2.5 2.5 0 0 1 17.5 6V17A1.5 1.5 0 0 1 16 18.5H4.5Z" fill="currentColor" fill-opacity=".05"/>
+  <path class="ColorScheme-Text" d="M4.5 14.5V3.5H15A2.5 2.5 0 0 1 17.5 6V17A1.5 1.5 0 0 1 16 18.5H4.5V16.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M9 5.5L6.5 8L9 10.5M13 5.5L15.5 8L13 10.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M12.125 5.5L9.875 10.5" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+  <path class="ColorScheme-Text" d="M7.5 12.5H6.167Q5.5 12.5 5.5 13.5V15.5Q5.5 16.5 6.167 16.5H7.5M11.5 12.5H10.167Q9.5 12.5 9.5 13.5Q9.5 14.5 10.167 14.5H10.833Q11.5 14.5 11.5 15.5Q11.5 16.5 10.833 16.5H9.5M15.5 12.5H14.167Q13.5 12.5 13.5 13.5Q13.5 14.5 14.167 14.5H14.833Q15.5 14.5 15.5 15.5Q15.5 16.5 14.833 16.5H13.5" fill="none" stroke="currentColor"/>
+ </g>
 </svg>

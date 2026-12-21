@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
-  <linearGradient id="linearGradient2">
-   <stop class="ColorScheme-Highlight" stop-color="currentColor" style="stop-opacity:1" offset="0"/>
-   <stop class="ColorScheme-Highlight" stop-color="currentColor" style="stop-opacity:0" offset="1"/>
-  </linearGradient>
-  <linearGradient xlink:href="#linearGradient2" id="linearGradient4" gradientUnits="userSpaceOnUse" x1="6.5" y1="8" x2="11.5" y2="8"/>
+  <clipPath id="cut1"><path d="M0 0H16V16H0ZM6 10.5A4.5 4.5 0 1 0 15 10.5A4.5 4.5 0 1 0 6 10.5Z" clip-rule="evenodd"/></clipPath>
  </defs>
- <path d="M9.81 13.5L3.929 13.5C3.14 13.5 2.5 12.86 2.5 12.071L2.5 4.929C2.5 4.14 3.14 3.5 3.929 3.5L11.071 3.5C11.86 3.5 12.5 4.14 12.5 4.929L12.5 7.071" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M8.5 9.087C7.766 11.002 5.33 10.961 4.646 9.023C4.308 8.062 4.568 7.112 5.125 6.5M4.5 4.5L6.7 4.5L6.7 6.7" class="ColorScheme-Highlight" fill="none" stroke="url(#linearGradient4)" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.833 8.5L11.5 8.5L11.5 10.5L12.5 10.5L10.5 13.5L8.5 10.5L9.5 10.5L9.5 8.5Z" class="ColorScheme-Highlight" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.4"/>
+ <g clip-path="url(#cut1)">
+  <path d="M10.75 3.237A5.5 5.5 0 1 1 5.25 3.237" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.836 2.588L5.25 3.24L4.598 5.654" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <path d="M10.5 7.5V13.5M8 11L10.5 13.5L13 11" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

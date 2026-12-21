@@ -1,10 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M5.5 6.746L5.5 17.432C5.5 18.022 5.966 18.5 6.537 18.5L15.466 18.5C16.037 18.5 16.5 18.022 16.5 17.432L16.5 5.294C16.5 4.31 15.728 3.501 14.777 3.5L5.5 3.5L5.5 5.5L15.286 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M17.5 3.5L6.5 3.5L6.5 17.469L6.537 17.5L17.402 17.5L17.5 17.469L17.5 3.5Z" class="ColorScheme-Text" opacity="0.05"/>
- <path d="M12.5 8.1L13.696 9.299L15.491 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
- <path d="M12.5 12.1L13.696 13.299L15.491 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
- <path d="M12.5 15.1L13.696 16.299L15.491 14.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <clipPath id="cut17">
+  <path d="M0 0H22V22H0ZM11 11H20V20H11Z" clip-rule="evenodd"/>
+ </clipPath>
+ <g clip-path="url(#cut17)">
+  <path d="M5 4.5H17A1.5 1.5 0 0 1 18.5 6V14A1.5 1.5 0 0 1 17 15.5H5A1.5 1.5 0 0 1 3.5 14V6A1.5 1.5 0 0 1 5 4.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ </g>
+ <path d="M10.5 15.5H5A1.5 1.5 0 0 1 3.5 14V6A1.5 1.5 0 0 1 5 4.5H17A1.5 1.5 0 0 1 18.5 6V10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4 5L11 10.5L18 5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M13.5 12.5H17.5A1 1 0 0 1 18.5 13.5V17.5A1 1 0 0 1 17.5 18.5H13.5A1 1 0 0 1 12.5 17.5V13.5A1 1 0 0 1 13.5 12.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M13.5 12.5H17.5A1 1 0 0 1 18.5 13.5V17.5A1 1 0 0 1 17.5 18.5H13.5A1 1 0 0 1 12.5 17.5V13.5A1 1 0 0 1 13.5 12.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M14 15.5L15.2 16.7L17 14" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
