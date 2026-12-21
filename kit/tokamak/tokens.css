@@ -83,6 +83,11 @@
   --tk-glaze-fill-n: radial-gradient(240px circle at var(--mx) var(--my), var(--tk-fill-hi), var(--tk-fill-lo) 75%);
   --tk-glaze-press-n: radial-gradient(180px circle at var(--mx) var(--my), var(--tk-press-hi), var(--tk-press-lo) 78%);
   --tk-glaze-rim-set: radial-gradient(150px circle at var(--mx) var(--my), rgb(255 255 255 / .42), rgb(255 255 255 / .12) 50%, rgb(255 255 255 / 0));
+  /* the rims as a 1px border of one colour faded by a mask: a real border carries the same ink on all four sides at
+     any zoom, a masked ring doesn't */
+  --tk-rim-accent: hsl(var(--tk-hue) 78% 58% / .56);
+  --tk-rim-mask: radial-gradient(170px circle at var(--mx) var(--my), #000, rgb(0 0 0 / .43) 50%, rgb(0 0 0 / .11));
+  --tk-rim-mask-set: radial-gradient(150px circle at var(--mx) var(--my), #000, rgb(0 0 0 / .29) 50%, transparent);
 }
 
 /* Lines and outlines are soft ink in Tokamak; the Window color set paints A. */

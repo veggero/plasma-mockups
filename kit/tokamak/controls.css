@@ -7,13 +7,12 @@
  * Selectors start with [data-style="tokamak"] so they outrank the Breeze kit. */
 
 /* ===== D: the glaze ========================================================================================= */
-/* The rim is a ::before ring (1px, masked to the edge); the bloom is the background. Static pages draw the
+/* The rim is a ::before 1px border, faded by a mask; the bloom is the background. Static pages draw the
    pointer at --mx/--my (tokens.css). */
 [data-style="tokamak"] :is(.k-item, .k-delegate, .k-button, .k-menuitem, .k-formdelegate, .k-deco-button, .k-navtab) { position: relative; }
 [data-style="tokamak"] :is(.k-item, .k-delegate, .k-button, .k-menuitem, .k-formdelegate, .k-toolbutton).hover::before {
-  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
-  background: var(--tk-glaze-rim);
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  border: 1px solid var(--tk-rim-c, var(--tk-rim-accent)); mask: var(--tk-rim-m, var(--tk-rim-mask));
 }
 /* ---- the live pointer (kit.js tokamakGlaze), as materials.html's D: on a layer of its own over the page, one box
    per lit thing. A 1px rim and a bloom centred on the pointer, fading in within 80px and full under it; accent on
@@ -22,23 +21,26 @@
 [data-style="tokamak"] .tk-glaze { --mx: 50%; --my: 50%; position: absolute; pointer-events: none; transition: transform 140ms cubic-bezier(.22, 1, .36, 1); }
 [data-style="tokamak"] .tk-glaze::before, [data-style="tokamak"] .tk-glaze::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; }
 [data-style="tokamak"] .tk-glaze::before {
-  padding: 1px; opacity: var(--prox-rim, 0); transition: opacity 110ms linear;
-  background: radial-gradient(170px circle at var(--mx) var(--my), hsl(var(--tk-hue) 80% 56% / .56) 0%, hsl(var(--tk-hue) 75% 62% / .24) 50%, hsl(var(--tk-hue) 70% 66% / .06) 100%);
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: var(--prox-rim, 0); transition: opacity 110ms linear;
+  border: 1px solid hsl(var(--tk-hue) 78% 58% / .56);
+  mask: radial-gradient(170px circle at var(--mx) var(--my), #000, rgb(0 0 0 / .43) 50%, rgb(0 0 0 / .11));
 }
 [data-style="tokamak"] .tk-glaze::after {
   opacity: var(--prox-fill, 0); transition: opacity 120ms linear;
   background: radial-gradient(240px circle at var(--mx) var(--my), hsl(var(--tk-hue) 82% 58% / .14) 0%, hsl(var(--tk-hue) 78% 62% / .04) 75%);
 }
-[data-style="tokamak"] .tk-glaze.neutral::before { background: radial-gradient(170px circle at var(--mx) var(--my), var(--tk-rim-hi) 0%, var(--tk-rim-mid) 50%, var(--tk-rim-lo) 100%); }
+[data-style="tokamak"] .tk-glaze.neutral::before { border-color: var(--tk-rim-hi); }
 [data-style="tokamak"] .tk-glaze.neutral::after { background: radial-gradient(240px circle at var(--mx) var(--my), var(--tk-fill-hi) 0%, var(--tk-fill-lo) 75%); }
 [data-style="tokamak"] .tk-glaze.neutral.down::after { opacity: 1; background: radial-gradient(180px circle at var(--mx) var(--my), var(--tk-press-hi) 0%, var(--tk-press-lo) 78%); }
-[data-style="tokamak"] .tk-glaze.set::before { background: radial-gradient(150px circle at var(--mx) var(--my), rgb(255 255 255 / .42) 0%, rgb(255 255 255 / .12) 50%, rgb(255 255 255 / 0) 100%); }
+[data-style="tokamak"] .tk-glaze.set::before { border-color: rgb(255 255 255 / .42); mask: radial-gradient(150px circle at var(--mx) var(--my), #000, rgb(0 0 0 / .29) 50%, transparent); }
 [data-style="tokamak"] .tk-glaze.set::after { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%); }
 [data-style="tokamak"] .tk-glaze.down, [data-style="tokamak"] .tk-down { transform: scale(.99); }
 /* (while kit.js measures a thing's hover look, nothing animates) */
 html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { transition: none !important; }
 [data-style="tokamak"] .tk-down { transition: transform 140ms cubic-bezier(.22, 1, .36, 1); }
+/* the hovered thing's rim takes the place of its rest outline: two 1px lines never quite coincide at fractional
+   zoom, and together they'd read thick on one side and thin on the other */
+[data-style="tokamak"] :is(.tk-hot, :is(.k-button, .k-toolbutton).hover) { --tk-rest-border: transparent; }
 
 /* ---- Selectable things: items and delegates (accent) ---------------------------------------------------- */
 [data-style="tokamak"] :is(.k-item, .k-delegate) { border-radius: var(--tk-r-item); box-shadow: none; }
@@ -50,7 +52,7 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
 }
 [data-style="tokamak"] :is(.k-item, .k-delegate).selected .sub,
 [data-style="tokamak"] :is(.k-item, .k-delegate).selected .k-titlesubtitle > .subtitle { color: rgb(255 255 255 / .78); opacity: 1; }
-[data-style="tokamak"] :is(.k-item, .k-delegate).selected.hover::before { background: var(--tk-glaze-rim-set); }
+[data-style="tokamak"] :is(.k-item, .k-delegate).selected.hover::before { --tk-rim-c: rgb(255 255 255 / .42); --tk-rim-m: var(--tk-rim-mask-set); }
 [data-style="tokamak"] :is(.k-item, .k-delegate).selected.hover { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%), var(--tk-accent-fill); }
 /* the current item without the selection (keyboard focus): a quiet accent ring */
 [data-style="tokamak"] .k-item.current:not(.selected) { box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55); background: hsl(var(--tk-hue) 82% 58% / .06); }
@@ -61,7 +63,7 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
 
 /* ---- Form delegates (Kirigami Addons): actions, neutral glaze ------------------------------------------------ */
 [data-style="tokamak"] .k-formdelegate.hover { background: var(--tk-glaze-fill-n); }
-[data-style="tokamak"] .k-formdelegate.hover::before { background: var(--tk-glaze-rim-n); }
+[data-style="tokamak"] .k-formdelegate.hover::before { --tk-rim-c: var(--tk-rim-hi); }
 
 /* ---- Push buttons: a faint rest (they must stay findable), neutral glaze, the default one set in accent ---- */
 [data-style="tokamak"] .k-button {
@@ -70,22 +72,25 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
   border-radius: var(--tk-r); color: var(--tk-a-fg); font-weight: 500;
 }
 [data-style="tokamak"] .k-button.hover { background: var(--tk-glaze-fill-n), var(--tk-rest); box-shadow: none; }
-[data-style="tokamak"] .k-button.hover::before { background: var(--tk-glaze-rim-n); }
+[data-style="tokamak"] .k-button.hover::before { --tk-rim-c: var(--tk-rim-hi); }
 [data-style="tokamak"] .k-button.focus { box-shadow: var(--tk-focus-ring); }
 [data-style="tokamak"] .k-button.down { background: var(--tk-glaze-press-n), var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); transform: scale(.99); }
 [data-style="tokamak"] .k-button.checked { background: var(--tk-accent-fill); color: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
 [data-style="tokamak"] .k-button.default { background: var(--tk-accent-fill); color: #fff; --fg: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
 [data-style="tokamak"] .k-button.default.hover { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .16), rgb(255 255 255 / 0) 70%), var(--tk-accent-fill); }
-[data-style="tokamak"] .k-button.default.hover::before { background: var(--tk-glaze-rim-set); }
+[data-style="tokamak"] .k-button.default.hover::before { --tk-rim-c: rgb(255 255 255 / .42); --tk-rim-m: var(--tk-rim-mask-set); }
 [data-style="tokamak"] :is(.k-button.disabled, .k-button[disabled]) { background: var(--tk-subtle); color: var(--fg-disabled); box-shadow: none; --icon-fg: var(--fg-disabled); }
 
 /* ---- Tool buttons: invisible at rest, neutral glaze; checked ones are set (accent) ------------------------ */
 [data-style="tokamak"] .k-toolbutton { border: 0; border-radius: var(--tk-r); position: relative; }
 [data-style="tokamak"] .k-toolbutton.hover { background: var(--tk-glaze-fill-n); box-shadow: none; }
-[data-style="tokamak"] .k-toolbutton.hover::before { background: var(--tk-glaze-rim-n); }
+[data-style="tokamak"] .k-toolbutton.hover::before { --tk-rim-c: var(--tk-rim-hi); }
 [data-style="tokamak"] .k-toolbutton.down { background: var(--tk-glaze-press-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); }
 [data-style="tokamak"] .k-toolbutton.checked { background: hsl(var(--tk-hue) 80% 56% / .14); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .28); color: inherit; }
 [data-style="tokamak"] .k-menubar > span { border-radius: var(--tk-r-item); }
+/* menu bar items, and runs of tool buttons and tabs, keep 2px between them, so their highlights never touch */
+[data-style="tokamak"] .k-menubar { gap: 2px; }
+[data-style="tokamak"] :is(.k-toolbutton, .k-tab, .k-qtab, .k-navtab, .p-toolbutton, .p-task) + :is(.k-toolbutton, .k-tab, .k-qtab, .k-navtab, .p-toolbutton, .p-task) { margin-left: 2px; }
 [data-style="tokamak"] .k-menubar > span.hover { background: var(--tk-glaze-fill-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); border-radius: var(--tk-r-item); }
 
 /* ===== A-well: fields, combo boxes, spin boxes ============================================================== */
@@ -148,6 +153,13 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
 [data-style="tokamak"] .k-card { background: var(--tk-well); color: var(--tk-a-fg); border-radius: var(--tk-r-card); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
 [data-style="tokamak"] .k-formcardpage { background: transparent; }
 [data-style="tokamak"] .k-formcard { --bg: var(--tk-well); background: var(--tk-well); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow); border-radius: var(--tk-r-card); }
+/* its rows' highlights sit 4px in from its edge, rounded like items; the card is already an outline, so they
+   bloom without a rim of their own */
+[data-style="tokamak"] .k-formcard { padding: 3px; }
+[data-style="tokamak"] .k-formcard .k-formdelegate { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .k-formcard .k-formdelegate.hover::before { display: none; }
+[data-style="tokamak"] .k-formcard .k-formseparator { margin-block: 2px; }
+[data-style="tokamak"] .tk-glaze.norim::before { display: none; }
 [data-style="tokamak"] .k-formheader { --bg: transparent; color: var(--tk-a-muted); font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; }
 [data-style="tokamak"] .k-formseparator { background: var(--tk-divider); opacity: 1; }
 [data-style="tokamak"] .k-inline-message { border: 0; border-radius: var(--tk-r-card); background: color-mix(in srgb, var(--tone) 12%, var(--tk-a)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tone) 30%, transparent); }
@@ -207,7 +219,7 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
 }
 [data-style="tokamak"] .k-menuitem { margin: 0 6px; border-radius: var(--tk-r-item); }
 [data-style="tokamak"] .k-menuitem.hover { background: var(--tk-glaze-fill-n); box-shadow: none; }
-[data-style="tokamak"] .k-menuitem.hover::before { background: var(--tk-glaze-rim-n); }
+[data-style="tokamak"] .k-menuitem.hover::before { --tk-rim-c: var(--tk-rim-hi); }
 [data-style="tokamak"] .k-menuitem .shortcut { color: var(--tk-a-muted); font-family: var(--font-family); font-size: 11.5px; position: relative; top: 1px; }   /* smaller, so down onto the label's baseline */
 [data-style="tokamak"] .k-menu-separator { margin: 5px 14px; background: var(--tk-divider); }
 [data-style="tokamak"] .k-menu-section { color: var(--tk-a-muted); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; }

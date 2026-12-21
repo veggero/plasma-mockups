@@ -458,9 +458,10 @@ function tokamakSurfaces() {
       const A = sel.edge, F0 = { down: r.t, up: r.b, right: r.l, left: r.r }[sel.side], s = Math.sign(A - F0) || 1;
       const F = Math.max(0, Math.min(vert ? W : H, F0 - s * 3));
       const span = vert ? H : W, c = Math.min(8, (b - a) / 2, Math.abs(A - F) / 2);
-      // no fillet past the end of the surface, or of the strip the selector sits in
+      // no fillet past the end of the surface, or of the strip the selector sits in; both feet alike, so a tab
+      // near an end gets smaller fillets on both sides rather than a round one and a flat one
       const [lo, hi] = sel.hole ? (vert ? [sel.hole.t, sel.hole.b] : [sel.hole.l, sel.hole.r]) : [0, span];
-      const fa = a - 8 < lo + 1 ? 0 : 8, fb = b + 8 > hi - 1 ? 0 : 8;
+      const fa = Math.max(0, Math.min(8, a - lo - 1, hi - 1 - b)), fb = fa;
       const arc = (p0, k, p3) => `C${P(p0[0] + (k[0] - p0[0]) * K, p0[1] + (k[1] - p0[1]) * K)} ${P(p3[0] + (k[0] - p3[0]) * K, p3[1] + (k[1] - p3[1]) * K)} ${P(...p3)}`;
       const outline = `M${P(a - fa, A)}${fa ? arc([a - fa, A], [a, A], [a, A - s * fa]) : ""}L${P(a, F + s * c)}${arc([a, F + s * c], [a, F], [a + c, F])}`
         + `L${P(b - c, F)}${arc([b - c, F], [b, F], [b, F + s * c])}L${P(b, A - s * fb)}${fb ? arc([b, A - s * fb], [b, A], [b + fb, A]) : ""}`;
@@ -578,10 +579,13 @@ function tokamakGlaze() {
   const HOVER = stateSelector("hover"), R = 80;
   if (!HOVER) return;
   // materials.html's D: accent on what selects or toggles, neutral ink on one-shot actions, white on what is set
-  const ACCENT = ".k-item, .k-delegate, .p-listitem, .tk-sel, .k-navtab, .k-check, .k-radio, .k-switch, [data-highlight]";
+  const ACCENT = ".k-item, .k-delegate, .p-listitem, .tk-sel, .k-navtab, .k-check, .k-radio, .k-switch, .k-slider > .handle, [data-highlight]";
   const SET = ".selected, .default, .checked, .on, [data-highlight='selected']";
   // D is for buttons, items, menu items and tabs; scroll bars, sliders and fields (A-well) don't glaze
-  const SKIP = ".tk-sel-on, .disabled, [disabled], .k-window, p-panel, .p-panel, html, body, .k-scrollbar, [class*=scrollbar], .k-slider, [class*=slider], .k-textfield, .k-spinbox, .k-progress";
+  const SKIP = ".tk-sel-on, .disabled, [disabled], .k-window, p-panel, .p-panel, html, body, .k-scrollbar, [class*=scrollbar], .k-slider, .k-textfield, .k-spinbox, .k-progress";
+  // controls the stylesheets give no .hover look of their own that still react: toggles and slider knobs
+  const PART = ".k-check, .k-radio, .k-switch";
+  const LIVE = `${HOVER}, ${PART}, .k-slider > .handle`;
   const INK = ["--tk-hue", "--tk-rim-hi", "--tk-rim-mid", "--tk-rim-lo", "--tk-fill-hi", "--tk-fill-lo", "--tk-press-hi", "--tk-press-lo"];
   // [data-highlight] marks a highlight drawn with .hover that isn't the pointer (Plasma's current item): it stays
   const statics = [...document.querySelectorAll(".hover:not([data-highlight])")];
@@ -599,7 +603,7 @@ function tokamakGlaze() {
     if (g) return g;
     g = document.createElement("div");
     const cs = getComputedStyle(el);
-    g.className = "tk-glaze" + (el.matches(SET) ? " set" : el.matches(ACCENT) ? "" : " neutral");
+    g.className = "tk-glaze" + (el.matches(SET) ? " set" : el.matches(ACCENT) ? "" : " neutral") + (framed(el) ? " norim" : "");
     g.shape = shapeOf(el);
     g.style.borderRadius = g.shape.radius;
     for (const p of INK) g.style.setProperty(p, cs.getPropertyValue(p));
@@ -609,7 +613,25 @@ function tokamakGlaze() {
   // the box the thing's own hover look is painted in (itself, or a ::before/::after with its insets and corners),
   // so the glaze, the hover, the selection and the press all have one shape
   const paint = cs => cs.backgroundImage + cs.backgroundColor + cs.boxShadow + cs.content;
+  // a computed width/height is the border box or the content box, by box-sizing
+  const outer = cs => { const cb = cs.boxSizing === "content-box", f = k => parseFloat(cs[k]) || 0;
+    return { w: f("width") + (cb ? f("paddingLeft") + f("paddingRight") + f("borderLeftWidth") + f("borderRightWidth") : 0),
+             h: f("height") + (cb ? f("paddingTop") + f("paddingBottom") + f("borderTopWidth") + f("borderBottomWidth") : 0) }; };
+  // toggles are lit on their indicator (the box, the circle, the track), not on their label
+  const partShape = el => {
+    if (!el.matches(PART)) return null;
+    const cs = getComputedStyle(el, "::before"), ecs = getComputedStyle(el), f = (c, k) => parseFloat(c[k]) || 0;
+    if (cs.content === "none") return null;
+    const { w, h } = outer(cs);
+    if (/absolute|fixed/.test(cs.position)) return { dx: f(ecs, "borderLeftWidth") + f(cs, "left"), dy: f(ecs, "borderTopWidth") + f(cs, "top"), w, h, radius: cs.borderRadius };
+    // the first item of a row that centres its items
+    const inner = el.getBoundingClientRect().height - f(ecs, "borderTopWidth") - f(ecs, "borderBottomWidth") - f(ecs, "paddingTop") - f(ecs, "paddingBottom");
+    return { dx: f(ecs, "borderLeftWidth") + f(ecs, "paddingLeft") + f(cs, "marginLeft"),
+             dy: f(ecs, "borderTopWidth") + f(ecs, "paddingTop") + (inner - h - f(cs, "marginTop") - f(cs, "marginBottom")) / 2 + f(cs, "marginTop"), w, h, radius: cs.borderRadius };
+  };
   const shapeOf = el => {
+    const part = partShape(el);
+    if (part) return part;
     html.classList.add("tk-measuring");
     const pseudo = ["::before", "::after"], had = el.classList.contains("hover");
     el.classList.remove("hover");
@@ -622,7 +644,7 @@ function tokamakGlaze() {
       if (paint(cs) === off[i] || (i && (cs.content === "none" || !/absolute|fixed/.test(cs.position)))) continue;
       const er = el.getBoundingClientRect(), ecs = on[0];
       shape = i ? { dx: parseFloat(ecs.borderLeftWidth) + (parseFloat(cs.left) || 0), dy: parseFloat(ecs.borderTopWidth) + (parseFloat(cs.top) || 0),
-                    w: parseFloat(cs.width) + parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight), h: parseFloat(cs.height) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom), radius: cs.borderRadius }
+                    ...outer(cs), radius: cs.borderRadius }
                 : { radius: cs.borderRadius };
       if (i && !(shape.w > 0 && shape.h > 0)) { shape = { radius: cs.borderRadius }; }
       break;
@@ -633,7 +655,18 @@ function tokamakGlaze() {
     if (!(parseFloat(shape.radius) >= 1)) shape.radius = "var(--tk-r-item, 8px)";
     return shape;
   };
-  const unlight = el => { const g = lit.get(el); lit.delete(el); if (!g) return; g.style.setProperty("--prox-rim", 0); g.style.setProperty("--prox-fill", 0); setTimeout(() => g.remove(), 160); };
+  // inside something that already draws an outline close around it (a form card, a framed list), no second rim
+  const framed = el => {
+    const r = el.getBoundingClientRect();
+    for (let p = el.parentElement, i = 0; p && i < 3; p = p.parentElement, i++) {
+      const cs = getComputedStyle(p);
+      if (!(parseFloat(cs.borderTopWidth) > 0) || /rgba\(.*, 0\)|transparent/.test(cs.borderTopColor)) continue;
+      const q = p.getBoundingClientRect();
+      if (r.left - q.left <= 5 || q.right - r.right <= 5 || r.top - q.top <= 5 || q.bottom - r.bottom <= 5) return true;
+    }
+    return false;
+  };
+  const unlight = el => { el.classList.remove("tk-hot"); const g = lit.get(el); lit.delete(el); if (!g) return; g.style.setProperty("--prox-rim", 0); g.style.setProperty("--prox-fill", 0); setTimeout(() => g.remove(), 160); };
   let live = false, items = [], hovered = null, pt = null, raf = 0, idle = 0;
   const goLive = () => {
     if (live) return;
@@ -641,7 +674,7 @@ function tokamakGlaze() {
     statics.forEach(el => el.classList.remove("hover"));
     tips.forEach(t => showTip(t, false));
     document.body.appendChild(layer);
-    items = [...document.querySelectorAll(HOVER)].filter(el => !el.matches(SKIP) && !el.closest(".tk-layer"));
+    items = [...document.querySelectorAll(LIVE)].filter(el => !el.matches(SKIP) && !el.closest(".tk-layer"));
   };
   const goStatic = () => {
     if (!live) return;
@@ -655,7 +688,7 @@ function tokamakGlaze() {
     raf = 0;
     if (!live || !pt) return;
     const { x, y } = pt, top = document.elementFromPoint(x, y), lr = layer.getBoundingClientRect();
-    const h = top?.closest(HOVER) || null, hot = h && items.includes(h) ? h : null;
+    const h = top?.closest(LIVE) || null, hot = h && items.includes(h) ? h : null;
     if (h !== hovered) {
       hovered = h;
       tips.forEach(t => showTip(t, !!h && (t.a === h || t.a.contains(h) || h.contains(t.a))));
@@ -671,6 +704,8 @@ function tokamakGlaze() {
       const g = glaze(el), p = d === 0 ? 1 : Math.pow(1 - d / R, 1.8), sh = g.shape;
       const b = sh.w ? { l: r.left + sh.dx, t: r.top + sh.dy, w: sh.w, h: sh.h } : { l: r.left, t: r.top, w: r.width, h: r.height };
       Object.assign(g.style, { left: b.l - lr.left + "px", top: b.t - lr.top + "px", width: b.w + "px", height: b.h + "px" });
+      // the thing under the pointer: its rim takes the place of its rest outline (two 1px lines never quite coincide)
+      el.classList.toggle("tk-hot", d === 0 && !g.classList.contains("norim"));
       g.style.setProperty("--mx", (x - b.l).toFixed(1) + "px");
       g.style.setProperty("--my", (y - b.t).toFixed(1) + "px");
       g.style.setProperty("--prox-rim", d === 0 ? 1 : (p * .55).toFixed(3));
@@ -689,7 +724,7 @@ function tokamakGlaze() {
   addEventListener("pointerover", e => { if (e.target.tagName === "IFRAME" && e.pointerType !== "touch") move(e); }, { passive: true });
   addEventListener("pointerdown", e => {
     move(e);
-    const el = e.target.closest?.(HOVER);
+    const el = e.target.closest?.(LIVE);
     if (el && items.includes(el)) el.classList.add("tk-down");
     frame();
   }, { passive: true });

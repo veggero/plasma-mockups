@@ -9,7 +9,7 @@
 //              labels (task manager with labels) pager="2" (desktops)></p-panel>
 //   </p-screen>
 
-import "./kit.js?v=1797853125";
+import "./kit.js?v=1797854179";
 
 // Default panel contents (plasma-desktop layout-templates/org.kde.plasma.desktop.defaultPanel).
 // Task launchers are the defaults from plasma-desktop's icontasks config (Discover, Dolphin, browser).
@@ -136,7 +136,7 @@ class PPanel extends HTMLElement {
 customElements.define("p-panel", PPanel);
 
 // ---- Popups ------------------------------------------------------------------------------------
-import { APPS, KICKOFF_FAVORITES, CATEGORIES, USER, RIG, avatarColor, initials } from "./data.js?v=1797853125";
+import { APPS, KICKOFF_FAVORITES, CATEGORIES, USER, RIG, avatarColor, initials } from "./data.js?v=1797854179";
 
 const icon = (name, size = 16) => `<k-icon name="${name}" size="${size}"></k-icon>`;
 // PlasmaComponents3.ToolButton: flat buttons default to a smallMedium (22px) icon
@@ -153,6 +153,9 @@ function parseMarks(s) {
   return m;
 }
 const markCls = v => v === "dim" ? "hover inactive" : v ? "hover" : "";
+// data-highlight tells the live glaze (kit.js) which marks aren't the pointer: the current category is a selection,
+// the current result is keyboard focus (the item Enter would activate)
+const markAttr = (v, kind) => v ? ` data-highlight="${kind}"` : "";
 // Qt Text { wrapMode: Text.Wrap; maximumLineCount: 2; elide: Text.ElideRight }: words fill the first
 // line, the rest goes on the second line and is elided there (Chromium's line-clamp would move a long
 // word to the next line whole instead).
@@ -196,7 +199,7 @@ class PKickoff extends HTMLElement {
     const user = rig ? RIG.user : USER.name;
     const newCats = rig ? RIG.newCategories : [];
     const sideKey = places ? "computer" : page;
-    const sideItem = (key, ic, label) => `<div class="p-listitem ${markCls(marks["side:" + key] ?? (key === sideKey ? "dim" : ""))}">${icon(ic, 22)}<span class="grow ellipsis">${label}</span>${newCats.includes(label) ? `<span class="newdot"></span>` : ""}</div>`;
+    const sideItem = (key, ic, label) => `<div class="p-listitem ${markCls(marks["side:" + key] ?? (key === sideKey ? "dim" : ""))}"${key === sideKey ? markAttr("on", "selected") : ""}>${icon(ic, 22)}<span class="grow ellipsis">${label}</span>${newCats.includes(label) ? `<span class="newdot"></span>` : ""}</div>`;
     const sidebar = places
       ? [["computer", "computer-laptop", "Computer"], ["history", "view-history", "History"], ["frequent", "clock", "Frequently Used"]].map(s => sideItem(...s)).join("")
       : [["favorites", "bookmarks-symbolic", "Favorites"], ["all", "applications-all-symbolic", "All Applications"]].map(s => sideItem(...s)).join("")
@@ -204,7 +207,7 @@ class PKickoff extends HTMLElement {
     // list rows: [section] or [name, description, icon]
     let n = 0;
     const listRows = rows => rows.map(r => r.length === 1 ? sectionHeader(r[0])
-      : `<div class="p-listitem ${r[1] ? "two" : searching ? "one nodesc" : "one"} ${markCls(marks["item:" + n++])}">${icon(r[2], 32)}<span class="text"><span class="ellipsis">${r[0]}</span>${r[1] ? `<span class="sub ellipsis">${r[1]}</span>` : ""}</span></div>`).join("");
+      : `<div class="p-listitem ${r[1] ? "two" : searching ? "one nodesc" : "one"} ${markCls(marks["item:" + n])}"${markAttr(marks["item:" + n++], "focus")}>${icon(r[2], 32)}<span class="text"><span class="ellipsis">${r[0]}</span>${r[1] ? `<span class="sub ellipsis">${r[1]}</span>` : ""}</span></div>`).join("");
     // scroll="<handle height>" (the list is longer than the view on the reference pages)
     const scrollbar = `<span class="p-scrollbar" style="--sb-h:${g("scroll", "39")}px"><span class="handle"></span></span>`;
     let main;
@@ -216,7 +219,7 @@ class PKickoff extends HTMLElement {
       main = `<div class="list">${listRows(rows)}${scrollbar}</div>`;
     } else if (page === "favorites") {
       const favs = rig ? RIG.favorites : KICKOFF_FAVORITES.map(k => APPS[k]).map(a => [a.name, "", a.icon]);
-      main = `<div class="grid">${favs.map((a, i) => `<div class="cell ${markCls(marks["item:" + i])}">${icon(a[2], 48)}<span class="label">${a[0]}</span></div>`).join("")}</div>`;
+      main = `<div class="grid">${favs.map((a, i) => `<div class="cell ${markCls(marks["item:" + i])}"${markAttr(marks["item:" + i], "focus")}>${icon(a[2], 48)}<span class="label">${a[0]}</span></div>`).join("")}</div>`;
     } else {
       let rows;
       if (rig && page === "all") rows = RIG.all;
@@ -411,7 +414,7 @@ class PKRunner extends HTMLElement {
     const rows = items.map(it => {
       if (it.length === 1) { cat = it[0]; return ""; }
       const first = cat; cat = "";
-      const r = `<div class="kr-row ${n === 0 ? "selected" : ""} ${first && n ? "section" : ""}"><span class="cat">${first}</span>${icon(it[2], 22)}<span class="name">${it[0]}</span><span class="sub">${n === 0 ? it[1] : ""}</span></div>`;
+      const r = `<div class="kr-row ${n === 0 ? "selected" : ""} ${first && n ? "section" : ""}"${n === 0 ? ' data-highlight="focus"' : ""}><span class="cat">${first}</span>${icon(it[2], 22)}<span class="name">${it[0]}</span><span class="sub">${n === 0 ? it[1] : ""}</span></div>`;
       n++; return r;
     }).join("");
     this.classList.add("p-popup", "p-surface", "krunner");

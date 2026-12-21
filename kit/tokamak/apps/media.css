@@ -12,25 +12,27 @@
 [data-style="tokamak"] .dsc .main { border-left-color: var(--tk-divider); }
 [data-style="tokamak"] .dsc .hdr { border-bottom-color: transparent; }
 [data-style="tokamak"] .dsc .main > .hdr::before { display: none; }
-[data-style="tokamak"] .dsc .main > .hdr .title { font-size: 17px; font-weight: 650; padding-left: 20px; }
+[data-style="tokamak"] .dsc .main > .hdr .title { font-size: 17px; font-weight: 650; padding-left: 21px; }
 /* the search field lines up with the rows under it */
 [data-style="tokamak"] .dsc .drawer > .hdr { padding: 0 8px; }
-[data-style="tokamak"] .dsc .drawer > .hdr .k-textfield { padding-left: 10px; }
+/* its 16px icon centred on the rows' 22px icons, its text on their labels */
+[data-style="tokamak"] .dsc .drawer > .hdr .k-textfield { padding-left: 12px; }
+[data-style="tokamak"] .dsc .drawer > .hdr .k-textfield .grow { margin-left: 9px; }
 
 /* drawer: one row rhythm, labels on one line, the current page set in accent */
-[data-style="tokamak"] .dsc .dlist { padding-top: 6px; }
-[data-style="tokamak"] .dsc .act { height: 32px; margin: 0 8px 4px; padding: 0 10px; gap: 12px; border-radius: var(--tk-r-item); }
-[data-style="tokamak"] .dsc .act.cat { gap: 12px; }
+[data-style="tokamak"] .dsc .dlist { padding-top: 8px; }
+[data-style="tokamak"] .dsc .act { height: 32px; margin: 0 8px 2px; padding: 0 10px; gap: 10px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .dsc .act.cat { gap: 10px; }
 [data-style="tokamak"] .dsc .act.selected { background: var(--tk-accent-fill); color: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
 [data-style="tokamak"] .dsc .act .chev { --icon-fg: var(--tk-a-muted); }
-[data-style="tokamak"] .dsc .dlist .k-separator.h { margin: 6px 18px 10px; background: var(--tk-divider); }
+[data-style="tokamak"] .dsc .dlist .k-separator.h { margin: 8px 18px; background: var(--tk-divider); }
 [data-style="tokamak"] .dsc .badge { height: 20px; min-width: 30px; padding: 0 8px; border: 0; background: hsl(var(--tk-hue) 80% 56% / .14); color: var(--tk-a-fg); font-size: 11px; font-weight: 650; }
 
 /* home: section labels over two columns of grouped cards */
 [data-style="tokamak"] .dsc .cards { gap: 12px; padding: 18px 20px 20px; }
 [data-style="tokamak"] .dsc .cards > .k-heading {
   font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted);
-  line-height: 16px; margin: 0 0 -4px 2px;
+  line-height: 16px; margin: 0 0 -4px;
 }
 [data-style="tokamak"] .dsc .cards > .k-heading.next { margin-top: 14px; }
 [data-style="tokamak"] .dsc .k-card.app { padding: 12px 14px; gap: 14px; min-height: 86px; box-sizing: border-box; align-items: center; }
@@ -40,7 +42,7 @@
 [data-style="tokamak"] .dsc .k-card.app .txt > :is(.name, .desc, .l2, .name.l2) { flex: none; display: block; }
 [data-style="tokamak"] .dsc .k-card.app .name { font-size: 14px; font-weight: 650; line-height: 19px; }
 [data-style="tokamak"] .dsc .k-card.app .desc { opacity: 1; color: var(--tk-a-muted); font-size: 12px; line-height: 17px; }
-[data-style="tokamak"] .dsc .cards > .k-button { margin-top: -2px; height: 30px; padding: 0 8px 0 12px; gap: 4px; }
+[data-style="tokamak"] .dsc .cards > .k-button { height: 30px; padding: 0 8px 0 12px; gap: 4px; }
 
 /* application page: the sticky header is a grouped card tinted with the app's colour; the screenshot's
    arrow is a small frost button */
@@ -52,15 +54,15 @@
 [data-style="tokamak"] .dsc .apphdr .col { display: flex; flex-direction: column; gap: 4px; }
 [data-style="tokamak"] .dsc .apphdr .appname { font-size: 20px; font-weight: 650; line-height: 26px; }
 [data-style="tokamak"] .dsc .apphdr .author { color: var(--tk-a-muted); }
-[data-style="tokamak"] .dsc .apphdr .rating { color: var(--tk-a-muted); font-size: 12px; }
+[data-style="tokamak"] .dsc .apphdr .rating { color: var(--tk-a-muted); font-size: 12px; margin-left: 0; }
 [data-style="tokamak"] .dsc .apphdr .meta { row-gap: 2px; column-gap: 8px; font-size: 12px; line-height: 20px; }
 [data-style="tokamak"] .dsc .apphdr .meta > :nth-child(odd) { color: var(--tk-a-muted); }
-/* the dots sit 16px under the screenshot (the carousel gives up the empty band below them) */
-[data-style="tokamak"] .dsc .carousel { margin: 20px 0 16px; height: 353px; }
+/* 24px from the card to the screenshot, 16px to the dots, 24px from the dots to the summary */
+[data-style="tokamak"] .dsc .carousel { margin: 14px 0 24px; height: 344px; }
 [data-style="tokamak"] .dsc .carousel .dots { top: 337px; }
 [data-style="tokamak"] .dsc .carousel .shot { border-radius: var(--tk-r-card); box-shadow: 0 0 0 1px var(--tk-well-border), 0 8px 24px rgb(10 16 28 / .22); }
 [data-style="tokamak"] .dsc .carousel .navbtn {
-  width: 44px; height: 44px; top: 149px; right: 28px; border: 0;
+  width: 44px; height: 44px; top: 144px; right: 20px; border: 0;
   background: var(--tk-b); backdrop-filter: var(--tk-b-filter); color: var(--tk-a-fg);
   box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), 0 4px 14px rgb(10 16 28 / .14);
 }
@@ -80,6 +82,10 @@
 /* header: the cover's blur, then the player on frost along its foot */
 [data-style="tokamak"] .elisa .player::before { background: var(--tk-b); opacity: 1; border-top: 1px solid var(--tk-divider); }
 [data-style="tokamak"] .elisa .headerbar.idle .player::before { background: transparent; }
+/* music playing: the cover's colour runs up under the title bar, one band from the window top to the player */
+[data-style="tokamak"] .elisa .headerbar:not(.idle) { margin-top: calc(-1 * var(--titlebar-height)); padding-top: var(--titlebar-height); height: calc(var(--content-h) * 0.2 + var(--player-h) + var(--titlebar-height)); }
+[data-style="tokamak"] .elisa:has(> .k-window-body > .headerbar:not(.idle)) > .k-titlebar { z-index: 1; color: #fff; }
+[data-style="tokamak"] .elisa:has(> .k-window-body > .headerbar:not(.idle)) > .k-titlebar :is(.k-titlebar-caption, .k-deco-button:not(.appicon)) { color: rgb(255 255 255 / .8); }
 [data-style="tokamak"] .elisa .headerbar .info { gap: 4px; justify-content: center; }
 [data-style="tokamak"] .elisa .headerbar .info .title { font-size: 20px; font-weight: 650; }
 [data-style="tokamak"] .elisa .headerbar .info .sub { font-size: 14px; opacity: .82; }
@@ -90,51 +96,59 @@
 /* view selector: list rows like every side bar */
 [data-style="tokamak"] .elisa .views { padding: 8px 0 0; }
 [data-style="tokamak"] .elisa .views .k-delegate { height: 32px; margin: 0 8px; padding: 0 10px; gap: 10px; border-radius: var(--tk-r-item); }
-[data-style="tokamak"] .elisa .views .k-delegate + .k-delegate { margin-top: 4px; }
 [data-style="tokamak"] .elisa .views .k-delegate.selected { background: var(--tk-accent-fill); color: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
 
 /* page and playlist headers: one title style, the divider under them only */
-[data-style="tokamak"] .elisa .navbar { background: transparent; padding-left: 16px; }
+/* both panes' bars: 16px to the title, 8px to the last button (whose icon then sits over the rows' menu buttons) */
+[data-style="tokamak"] .elisa .navbar { background: transparent; padding: 0 8px 0 16px; }
 [data-style="tokamak"] .elisa .navbar .title { font-size: 17px; font-weight: 650; }
+[data-style="tokamak"] .elisa .navbar .k-toolbutton { height: 32px; }
+[data-style="tokamak"] .elisa .navbar .k-toolbutton.icon-only { width: 32px; }
 [data-style="tokamak"] .elisa :is(.main, .playlist) > .k-separator.h { background: var(--tk-divider); }
 
 /* album grid: rounded covers with a soft shadow, muted artist line */
-[data-style="tokamak"] .elisa .grid { padding: 6px 8px 0; }
+/* album grid: the first cover under the page title, 16px below the bar, 36px between covers */
+[data-style="tokamak"] .elisa .grid { padding: 0 4px; grid-template-columns: repeat(auto-fill, 150px); column-gap: 12px; }
+[data-style="tokamak"] .elisa .album { width: 150px; }
+[data-style="tokamak"] .elisa .album .cover { margin-top: 16px; }
 [data-style="tokamak"] .elisa .album .cover { border-radius: var(--tk-r-card); box-shadow: 0 0 0 1px rgb(0 0 0 / .06), 0 6px 16px rgb(10 16 28 / .18); }
 [data-style="tokamak"] .elisa .album .name { font-size: 13px; font-weight: 600; margin-top: 12px; }
 [data-style="tokamak"] .elisa .album .artist { opacity: 1; color: var(--tk-a-muted); font-size: 12px; }
 [data-style="tokamak"] .elisa .album :is(.name, .artist) { max-width: calc(100% - 12px); }
 
 /* playlist: album heads as quiet group headers, rows with one rhythm, the playing one in accent */
-[data-style="tokamak"] .elisa .albumhead { background: transparent; height: 52px; padding: 0 12px; gap: 10px; }
+[data-style="tokamak"] .elisa .albumhead { background: transparent; height: 52px; padding: 0 16px; gap: 10px; }
 [data-style="tokamak"] .elisa .albumhead .cover { border-radius: 6px; }
 [data-style="tokamak"] .elisa .albumhead .t { font-size: 13px; font-weight: 650; }
 [data-style="tokamak"] .elisa .albumhead .a { opacity: 1; color: var(--tk-a-muted); font-size: 12px; margin-top: 0; }
-[data-style="tokamak"] .elisa .entry { height: 34px; margin: 0 8px 2px; padding: 0 2px 0 4px; gap: 4px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .elisa .entry { height: 34px; margin: 0 8px 2px; padding: 0 3px 0 8px; gap: 4px; border-radius: var(--tk-r-item); }
 [data-style="tokamak"] .elisa .entry .handle { opacity: .45; }
 [data-style="tokamak"] .elisa .entry .num { width: 26px; justify-content: center; color: var(--tk-a-muted); font-size: 12px; }
 [data-style="tokamak"] .elisa .entry .d { color: var(--tk-a-muted); font-size: 12px; padding-left: 8px; }
 [data-style="tokamak"] .elisa .entry .k-toolbutton { width: 28px; height: 28px; }
-[data-style="tokamak"] .elisa .entry.playing { background: hsl(var(--tk-hue) 80% 56% / .12); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .22); }
+/* the playing track is the playlist's current item, not a selection: the light focus look */
+[data-style="tokamak"] .elisa .entry.playing { background: hsl(var(--tk-hue) 82% 58% / .06); box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55), 0 0 12px hsl(var(--tk-hue) 82% 58% / .12); }
+[data-style="tokamak"][data-scheme="dark"] .elisa .entry.playing { background: hsl(var(--tk-hue) 82% 58% / .1); }
 [data-style="tokamak"] .elisa .entry.playing :is(.t, .d) { font-weight: 650; color: var(--tk-a-fg); }
 [data-style="tokamak"] .elisa .entry.playing .num { --icon-fg: var(--tk-accent); }
 
 /* footers: frost strips at the foot of their panes */
 [data-style="tokamak"] .elisa .barfooter {
-  height: 36px; padding: 0 6px 0 14px; border-top: 1px solid var(--tk-divider);
+  height: 36px; padding: 0 8px 0 16px; border-top: 1px solid var(--tk-divider);
   background: var(--tk-b-strong) !important; color: var(--tk-a-muted); font-size: 12px;
 }
 [data-style="tokamak"] .elisa .barfooter .k-toolbutton { color: var(--tk-a-fg); font-size: 13px; height: 28px; }
 
 /* Now Playing: metadata as a quiet two-column list, the lyrics placeholder muted */
-[data-style="tokamak"] .elisa .context .meta .k-form { row-gap: 6px; column-gap: 14px; }
+[data-style="tokamak"] .elisa .context .meta .k-form { row-gap: 6px; column-gap: 14px; align-items: center; }
+/* the stars row as tall as the text rows */
+[data-style="tokamak"] .elisa .context .meta .stars { padding: 0 4px; height: 18px; align-items: center; }
 [data-style="tokamak"] .elisa .context .meta .k-form .label { font-weight: 400; color: var(--tk-a-muted); }
 [data-style="tokamak"] .elisa .context .lyrics .k-placeholder { color: var(--tk-a-muted); --icon-fg: var(--tk-a-muted); }
 [data-style="tokamak"] .elisa .context .lyrics .k-heading { font-size: 17px; font-weight: 650; }
 [data-style="tokamak"] .elisa .k-placeholder .k-heading { font-size: 17px; font-weight: 650; }
 [data-style="tokamak"] .elisa .k-placeholder .explanation { opacity: 1; color: var(--tk-a-muted); }
 [data-style="tokamak"] .elisa .playlist .k-placeholder { color: var(--tk-a-fg); --icon-fg: var(--tk-a-muted); }
-[data-style="tokamak"] .elisa .playlist .navbar { padding-left: 12px; }
 
 /* ============================================================================================================
    Spectacle
@@ -151,22 +165,25 @@
 [data-style="tokamak"] .spectacle-dialog .modes .k-button { height: 32px; justify-content: flex-start; padding: 0 12px; }
 [data-style="tokamak"] .spectacle-dialog .settings { gap: 4px; }
 [data-style="tokamak"] .spectacle-dialog .settings .k-check { height: 24px; margin-left: 0; }
-[data-style="tokamak"] .spectacle-dialog .settings > .row:first-of-type { margin-top: 4px; }
-[data-style="tokamak"] .spectacle-dialog .delay { height: 30px; width: 140px; padding-left: 10px; border-color: var(--tk-well-border); }
+/* the delay row ends on the last mode button's foot */
+[data-style="tokamak"] .spectacle-dialog .settings > .row:first-of-type { margin-top: 2px; }
+[data-style="tokamak"] .spectacle-dialog .delay { height: 32px; width: 140px; padding-left: 10px; border-color: var(--tk-well-border); }
+/* the button row: 12px around its buttons on every side, 8px between them */
 [data-style="tokamak"] .spectacle-dialog .settings > .row:last-child {
-  position: absolute; left: 0; right: 0; bottom: 0; height: 50px; padding: 0 12px; justify-content: flex-end; gap: 6px;
+  position: absolute; left: 0; right: 0; bottom: 0; height: 56px; padding: 0 12px; justify-content: flex-end; gap: 8px;
 }
-[data-style="tokamak"] .spectacle-dialog .settings > .row:last-child .k-button { height: 30px; padding: 0 12px; }
+[data-style="tokamak"] .spectacle-dialog .settings > .row:last-child .k-button { padding: 0 12px; }
 
 /* editor: the capture lies on a deeper well, the tool column is a quiet strip of tool buttons */
 [data-style="tokamak"] .spectacle-viewer .header { border-bottom-color: transparent; padding: 6px 8px; gap: 4px; }
 [data-style="tokamak"] .spectacle-viewer .header .k-separator.v { margin: 6px 4px; background: var(--tk-divider); }
-[data-style="tokamak"] .spectacle-viewer .tools { padding: 8px 6px; gap: 4px; border-right-color: var(--tk-divider); background: transparent; }
-[data-style="tokamak"] .spectacle-viewer .tools .k-toolbutton { width: 34px; height: 34px; }
+/* the tool column's buttons are the header's: 32px, 4px apart, the column under the first header button */
+[data-style="tokamak"] .spectacle-viewer .tools { padding: 8px; gap: 4px; border-right-color: var(--tk-divider); background: transparent; }
+[data-style="tokamak"] .spectacle-viewer .tools .k-toolbutton { width: 32px; height: 32px; }
 [data-style="tokamak"] .spectacle-viewer .canvas { background: var(--tk-well); box-shadow: var(--tk-well-shadow); }
 [data-style="tokamak"] .spectacle-viewer .capture { box-shadow: 0 0 0 1px rgb(0 0 0 / .08), 0 10px 30px rgb(10 16 28 / .22); }
 [data-style="tokamak"] .spectacle-viewer .footer { border-top-color: transparent; padding: 6px 12px; gap: 8px; }
-[data-style="tokamak"] .spectacle-viewer .footer .k-separator.v { margin: 6px 4px; background: var(--tk-divider); }
+[data-style="tokamak"] .spectacle-viewer .footer .k-separator.v { margin: 6px 0; background: var(--tk-divider); }
 [data-style="tokamak"] .spectacle-viewer .k-spinbox { border-color: var(--tk-well-border); }
 [data-style="tokamak"] .spectacle-viewer .footer .num .grow { padding-right: 6px; }
 /* menu arrows keep a little room from their labels */
@@ -181,7 +198,8 @@
 [data-style="tokamak"] :is(.contacts, .mkcal) :is(.drawer, .plist, .page, .body) { background: transparent; }
 [data-style="tokamak"] .contacts { --mk-colsep: var(--tk-divider); }
 [data-style="tokamak"] .contacts .dhead { padding: 0 8px; }
-[data-style="tokamak"] .contacts .dhead .k-textfield { padding-left: 10px; gap: 6px; }
+/* its 16px icon centred on the rows' 22px icons, its text on their labels */
+[data-style="tokamak"] .contacts .dhead .k-textfield { padding-left: 12px; gap: 13px; }
 [data-style="tokamak"] .contacts .drawer::after { top: 0; }
 [data-style="tokamak"] .contacts .listcol::after { top: 0; }
 [data-style="tokamak"] .contacts .listcol .k-pageheader::after { display: none; }
@@ -195,22 +213,22 @@
 /* drawers: section labels, list rows, collection checks */
 [data-style="tokamak"] .contacts .drawer .k-delegate { margin: 0 8px; padding: 0 10px; height: 32px; gap: 10px; }
 [data-style="tokamak"] .contacts .drawer .head {
-  margin-top: 10px; height: 26px; --icon-fg: var(--tk-a-muted); color: var(--tk-a-muted);
+  margin-top: 8px; height: 26px; --icon-fg: var(--tk-a-muted); color: var(--tk-a-muted);
   font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase;
 }
-[data-style="tokamak"] .contacts .drawer .head k-icon { width: 16px; height: 16px; }
-[data-style="tokamak"] .mkcal .views { padding: 8px 0 0; gap: 4px; }
+[data-style="tokamak"] .mkcal .views { padding: 8px 0 0; gap: 2px; }
+/* the views' 16px icons centred on the calendars' 22px ones, so every label starts on one line */
+[data-style="tokamak"] .mkcal .views .item > k-icon { margin: 0 3px; }
 [data-style="tokamak"] .mkcal .item { margin: 0 8px; height: 32px; padding: 0 10px; gap: 10px; border-radius: var(--tk-r-item); }
 [data-style="tokamak"] .mkcal .item.checked { background: var(--tk-accent-fill); color: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
-[data-style="tokamak"] .mkcal .sep { margin: 10px 18px 4px; background: var(--tk-divider); }
+[data-style="tokamak"] .mkcal .sep { margin: 8px 18px; background: var(--tk-divider); }
 [data-style="tokamak"] .mkcal .foot { background: transparent; }
 [data-style="tokamak"] .mkcal .cols .item { gap: 10px; padding: 0 10px; }
-[data-style="tokamak"] .mkcal .cols .item + .item { margin-top: 4px; }
+[data-style="tokamak"] .mkcal .cols .item + .item { margin-top: 2px; }
 [data-style="tokamak"] .mkcal .cols .head {
-  margin-top: 6px; margin-bottom: 0; height: 28px; color: var(--tk-a-muted); --icon-fg: var(--tk-a-muted);
+  margin-top: 0; margin-bottom: 0; height: 28px; color: var(--tk-a-muted); --icon-fg: var(--tk-a-muted);
   font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase;
 }
-[data-style="tokamak"] .mkcal .cols .head > k-icon:first-child { width: 16px; height: 16px; }
 [data-style="tokamak"] .mkcal .cols .head .chev { --icon-fg: var(--tk-a-muted); margin-right: 0; }
 [data-style="tokamak"] .mkcal .cols .leaf { padding: 0 10px; }
 [data-style="tokamak"] .mkcal .cols .leaf > k-icon:first-child { margin-left: 0; }
@@ -219,17 +237,22 @@
 
 /* contact list: letters as section labels, rows with one rhythm */
 [data-style="tokamak"] .contacts .plist { padding-top: 4px; }
-[data-style="tokamak"] .contacts .plist .k-section-header { height: 30px; padding: 12px 14px 0; }
+/* letters, avatars and the column title on one line, 16px in */
+[data-style="tokamak"] .contacts .listcol .k-pageheader .title { padding-left: 16px; }
+[data-style="tokamak"] .contacts .plist .k-section-header { height: 30px; padding: 12px 16px 0; }
 [data-style="tokamak"] .contacts .plist .k-section-header > .label { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; color: var(--tk-a-muted); line-height: 16px; }
 [data-style="tokamak"] .contacts .plist .k-section-header::after { display: none; }
 [data-style="tokamak"] .contacts .person { height: 44px; margin: 2px 8px; padding: 0 8px; gap: 12px; border-radius: var(--tk-r-item); }
 [data-style="tokamak"] .contacts .name { font-size: 14px; }
 
 /* contact page: the hero on A (no grey band), form cards like every grouped card */
-[data-style="tokamak"] .contacts .hero { background: transparent; padding: 10px 6px 4px; }
-[data-style="tokamak"] .contacts .k-avatar.big { margin: 16px 20px 16px 16px; box-shadow: 0 6px 18px rgb(10 16 28 / .14); }
+/* the avatar starts on the cards' edge, the name and actions 24px after it */
+[data-style="tokamak"] .contacts .hero { background: transparent; padding: 24px 18px 8px; }
+[data-style="tokamak"] .contacts .hero-in { max-width: none; }
+[data-style="tokamak"] .contacts .k-avatar.big { margin: 0 24px 0 0; box-shadow: 0 6px 18px rgb(10 16 28 / .14); }
+[data-style="tokamak"] .contacts .hero-text { padding: 0; margin: 0; }
 [data-style="tokamak"] .contacts .hero-text .k-heading { font-size: 20px; font-weight: 650; }
-[data-style="tokamak"] .contacts .acts { gap: 4px; margin-left: -6px; }
+[data-style="tokamak"] .contacts .acts { gap: 4px; margin-left: -6px; margin-right: 4px; }
 [data-style="tokamak"] .contacts .k-formheader { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; padding-left: 2px; }
 [data-style="tokamak"] .contacts .k-formcard { background: var(--tk-well); }
 [data-style="tokamak"] .contacts .k-formdelegate .descr { color: var(--tk-a-muted); }
@@ -256,17 +279,29 @@
 [data-style="tokamak"] .mkcal .ev { margin: 0 4px; padding: 0 4px; gap: 6px; }
 [data-style="tokamak"] .mkcal .ev .dot, [data-style="tokamak"][data-scheme="dark"] .mkcal .ev .dot { width: 7px; height: 7px; background: rgb(var(--tk-ink) / .7); }
 [data-style="tokamak"] .mkcal .ev .tm { color: var(--tk-a-muted); font-size: 12px; }
-[data-style="tokamak"] .mkcal .dhead { padding-left: 20px; }
+/* the drawer title starts where its rows' icons do */
+[data-style="tokamak"] .mkcal .dhead { padding-left: 18px; }
+/* page header: 32px tool buttons, 4px apart */
+[data-style="tokamak"] :is(.contacts, .mkcal) :is(.k-pageheader, .acts) .k-toolbutton { height: 32px; }
+[data-style="tokamak"] :is(.contacts, .mkcal) :is(.k-pageheader, .acts) .k-toolbutton.icon-only { width: 32px; }
+[data-style="tokamak"] .mkcal .page .k-pageheader .k-toolbutton + .k-toolbutton { margin-left: 4px; }
 
 /* ============================================================================================================
    KTorrent
    ============================================================================================================ */
 [data-style="tokamak"] .kt .tools { border-bottom-color: transparent; }
 [data-style="tokamak"] .kt .sep { background: var(--tk-divider); margin: 8px 4px; }
+/* (a cut tab keeps 2px of margin of its own: as much room before the separator as after it) */
+[data-style="tokamak"] .kt [data-select] + .sep { margin-left: 2px; }
+/* the tool bar and the tool views' tab bar: their first tab 8px from the window edge, like the last button */
+[data-style="tokamak"] .kt .tools .k-toolbar { padding: 0 8px 0 6px; }
 [data-style="tokamak"] .kt .k-toolbutton.off { color: var(--tk-a-muted); opacity: .7; }
 /* group tree: a side bar of rows with quiet branch lines */
 [data-style="tokamak"] .kt .groups { border-right-color: var(--tk-divider); padding: 6px 0 0; --line: var(--tk-divider); }
-[data-style="tokamak"] .kt .groups .g { height: 28px; margin: 0 6px 0 4px; border-radius: var(--tk-r-item); }
+/* rows 2px apart so their highlights never touch; the branch lines run on through the gaps */
+[data-style="tokamak"] .kt .groups .g { height: 28px; margin: 0 4px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .kt .groups .g + .g { margin-top: 2px; }
+[data-style="tokamak"] .kt .groups .k-branch { margin: -1px 0; }
 [data-style="tokamak"] .kt .groups .g > k-icon { margin: 0 8px 0 6px; }
 [data-style="tokamak"] .kt .groups .g:first-child { font-weight: 600; }
 /* group switcher: a strip of frost with the current group cut from the view */
@@ -282,7 +317,7 @@
 [data-style="tokamak"] .kt .hscroll { border-top-color: transparent; }
 [data-style="tokamak"] .kt .hscroll .handle { height: 6px; top: calc(50% - 3px); border: 0; background: rgb(var(--tk-ink) / .22); }
 /* tool view tabs and the status bar: one frost footer */
-[data-style="tokamak"] .kt .tabs { padding: 0 8px; gap: 2px; }
+[data-style="tokamak"] .kt .tabs { padding: 0 8px 0 6px; gap: 2px; }
 [data-style="tokamak"] .kt .k-statusbar { border-top-color: transparent; color: var(--tk-a-muted); font-size: 12px; min-height: 28px; gap: 22px; }
 
 /* ============================================================================================================
@@ -303,6 +338,10 @@
 [data-style="tokamak"] .kdenlive .docks { gap: 0; }
 [data-style="tokamak"] .kdenlive :is(.top, .bottom) > .dock + .dock { border-left: 1px solid var(--tk-divider); }
 [data-style="tokamak"] .kdenlive .dtabs .k-tab { font-size: 12.5px; padding: 0 12px; }
+/* the current dock tab keeps 6px from its dock's edge instead of running into it */
+[data-style="tokamak"] .kdenlive .dtabs { padding-left: 6px; }
+/* the workspace switcher 8px from the window edge, like the tool bar's handle */
+[data-style="tokamak"] .kdenlive .switcher { right: 8px; }
 /* the tab scroll arrows sit on their own frost over tabs that run under them */
 [data-style="tokamak"] .kdenlive .dtabs .tscroll {
   background: linear-gradient(90deg, transparent, var(--tk-b-strong) 14px); padding-left: 16px; color: var(--tk-a-muted); z-index: 1;
@@ -364,34 +403,35 @@
    Plasma Studio: welcome
    ============================================================================================================ */
 [data-style="tokamak"] .ps .welcome { background: transparent; }
-[data-style="tokamak"] .ps .rail { background: transparent; padding: 22px 8px 16px; }
+[data-style="tokamak"] .ps .rail { background: transparent; padding: 22px 8px 8px; }
 [data-style="tokamak"] .ps .rail::after { background: var(--tk-divider); }
 [data-style="tokamak"] .ps .rail .brand { margin: 0 0 22px 10px; }
 [data-style="tokamak"] .ps .rail .brand .name { font-weight: 650; }
 [data-style="tokamak"] .ps .rail .brand .ver { color: var(--tk-a-muted); }
 /* rail entries: the same list rows as every side bar */
-[data-style="tokamak"] .ps .rail .ri { height: 36px; padding: 0; align-items: center; }
+[data-style="tokamak"] .ps .rail .ri { height: 34px; padding: 0; align-items: center; }
 [data-style="tokamak"] .ps .rail .ri > span { height: 32px; margin: 0; padding: 0 10px; gap: 10px; border-radius: var(--tk-r-item); }
 /* section labels over the two galleries; Open… and the search stay on their rows */
-[data-style="tokamak"] .ps .page { padding: 30px 40px; }
+[data-style="tokamak"] .ps .welcome .page { padding: 32px 40px; }
 [data-style="tokamak"] .ps .page .titlerow { align-items: center; }
 [data-style="tokamak"] .ps .page .titlerow h1,
 [data-style="tokamak"] .ps .recent .head h2 {
   font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); line-height: 16px;
 }
-[data-style="tokamak"] .ps .page .k-button { height: 30px; padding: 0 12px 0 10px; gap: 6px; }
+[data-style="tokamak"] .ps .page .k-button { padding: 0 12px 0 10px; gap: 6px; }
 /* cards: grouped cards (A-well), their pictures on A */
 [data-style="tokamak"] .ps .wcard { background: var(--tk-well); color: var(--tk-a-fg); border-color: var(--tk-well-border); border-radius: var(--tk-r-card); box-shadow: var(--tk-well-shadow); --fg-inactive: var(--tk-a-muted); }
-[data-style="tokamak"] .ps .templates { margin-top: 12px; gap: 10px; }
+[data-style="tokamak"] .ps .templates { margin-top: 12px; gap: 12px; }
 [data-style="tokamak"] .ps .templates .art { background: var(--tk-a); border-bottom-color: var(--tk-well-border); }
-[data-style="tokamak"] .ps .templates .texts { padding: 9px 10px 10px; }
+[data-style="tokamak"] .ps .templates .texts { padding: 10px 12px 12px; }
 [data-style="tokamak"] .ps .templates .tname { font-weight: 600; }
 [data-style="tokamak"] .ps .templates .tline { color: var(--tk-a-muted); }
-[data-style="tokamak"] .ps .dropzone { margin-top: 14px; height: 56px; color: var(--tk-a-muted); --icon-fg: var(--tk-a-muted); }
+[data-style="tokamak"] .ps .dropzone { margin-top: 12px; height: 56px; color: var(--tk-a-muted); --icon-fg: var(--tk-a-muted); }
 [data-style="tokamak"] .ps .dropzone svg.dash rect { stroke: rgb(var(--tk-ink) / .22); rx: 8px; }
-[data-style="tokamak"] .ps .recent { margin-top: 30px; }
-[data-style="tokamak"] .ps .recent .head { height: 32px; }
-[data-style="tokamak"] .ps .recent .head .k-textfield { height: 30px; }
+/* both galleries: a 32px row (label, then its buttons), 12px to the cards */
+[data-style="tokamak"] .ps .recent { margin-top: 32px; }
+[data-style="tokamak"] .ps .recent .head { height: 32px; align-items: center; }
+[data-style="tokamak"] .ps .recent .head .k-textfield { height: 32px; padding-left: 10px; gap: 6px; }
 [data-style="tokamak"] .ps .recent .head .k-textfield k-icon { --icon-fg: var(--tk-a-muted); color: var(--tk-a-muted); }
 [data-style="tokamak"] .ps .recent .grid { margin-top: 12px; }
 [data-style="tokamak"] .ps .recent .pic { background: var(--tk-a); border-radius: 7px 7px 0 0; border-bottom: 1px solid var(--tk-well-border); }
@@ -399,13 +439,9 @@
 [data-style="tokamak"] .ps .recent .rdir { color: var(--tk-a-muted); opacity: .8; }
 [data-style="tokamak"] .ps .pill { background: color-mix(in srgb, var(--tk-a), var(--view-foreground-neutral) 10%); border-color: color-mix(in srgb, var(--view-foreground-neutral) 40%, transparent); }
 /* the grid / list switch is a selector: a little strip of frost, the current view cut from A */
-[data-style="tokamak"] .ps .joined { background: transparent; border: 0; box-shadow: none; padding: 0 8px; height: 30px; gap: 4px; }
+[data-style="tokamak"] .ps .joined { background: transparent; border: 0; box-shadow: none; padding: 0 4px; height: 32px; gap: 4px; }
 [data-style="tokamak"] .ps .joined > span { width: 32px; padding: 0; }
 [data-style="tokamak"] .ps .joined > span.on::before { display: none; }
-/* (the row is a little taller than the switch, so the switch's strip stops above the cards and its current
-   view reaches down into their A) */
-[data-style="tokamak"] .ps .recent .head { height: 46px; align-items: flex-start; margin-bottom: -14px; }
-[data-style="tokamak"] .ps .recent .head h2 { line-height: 30px; }
 
 /* ============================================================================================================
    Plasma Studio: editor
@@ -417,6 +453,20 @@
   --ps-scroll-line: transparent;
 }
 [data-style="tokamak"] .ps .ed .hdr { border-bottom-color: transparent; }
+/* the header and footer items above the notches (apps.css: --tk-notch-z 3) */
+[data-style="tokamak"] .ps .ed > .hdr ~ :is(.it, .ic):not(.desk ~ *),
+[data-style="tokamak"] .ps .ed > .ftr ~ :is(.it, .ic) { z-index: 4; }
+/* the dock tabs' boxes (their glaze and the current one's notch) keep 10px around their labels */
+[data-style="tokamak"] .ps .ed > .ftr ~ .it[data-select] { padding: 0 10px; margin-left: -10px; }
+/* header: 17px from both window edges; as much room on each side of a divider */
+[data-style="tokamak"] .ps .ed :is(.ic:has(> k-icon[name="configure"]), .ic:has(> k-icon[name="help-contents"]), .hdiv[style*="left:1351px"]) { translate: -3px 0; }
+[data-style="tokamak"] .ps .ed .hdiv[style*="left:276px"] { translate: 1px 0; }
+[data-style="tokamak"] .ps .ed .hchecked { translate: 1px 0; }
+/* footer: its dock tabs and status 17px from the window edges too */
+[data-style="tokamak"] .ps .ed .ftr ~ .it[data-select][style*="left:13px"],
+[data-style="tokamak"] .ps .ed .ftr ~ .it[data-select][style*="left:88px"],
+[data-style="tokamak"] .ps .ed .ftr ~ .it[data-select][style*="left:202px"] { translate: 4px 0; }
+[data-style="tokamak"] .ps .ed .ftr ~ :is(.it.status, .gdot, .it[data-select][style*="left:1360px"]) { translate: -6px 0; }
 /* the current view (Preview) is a selector, cut from A into the header (kit.js); the other checked buttons (the
    handle mode, Snapping, Rulers, Snap) are set in accent, like every checked tool button */
 [data-style="tokamak"] .ps .ed .hchecked { background: transparent; border: 0; }
