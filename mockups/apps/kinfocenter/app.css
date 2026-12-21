@@ -1,6 +1,6 @@
 /* Info Center: the same shell as System Settings (kinfocenter runs systemsettings' sidebar UI),
  * so it reuses systemsettings/app.css and adds its own KCMs. */
-@import url(../systemsettings/app.css?v=1797851831);
+@import url(../systemsettings/app.css?v=1797852760);
 
 /* ---- About this System (kinfocenter/kcms/about-distro) -------------------------------------- */
 .ss .about { padding: var(--k-grid-unit) var(--k-grid-unit) 0; display: flex; flex-direction: column; align-items: center; gap: var(--k-large-spacing); }

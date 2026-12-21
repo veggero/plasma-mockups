@@ -36,6 +36,8 @@
 [data-style="tokamak"] .tk-glaze.set::before { background: radial-gradient(150px circle at var(--mx) var(--my), rgb(255 255 255 / .42) 0%, rgb(255 255 255 / .12) 50%, rgb(255 255 255 / 0) 100%); }
 [data-style="tokamak"] .tk-glaze.set::after { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%); }
 [data-style="tokamak"] .tk-glaze.down, [data-style="tokamak"] .tk-down { transform: scale(.99); }
+/* (while kit.js measures a thing's hover look, nothing animates) */
+html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { transition: none !important; }
 [data-style="tokamak"] .tk-down { transition: transform 140ms cubic-bezier(.22, 1, .36, 1); }
 
 /* ---- Selectable things: items and delegates (accent) ---------------------------------------------------- */
@@ -52,6 +54,10 @@
 [data-style="tokamak"] :is(.k-item, .k-delegate).selected.hover { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%), var(--tk-accent-fill); }
 /* the current item without the selection (keyboard focus): a quiet accent ring */
 [data-style="tokamak"] .k-item.current:not(.selected) { box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55); background: hsl(var(--tk-hue) 82% 58% / .06); }
+
+/* ---- Lists: adjacent items keep 2px between them, so their highlights (hover, selection, focus, press) never
+        touch. (!important: a page's own item margins set the inline inset, never this.) */
+[data-style="tokamak"] :is(.k-item, .k-delegate, .k-menuitem, .k-formdelegate):not(.head) + :is(.k-item, .k-delegate, .k-menuitem, .k-formdelegate) { margin-top: 2px !important; }
 
 /* ---- Form delegates (Kirigami Addons): actions, neutral glaze ------------------------------------------------ */
 [data-style="tokamak"] .k-formdelegate.hover { background: var(--tk-glaze-fill-n); }

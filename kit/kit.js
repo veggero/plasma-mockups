@@ -580,7 +580,8 @@ function tokamakGlaze() {
   // materials.html's D: accent on what selects or toggles, neutral ink on one-shot actions, white on what is set
   const ACCENT = ".k-item, .k-delegate, .p-listitem, .tk-sel, .k-navtab, .k-check, .k-radio, .k-switch, [data-highlight]";
   const SET = ".selected, .default, .checked, .on, [data-highlight='selected']";
-  const SKIP = ".tk-sel-on, .disabled, [disabled], .k-window, p-panel, .p-panel, html, body";
+  // D is for buttons, items, menu items and tabs; scroll bars, sliders and fields (A-well) don't glaze
+  const SKIP = ".tk-sel-on, .disabled, [disabled], .k-window, p-panel, .p-panel, html, body, .k-scrollbar, [class*=scrollbar], .k-slider, [class*=slider], .k-textfield, .k-spinbox, .k-progress";
   const INK = ["--tk-hue", "--tk-rim-hi", "--tk-rim-mid", "--tk-rim-lo", "--tk-fill-hi", "--tk-fill-lo", "--tk-press-hi", "--tk-press-lo"];
   // [data-highlight] marks a highlight drawn with .hover that isn't the pointer (Plasma's current item): it stays
   const statics = [...document.querySelectorAll(".hover:not([data-highlight])")];
@@ -599,13 +600,38 @@ function tokamakGlaze() {
     g = document.createElement("div");
     const cs = getComputedStyle(el);
     g.className = "tk-glaze" + (el.matches(SET) ? " set" : el.matches(ACCENT) ? "" : " neutral");
-    // the rounded shape is often drawn by a child or a pseudo-element: never square, at least an item's 8px
-    const pr = el => ["", "::before", "::after"].map(ps => parseFloat(getComputedStyle(el, ps || null).borderTopLeftRadius) || 0);
-    const rad = Math.max(...pr(el), ...[...el.children].filter(c => Math.abs(c.offsetWidth - el.offsetWidth) < 4).flatMap(pr));
-    g.style.borderRadius = rad >= 1 ? (cs.borderRadius !== "0px" && parseFloat(cs.borderTopLeftRadius) >= 1 ? cs.borderRadius : rad + "px") : "var(--tk-r-item, 8px)";
+    g.shape = shapeOf(el);
+    g.style.borderRadius = g.shape.radius;
     for (const p of INK) g.style.setProperty(p, cs.getPropertyValue(p));
     layer.appendChild(g); lit.set(el, g);
     return g;
+  };
+  // the box the thing's own hover look is painted in (itself, or a ::before/::after with its insets and corners),
+  // so the glaze, the hover, the selection and the press all have one shape
+  const paint = cs => cs.backgroundImage + cs.backgroundColor + cs.boxShadow + cs.content;
+  const shapeOf = el => {
+    html.classList.add("tk-measuring");
+    const pseudo = ["::before", "::after"], had = el.classList.contains("hover");
+    el.classList.remove("hover");
+    const off = [el, ...pseudo].map(ps => paint(getComputedStyle(...(ps === el ? [el] : [el, ps]))));
+    el.classList.add("hover");
+    const on = [el, ...pseudo].map(ps => getComputedStyle(...(ps === el ? [el] : [el, ps])));
+    let shape = null;
+    for (const i of [1, 0, 2]) {
+      const cs = on[i];
+      if (paint(cs) === off[i] || (i && (cs.content === "none" || !/absolute|fixed/.test(cs.position)))) continue;
+      const er = el.getBoundingClientRect(), ecs = on[0];
+      shape = i ? { dx: parseFloat(ecs.borderLeftWidth) + (parseFloat(cs.left) || 0), dy: parseFloat(ecs.borderTopWidth) + (parseFloat(cs.top) || 0),
+                    w: parseFloat(cs.width) + parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight), h: parseFloat(cs.height) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom), radius: cs.borderRadius }
+                : { radius: cs.borderRadius };
+      if (i && !(shape.w > 0 && shape.h > 0)) { shape = { radius: cs.borderRadius }; }
+      break;
+    }
+    if (!had) el.classList.remove("hover");
+    html.classList.remove("tk-measuring");
+    shape ??= { radius: getComputedStyle(el).borderRadius };
+    if (!(parseFloat(shape.radius) >= 1)) shape.radius = "var(--tk-r-item, 8px)";
+    return shape;
   };
   const unlight = el => { const g = lit.get(el); lit.delete(el); if (!g) return; g.style.setProperty("--prox-rim", 0); g.style.setProperty("--prox-fill", 0); setTimeout(() => g.remove(), 160); };
   let live = false, items = [], hovered = null, pt = null, raf = 0, idle = 0;
@@ -642,10 +668,11 @@ function tokamakGlaze() {
       // only what can be seen there: not under a menu, not scrolled out of its view
       const seen = el === hot || (d < R && el.contains(document.elementFromPoint(Math.max(r.left + 1, Math.min(cx, r.right - 1)), Math.max(r.top + 1, Math.min(cy, r.bottom - 1)))));
       if (d >= R || !seen) { if (lit.has(el)) unlight(el); continue; }
-      const g = glaze(el), p = d === 0 ? 1 : Math.pow(1 - d / R, 1.8);
-      Object.assign(g.style, { left: r.left - lr.left + "px", top: r.top - lr.top + "px", width: r.width + "px", height: r.height + "px" });
-      g.style.setProperty("--mx", (x - r.left).toFixed(1) + "px");
-      g.style.setProperty("--my", (y - r.top).toFixed(1) + "px");
+      const g = glaze(el), p = d === 0 ? 1 : Math.pow(1 - d / R, 1.8), sh = g.shape;
+      const b = sh.w ? { l: r.left + sh.dx, t: r.top + sh.dy, w: sh.w, h: sh.h } : { l: r.left, t: r.top, w: r.width, h: r.height };
+      Object.assign(g.style, { left: b.l - lr.left + "px", top: b.t - lr.top + "px", width: b.w + "px", height: b.h + "px" });
+      g.style.setProperty("--mx", (x - b.l).toFixed(1) + "px");
+      g.style.setProperty("--my", (y - b.t).toFixed(1) + "px");
       g.style.setProperty("--prox-rim", d === 0 ? 1 : (p * .55).toFixed(3));
       g.style.setProperty("--prox-fill", d === 0 ? 1 : (p * .14).toFixed(3));
       g.classList.toggle("down", el.classList.contains("tk-down"));
