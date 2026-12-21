@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 5 2 L 2 4 L 5 6 L 5 2 z M 7 2 L 7 6 L 10 4 L 7 2 z M 2 5 L 2 7 L 2 13 L 2 14 L 3 14 L 3 13 L 7 13 L 7 7 L 3 7 L 3 5 L 2 5 z M 9 5 L 9 7 L 9 13 L 9 14 L 10 14 L 10 13 L 14 13 L 14 7 L 10 7 L 10 5 L 9 5 z M 3 8 L 6 8 L 6 12 L 3 12 L 3 8 z M 10 8 L 13 8 L 13 12 L 10 12 L 10 8 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g stroke="currentColor">
+  <path class="ColorScheme-Highlight" d="m9.885.5067c-.21261 0-.38496.16805-.38496.37534v3.2348c0 .21532.17903.38988.39987.38988" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="m1.115.5067c.21261 0 .38496.16805.38496.37534v3.2348c0 .21532-.17903.38988-.39987.38988" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="m9.5 2.5067h-7.2789" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="m2.8332 8.5h2.0012c.91984 0 1.6655.70413 1.6655 1.5727v1.8548c0 .86859-.74567 1.5727-1.6655 1.5727h-1.669c-.91983 0-1.6655-.70413-1.6655-1.5727v-5.7494m0 9.566v-1.2439" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="m10.833 7.4998h2.0012c.91984 0 1.6655.70413 1.6655 1.5727v2.8548c0 .86859-.74567 1.5727-1.6655 1.5727h-1.669c-.91983 0-1.6655-.70413-1.6655-1.5727v-5.7494m0 9.566v-1.2439" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ </g>
 </svg>

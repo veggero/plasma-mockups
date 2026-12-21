@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-    <defs id="defs3051">
-        <style type="text/css" id="current-color-scheme">
-            .ColorScheme-Text {
-            color:#232629;
-            }
-        </style>
-    </defs>
-  <path
-      style="fill:currentColor;fill-opacity:1;stroke:none"
-      d="M 11 3 C 6.5876444 3 3 6.5876444 3 11 C 3 15.412356 6.5876444 19 11 19 C 15.412356 19 19 15.412356 19 11 C 19 6.5876444 15.412356 3 11 3 z M 11 4 C 14.871916 4 18 7.1280844 18 11 C 18 14.871916 14.871916 18 11 18 C 7.1280844 18 4 14.871916 4 11 C 4 7.1280844 7.1280844 4 11 4 z M 9.484375 6 A 0.50005 0.50005 0 0 0 9.0839844 6.2226562 L 7.0839844 9.2226562 A 0.50005 0.50005 0 1 0 7.9160156 9.7773438 L 9 8.1523438 L 9 14 A 0.50005 0.50005 0 1 0 10 14 L 10 6.5 A 0.50005 0.50005 0 0 0 9.484375 6 z M 12.492188 7.4921875 A 0.50005 0.50005 0 0 0 12 8 L 12 15.5 A 0.50005 0.50005 0 0 0 12.916016 15.777344 L 14.916016 12.777344 A 0.50005 0.50005 0 1 0 14.083984 12.222656 L 13 13.847656 L 13 8 A 0.50005 0.50005 0 0 0 12.492188 7.4921875 z "
-      class="ColorScheme-Text" />
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" transform="translate(-3.5)" d="m11 2.5v5.5a2.5 2.5 135 01-2.5 2.5h-3.2779a1.1481 1.1481 112.87 00-.82221 1.9494l8.0109 8.2198a2.2192 2.2192 0 003.1786 0l8.0109-8.2198a1.1481 1.1481 67.131 00-.82221-1.9494h-3.2779a2.5 2.5 45 01-2.5-2.5v-5.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <g class="ColorScheme-Text" fill="none" opacity=".6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <path transform="translate(-3.5)" d="m13 1v7a4.5 4.5 135 01-4.5 4.5h-.5m12 0h-.5a4.5 4.5 45 01-4.5-4.5v-7" stroke="currentColor" class="ColorScheme-Text"/>
+  <path transform="translate(-3.5,2)" d="m15 6c0 3.2473-2.3812 5.9384-5.4928 6.4224m9.012.0041c-3.1245-.47294-5.5192-3.1701-5.5192-6.4265v-.1" opacity=".6" stroke="currentColor" class="ColorScheme-Text"/>
+  <path transform="translate(-3.5,4)" d="m17 4c-.02222 4.0105-2.8029 7.3605-6.5336 8.2616m6.9748-.03363c-3.7045-.95579-6.4412-4.3196-6.4412-8.3227v-.0052786" opacity=".4" stroke="currentColor" class="ColorScheme-Text"/>
+ </g>
 </svg>

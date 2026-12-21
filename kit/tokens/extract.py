@@ -8,7 +8,7 @@ Reads (paths under ~/kde/src unless noted):
   breeze/kdecoration/breeze.h                window decoration metrics
   breeze/colors/Breeze{Light,Dark}.colors    color schemes
   plasma-desktop/layout-templates/org.kde.plasma.desktop.defaultPanel/contents/layout.js   panel thickness
-  ~/kde/work/ken-places/install/share/icons/breeze   icon index (what exists at which size)
+  ~/kde/work/mockups-icons/breeze            icon index (what exists at which size; tools/merge-icons.py)
 
 Writes kit/tokens/generated.css and kit/tokens/icon-index.json. Never edit those by hand:
 put design changes in kit/tokens/overrides.css.
@@ -23,7 +23,7 @@ import re
 from pathlib import Path
 
 SRC = Path.home() / "kde/src"
-ICONS = Path.home() / "kde/work/ken-places/install/share/icons/breeze"   # Breeze master with Ken Vermette's places icons (breeze-icons MR 297)
+ICONS = Path.home() / "kde/work/mockups-icons/breeze"   # built by tools/merge-icons.py: Breeze + Ken's places + Nuno-style symbolic icons
 # Ocean icon pack (VDG, ocean-design repo), used by ?style=ocean; served as assets/icons/ocean.
 OCEAN_ICONS = Path.home() / "kde/ocean-src/ocean-design/Icon Pack/Ocean"
 OUT = Path(__file__).resolve().parent

@@ -1,14 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-    style="fill:currentColor;fill-opacity:1;stroke:none" 
-    d="M 9 3 L 9 4 L 9 8 L 7.109375 8 L 5.9550781 8 L 2 14.849609 L 2 16.310547 L 2 19 L 6 19 L 16 19 L 20 19 L 20 16.310547 L 20 14.849609 L 16.044922 8 L 16 8 L 13 8 L 13 4 L 13 3 L 9 3 z M 10 4 L 12 4 L 12 11 L 13 11 L 13 9 L 15.46875 9 L 18.933594 15 L 16 15 L 15 17 L 7 17 L 6 15 L 3.0664062 15 L 6.53125 9 L 9 9 L 9 11 L 10 11 L 10 4 z M 6.7578125 10.34375 L 6.0507812 11.050781 L 11 16 L 15.949219 11.050781 L 15.242188 10.34375 L 11 14.585938 L 6.7578125 10.34375 z "
-    class="ColorScheme-Text"
-    />  
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g class="ColorScheme-Text" transform="matrix(1.2262 0 0 1.3558 -34.317 -10.25)" style="stroke-width:.77555">
+  <g style="stroke-width:.77555">
+   <path class="ColorScheme-Text" transform="translate(-1.2609e-6)" d="m31.664 12.131 3.8e-5 2.1206m10.609.06087-.000234-3.6152c-3.8e-5-.69773-.5653-1.2635-1.263-1.2643l-8.4291-.00865c-.50816-.0005188-.92274.40679-.93121.91488-.0057.37975.18933.73435.51303.93299l4.1615 2.5639c.39507.24337.89403.2414 1.2872-.0051l3.9858-2.499" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.77555" stroke="currentColor"/>
+  </g>
+ </g>
+ <path transform="matrix(.83984 0 0 .8399 -1.5996 -4.5686)" d="m2.5 19.264v5.8145a2.4219 2.4219 45 002.4219 2.4219h20.161a2.4219 2.4219 135 002.4219-2.4219v-5.6371a1.5 1.5 45 00-1.5-1.5h-2a3.6695 3.6695 145.73 00-3.4149 2.3266 2.0845 2.0845 147.96 01-1.9897 1.2453h-7.1953a2.2017 2.2017 34.266 01-2.049-1.3959 3.5516 3.5516 32.96 00-3.3557-2.1759h-1.7761a.88964.88964 62.703 01-.72512-1.4051l2.0013-2.8154m19.302.10075 2.0515 2.6882" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.1907" stroke="currentColor" class="ColorScheme-Text"/>
 </svg>

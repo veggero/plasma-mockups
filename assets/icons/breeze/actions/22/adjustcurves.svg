@@ -1,19 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-    style="fill:currentColor;fill-opacity:1;stroke:none" 
-	d="M 4 3 L 4 9 L 4 10 L 4 13.460938 L 4 14.875 L 4 15 L 4 16 L 4 17 L 3 17 L 3 18 L 4 18 L 4 19 L 5 19 L 5 18 L 18.292969 18 L 19 18 L 19 17.292969 L 19 17 L 18.707031 17 L 17.292969 17 L 5 17 L 5 15.431641 L 5 15.423828 L 5 15 L 5 13.875 L 8.9980469 9.8769531 L 11.121094 12 L 11.126953 11.996094 L 11.130859 12 L 19 4.125 L 19 3 L 18.710938 3 C 18.718138 2.987638 11.126953 10.589844 11.126953 10.589844 L 9 8.4648438 L 8.9980469 8.4667969 L 8.9960938 8.4648438 L 5 12.460938 L 5 12.423828 L 5 11.423828 L 5 11 L 5 10 L 5 9 L 5 6 L 5 5.9921875 L 5 5 L 5 3 L 4 3 z "
-	class="ColorScheme-Text"
-    />
- <path 
-    style="fill:currentColor;fill-opacity:0.5;stroke:none" 
-	d="M 19 4.125 L 11.130859 12 L 11.126953 11.996094 L 11.121094 12 L 8.9980469 9.8769531 L 5 13.875 L 5 17 L 19 17 L 19 4.125 z "
-       class="ColorScheme-Text"
-    />
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="m1.5 2.4092v18.105" stroke="currentColor" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997"/>
+ <path class="ColorScheme-Text" transform="matrix(.94092 0 0 .94092 -3.4644 -4.4938)" d="m10.53 17.881.89604-1.0879c.84694-1.0283 2.3295-1.2598 3.4496-.53859l.84554.54442c1.012.65158 2.3671.20608 2.795-.91887l1.1717-3.0801c.48887-1.2851 1.4408-2.3355 2.6617-2.9494" stroke="currentColor" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.0628"/>
+ <path class="ColorScheme-Text" transform="matrix(.9877 0 0 .94092 -4.2857 -4.4938)" d="m7.5694 21.476 2.5265-.08164 1.3606-2.0091-.59346-1.5041.56324-1.0879c.84694-1.0283 2.3295-1.2598 3.4496-.53859l.84554.54442c1.012.65158 2.3671.20608 2.795-.91887l1.1717-3.0801c.46406-1.2199 2.2433-4.161 2.486-2.8424.19858 1.0792 2.114 1.965 3.426 1.1943l-.1001 14.348-18 1e-4.069435-4.0237" fill="currentColor" style="opacity:.2"/>
+ <path class="ColorScheme-Text" d="m21.567 19.5h-21.134" stroke="currentColor" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997"/>
+ <g transform="translate(-28.079 -26.716)">
+  <path class="ColorScheme-Text" d="m35.109 40.463c0 .95482-.67448 1.7767-1.611 1.9629s-1.8741-.31491-2.2395-1.197-.05676-1.8995.73714-2.43c.79391-.53047 1.852-.42626 2.5272.2489" stroke="currentColor" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round"/>
+ </g>
+ <g transform="translate(-13.293 -35.893)">
+  <path class="ColorScheme-Text" d="m34.793 40.463c0 .95482-.67448 1.7767-1.611 1.9629s-1.8741-.31491-2.2395-1.197-.05676-1.8995.73714-2.43c.79391-.53047 1.852-.42626 2.5272.2489" stroke="currentColor" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round"/>
+ </g>
 </svg>

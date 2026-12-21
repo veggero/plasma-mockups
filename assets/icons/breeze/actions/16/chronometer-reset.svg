@@ -1,6 +1,15 @@
-<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<style type="text/css" id="current-color-scheme"> .ColorScheme-Text { color:#232629; } </style>
-</defs>
-<path d="m8 2a6 6 0 0 0-5.9082031 5h1.0234375a5 5 0 0 1 4.8847656-4 5 5 0 0 1 4.564453 3h-3.564453v1h3.896484 0.103516 0.914062 0.085938v-5h-1v2.6894531a6 6 0 0 0-5-2.6894531zm-6 7v5h1v-2.699219a6 6 0 0 0 5 2.699219 6 6 0 0 0 5.908203-5h-1.023437a5 5 0 0 1-4.884766 4 5 5 0 0 1-4.5546875-3h3.5546875v-1h-3.8847656-0.1152344-0.9082031-0.0917969z" class="ColorScheme-Text" fill="currentColor"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M 2.6010205,6.5 C 3.42041013,2.4858269175 8.379028196749998,1.1799020075000008 11.091338781100003,4.017341599243752" stroke="currentColor" class="ColorScheme-Text"/>
+  <path d="M 12.5,5.6 V 3.1" stroke="currentColor" class="ColorScheme-Text"/>
+  <g transform="rotate(180 7.5 7.5)">
+   <path d="M 2.6010205,6.5 C 3.42041013,2.4858269175 8.379028196749998,1.1799020075000008 11.091338781100003,4.017341599243752" stroke="currentColor" class="ColorScheme-Text"/>
+   <path d="M 12.5,5.6 V 3.1" stroke="currentColor" class="ColorScheme-Text"/>
+   <path d="M 12.5,5.6 11.091339,4.0173416" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+  <path d="M 12.5,5.6 11.091339,4.0173416" stroke="currentColor" class="ColorScheme-Text"/>
+ </g>
 </svg>

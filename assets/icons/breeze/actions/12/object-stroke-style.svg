@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-     style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="m1 1v2h10v-2zm0 3v2h2v-2zm4 0v2h2v-2zm4 0v2h2v-2zm-8 3v1h10v-1zm0 2v1h1v-1zm2 0v1h1v-1zm2 0v1h1v-1zm3 0v1h1v-1zm2 0v1h1v-1z"
-     class="ColorScheme-Text"
-       />
+<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g transform="scale(0.75)" stroke-width="1.333">
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" transform="translate(0,1)">
+   <path d="M 2,2 H 13.5" stroke-width="2.667" stroke="currentColor" class="ColorScheme-Text"/>
+   <path d="M 2,7 H 13.5" stroke-width="2.667" stroke-dasharray="2, 3" stroke="currentColor" class="ColorScheme-Text"/>
+   <path d="M 1.5,10.5 H 13.9" stroke="currentColor" class="ColorScheme-Text"/>
+   <path d="M 1.4997309,13.5 H 13.893058" stroke-dasharray="0, 2" stroke="currentColor" class="ColorScheme-Text" style="stroke-width:1.333;stroke-dasharray:0.001, 2;stroke-dashoffset:0"/>
+  </g>
+ </g>
 </svg>

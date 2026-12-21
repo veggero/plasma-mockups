@@ -1,12 +1,16 @@
-<!DOCTYPE svg>
-<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-        <style type="text/css" id="current-color-scheme">
-            .ColorScheme-Text {
-                color:#232629;
-            }
-        </style>
-    </defs>
-    <path style="fill:currentColor; fill-opacity:0.5; stroke:none" d="M 4.70703 3 L 11 9.29297 L 11 3 L 4.70703 3 Z M 12 3 L 12 10 L 19 10 L 19 3 L 12 3 Z M 4 3.70703 L 4 10 L 10.293 10 L 4 3.70703 Z M 4 11 L 4 18 L 11 18 L 11 11 L 4 11 Z M 12.707 11 L 19 17.293 L 19 11 L 12.707 11 Z M 12 11.707 L 12 18 L 18.293 18 L 12 11.707 Z" class="ColorScheme-Text"/>
-    <path style="fill:currentColor; fill-opacity:1; stroke:none" d="M 19.293 19 L 3 2.70703 L 3 2 L 3.70703 2 L 20 18.293 L 20 19 L 19.293 19 Z" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <rect x="1" y="5" width="9" height="6" rx="1" ry="1" class="ColorScheme-Text" fill="currentColor" opacity=".2"/>
+ <rect x="1" y="12" width="9" height="6" rx="1" ry="1" class="ColorScheme-Text" fill="currentColor" opacity=".2"/>
+ <rect x="11" y="5" width="9" height="6" rx="1" ry="1" class="ColorScheme-Text" fill="currentColor" opacity=".2"/>
+ <rect x="11" y="12" width="9" height="6" rx="1" ry="1" class="ColorScheme-Text" fill="currentColor" opacity=".2"/>
+ <path d="M0.0 11.5H21.0" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".2" stroke-opacity="0.011"/>
+ <path d="M0.0 4.5H21.0" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".2" stroke-opacity="0.011"/>
+ <path d="M0.0 18.5H21.0" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".2" stroke-opacity="0.011"/>
+ <path d="M10.5 4.0V19.0" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".2" stroke-opacity="0.011"/>
+ <path d="M0.5 4.0V19.0" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".2" stroke-opacity="0.011"/>
+ <path d="M20.5 4.0V19.0" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".2" stroke-opacity="0.011"/>
+ <path d="M0.5 4.5 20.5 18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

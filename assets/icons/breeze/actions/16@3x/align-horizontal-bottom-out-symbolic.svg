@@ -1,13 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-       d="M 9 2 L 9 3 L 9 9 L 14 9 L 14 4 L 14 3 L 14 2 L 9 2 z M 10 3 L 13 3 L 13 4 L 13 8 L 10 8 L 10 4 L 10 3 z M 2 4 L 2 9 L 7 9 L 7 4 L 2 4 z M 3 5 L 6 5 L 6 8 L 3 8 L 3 5 z M 2 10 L 2 11 L 14 11 L 14 10 L 2 10 z M 9 12 L 9 14 L 14 14 L 14 12 L 9 12 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="m14.493 12v2.6256a.89105.87437 0 01-.89105.87437h-3.2113a.89105.87437 0 01-.89105-.87437v-3.1512a.89105.87437 0 01.89105-.87437h4.1024" style="opacity:.3;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" fill="currentColor" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m9.5 4.8334v-2.2925a.89223 1.0409 0 01.89223-1.0409h3.2156a.89223 1.0409 0 01.89223 1.0409v2.9182a.89223 1.0409 0 01-.89223 1.0409h-4.1079" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99996" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m.47852 8.5h15.028" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m2.9285.50006h2.6793a.89223.93683 0 01.89223.93683v4.1263a.89223.93683 0 01-.89223.93683h-3.2156a.89223.93683 0 01-.89223-.93683v-5.0632" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m14.493 12v2.6256a.89105.87437 0 01-.89105.87437h-3.2113a.89105.87437 0 01-.89105-.87437v-3.1512a.89105.87437 0 01.89105-.87437h4.1024" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
 </svg>

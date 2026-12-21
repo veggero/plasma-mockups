@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 22 22">
-  <defs>
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text { color: #232629; }
-    </style>
-  </defs>
-  <path d="M14 16h4v1h-4zm-1 0H9v1h4z" style="fill:currentColor" class="ColorScheme-Text"/>
-  <path fill-rule="evenodd" d="M2 3v16h18V3zm17 1H3v14h16z" clip-rule="evenodd" style="fill:currentColor" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M11 4.5L20.5 9L11 13.5L1.5 9Z" fill="currentColor" fill-opacity=".1"/>
+  <path class="ColorScheme-Text" d="M11 4.5L20.5 9L11 13.5L1.5 9Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M5.5 11V15Q11 19 16.5 15V11" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M20.5 9L20.5 15" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M19.6 16A.9 .9 0 0 1 21.4 16A.9 .9 0 0 1 19.6 16Z" fill="currentColor"/>
+ </g>
 </svg>

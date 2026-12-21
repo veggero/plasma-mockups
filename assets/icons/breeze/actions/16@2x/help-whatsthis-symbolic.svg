@@ -1,13 +1,19 @@
-<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
-    <style type="text/css" id="current-color-scheme">
-        .ColorScheme-Text {
-            color:#232629;
-        }
-    </style>
-    <g class="ColorScheme-Text" fill="currentColor">
-        <path d="m9.9960938 8 .0039062 7 2-3h3l-5.0019531-4z"/>
-        <path d="m7 7.0058594v4.9999996h2v-4.9999996z"/>
-        <path d="m7 4.0058594v1.9941406h2v-1.9941406z"/>
-        <path d="m8 2c-3.3137085 0-6 2.6862915-6 6 0 3.313708 2.6862915 6 6 6 .3415702 0 .6740174-.03501 1-.08984v-1.009769c-.3230704.06557-.6575793.099609-1 .099609-2.7614237 0-5-2.238576-5-5 0-2.7614237 2.2385763-5 5-5 2.761424 0 5 2.2385763 5 5 0 .3302679-.0346.6524578-.0957.9648438l.874998.644531c.03834-.1317338.07184-.264675.09961-.4003906.079922-.3905858.121092-.7947706.121092-1.2089842 0-3.3137085-2.686292-6-6-6z"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g transform="matrix(.55998 0 0 .55999 -1.4594 -1.4598)" style="stroke-width:.89288">
+  <path class="ColorScheme-Highlight" d="m8.9686 5.66c4.2287-2.8832 9.8341-2.8832 14.063 6.2e-6 1.0722.73103 1.0636 2.2449.1447 3.1638l-.91221.91221c-.91894.91894-2.4094.8628-3.5874.33095-1.6971-.76623-3.6558-.76623-5.353 2e-6-1.178.53184-2.6685.58799-3.5874-.33096l-.91221-.91221c-.91894-.91894-.92747-2.4328.14471-3.1639zm7.9205 22.811c-2.7495.19488-5.5511-.51543-7.9205-2.1309-1.0722-.73103-1.0636-2.2449-.1447-3.1638l.91221-.91221c.91894-.91894 2.4094-.8628 3.5874-.33096 1.1065.49958 2.3242.67344 3.5081.52157z" fill="currentColor" opacity=".1" style="stroke-width:.89288"/>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7858">
+   <path class="ColorScheme-Text" d="m19.1 3.8885c-3.4252-.87432-7.1313-.26871-10.13 1.7736-1.0723.73045-1.064 2.2439-.14521 3.1627l1.3419 1.3419c.68326.68326.65509 1.7864.17906 2.6239-1.2117 2.1319-1.1214 4.803.27108 6.8545.3829.56413.39561 1.3425-.08722 1.8253l-1.8374 1.8374c-.84554.84554-.85319 2.2361.12362 2.9233 1.7325 1.2187 3.711 1.95 5.7401 2.1853.77398.08975 1.5553.10734 2.3331.05228" stroke="currentColor"/>
+   <path class="ColorScheme-Text" transform="matrix(-1,0,0,1,32,0)" d="m12.901 3.8892c-1.3831.35291-2.7156.94507-3.9317 1.7736-1.0717.73017-1.0634 2.2428-.14506 3.1611l.91718.91718" stroke="currentColor"/>
+   <g fill-opacity="0" fill-rule="evenodd" stroke-dashoffset=".5">
+    <path class="ColorScheme-Text" d="m11.854 10.984c1.5563-1.2862 3.5558-1.7376 5.422-1.3654" paint-order="markers fill stroke" stroke="currentColor"/>
+    <path class="ColorScheme-Text" d="m16.374 22.497c-1.3084.07529-2.6392-.24384-3.8051-.96731" paint-order="markers fill stroke" stroke="currentColor"/>
+    <path class="ColorScheme-Text" d="m26.859 9.8039c.8973 1.5726 1.4217 3.2777 1.5867 5.0006" paint-order="markers fill stroke" stroke="currentColor"/>
+    <path class="ColorScheme-Text" d="m6.6629 24.314a12.502 12.502 0 01-1.4118-14.699" paint-order="markers fill stroke" stroke="currentColor"/>
+   </g>
+  </g>
+ </g>
+ <path class="ColorScheme-Text" d="m11.714 14.232.57203.73799c.53117.53799 1.214.12415 1.214-.53799v-.61384c0-.7449-.47852-1.3243-1.1323-1.3243h-2.2064c-.36773 0-.65375-.28968-.65375-.66214v-6.3731c0-.2483.28601-.33107.44945-.16553l4.7805 4.3867c.28601.28969.24516.78629-.04086 1.076l-.85804.91044" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

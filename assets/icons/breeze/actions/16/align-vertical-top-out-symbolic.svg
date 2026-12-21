@@ -1,13 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-       d="M 9 2 L 9 4 L 14 4 L 14 2 L 9 2 z M 2 5 L 2 6 L 14 6 L 14 5 L 2 5 z M 9 7 L 9 14 L 14 14 L 14 7 L 9 7 z M 10 8 L 13 8 L 13 13 L 10 13 L 10 8 z M 2 9 L 2 14 L 7 14 L 7 9 L 2 9 z M 3 10 L 6 10 L 6 13 L 3 13 L 3 10 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="m6.4999 4.0715v-2.6792a.89222.89221 0 00-.89222-.89221h-3.2155a.89222.89221 0 00-.89222.89221v3.2155a.89222.89221 0 00.89222.89221h4.1078" style="opacity:.3;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" fill="currentColor" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m6.4999 12.167v-1.834a.89222.83275 0 00-.89222-.83275h-3.2155a.89222.83275 0 00-.89222.83275v2.3345a.89222.83275 0 00.89222.83275h4.1078" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m15.51 7.477h-15.034" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99996" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m13.071 9.5001h-2.6793a.89223.93683 0 00-.89223.93683v4.1263a.89223.93683 0 00.89223.93683h3.2156a.89223.93683 0 00.89223-.93683v-5.0632" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99996" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m6.4999 4.0715v-2.6792a.89222.89221 0 00-.89222-.89221h-3.2155a.89222.89221 0 00-.89222.89221v3.2155a.89222.89221 0 00.89222.89221h4.1078" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
 </svg>

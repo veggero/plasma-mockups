@@ -1,12 +1,21 @@
-<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <style id="current-color-scheme" type="text/css">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-    </style>
-  </defs>
-  <g fill="currentColor" class="ColorScheme-Text">
-    <path d="m6.7574 15.243c-2.3431-2.3431-2.3431-6.1421 0-8.4853 2.3431-2.3431 6.1421-2.3431 8.4853 0zm12.243-12.243h-16v16l3.7574-3.7574c2.3431 2.3431 6.1421 2.3431 8.4853 0s2.3431-6.1421 0-8.4853z" />
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <linearGradient id="invert" gradientUnits="userSpaceOnUse" x1="4" y1="4" x2="18" y2="18">
+   <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity=".36"/>
+   <stop class="ColorScheme-Text" offset=".5" stop-color="currentColor" stop-opacity=".04"/>
+   <stop class="ColorScheme-Text" offset=".5" stop-color="currentColor" stop-opacity=".55"/>
+   <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity=".12"/>
+  </linearGradient>
+ </defs>
+ <g class="ColorScheme-Text" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13.5 2.5H4a1.5 1.5 0 0 0-1.5 1.5v14a1.5 1.5 0 0 0 1.5 1.5h14a1.5 1.5 0 0 0 1.5-1.5V8.5" stroke="currentColor" fill="none" stroke-linecap="round" class="ColorScheme-Text"/>
+  <circle cx="15.5" cy="2.5" r=".5" opacity=".8" fill="currentColor" stroke="none" class="ColorScheme-Text"/>
+  <circle cx="17.5" cy="2.5" r=".5" opacity=".45" fill="currentColor" stroke="none" class="ColorScheme-Text"/>
+  <circle cx="19.5" cy="3.5" r=".5" opacity=".25" fill="currentColor" stroke="none" class="ColorScheme-Text"/>
+  <circle cx="19.5" cy="5.5" r=".5" opacity=".5" fill="currentColor" stroke="none" class="ColorScheme-Text"/>
+  <circle cx="19.5" cy="7" r=".5" opacity=".8" fill="currentColor" stroke="none" class="ColorScheme-Text"/>
+  <circle cx="11" cy="11" r="5.5" fill="url(#invert)" stroke="currentColor" class="ColorScheme-Text"/>
+  <path d="M3 19 19 3" fill="none" stroke="currentColor" class="ColorScheme-Text"/>
+ </g>
 </svg>

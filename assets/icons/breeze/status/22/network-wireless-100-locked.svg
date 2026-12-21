@@ -1,28 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="22" height="22">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#31363b;
-      }
-      .ColorScheme-Background {
-        color:#eff0f1;
-      }
-      .ColorScheme-Accent {
-        color:#3498db;
-      }
-      .ColorScheme-ButtonText {
-        color:#31363b;
-      }
-      .ColorScheme-NegativeText{
-        color:#e74c3c;
-      }
-      </style>
-    <g transform="translate(0,20) translate(22,-64)" id="network-wireless-100-locked">
-    <rect style="opacity:0.55;fill:none;fill-opacity:1;stroke:none;stroke-width:3.56737041px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" id="rect4330" width="22" height="22" x="-22" y="44"/>
-    <path id="path4322" d="m -11,47 c -4.155,0 -7.90594,1.67156 -10.61719,4.38281 l 0.70899,0.70899 C -18.3777,49.5613 -14.878,48 -11,48 c 3.878,0 7.3777,1.5613 9.9082,4.0918 l 0.70899,-0.70899 C -3.09406,48.67156 -6.845,47 -11,47 Z" style="opacity:1;fill:currentColor;fill-opacity:1;stroke:none" class="ColorScheme-Text"/>
-    <path id="path4324" d="m -11,51 c -3.047,0 -5.79691,1.22659 -7.78516,3.21484 l 0.70704,0.70704 C -16.27062,53.11437 -13.77,52 -11,52 c 2.77,0 5.27062,1.11437 7.07813,2.92188 l 0.70703,-0.70704 C -5.20309,52.22659 -7.953,51 -11,51 Z" style="opacity:1;fill:currentColor;fill-opacity:1;stroke:none" class="ColorScheme-Text"/>
-    <path id="path4326" d="m -11,55 c -1.939,0 -3.68983,0.77967 -4.95508,2.04492 l 0.70899,0.70899 C -14.16159,56.66941 -12.662,56 -11,56 c 1.662,0 3.16159,0.66941 4.24609,1.75391 l 0.70899,-0.70899 C -7.31017,55.77967 -9.061,55 -11,55 Z" style="opacity:1;fill:currentColor;fill-opacity:1;stroke:none" class="ColorScheme-Text"/>
-    <path id="path4328" d="m -11,59 c -1.107996,0 -2,0.892004 -2,2 0,1.107996 0.892004,2 2,2 1.107996,0 2,-0.892004 2,-2 0,-1.107996 -0.892004,-2 -2,-2 z m 0,1 c 0.554,0 1,0.446 1,1 0,0.554 -0.446,1 -1,1 -0.554,0 -1,-0.446 -1,-1 0,-0.554 0.446,-1 1,-1 z" style="opacity:1;fill:currentColor;fill-opacity:1;stroke:none" class="ColorScheme-Text"/>
-    <path class="ColorScheme-Text" id="path4340" transform="translate(0,-20)" d="M -3 76 C -4.108 76 -5 76.892 -5 78 L -5 80 L -6 80 L -6 83 L 0 83 L 0 80 L -1 80 L -1 78 C -1 76.892 -1.892 76 -3 76 z M -3 77 C -2.446 77 -2 77.446 -2 78 L -2 80 L -4 80 L -4 78 C -4 77.446 -3.554 77 -3 77 z " style="opacity:1;fill:currentColor;fill-opacity:1;stroke:none;stroke-width:0.1;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 11.5 3.0039062 C 7.788098 3.0039063 4.0752866 4.4169006 1.2460938 7.2460938 C 1.0508822 7.4413469 1.0508822 7.7578719 1.2460938 7.953125 C 1.4413469 8.1483364 1.7578719 8.1483364 1.953125 7.953125 C 7.229364 2.6768858 15.770634 2.6768862 21.046875 7.953125 C 21.242128 8.1483362 21.558653 8.1483362 21.753906 7.953125 C 21.949118 7.7578719 21.949118 7.4413469 21.753906 7.2460938 C 18.924714 4.4169008 15.211901 3.0039062 11.5 3.0039062 z M 11.5 7.0039062 C 8.8117825 7.0039063 6.1243198 8.0280232 4.0761719 10.076172 C 3.8809605 10.271425 3.8809605 10.58795 4.0761719 10.783203 C 4.271425 10.978415 4.58795 10.978415 4.7832031 10.783203 C 8.4973526 7.0690537 14.502648 7.069054 18.216797 10.783203 C 18.41205 10.978415 18.728575 10.978415 18.923828 10.783203 C 19.11904 10.58795 19.11904 10.271425 18.923828 10.076172 C 16.87568 8.0280234 14.188216 7.0039063 11.5 7.0039062 z M 11.5 11.003906 C 9.8354669 11.003906 8.1714002 11.637192 6.9042969 12.904297 C 6.7090854 13.09955 6.7090854 13.416075 6.9042969 13.611328 C 7.0995499 13.80654 7.4160751 13.80654 7.6113281 13.611328 C 9.7177916 11.504864 13.089899 11.461314 15.25 13.478516 C 15.367741 13.151373 15.538148 12.850316 15.751953 12.585938 C 14.535416 11.531992 13.01811 11.003906 11.5 11.003906 z M 17.998047 12.5 C 16.900119 12.5 16 13.400119 16 14.498047 L 16 15 L 15.857422 15 C 15.39011 15 15 15.39011 15 15.857422 L 15 18.802734 C 15 19.458358 15.541643 20 16.197266 20 L 19.183594 20 C 20.180737 20 21 19.180737 21 18.183594 L 21 15.857422 C 21 15.39011 20.60989 15 20.142578 15 L 20 15 L 20 14.498047 C 20 13.400119 19.099881 12.5 18.001953 12.5 L 17.998047 12.5 z M 17.998047 13.5 L 18.001953 13.5 C 18.559477 13.5 19 13.940553 19 14.498047 L 19 15 L 17 15 L 17 14.498047 C 17 13.940553 17.440553 13.5 17.998047 13.5 z M 11.5 15 C 10.125217 15 9 16.125217 9 17.5 C 9 18.874783 10.125217 20 11.5 20 C 12.874783 20 14 18.874783 14 17.5 C 14 16.125217 12.874783 15 11.5 15 z M 11.5 16 C 12.334344 16 13 16.665656 13 17.5 C 13 18.334344 12.334344 19 11.5 19 C 10.665656 19 10 18.334344 10 17.5 C 10 16.665656 10.665656 16 11.5 16 z M 16 16 L 20 16 L 20 18.183594 C 20 18.640298 19.640298 19 19.183594 19 L 16.197266 19 C 16.082082 19 16 18.91792 16 18.802734 L 16 16 z "/>
 </svg>

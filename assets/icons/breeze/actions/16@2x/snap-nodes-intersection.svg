@@ -1,22 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      .ColorScheme-Accent {
-        color:#3daee9;
-      }
-      </style>
-  </defs>
-  <path 
-        style="fill:currentColor;fill-opacity:1;stroke:none"
-        d="m13.646 1.646l-4.354 4.354h.707v.707l4.354-4.354zm-11.646.354v1h1v-1zm2 2v1h1v-1zm2 5.293l-4.354 4.354.707.707 4.354-4.354h-.707zm5 1.707v1h1v-1zm2 2v1h1v-1z"
-        class="ColorScheme-Text"
-        />
-  <path
-        style="fill:currentColor;fill-opacity:1;stroke:none"
-        d="m6 6v4h4v-4zm1 1h2v2h-2z"
-        class="ColorScheme-Accent"
-      />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g fill="none" stroke-linecap="round">
+  <path class="ColorScheme-Text" stroke="currentColor" d="M1.500 13.500L6.439 8.561M8.561 6.439L13.500 1.500M1.500 9.500L6.077 7.974M8.923 7.026L13.500 5.500"/>
+  <circle class="ColorScheme-Highlight" cx="7.5" cy="7.5" r="1.5" stroke="currentColor" fill="currentColor" fill-opacity=".15"/>
+ </g>
 </svg>

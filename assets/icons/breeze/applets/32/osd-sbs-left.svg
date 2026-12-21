@@ -1,22 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="32" height="32">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#7B7C7E;
-      }
-      .ColorScheme-Background{
-        color:#EFF0F1;
-      }
-      .ColorScheme-Accent{
-        color:#3DAEE6;
-      }
-      .ColorScheme-ButtonText {
-        color:#7B7C7E;
-      }
-</style>
-    <g style="fill:none" id="32-32-osd-sbs-left">
-      <rect id="rect4196-6" height="32" width="32" x="0" y="0" style="fill:none"/>
-      <path style="color:#7b7c7e;fill:currentColor;fill-opacity:1;stroke:none" d="m 114,41 0,14 10,0 0,-1 -9,0 0,-12 9,0 0,-1 -10,0 z m 11,0 0,14 17,0 0,-14 -17,0 z m 1,1 15,0 0,12 -15,0 0,-12 z" transform="translate(-112,-32.00004)" id="path4200-0" inkscape:connector-curvature="0" class="ColorScheme-Text"/>
-      <path style="fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none" d="m 119,44 0,8 5,0 0,-1 -4,0 0,-4 4,0 0,-3 -5,0 z m 8,0 0,3 4,0 0,4 -4,0 0,1 5,0 0,-8 -5,0 z m 1,1 1,0 0,1 -1,0 0,-1 z m 2,0 1,0 0,1 -1,0 0,-1 z" transform="translate(-112,-32.00004)" id="path4204-6" inkscape:connector-curvature="0" class="ColorScheme-Accent"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g transform="scale(0.5)" stroke-width="2">
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="ColorScheme-Text">
+   <path class="ColorScheme-Text" d="m25 33v5.6554c0 1.8534 1.492 3.3454 3.3453 3.3454h31.309c1.8533 0 3.3453-1.4921 3.3453-3.3454v-18.31c0-1.8534-1.492-3.3454-3.3453-3.3454h-31.309c-1.8533 0-3.3453 1.4921-3.3453 3.3454v4.6546" paint-order="fill markers stroke" stroke-width="4"/>
+   <path class="ColorScheme-Text" d="m44 42v6m-5.9999 0h12" paint-order="fill markers stroke" stroke-width="4"/>
+   <path class="ColorScheme-Text" d="m23 17h-18.655c-1.8533 0-3.3453 1.4921-3.3453 3.3454v18.31c0 1.8534 1.492 3.3454 3.3453 3.3454h18.655" paint-order="fill markers stroke" stroke-width="4"/>
+   <path class="ColorScheme-Text" d="m20 42v6m-5.9999 0h12" paint-order="fill markers stroke" stroke-width="4"/>
+  </g>
+  <path d="m30 29h-13l4-4" fill="none" paint-order="fill markers stroke" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" stroke="currentColor" class="ColorScheme-Text"/>
+  <path d="m17 29 4 4" fill="none" paint-order="fill markers stroke" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" stroke="currentColor" class="ColorScheme-Text"/>
+ </g>
 </svg>

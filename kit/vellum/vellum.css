@@ -8,8 +8,8 @@
  *   shell.css      Plasma shell: panel, popups, Kickoff, tray, KRunner, notifications, lock screen
  *   app-fixes.css  app pages that draw their own Breeze details, and the chrome/sheet split per app
  */
-@import url(scheme.css?v=1797871933);
-@import url(tokens.css?v=1797871933);
-@import url(apps.css?v=1797871933);
-@import url(shell.css?v=1797871933);
-@import url(app-fixes.css?v=1797871933);
+@import url(scheme.css?v=1797873082);
+@import url(tokens.css?v=1797873082);
+@import url(apps.css?v=1797873082);
+@import url(shell.css?v=1797873082);
+@import url(app-fixes.css?v=1797873082);

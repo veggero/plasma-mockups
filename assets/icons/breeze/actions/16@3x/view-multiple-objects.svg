@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-       d="M 2 3 L 2 8 L 10 8 L 10 3 L 2 3 z M 11 3 L 11 8 L 14 8 L 14 3 L 11 3 z M 3 4 L 9 4 L 9 7 L 3 7 L 3 4 z M 2 9 L 2 14 L 14 14 L 14 9 L 2 9 z M 3 10 L 13 10 L 13 13 L 3 13 L 3 10 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g class="ColorScheme-Text" fill="currentColor" fill-opacity=".08" stroke="currentColor">
+  <rect x=".5" y="1.5" width="5" height="6" rx="1" fill="currentColor" class="ColorScheme-Text" stroke="currentColor"/>
+  <rect x="7.5" y="1.5" width="7" height="6" rx="1" fill="currentColor" class="ColorScheme-Text" stroke="currentColor"/>
+  <rect x=".5" y="9.5" width="14" height="5" rx="1" fill="currentColor" class="ColorScheme-Text" stroke="currentColor"/>
+ </g>
+ <path class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" opacity=".55" d="M3.5 5.5h.01M10.5 5.5h.01m1.99 0h.01M8.5 12.5h.01m1.99 0h.01m1.99 0h.01"/>
 </svg>

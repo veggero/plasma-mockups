@@ -1,21 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      .ColorScheme-Accent {
-        color:#3daee9;
-      }
-      </style>
-  </defs>
- <path 
-     style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 8 6 C 6.3380003 6 5 7.3380003 5 9 C 5 10.662 6.3380003 12 8 12 C 9.6619997 12 11 10.662 11 9 C 11 7.3380003 9.6619997 6 8 6 z M 8 13 C 5.2299834 13 3 15.229983 3 18 L 3 19 L 13 19 L 13 18 C 13 15.229983 10.770017 13 8 13 z M 8 14 C 10.216017 14 12 15.783983 12 18 L 4 18 C 4 15.783983 5.7839834 14 8 14 z "
-     class="ColorScheme-Text"
-     />
- <path 
-     style="fill:#da4453;fill-opacity:1;stroke:none" 
-     d="M 14 3 C 12.338 3 11 4.338 11 6 C 11 7.662 12.338 9 14 9 C 15.662 9 17 7.662 17 6 C 17 4.338 15.662 3 14 3 z M 14 10 C 13.353654 10 12.744006 10.134157 12.181641 10.361328 L 12.636719 11.275391 C 13.064535 11.114885 13.514485 11 14 11 C 16.21602 11 18 12.78398 18 15 L 14.5 15 L 15 16 L 19 16 L 19 15 C 19 12.22998 16.77002 10 14 10 z "
-     />
-</svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <ns0:defs>
+  <ns0:style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</ns0:style>
+ </ns0:defs>
+ <ns0:circle cx="14.619200000000003" cy="4.05088" r="2.29368" fill="none" stroke="currentColor" stroke-width="1" opacity="0.6" class="ColorScheme-Text"/>
+ <ns0:path d="M12.1528 7.248 C11.77332 7.79978 11.45475 8.40528 11.18744 9.04512 M17.0548 7.248 Q17.65 8.1 18 9.1" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" class="ColorScheme-Text"/>
+ <ns0:path d="M3.6010400000000002 6.16384C3.2287280000000003 4.7744 3.8897839999999997 3.315360000000001 5.17992 2.6792C6.470080000000001 2.0429760000000003 8.030000000000001 2.406696 8.90568 3.5479200000000004C9.78136 4.689120000000001 9.72896 6.290000000000001 8.780504 7.371520000000001C7.980936 8.283280000000001 6.732263999999999 8.611840000000003 5.6013839999999995 8.254400000000002C5.246904 8.142368000000001 4.763223999999998 8.187416000000002 4.503863999999999 8.454752000000003C1.6050639999999987 11.442992000000002 0.7261839999999986 15.163792 0.4596239999999989 18.449952000000003C0.39 19.3 .92 20.35 1.72 20.64 Q5.5 22 9.5 20.5 M9.715 9.587 Q10.5 10.5 11 11.8" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1.0" class="ColorScheme-Text"/>
+ <ns0:path d="M11.53274 13.89137 A5.2414 5.2414 0 1 1 11.53274 18.608629999999998" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1" class="ColorScheme-NegativeText"/>
+ <ns0:path d="M13.8857 13.8857 L18.6143 18.6143 M18.6143 13.8857 L13.8857 18.6143" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="1" class="ColorScheme-NegativeText"/>
+</ns0:svg>

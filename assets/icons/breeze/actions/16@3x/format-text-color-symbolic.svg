@@ -1,13 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-       d="M 2 3 L 2 4 L 6 4 L 6 13 L 7 13 L 7 4 L 11 4 L 11 3 L 2 3 z M 12 7 C 11.61083 8.27687 10.63869 9.37115 10.21875 10.25 C 10.0718 10.5113 10 10.80798 10 11.125 C 10 12.16375 10.892 13 12 13 C 13.108 13 14 12.16375 14 11.125 C 14 10.80798 13.89698 10.5113 13.75 10.25 C 13.33006 9.37115 12.38916 8.27687 12 7 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" transform="translate(0.5672 -3.0450) scale(0.57)" d="m17.501 20.066 1.351 4.3752m-8.0365-5.9412h3.839c1.1479 0 1.9627-1.1328 1.6108-2.2392l-2.6058-8.1929c-.19308-.60708-1.0412-.60709-1.2343-2.22e-5l-5.2106 16.38" fill="none" stroke="currentColor" stroke-width="1.75439" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="2" y="13" width="12" height="2" rx="1" fill="#da4453"/>
 </svg>

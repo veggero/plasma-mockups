@@ -1,14 +1,12 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-<svg width="22" version="1.1" xmlns="http://www.w3.org/2000/svg" height="22" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
- <defs id="defs3871"/>
- <metadata id="metadata3874"/>
- <g inkscape:label="Capa 1" inkscape:groupmode="layer" id="layer1" transform="matrix(1 0 0 1 -326 -534.3622)">
-  <rect width="8" x="329" y="537.36218" height="1.00002" style="fill:#16907d" id="rect4279"/>
-  <rect width="16" x="329" y="541.36218" height="1" style="fill:#16907d" id="rect4281"/>
-  <rect width="16" x="329" y="548.36218" height="1" style="fill:#16907d" id="rect4283"/>
-  <rect width="8" x="329" y="545.36218" height="1" style="fill:#16907d" id="rect4285"/>
-  <rect width="12" x="329" y="552.36218" height="0.999983" style="fill:#16907d" id="rect4287"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M2.5 1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5Z" fill="currentColor" fill-opacity=".05"/>
+  <path class="ColorScheme-Text" d="M2.5 16.5V1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5V18.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M8.14 3.86L4.5 7.5L8.14 11.14M12.86 3.86L16.5 7.5L12.86 11.14" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M12.138 3.86L8.862 11.14" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+  <path class="ColorScheme-Text" d="M3.5 18.5V15.7Q3.5 14.5 5 14.5Q6.5 14.5 6.5 15.7V18.5M3.5 17L6.5 17M8.5 14.5V18.5H10Q11.5 18.5 11.5 17V16Q11.5 14.5 10 14.5ZM13.5 18.5V15.7Q13.5 14.5 15 14.5Q16.5 14.5 16.5 15.7V18.5M13.5 17L16.5 17" fill="none" stroke="currentColor"/>
  </g>
 </svg>

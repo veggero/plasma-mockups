@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 22 22">
-  <defs>
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text { color: #232629; }
-    </style>
-  </defs>
-  <path d="M12.615 13h-3.23L6.9 17h8.202z" style="fill:currentColor" class="ColorScheme-Text"/>
-  <path fill-rule="evenodd" d="M8 4V3h6v1h-1v5.85l5 8V19H4v-1.15l5-8V4zm4 0h-2v6.15L5.09 18h11.82L12 10.15z" clip-rule="evenodd" style="fill:currentColor" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-PositiveText { color:#27ae60; }</style>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M8.5 2.5V8.5L3.5 17.5Q3 19.5 5 19.5H17Q19 19.5 18.5 17.5L13.5 8.5V2.5Z" fill="currentColor" fill-opacity=".1"/>
+  <path class="ColorScheme-PositiveText" d="M6.2 13H15.8L18.3 17.6Q18.7 19 17 19H5Q3.3 19 3.7 17.6Z" fill="currentColor" fill-opacity=".4"/>
+  <path class="ColorScheme-Text" d="M8.5 2.5V8.5L3.5 17.5Q3 19.5 5 19.5H17Q19 19.5 18.5 17.5L13.5 8.5V2.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M7.5 2.5L14.5 2.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-PositiveText" d="M6.2 13L15.8 13" fill="none" stroke="currentColor"/>
+ </g>
 </svg>

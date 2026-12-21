@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 8 2 C 4.6862915 2 2 4.6862915 2 8 C 2 11.313708 4.6862915 14 8 14 C 11.313708 14 14 11.313708 14 8 C 14 4.6862915 11.313708 2 8 2 z M 8 3 C 10.761424 3 13 5.2385763 13 8 C 13 10.761424 10.761424 13 8 13 C 5.2385763 13 3 10.761424 3 8 C 3 5.2385763 5.2385763 3 8 3 z M 7 4 L 7 8 L 7 9 L 12 9 L 12 8 L 8 8 L 8 4 L 7 4 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="M2 1.5H14Q14.5 1.5 15 2.5L15.5 4V12Q15.5 13 15 13.5Q14.5 14.5 14 14.5H2Q1.5 14.5 1 13.5L.5 12V4L1 2.5Q1.5 1.5 2 1.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+ <g class="ColorScheme-Text" style="fill:none;stroke-linecap:round;stroke-linejoin:round" transform="translate(-2 0)" stroke="currentColor">
+  <path d="m 8.5,5.5 h -2 v 3 h 2 v 3 h -2" stroke="currentColor" class="ColorScheme-Text"/>
+  <path d="m 4.5,5.5 v 6" stroke="currentColor" class="ColorScheme-Text"/>
+  <path d="m 11.5,5.5 v 6" stroke="currentColor" class="ColorScheme-Text"/>
+  <path d="m 15.5,8.5 v 3 h -2 m 0,-3 h 2 v -3 h -2" stroke="currentColor" class="ColorScheme-Text"/>
+ </g>
 </svg>

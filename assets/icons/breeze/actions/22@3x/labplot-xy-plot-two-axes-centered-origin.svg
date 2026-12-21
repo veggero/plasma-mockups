@@ -1,14 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-     style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 16.726562 3 L 15 5.9902344 L 15 7.9902344 L 15 8 L 13.353516 8 L 13 8 L 12 8 L 11 9 L 11 4 L 10 4 L 10 9.9941406 L 9.9941406 10 L 10 10 L 8.9980469 11 L 3 11 L 3 12 L 7.9960938 12 L 7 12.998047 L 6 13.996094 L 6 14 L 6 14.789062 L 6 18 L 3 18 L 3 19 L 7 19 L 7 18 L 7 14.410156 L 7.4101562 14 L 7.4121094 14 L 9.4121094 12 L 10 12 L 10 19 L 11 19 L 11 12 L 18 12 L 18 11 L 11 11 L 11 10.412109 L 12.412109 9 L 16 9 L 16 8 L 16 6.2578125 L 17.302734 4 L 19 4 L 19 3 L 17.880859 3 L 16.726562 3 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="M 2.9167,21.4 4.802,18.0497 a 3.008,3.008 0 0 1 2.1088,-1.4888 l 3.8089,-0.6587 a 2.3998,2.3998 0 0 0 1.8649,-1.5975 l 0.93545,-2.7724 a 2.9492,2.9492 0 0 1 1.8026,-1.8345 l 5.8818,-2.1005" style="fill:none;stroke-width:0.99997;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m10.5 2.395v18.105" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m21.567 10.486h-21.134" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <rect style="opacity:0.8;fill:none;stroke-width:0.999998;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5" width="2.000001" height="3.000001" x="1.499999" y="3.499999" rx="1.068604" ry="1.0686041" stroke="currentColor" class="ColorScheme-Text"/>
+ <rect style="opacity:0.8;fill:none;stroke-width:0.999998;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5" width="2.000001" height="3.000001" x="5.499999" y="3.499999" rx="1.068604" ry="1.0686041" stroke="currentColor" class="ColorScheme-Text"/>
 </svg>

@@ -1,22 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      .ColorScheme-Accent {
-        color:#3daee9;
-      }
-      </style>
-  </defs>
-  <path 
-        style="fill:currentColor;fill-opacity:1;stroke:none"
-        d="m 2,2 0,3 3,0 0,-0.99975 6,0 L 11,5 l 3,0 0,-3 -3,0 0,0.99975 -6,0 L 5,2 Z m 0.99975,0.99975 0.99975,0 0,0.99975 -0.99975,0 z m 9,0 0.99975,0 0,0.99975 -0.99975,0 z M 2,11 l 0,3 3,0 0,-0.99975 2.00025,0 0,-0.99975 -2.00025,0 0,-0.99975 z m 9,0 0,0.99975 -2.00025,0 0,0.99975 2.00025,0 0,0.99975 3,0 0,-3 z m -8.00025,0.99975 0.99975,0 0,0.99975 -0.99975,0 z m 9,0 0.99975,0 0,0.99975 -0.99975,0 z"
-        class="ColorScheme-Text"
-        />
-  <path 
-        style="fill:currentColor;fill-opacity:1;stroke:none"
-        d="m 5.99975,7.0025 2.00025,3 2.00025,-3 z"
-        class="ColorScheme-Accent"
-        />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+  <g class="ColorScheme-Text" opacity=".4">
+   <path d="M0.5 2.5H3.5M5.5 2.5H9.5M11.5 2.5H14.5M0.5 12.5H3.5M11.5 12.5H14.5" fill="none" stroke="currentColor" class="ColorScheme-Text"/>
+   <path d="M6 7.5 7.5 9 9 7.5" fill="none" stroke="currentColor" class="ColorScheme-Text"/>
+   <rect x="3.5" y="1.5" width="2" height="2" rx=".6" fill="currentColor" fill-opacity=".1" stroke="currentColor" class="ColorScheme-Text"/>
+   <rect x="9.5" y="1.5" width="2" height="2" rx=".6" fill="currentColor" fill-opacity=".1" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+  <g class="ColorScheme-Highlight">
+   <rect x="3.5" y="11.5" width="2" height="2" rx=".6" fill="currentColor" fill-opacity=".1" stroke="currentColor" class="ColorScheme-Highlight"/>
+   <rect x="9.5" y="11.5" width="2" height="2" rx=".6" fill="currentColor" fill-opacity=".1" stroke="currentColor" class="ColorScheme-Highlight"/>
+  </g>
+ </g>
 </svg>

@@ -1,14 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-    style="fill:currentColor;fill-opacity:1;stroke:none" 
-   d="M 13 4 L 13 8 L 18 8 L 18 4 L 13 4 z M 3 5 L 3 9 L 8 9 L 8 5 L 3 5 z M 14 9 L 14 13 L 19 13 L 19 9 L 14 9 z M 8 10 L 8 14 L 13 14 L 13 10 L 8 10 z M 3 15 L 3 19 L 8 19 L 8 15 L 3 15 z M 9 15 L 9 19 L 14 19 L 14 15 L 9 15 z "
-    class="ColorScheme-Text"
-    />
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="m15.5 4.5002v5.7509c0 .68986.55924 1.2491 1.2491 1.2491h3.5017c.68986 0 1.2491-.55924 1.2491-1.2491v-6.5017c0-.68986-.55924-1.2491-1.2491-1.2491h-4.7509" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m15.5 20.5h2.7509c.68986 0 1.2491-.55924 1.2491-1.2491v-2.502c0-.68986-.55924-1.2491-1.2491-1.2491h-3.5017c-.68986 0-1.2491.55924-1.2491 1.2491v3.751" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m8.5 14.5h2.7509c.68986 0 1.2491-.55924 1.2491-1.2491v-2.502c0-.68986-.55924-1.2491-1.2491-1.2491h-2.5017c-.68986 0-1.2491.55924-1.2491 1.2491v3.751" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m1.5 3.4999v2.7509c0 .68986.55924 1.2491 1.2491 1.2491h2.502c.68986 0 1.2491-.55924 1.2491-1.2491v-3.5017c0-.68986-.55924-1.2491-1.2491-1.2491h-3.751" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m3.5001 12.5h-1.7509c-.68986 0-1.2491.55924-1.2491 1.2491v2.502c0 .68986.55924 1.2491 1.2491 1.2491h1.5017c.68986 0 1.2491-.55924 1.2491-1.2491v-3.751" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
 </svg>

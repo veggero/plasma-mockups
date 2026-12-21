@@ -1,15 +1,13 @@
-<svg height="22" width="22" xmlns="http://www.w3.org/2000/svg">
-    <style
-        type="text/css"
-        id="current-color-scheme">
-        .ColorScheme-NeutralText {
-            color:#f67400;
-        }
-        .ColorScheme-Text {
-            color:#232629;
-        }
-    </style>
-    <rect style="fill:currentColor;fill-opacity:1;stroke:none" class="ColorScheme-NeutralText" height="22" rx="2" width="22"/>
-    <path style="fill:currentColor;fill-opacity:0.6;stroke:none" class="ColorScheme-Text" d="M2 0C.892 0 0 .892 0 2v18c0 1.108.892 2 2 2h18c1.108 0 2-.892 2-2V2c0-1.108-.892-2-2-2zm0 1h18c.554 0 1 .446 1 1v18c0 .554-.446 1-1 1H2c-.554 0-1-.446-1-1V2c0-.554.446-1 1-1z"/>
-    <path d="M11 3C8.784 3 7 4.784 7 7v4H5v8h12v-8h-2V7c0-2.216-1.784-4-4-4m0 1c1.662 0 3 1.561 3 3.5V11H8V7.5C8 5.561 9.338 4 11 4" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Background { color:#eff0f1; }</style>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Background" d="M3.5 11A7.5 7.5 0 0 1 18.5 11A7.5 7.5 0 0 1 3.5 11Z" fill="currentColor"/>
+  <path class="ColorScheme-Text" d="M3.5 11A7.5 7.5 0 0 1 18.5 11A7.5 7.5 0 0 1 3.5 11Z" fill="currentColor" fill-opacity=".15"/>
+  <path class="ColorScheme-Text" d="M3.5 11A7.5 7.5 0 0 1 18.5 11A7.5 7.5 0 0 1 3.5 11Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M9.5 10.6V8.5A1.5 1.5 0 0 1 12.5 8.5V10.6" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M8.2 10.6H13.8A.5 .5 0 0 1 14.3 11.1V13.1A.5 .5 0 0 1 13.8 13.6H8.2A.5 .5 0 0 1 7.7 13.1V11.1A.5 .5 0 0 1 8.2 10.6Z" fill="currentColor" fill-opacity=".25"/>
+  <path class="ColorScheme-Text" d="M8.2 10.6H13.8A.5 .5 0 0 1 14.3 11.1V13.1A.5 .5 0 0 1 13.8 13.6H8.2A.5 .5 0 0 1 7.7 13.1V11.1A.5 .5 0 0 1 8.2 10.6Z" fill="none" stroke="currentColor"/>
+ </g>
 </svg>

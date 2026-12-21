@@ -1,13 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 8 2 C 6.3431375 2 5 3.3431371 5 5 L 5 6 L 6 6 L 6 5 C 6 3.8954305 6.8954305 3 8 3 C 9.1045695 3 10 3.8954305 10 5 L 10 8 L 7 8 L 6 8 L 5 8 L 3 8 L 3 14 L 13 14 L 13 8 L 11 8 L 11 5 C 11 3.3431371 9.6568625 2 8 2 z M 4 9 L 12 9 L 12 13 L 4 13 L 4 9 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="m 6.4,7.5 h 7.3 a 0.8,0.8 45 0 1 0.8,0.8 l 0,4.7 A 1.5,1.5 135 0 1 13,14.5 H 6.3 A 0.8,0.8 45 0 1 5.5,13.7 V 8.4 A 0.9,0.9 135 0 1 6.4,7.5 Z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-width="1" stroke-linecap="round" opacity="0.1"/>
+ <path d="M 2.5,6 V 4.5 C 2.5,3.1192881 3.6192881,2 5,2 6.3807119,2 7.5,3.1192881 7.5,4.5 V 6.6 A 0.9,0.9 135 0 1 6.6,7.5 H 6.4 A 0.9,0.9 135 0 0 5.5,8.4 V 13 A 1.5,1.5 45 0 0 7,14.5 h 5.1 a 2.4,2.4 135 0 0 2.4,-2.4 V 8.3 A 0.8,0.8 45 0 0 13.7,7.5 H 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
 </svg>

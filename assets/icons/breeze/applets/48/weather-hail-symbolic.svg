@@ -1,17 +1,11 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48">
- <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
-    color:#232629;
-  }</style>
- <g id="weather-hail-symbolic" class="ColorScheme-Text" fill="currentColor" stroke-linejoin="bevel">
-  <path id="cloud" d="m31 30 h 5 a 7 7 0 0 0 0.95 -13.92 a 9 9 0 0 0 -8.95-8.08 a 9 9 0 0 0 -8.36 12.31 a 5 5 0 1 0 -1.63 9.69h2z " fill="none" stroke="currentColor" stroke-width="2"/>
-  <path id="hail" d="m14 33-3 3 3 3 3-3-3-3z"/>
-  <use transform="translate(8)" href="#hail"/>
-  <use transform="translate(16)" href="#hail"/>
-  <use transform="translate(24)" href="#hail"/>
-  <use transform="translate(-4,5.5)" href="#hail"/>
-  <use transform="translate(4 5.5)" href="#hail"/>
-  <use transform="translate(12,5.5)" href="#hail"/>
-  <use transform="translate(20,5.5)" href="#hail"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g transform="scale(2)">
+  <g transform="translate(1,1)">
+   <path class="ColorScheme-Text" d="m17.5 9c0-3.0376-2.4624-5.5-5.5-5.5-2.7614 0-5 2.2386-5 5h-1.0417c-1.91 0-3.4583 1.5483-3.4583 3.4583v0.08346c0 0.90446 0.34721 1.7278 0.91562 2.3441m5.364 1.1142h0.36022m4.5602 0h0.59994m5.2292-0.52183c0.59078-0.45726 0.97114-1.1733 0.97114-1.9782 0-1.3807-1.1193-2.5-2.5-2.5-0.94487 0-1.7673 0.52418-2.1924 1.2976" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+   <path class="ColorScheme-Text" d="m6.5 13.5c-0.55228 0-1 0.44772-1 1s0.44772 1 1 1 1-0.44772 1-1-0.44772-1-1-1zm5 0c-0.55228 0-1 0.44772-1 1s0.44772 1 1 1 1-0.44772 1-1-0.44772-1-1-1zm5 0c-0.55228 0-1 0.44772-1 1s0.44772 1 1 1 1-0.44772 1-1-0.44772-1-1-1zm-12 5c-0.55228 0-1 0.44772-1 1s0.44772 1 1 1 1-0.44772 1-1-0.44772-1-1-1zm5 0c-0.55228 0-1 0.44772-1 1s0.44772 1 1 1c0.55228 0 1-0.44772 1-1s-0.44772-1-1-1zm5 0c-0.55228 0-1 0.44772-1 1s0.44772 1 1 1 1-0.44772 1-1-0.44772-1-1-1z" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
  </g>
 </svg>

@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
- <g transform="translate(-421.71-531.79)">
-  <path fill="#f27935" d="m425.71 534.79h2v10h-2z"/>
-  <path fill="#04896a" d="m429.71 534.79h2v10h-2z"/>
-  <path fill="#3a539b" d="m433.71 534.79h2v10h-2z"/>
-  <path fill="#fdd285" d="m423.71 534.79h2v10h-2z"/>
-  <path fill="#1d99f3" d="m431.71 534.79h2v10h-2z"/>
-  <path fill="#7fcc74" d="m427.71 534.79h2v10h-2z"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="M.5 6.5v3a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-5a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-13a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v8a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
 </svg>

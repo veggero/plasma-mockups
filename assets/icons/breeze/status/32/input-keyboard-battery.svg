@@ -1,20 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="32" height="32">
-    <style type="text/css" id="current-color-scheme">.ColorScheme-Text {
-        color:#31363b;
-      }
-      .ColorScheme-Background {
-        color:#eff0f1;
-      }
-      .ColorScheme-Accent {
-        color:#3daee9;
-      }
-      .ColorScheme-ButtonText {
-        color:#31363b;
-      }
-    </style>
-    <g id="input-keyboard-battery" transform="translate(-332,-428.36237) translate(-38,-128)">
-        <rect x="370" y="556.36237" width="32" height="32" ry="0" fill="none"/>
-        <path class="ColorScheme-Text" transform="translate(332,428.36237)" d="m44 132v20l10 4 10-4v-11h-1v8h-18v-16h14v-1zm18 0-2 5h2v3l2-5h-2zm-8.59375 4-4.40625 10h1.300781l1.322266-3h4.722656l1.349609 3h1.304688l-4.5-10zm0.552734 1.69531 1.9375 4.30469h-3.833984zm-8.958984 12.30469h18v1h-18z" fill="currentColor"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g transform="scale(1.45455)" stroke-width="0.6875">
+  <g stroke-linecap="round" stroke-linejoin="round">
+   <path class="ColorScheme-Text" d="M4.5 4.5H13.5A2 2 0 0 1 15.5 6.5V15.5A2 2 0 0 1 13.5 17.5H4.5A2 2 0 0 1 2.5 15.5V6.5A2 2 0 0 1 4.5 4.5Z" fill="currentColor" fill-opacity=".1"/>
+   <path class="ColorScheme-Text" d="M4.5 4.5H13.5A2 2 0 0 1 15.5 6.5V15.5A2 2 0 0 1 13.5 17.5H4.5A2 2 0 0 1 2.5 15.5V6.5A2 2 0 0 1 4.5 4.5Z" fill="none" stroke="currentColor"/>
+   <path class="ColorScheme-Text" d="M4.5 15.5L13.5 15.5" fill="none" stroke="currentColor" stroke-opacity=".4"/>
+   <path class="ColorScheme-Text" d="M6.5 11.5V8.7Q6.5 7.5 8.5 7.5Q10.5 7.5 10.5 8.7V11.5M6.5 10L10.5 10" fill="none" stroke="currentColor"/>
+   <path class="ColorScheme-Text" d="M18.6 1.5L15.2 5.7L18 5.7L17.2 8.5L20.8 4.4L18.1 4.4Z" fill="currentColor" fill-opacity=".1"/>
+   <path class="ColorScheme-Text" d="M18.6 1.5L15.2 5.7L18 5.7L17.2 8.5L20.8 4.4L18.1 4.4Z" fill="none" stroke="currentColor"/>
+  </g>
+ </g>
 </svg>

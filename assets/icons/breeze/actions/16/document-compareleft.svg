@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-PositiveText {
-        color:#27ae60;
-      }
-      </style>
-  </defs>
-  <path 
-     style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 4.5,2 C 3.671576,2 3,2.671576 3,3.5 3,4.134901 3.401411,4.700472 4,4.912109 L 4,11 c 0,1.105 0.895,2 2,2 L 7,13 7,14 9,12.5 7,11 7,12 6,12 C 5.448,12 5,11.552 5,11 L 5,4.912109 C 5.598589,4.700472 6,4.134901 6,3.5 6,2.671576 5.328424,2 4.5,2 Z m 0,1 C 4.776142,3 5,3.223858 5,3.5 5,3.776142 4.776142,4 4.5,4 4.223858,4 4,3.776142 4,3.5 4,3.223858 4.223858,3 4.5,3 Z"
-     class="ColorScheme-PositiveText"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g transform="translate(3 0)">
+  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M2.1,5.5H1.1A.6,.6 0 0 1 .5,4.9V2.1A.6,.6 0 0 1 1.1,1.5H4A1.5,1.5 0 0 1 5.5,3V4.5A1,1 0 0 1 4.5,5.5A1,1 0 0 0 3.5,6.5V9.9574A2.5426,2.5426 0 0 0 6.0426,12.5H6.70821C7.419748,12.5 7.875272,11.67012 7.41975,11.1235L6.4835,10" stroke="currentColor" class="ColorScheme-Text"/>
+   <path d="M6.4835,15 8.5668,12.5" stroke="currentColor" class="ColorScheme-Text"/>
+  </g>
+ </g>
 </svg>

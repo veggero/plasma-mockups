@@ -1,22 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      .ColorScheme-Accent {
-        color:#3daee9;
-      }
-      </style>
-  </defs>
-  <path 
-        style="fill:currentColor;fill-opacity:1;stroke:none"
-        d="M 3.9980469 3 L 3.9980469 11.029297 L 2.6542969 9.5917969 L 1.9980469 10.279297 L 4.3105469 12.779297 L 4.4980469 12.998047 L 4.6875 12.779297 L 7 10.279297 L 6.34375 9.5917969 L 5 11.029297 L 5 3 L 3.9980469 3 z M 10 3 L 7 6 L 11 6 L 14 3 L 10 3 z M 10 7 L 7 10 L 11 10 L 14 7 L 10 7 z "
-        class="ColorScheme-Text"
-        />
-  <path
-        style="fill:currentColor;fill-opacity:1;stroke:none"
-        d="m 11,14 3,-3 -6,0 -3,3 z"
-        class="ColorScheme-Accent"
-      />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g fill="currentColor" stroke="currentColor" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="m5.9 2.5h7.1q1.5 0 .43934 1.0607l-1.6464 1.6464q-.29289.29289-.70711.29289h-8.0858q-1.5 0-.43934-1.0607l1.6464-1.6464q.29289-.29289 1.6929-.29289z" fill-opacity=".1" fill="currentColor" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="m13 6.5c1 0 1.1464.35355.43934 1.0607l-1.6464 1.6464c-.19526.19526-.43096.29289-.70711.29289h-8.0858c-1 0-1.1464-.35355-.43934-1.0607l.82322-.82322" fill-opacity=".1" style="fill:none;stroke-linecap:round" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="m13 10.5c1 0 1.1464.35355.43934 1.0607l-1.6464 1.6464c-.19526.19526-.43096.29289-.70711.29289h-8.0858c-1 0-1.1464-.35355-.43934-1.0607l.82322-.82322" fill-opacity=".1" style="fill:none;stroke-linecap:round" stroke="currentColor"/>
+ </g>
+ <path class="ColorScheme-Highlight" d="M2.5 15.5h9" stroke="currentColor" stroke-linecap="round"/>
 </svg>

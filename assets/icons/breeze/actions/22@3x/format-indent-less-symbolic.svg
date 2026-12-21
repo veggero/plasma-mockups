@@ -1,14 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-    style="fill:currentColor;fill-opacity:1;stroke:none" 
-    d="m3 1033.3622v1h16v-1h-16m0 2v1h13v-1h-13m0 3v2.25.75.75 2.25l4-3-4-3m6 1v1h10v-1h-10m0 2v1h2v-1h-2m-6 4v1h16v-1h-16m0 2v1h13v-1h-13m14 1v1h2v-1h-2" transform="matrix(-1 0 0 1 22-1030.3622)" 
-	class="ColorScheme-Text"
-    />  
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M1.5 2.5h19m-19 3h15m-15 12h19m-19 3h15" opacity=".6" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M12.5 9.5h8m-8 4h5" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M5.5 8.5l-3 3 3 3M6.5 11.5h3" fill="none" stroke="currentColor"/>
+ </g>
 </svg>

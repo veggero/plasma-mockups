@@ -1,20 +1,11 @@
-<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      .ColorScheme-NegativeText {
-        color:#da4453;
-      }
-      </style>
-  </defs>
-<path d="m2 2v1h11v2h1v-3zm0 2v10h4v-1h-3v-8h9v-1zm2 2v1h2v-1zm0 3v1h1v-1zm0 2v1h2v-1z"
-      style="fill:currentColor;fill-opacity:1;stroke:none"
-      class="ColorScheme-Text"
-      />
-<path d="m7 6v8h7v-8zm1 1h5v6h-5zm1 1v2h3v-2zm0 3v1h1v-1zm2 0v1h1v-1z"
-      style="fill:currentColor;fill-opacity:1;stroke:none"
-      class="ColorScheme-NegativeText"
-      />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; } .ColorScheme-NegativeText { color:#da4453; }</style>
+ </defs>
+ <path class="ColorScheme-Text" stroke="currentColor" d="m 0.5,3.5 v -1 c 0,-0.5522847 0.44771525,-1 1,-1 h 12 c 0.552285,0 1,0.4477153 1,1 v 4 m -6,8 h -7 c -0.55228475,0 -1,-0.447715 -1,-1 v -7 c 0,-0.5522847 0.44771525,-1 1,-1 h 9 c 0.552285,0 1,0.4477153 1,1" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+ <path class="ColorScheme-Highlight" stroke="currentColor" d="m 2.5,3.5 h 4" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+ <path class="ColorScheme-NegativeText" stroke="currentColor" d="m 9.5,10.5 h 4" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+ <path class="ColorScheme-Text" stroke="currentColor" opacity="0.6" d="m 2.5,8.5 h 3 m -3,2 h 2 m -2,2 h 2" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+ <path class="ColorScheme-NegativeText" stroke="currentColor" opacity="0.6" d="m 9.5,12.5 h 3" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
+ <path class="ColorScheme-NegativeText" stroke="currentColor" d="m 7.5,12.5 v -3 c 0,-0.5522847 0.4477153,-1 1,-1 h 5 c 0.552285,0 1,0.4477153 1,1 v 4 c 0,0.552285 -0.447715,1 -1,1 h -5" style="fill:none;stroke-linecap:round;stroke-linejoin:round"/>
 </svg>

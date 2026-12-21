@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-    style="fill:currentColor;fill-opacity:1;stroke:none" 
-    d="M 12.5 3 L 8.5 18.753906 L 9.5 19 L 13.5 3.2460938 L 12.5 3 z M 7.2539062 6 L 3.2792969 10.644531 L 3 11 L 3.2792969 11.355469 L 7.2539062 16 L 8 15.291016 L 4.3359375 11 L 8 6.7089844 L 7.2539062 6 z M 14.746094 6 L 14 6.7089844 L 17.664062 11 L 15.957031 13 L 17.3125 13 L 18.720703 11.355469 L 19 11 L 18.720703 10.644531 L 14.746094 6 z M 16 14 L 16 16 L 14 16 L 14 17 L 16 17 L 16 19 L 17 19 L 17 17 L 19 17 L 19 16 L 17 16 L 17 14 L 16 14 z "
-    class="ColorScheme-Text"
-    />  
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g transform="translate(-1.5 -1.5) scale(0.77) translate(-2 -4)">
+  <path d="M 9.8286313,7.3927307 5.8114806,12.161274 c -0.5043008,0.598678 -0.5014033,1.471639 0.00686,2.066994 l 3.7878607,4.296158" style="fill:none;stroke-linecap:round;stroke-dasharray:none;stroke-dashoffset:0.5" stroke="currentColor" class="ColorScheme-Text" stroke-width="1.2987012987012987"/>
+  <path class="ColorScheme-Text" d="M 16.459713,7.3632937 12.487914,19.212977" fill="none" stroke="currentColor" stroke-linecap="round" style="stroke-dasharray:none" stroke-width="1.2987012987012987"/>
+  <path d="m 18.940605,7.3927307 4.01715,4.7685433 c 0.504301,0.598678 0.501404,1.471639 -0.0069,2.066994 l -2.212665,2.509585 -1.575195,1.786573" style="fill:none;stroke-linecap:round;stroke-dasharray:none;stroke-dashoffset:0.5" stroke="currentColor" class="ColorScheme-Text" stroke-width="1.2987012987012987"/>
+ </g>
+ <g>
+  <path class="ColorScheme-Highlight" d="M15.5 12.5h2v3.5H21v2h-3.5v3.5h-2V18H12v-2h3.5z" fill="currentColor" fill-opacity=".26" transform="translate(0 -.5)"/>
+  <path class="ColorScheme-Text" d="M15.5 12.5h2v3.5H21v2h-3.5v3.5h-2V18H12v-2h3.5z" fill="none" stroke="currentColor" stroke-linejoin="round" transform="translate(0 -.5)"/>
+ </g>
 </svg>

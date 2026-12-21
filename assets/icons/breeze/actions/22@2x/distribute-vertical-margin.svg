@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-    style="fill:currentColor;fill-opacity:1;stroke:none" 
-    d="m397.85714 543.07647h-1-15v1 14 1h1 14 1v-16m-1 1v14h-14v-14h14m-3 1h-8v5h8v-5m0 7h-8v5h8v-5m-1-6v3h-6v-3h6m0 7v3h-6v-3h6" transform="translate(-378.85714-540.07647)"
-    class="ColorScheme-Text"
-    />
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="m3.5032 10.17v1.2515c0 1.1498 1.1592 2.0819 1.8491 2.0819h4.502c.68986 0 1.6491-.9321 1.6491-2.0819v-.8362c0-1.1498-.95924-2.0819-1.6491-2.0819h-6.351" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <g id="g11" transform="rotate(90 15.997 2)">
+  <path class="ColorScheme-Highlight" d="m18.115.5c.21261 0 .38496.16805.38496.37534v3.2348c0 .21532-.17903.38988-.39987.38988" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="m22.885.5c-.21261 0-.38496.16805-.38496.37534v3.2348c0 .21532.17903.38988.39987.38988" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="m18.5 2.5h3.2789" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
+ </g>
+ <use transform="translate(0,9)" xlink:href="#g11"/>
+ <path class="ColorScheme-Text" d="m11.503 1.8368v1.0012c0 .91983-.55924 1.6655-1.2491 1.6655h-5.502c-.68986 0-1.2491-.74567-1.2491-1.6655v-.66895c0-.91983.55924-1.6655 1.2491-1.6655h6.751" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+ <path class="ColorScheme-Text" d="m11.503 18.836v1.0012c0 .91984-.55924 1.6655-1.2491 1.6655h-5.502c-.68986 0-1.2491-.74567-1.2491-1.6655v-.66895c0-.91983.55924-1.6655 1.2491-1.6655h6.751" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
 </svg>

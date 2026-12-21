@@ -1,12 +1,9 @@
-<svg id="svg6" version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
-    <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-        .ColorScheme-Text {            color:#232629;        }
-        .ColorScheme-Accent {            color:#3daee9;        }
-    </style>
-    </defs>
-    <path id="path986" d="m11 3a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 4.892578-1.693359l3.400391 3.40039a1 1 0 0 0 1.414062 0 1 1 0 0 0 0-1.414062l-3.40039-3.400391a8 8 0 0 0 1.693359-4.892578 8 8 0 0 0-8-8zm0 1a7 7 0 0 1 7 7 7 7 0 0 1-7 7 7 7 0 0 1-7-7 7 7 0 0 1 7-7z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" style="-inkscape-stroke:none;paint-order:markers stroke fill"/>
-    <g id="text364" transform="matrix(1.0514754,0,0,1.0126385,5.5902313,1.6893987)" class="ColorScheme-Accent" fill="currentColor" stroke-linecap="square" stroke-width="2.4" style="paint-order:markers stroke fill;white-space:pre" aria-label="1">
-        <path id="path363" d="m6.0959759 13.144475h-0.9510446v-4.9335435q0-0.6592468 0.043229-1.950722-0.2107425 0.2323574-0.6538428 0.6106138l-0.7943383 0.6538431-0.5241552-0.6646504 2.0696026-1.615695h0.8105493z"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="M 8.7765904,7.1349785 10.443582,5.9327514 a 0.66344348,0.65166322 0 0 1 1.056103,0.5252785 l -4.9e-5,7.1268821" style="fill:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" stroke="currentColor"/>
+ <g transform="translate(0.25414462,0.25554441)">
+  <path class="ColorScheme-Text" transform="matrix(0.6547,-0.6547,0.6547,0.6547,-8.8354,14.079)" d="m 16.501,24.934 -8.86e-4,2.0879 c -3.01e-4,1.3005 1.9998,1.3079 1.9998,1e-6 l 9.45e-4,-2.3422 c 1e-4,-0.43701 -0.35414,-0.79133 -0.79115,-0.79133 h -0.0802 c -0.07088,0 -0.12835,-0.05747 -0.12835,-0.12835 l 8.2e-5,-1.2959 c 3.4e-5,-0.53245 0.4328,-0.95935 0.96276,-1.0088 5.2091,-0.48556 9.2864,-4.8694 9.2861,-10.205 0,-5.6609 -4.5891,-10.25 -10.25,-10.25 -5.6609,0 -10.25,4.5891 -10.25,10.25 0,4.8082 3.3107,8.8432 7.7769,9.9497" style="fill:none;stroke-width:1.0801;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
+ </g>
 </svg>

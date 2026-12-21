@@ -1,18 +1,11 @@
-<svg width="16" height="16" version="1.1" viewBox="0 0 16 16.000001" xmlns="http://www.w3.org/2000/svg">
-    <style type="text/css" id="current-color-scheme">
-        .ColorScheme-Text {
-        color:#232629;
-        }
-    </style>
-    <g transform="translate(-23)" class="ColorScheme-Text" fill="currentColor" stroke-linecap="square">
-        <path d="m25 2v12h12v-12zm1 1h10v10h-10z" stop-color="#000000"/>
-        <path d="m27 3.9999995h2v1.9999998h-2z"/>
-        <path d="m30 3.9999995h2v1.9999998h-2z"/>
-        <path d="m32.980778 3.9999995h2.038445v1.9999999h-2.038445z"/>
-        <path d="m27 6.9999995h2v1.9999998h-2z"/>
-        <path d="m30 6.9999995h2v1.9999998h-2z"/>
-        <path d="m32.980778 7.999999h2.038445v1.9999999h-2.038445z"/>
-        <path d="m27 9.999999h2v2h-2z"/>
-        <path d="m30 9.999999h2v2h-2z"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" transform="matrix(0.59025284,0,0,0.60001112,-1.7322252,-1.6003141)" stroke-width="1.68036">
+  <path class="ColorScheme-Text" fill="currentColor" fill-opacity="0.1" stroke="none" d="m 24.5,6.5 v 15.000009 c 0,1.380712 -1.119288,2.5 -2.5,2.5 H 8 c -1.3807119,0 -2.5,-1.119288 -2.5,-2.5 V 6 C 5.5,4.6192881 6.6192881,3.5 8,3.5 h 15 c 1,0 1.5,1 1.5,3 z" style="stroke-width:1.48886"/>
+  <path class="ColorScheme-Text" fill="none" stroke="currentColor" d="m 24.112083,7.666645 v 13.333443 c 0,1.380712 -1.119289,2.5 -2.5,2.5 H 8 c -1.3807119,0 -2.5,-1.119288 -2.5,-2.5 V 6 C 5.5,4.6192881 6.6192881,3.5 8,3.5 h 15.033242 c 0.916349,0 1.77207,0.4579679 2.280369,1.2204165 l 1.492425,2.2386371 C 27.258536,7.6378032 27.5,8.4353065 27.5,9.2510619 V 26 c 0,1.380712 -1.119288,2.5 -2.5,2.5 H 9 c -0.9192991,0 -1.7596974,-0.519395 -2.1708203,-1.341641 l -0.744934,-1.489868" style="stroke-width:1.68036"/>
+  <circle class="ColorScheme-Text" cx="15" cy="14" r="5.5" stroke="currentColor" style="stroke-width:1.68036"/>
+  <circle class="ColorScheme-Highlight" cx="15" cy="14" r="2.3099999" fill="currentColor" stroke="none" style="stroke-width:1.68036"/>
+ </g>
 </svg>

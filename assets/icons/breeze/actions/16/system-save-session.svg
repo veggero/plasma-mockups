@@ -1,13 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 2 2 L 2 14 L 3 14 L 4 14 L 10 14 L 11 14 L 12 14 L 14 14 L 14 4.28125 L 11.71875 2 L 11.6875 2 L 11 2 L 4 2 L 3 2 L 2 2 z M 3 3 L 4 3 L 5 3 L 5 6 L 5 7 L 11 7 L 11 6 L 11 3 L 11.28125 3 L 13 4.71875 L 13 5 L 13 13 L 12 13 L 12 9 L 11 9 L 5 9 L 3.96875 9 L 3.96875 13 L 3 13 L 3 3 z M 6 3 L 7.90625 3 L 7.90625 6 L 6 6 L 6 3 z M 5 10 L 6 10 L 10 10 L 11 10 L 11 13 L 10 13 L 6 13 L 5 13 L 5 10 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g class="ColorScheme-Text">
+  <g transform="translate(-2,-2)">
+   <path style="opacity:1;fill:none;fill-opacity:0.876915;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round" d="M 4.9999995,2.4999995 H 15 c 1.385,0 2.5,1.115 2.5,2.5 V 15 c 0,1.385 -1.115,2.5 -2.5,2.5 H 4.9999995 c -1.385,0 -2.5,-1.115 -2.5,-2.5 V 4.9999995 c 0,-1.385 1.115,-2.5 2.5,-2.5 z"/>
+  </g>
+  <g transform="matrix(0.55882354,0,0,0.55882354,2.8529408,-0.8970591)">
+   <path style="opacity:1;fill:none;fill-opacity:0.876915;stroke:currentColor;stroke-width:1.78947;stroke-linecap:round;stroke-linejoin:round" d="m 17.263158,2.5000004 v 6.5403729 c 0,1.3334757 -1.07352,2.4069957 -2.406996,2.4069957 H 5.3543646 c -1.3334756,0 -2.4069956,-1.07352 -2.4069956,-2.4069957 V 2.5000004"/>
+  </g>
+  <path style="opacity:1;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round" transform="scale(1,-1)" d="M 8.0134907,-8.4665007 C 6.848161,-9.1375776 6.2800141,-10.505686 6.6282827,-11.802107 6.9765513,-13.098528 8.154395,-14 9.5000019,-14 c 1.3456071,0 2.5234501,0.901472 2.8717191,2.197893 0.348269,1.296421 -0.219878,2.6645293 -1.385208,3.3356063"/>
+  <path style="opacity:1;fill:none;fill-opacity:1;stroke:currentColor;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" d="M 9.5000006,8.5061772 V 7.4 M 9.5,4 V 2.5"/>
+ </g>
 </svg>

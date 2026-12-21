@@ -1,14 +1,14 @@
-<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
-<path
-    d="m5.2792969 2-.6875.65625 1.4375 1.34375h-4.0292969v1.0019531h4.0292969l-1.4375 1.34375.6875.65625 2.5-2.3125.21875-.1875-.21875-.1894531zm8.7207031 1.0488281-7 5.5332031v5.4179688h7v-3h-1v1h-3.3457031l4.3457031-3.296875zm-1 2.0136719v3.1445312l-5 3.7910158v-2.9433595z"
-    style="fill:currentColor;fill-opacity:1;stroke:none" 
-    class="ColorScheme-Text"
-    />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+ </defs>
+ <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4.5 6.5v-4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v6" stroke="currentColor" class="ColorScheme-Text"/>
+  <path opacity=".6" d="M6.5 3.5h4" stroke="currentColor" class="ColorScheme-Text"/>
+  <path d="M8.5 12q-.2.5-1 .5h-5a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h7q.8 0 1 .5M1.5 9.5h7m-5 1.5h2" stroke="currentColor" class="ColorScheme-Text"/>
+ </g>
+ <g class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round">
+  <circle cx="12.5" cy="12.5" r="2.5" stroke="currentColor" class="ColorScheme-NegativeText"/>
+  <path d="m11 11 3 3" stroke="currentColor" class="ColorScheme-NegativeText"/>
+ </g>
 </svg>

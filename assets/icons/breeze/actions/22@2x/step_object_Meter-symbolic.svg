@@ -1,14 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-     style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 4 3 L 4 17 L 3 17 L 3 18 L 4 18 L 4 19 L 5 19 L 5 18 L 17 18 L 17 19 L 18 19 L 18 18 L 19 18 L 19 17 L 18 17 L 18 3 L 17 3 L 17 17 L 5 17 L 5 3 L 4 3 z M 6 4 L 6 6 L 10 6 L 10 16 L 12 16 L 12 6 L 16 6 L 16 4 L 6 4 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="m2.5 6.5v11c0 .55228.44772 1 1 1h14m2-2v-11c0-.55228-.44772-1-1-1h-14" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <g class="ColorScheme-Highlight" transform="translate(1,1)" fill="none" stroke="currentColor">
+  <rect class="ColorScheme-Highlight" x=".5" y="2.5" width="3" height="3" rx=".5" ry=".5" stroke="currentColor"/>
+  <rect class="ColorScheme-Highlight" x="16.5" y="15.5" width="3" height="3" rx=".5" ry=".5" stroke="currentColor"/>
+ </g>
+ <g transform="translate(-0.225,1.025) scale(0.65)">
+  <g transform="translate(4.1275,2.128)" style="stroke-width:1.5384615384615383">
+   <g transform="translate(-21.5,-12.499)" style="stroke-width:1.5384615384615383">
+    <path class="ColorScheme-Text" d="m31.779 33.871.92745-.01434c1.059 0 1.1661-.76164 1.1661-1.0644v-9.0196c0-1.0503-.85142-1.9017-1.9017-1.9017h-2.0983c-.32014-1e-6-.62717.12718-.85355.35355l-.14645.14645m5.6-.5 3.317.02533c.32374.0025.6371.11455.88898.31795l.19406.15671" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5384615384615383" stroke="currentColor"/>
+    <path class="ColorScheme-Text" d="m35.967 33.871-.92745-.01434c-.21128 0-.38468-.03032-.52689-.08126" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5384615384615383" stroke="currentColor"/>
+   </g>
+  </g>
+ </g>
 </svg>

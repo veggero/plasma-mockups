@@ -1,10 +1,9 @@
-<svg id="svg3521" version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
-    <defs id="defs4339">
-        <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
-        color:#232629;
-      }</style>
-    </defs>
-    <g id="layer1" transform="translate(0 -1030.4)">
-        <path id="rect4298" class="ColorScheme-Text" transform="translate(0,1030.4)" d="m8 4v10h1v-8h7v8h1v-10h-9zm-2.9141 10.301-0.707 0.707 1.4141 1.414-1.4141 1.414 0.707 0.707 1.4141-1.414 1.4141 1.414 0.707-0.707-1.4141-1.414 1.4141-1.414-0.707-0.707-1.4141 1.414-1.4141-1.414zm8.0001 0-0.707 0.707 1.414 1.414-1.414 1.414 0.707 0.707 1.414-1.414 1.414 1.414 0.707-0.707-1.414-1.414 1.414-1.414-0.707-0.707-1.414 1.414-1.414-1.414z" fill="currentColor"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6.5 14.5v-10l11-1v10 M6.5 6.5l11-1" stroke="currentColor" class="ColorScheme-Text"/>
+  <path d="M2.5 14.5l4 4m0-4-4 4 M13.5 13.5l4 4m0-4-4 4" stroke="currentColor" class="ColorScheme-Text"/>
+ </g>
 </svg>

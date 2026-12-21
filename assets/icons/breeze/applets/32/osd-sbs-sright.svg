@@ -1,22 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="32" height="32">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#7B7C7E;
-      }
-      .ColorScheme-Background{
-        color:#EFF0F1;
-      }
-      .ColorScheme-Accent{
-        color:#3DAEE6;
-      }
-      .ColorScheme-ButtonText {
-        color:#7B7C7E;
-      }
-</style>
-    <g style="fill:none" id="32-32-osd-sbs-sright">
-      <rect id="rect4203" height="32" width="32" x="0" y="0" style="fill:none"/>
-      <path style="color:#7b7c7e;fill:currentColor;fill-opacity:1;stroke:none" d="m 114,41 0,14 17,0 0,-14 -17,0 z m 18,0 0,1 9,0 0,12 -9,0 0,1 10,0 0,-14 -10,0 z m -17,1 15,0 0,12 -15,0 0,-12 z" transform="translate(-112,-32.00004)" id="path4207" inkscape:connector-curvature="0" class="ColorScheme-Text"/>
-      <path style="fill:currentColor;fill-opacity:1;fill-rule:evenodd;stroke:none" d="m 124,44 0,8 5,0 0,-1 -4,0 0,-4 4,0 0,-3 -5,0 z m 8,0 0,3 4,0 0,4 -4,0 0,1 5,0 0,-8 -5,0 z m 1,1 1,0 0,1 -1,0 0,-1 z m 2,0 1,0 0,1 -1,0 0,-1 z" transform="translate(-112,-32.00004)" id="path4213" inkscape:connector-curvature="0" class="ColorScheme-Accent"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g transform="scale(0.5)" stroke-width="2">
+  <path class="ColorScheme-Text" d="m 39.000007,33 v 5.655403 c 0,1.853361 -1.492037,3.345402 -3.345349,3.345402 H 4.345342 c -1.853332,0 -3.3453494,-1.492061 -3.3453494,-3.345402 V 20.345394 c 0,-1.853361 1.4920374,-3.345401 3.3453494,-3.345401 h 31.309316 c 1.853332,0 3.345349,1.49206 3.345349,3.345401 V 25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" paint-order="fill markers stroke"/>
+  <path class="ColorScheme-Text" d="m 19.9996,42.000005 v 6.000002 m 5.999909,0 H 13.999691" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" paint-order="fill markers stroke"/>
+  <path class="ColorScheme-Text" d="m 41,16.999993 18.654651,0 c 1.853332,0 3.345349,1.49206 3.345349,3.345401 v 18.310009 c 0,1.853361 -1.492037,3.345402 -3.345349,3.345402 H 41" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" paint-order="fill markers stroke"/>
+  <path class="ColorScheme-Text" d="m 43.999593,42.000005 v 6.000002 m 5.999909,0 H 37.999684" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" paint-order="fill markers stroke"/>
+  <path d="M 34,29 H 47 L 43,25" opacity="1" fill="none" fill-opacity="1" fill-rule="evenodd" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" stroke-opacity="1" paint-order="fill markers stroke" class="ColorScheme-Text"/>
+  <path d="m 47,29 -4,4" opacity="1" fill="none" fill-opacity="1" fill-rule="evenodd" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" stroke-opacity="1" paint-order="fill markers stroke" class="ColorScheme-Text"/>
+ </g>
 </svg>

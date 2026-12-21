@@ -1,25 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="22" height="22">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#31363b;
-      }
-      .ColorScheme-Background {
-        color:#eff0f1;
-      }
-      .ColorScheme-Accent {
-        color:#3498db;
-      }
-      .ColorScheme-ButtonText {
-        color:#31363b;
-      }
-      .ColorScheme-NegativeText{
-        color:#e74c3c;
-      }
-      </style>
-    <g id="network-wired-activated-limited" transform="translate(-44,0)">
-    <path class="ColorScheme-Text" id="path4601" d="m 47,3 0,6 2,0 0,7 c 0,1.662 1.338,3 3,3 l 1,0 1,0 2,0 0,-2 1.4,0 0.6,-1 0,-1 0,-1 -2,0 -5,0 0,1 0,1 1,0 1,0 0,1 0,0.726562 L 53,18 52,18 c -1.108,0 -2,-0.892 -2,-2 l 0,-7 2,0 0,-6 z m 6,0 0,1 9,0 0,7 0,4 1,0 0,-4 0,-8 -1,0 z m -5,1 3,0 0,4 -3,0 z m 1,1 0,2 1,0 0,-2 z m -2,5 0,6 1,0 0,-6 z" style="opacity:1;fill:currentColor;fill-opacity:1;stroke:none"/>
-    <rect style="opacity:1;fill:none;fill-opacity:1;stroke:none" id="rect4604" width="22" height="22" x="44" y="0"/>
-    <path style="fill:#fdbc4b;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 57,19 3,-5 3,5 z" id="path4606"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M12.5 19.5H5A2.5 2.5 0 0 1 2.5 17V5A2.5 2.5 0 0 1 5 2.5H17A2.5 2.5 0 0 1 19.5 5V12.5H12.5Z" fill="currentColor" fill-opacity=".05"/>
+  <path class="ColorScheme-Text" d="M12.5 19.5H5A2.5 2.5 0 0 1 2.5 17V5A2.5 2.5 0 0 1 5 2.5H17A2.5 2.5 0 0 1 19.5 5V12.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M6.5 15.5V7.5H15.5V15.5H13V17.5H9V15.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M8.5 9.5L8.5 11.5M10.5 9.5L10.5 11.5M12.5 9.5L12.5 11.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M13.5 17.5A4 4 0 0 1 21.5 17.5A4 4 0 0 1 13.5 17.5Z" fill="currentColor" fill-opacity=".25"/>
+  <path class="ColorScheme-NeutralText" d="M13.5 17.5A4 4 0 0 1 21.5 17.5A4 4 0 0 1 13.5 17.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M17.5 15.54L17.5 18.06" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M16.9 19.46A.6 .6 0 0 1 18.1 19.46A.6 .6 0 0 1 16.9 19.46Z" fill="currentColor"/>
+ </g>
 </svg>

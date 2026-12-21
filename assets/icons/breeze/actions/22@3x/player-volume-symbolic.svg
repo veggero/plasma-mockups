@@ -1,13 +1,10 @@
-<svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
-    <style id="current-color-scheme" type="text/css">
-        .ColorScheme-Text {
-            color:#232629;
-        }
-    </style>
-    <g class="ColorScheme-Text" fill="currentColor">
-        <path d="m14.324219 7.28125-.539063.8613281a4 4 0 0 1 1.214844 2.8574219 4 4 0 0 1 -1.210938 2.861328l.539063.863281a5 5 0 0 0 1.671875-3.724609 5 5 0 0 0 -1.675781-3.71875z"/>
-        <path d="m13.865234 3.5371094-.24414.9765625a7 7 0 0 1 4.378906 6.4863281 7 7 0 0 1 -4.380859 6.478516l.24414.974609a8 8 0 0 0 5.136719-7.453125 8 8 0 0 0 -5.134766-7.4628906z"/>
-        <path d="m3 8h2v6h-2z" fill-rule="evenodd"/>
-        <path d="m6 14 5 5h1v-16h-1l-5 5z"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="m12 5.3145v11.371l-2.8008-3.1523c-.30179-.33951-.7352-.5332-1.1895-.5332h-.0097656v-4h.00977c.45424 0 .88766-.19369 1.1894-.5332zm-7.5 3.6855h.48438c.014095 0 .015625.0015296.015625.015625v3.9844h-.5c-.2825 0-.5-.2175-.5-.5v-3c0-.2825.2175-.5.5-.5z" style="opacity:.4" fill="currentColor"/>
+ <path d="m5.5 9v4a.5.5 135 01-.5.5h-.46244a1.0376 1.0376 45 01-1.0376-1.0376v-2.9249a1.0376 1.0376 135 011.0376-1.0376h.46244a.5.5 45 01.5.5z" style="fill:none;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+ <path d="m7.5 9v4.0098a.49512.49512 44.719 00.49998.4951h4.8e-5a1.099 1.099 23.902 01.83216.3688l3.1266 3.5174a.30972.30972 159.18 00.54121-.20577v-12.371a.30972.30972 20.817 00-.54121-.20577l-3.1266 3.5174a1.1134 1.1134 155.82 01-.83218.3737.5.5 135 00-.5.5z" style="fill:none;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+ <path d="m14.596 6.3743a6.5 6.5418 0 011.9038 4.6257 6.5 6.5418 0 01-1.9038 4.6257" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+ <path d="m14.782 2.7174a9.5639 9.5639 0 014.7819 8.2826 9.5639 9.5639 0 01-4.7819 8.2826" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
 </svg>

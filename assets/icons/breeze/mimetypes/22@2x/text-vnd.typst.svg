@@ -1,7 +1,15 @@
-<svg id="svg1" version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <g id="g19" transform="matrix(.65557281 0 0 .65557281 6.2646993 3.0000122)" fill="#1ca8a4">
-        <g id="g18" fill="#1ca8a4">
-            <path id="path18" d="m7.88785 18.1481c0 1.1324 0.16248 1.8923 0.48745 2.2797 0.32496 0.3874 0.91581 0.5811 1.7725 0.5811 0.8863 0 2.0237-0.447 3.4122-1.341l0.8863 1.4751c-2.5998 2.1754-4.74159 3.2631-6.42551 3.2631s-3.01334-0.4023-3.98824-1.2069c-0.9749-0.8344-1.46235-2.2946-1.46235-4.3806v-11.71132h-2.21569l-0.35451-1.6539 2.5702-0.80459v-2.1903l5.31765-2.45849v4.91699l5.22905-0.4023-0.4875 2.90549-4.74155-0.1788z" fill="#1ca8a4"/>
-        </g>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M2.5 1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5Z" fill="currentColor" fill-opacity=".05"/>
+  <path class="ColorScheme-Text" d="M2.5 16.5V1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5V18.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M4.5 3.5L16.5 3.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M4.5 5.5L16.5 5.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+  <path class="ColorScheme-Text" d="M4.5 7.5L11.7 7.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+  <path class="ColorScheme-Text" d="M4.5 9.5L16.5 9.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+  <path class="ColorScheme-Text" d="M4.5 11.5L16.5 11.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+  <path class="ColorScheme-Text" d="M3.5 14.5L6.5 14.5M5 14.5L5 18.5M8.5 14.5L10 16.5L11.5 14.5M10 16.5L10 18.5M13.5 18.5V14.5H15.5Q16.5 14.5 16.5 15.5Q16.5 16.5 15.5 16.5H13.5" fill="none" stroke="currentColor"/>
+ </g>
 </svg>

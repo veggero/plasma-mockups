@@ -1,25 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      .ColorScheme-Accent {
-        color:#3daee9;
-      }
-      </style>
-  </defs>
-  <g transform="translate(-421.71429,-525.79074)" >
- <path 
-    style="fill:currentColor;fill-opacity:1;stroke:none" 
-    d="M 5.0351562 7 L 1 19 L 1.9746094 19 L 3.4199219 15 L 8.453125 15 L 9.8945312 19 L 11 19 L 6.9101562 7 L 5.0351562 7 z M 12 7 L 12 15 L 12 19 L 13 19 L 13 17.638672 A 4 4 0 0 0 16 19 A 4 4 0 0 0 20 15 A 4 4 0 0 0 16 11 A 4 4 0 0 0 13 12.361328 L 13 7 L 12 7 z M 5.9433594 8.0292969 L 8.0917969 14 L 3.7832031 14 L 5.9433594 8.0292969 z M 16 12 A 3 3 0 0 1 19 15 A 3 3 0 0 1 16 18 A 3 3 0 0 1 13 15 A 3 3 0 0 1 16 12 z "
-    transform="translate(421.71429,525.79074)"
-    class="ColorScheme-Text"
-    />  
- <path 
-    style="fill:currentColor;fill-opacity:1;stroke:none" 
-    d="m 424.71429,531.79074 3,-4 3,4 z"
-    class="ColorScheme-Accent"
-    />  
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g transform="translate(-3.15 .81) scale(.74)" stroke-width="1.3513513513513513">
+  <g fill="none" stroke="currentColor" stroke-linecap="round">
+   <path class="ColorScheme-Text" d="m17.501 20.066 1.351 4.3752m-8.0365-5.9412h3.839c1.1479 0 1.9627-1.1328 1.6108-2.2392l-2.6058-8.1929c-.19308-.60708-1.0412-.60709-1.2343-2.22e-5l-5.2106 16.38" opacity=".6" stroke-linejoin="round" style="opacity:1" stroke="currentColor"/>
+  </g>
  </g>
+ <path class="ColorScheme-Text" d="M13.5 8.5v12m0-4a3.5 3.5 0 1 1 1 2.5" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path class="ColorScheme-Highlight" d="M4 4 6.5 1.5 9 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

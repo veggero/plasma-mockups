@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 4 1 L 4 5 L 12 5 L 12 1 L 4 1 z M 5 2 L 11 2 L 11 4 L 5 4 L 5 2 z M 6 6 L 6 7 L 7 7 L 7 9 L 6 9 L 6 10 L 10 10 L 10 9 L 9 9 L 9 7 L 10 7 L 10 6 L 6 6 z M 4 11 L 4 15 L 12 15 L 12 11 L 4 11 z M 5 12 L 11 12 L 11 14 L 5 14 L 5 12 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g transform="rotate(90 8.0 8.0)">
+  <path d="M2.5 11.5 H3.2508999999999997 C3.94076 11.5 4.5 10.940760000000001 4.5 10.2509 V4.7491 C4.5 4.05924 3.94076 3.5 3.2508999999999997 3.5 H1.7491 C1.05924 3.5 0.5 4.05924 0.5 4.7491 V11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11.5 5.5 V10.2509 C11.5 10.940760000000001 12.059239999999999 11.5 12.7491 11.5 H14.2509 C14.940760000000001 11.5 15.5 10.940760000000001 15.5 10.2509 V4.7491 C15.5 4.05924 14.940760000000001 3.5 14.2509 3.5 H11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="ColorScheme-Highlight" d="m6.115 5.5c.21261 0 .38496.16805.38496.37534v3.2348c0 .21532-.17903.38988-.39987.38988" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="m9.885 5.5c-.21261 0-.38496.16805-.38496.37534v3.2348c0 .21532.17903.38988.39987.38988" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="m6.5 7.5h2.8789" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
+ </g>
 </svg>

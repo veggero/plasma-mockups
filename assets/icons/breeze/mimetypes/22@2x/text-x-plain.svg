@@ -1,14 +1,16 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-<svg width="22" version="1.1" xmlns="http://www.w3.org/2000/svg" height="22" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
- <defs id="defs3871"/>
- <metadata id="metadata3874"/>
- <g inkscape:label="Capa 1" inkscape:groupmode="layer" id="layer1" transform="matrix(1 0 0 1 -326 -534.3622)">
-  <rect width="8" x="329" y="537.36218" height="1.00002" style="fill:#6c7a89" id="rect4279"/>
-  <rect width="16" x="329" y="541.36218" height="1" style="fill:#6c7a89" id="rect4281"/>
-  <rect width="16" x="329" y="548.36218" height="1" style="fill:#6c7a89" id="rect4283"/>
-  <rect width="8" x="329" y="545.36218" height="1" style="fill:#6c7a89" id="rect4285"/>
-  <rect width="12" x="329" y="552.36218" height="0.999983" style="fill:#6c7a89" id="rect4287"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M2.5 1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5Z" fill="currentColor" fill-opacity=".05"/>
+  <path class="ColorScheme-Text" d="M2.5 16.5V1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5V18.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M5.5 4.5L15.5 4.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M5.5 6.5L15.5 6.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+  <path class="ColorScheme-Text" d="M5.5 8.5L11.5 8.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+  <path class="ColorScheme-Text" d="M5.5 10.5L15.5 10.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+  <path class="ColorScheme-Text" d="M5.5 12.5L15.5 12.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+  <path class="ColorScheme-Text" d="M5.5 14.5L11.5 14.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+  <path class="ColorScheme-Text" d="M5.5 16.5L15.5 16.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
  </g>
 </svg>

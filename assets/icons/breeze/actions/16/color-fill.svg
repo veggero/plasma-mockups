@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 8.0566406 2 C 6.9416206 2 6.0371094 2.89542 6.0371094 4 L 6.0371094 5.75 L 2 9.75 L 6.2910156 14 L 12 8.34375 L 10.580078 6.9375 L 10.076172 6.4375 L 10.076172 4 C 10.076172 2.89542 9.1716706 2 8.0566406 2 z M 8.0566406 3 C 8.6141506 3 9.0664062 3.44772 9.0664062 4 L 9.0664062 5.4375 L 7.7089844 4.09375 L 7.046875 4.75 L 7.046875 4 C 7.046875 3.44772 7.4991306 3 8.0566406 3 z M 7.7089844 5.5 L 10.580078 8.34375 C 7.5802181 11.73679 7.2878319 7.21687 3.4199219 9.75 L 7.7089844 5.5 z M 12.5 9 C 12.20812 10.06405 11.479022 10.976614 11.164062 11.708984 C 11.053853 11.926734 11 12.17332 11 12.4375 C 11 13.30312 11.669 14 12.5 14 C 13.331 14 14 13.30312 14 12.4375 C 14 12.17332 13.9227 11.926734 13.8125 11.708984 C 13.49754 10.976614 12.79187 10.06405 12.5 9 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <clipPath id="paint-level">
+   <rect x="0" y="5.5" width="16" height="16"/>
+  </clipPath>
+ </defs>
+ <path d="M 6.5,2.5 2.9748737,6.0251263 a 3.5,3.5 90 0 0 0,4.9497477 l 0.050253,0.05025 a 3.5,3.5 180 0 0 4.9497474,0 L 11.5,7.5 c -1,1 -6,-4 -5,-5 z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-width="1" stroke-linecap="round" opacity="0.1"/>
+ <path d="M 6.5,2.5 2.9748737,6.0251263 a 3.5,3.5 90 0 0 0,4.9497477 l 0.050253,0.05025 a 3.5,3.5 0 0 0 4.9497474,0 L 9.5,9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+ <path d="M11.5 7.5C12.5 6.5 7.5 1.5 6.5 2.5C5.5 3.5 10.5 8.5 11.5 7.5" class="ColorScheme-Highlight" fill="currentColor" opacity=".5" clip-path="url(#paint-level)"/>
+ <path d="M11.5 7.5C12.5 6.5 7.5 1.5 6.5 2.5C5.5 3.5 10.5 8.5 11.5 7.5" class="ColorScheme-Text" fill="currentColor" opacity=".4"/>
+ <path d="M11.5 7.5C12.5 6.5 7.5 1.5 6.5 2.5C5.5 3.5 10.5 8.5 11.5 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+ <path d="m15.288 12.519c0 1.2638-1.0312 2.2883-2.3033 2.2883s-2.3033-1.0245-2.3033-2.2883c0-1.8307 1.1612-3.8444 2.7524-4.3021-.43318 3.2239 1.8542 2.3409 1.8542 4.3021z" class="ColorScheme-Highlight" fill="currentColor" fill-opacity=".5" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

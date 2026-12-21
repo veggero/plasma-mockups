@@ -1,9 +1,9 @@
-<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-        <style type="text/css" id="current-color-scheme">.ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-    </defs>
-    <ellipse cx="11.077622" cy="11.002757" rx="7.5652175" ry="6.4893737" fill="none" stroke="currentColor" stroke-dasharray="1.96201885,1.96201885" stroke-width=".98100942" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke-dasharray="1.7 2" d="M13 17.5A8.5 6.5 0 1 1 19.5 11" stroke="currentColor" class="ColorScheme-Text"/>
+  <path d="m 15.5,12.5 v 6 H 18 L 19,20 M 19.330188,16.089985 15.5,12.5 Z" stroke="currentColor" class="ColorScheme-Text"/>
+ </g>
 </svg>

@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-     style="fill:currentColor;fill-opacity:1;stroke:none" 
-	 d="M 6.8769531 3 C 5.2125201 3.856171 3.856173 5.2125201 3 6.8769531 L 3 7 L 3.921875 7.3066406 C 4.676479 5.8567456 5.8567456 4.676479 7.3066406 3.921875 L 7 3 L 6.8769531 3 z M 15.005859 3 L 14.699219 3.921875 C 16.149109 4.676485 17.329374 5.8567506 18.083984 7.3066406 L 19.005859 7 L 19.005859 6.8769531 C 18.149689 5.2125231 16.793336 3.856173 15.128906 3 L 15.005859 3 z M 11 5 C 7.122005 5 4 8.122005 4 12 C 4 15.877995 7.122005 19 11 19 C 14.877995 19 18 15.877995 18 12 C 18 8.122005 14.877995 5 11 5 z M 11 6 C 14.323996 6 17 8.676004 17 12 C 17 15.323996 14.323996 18 11 18 C 7.676004 18 5 15.323996 5 12 C 5 8.676004 7.676004 6 11 6 z M 7.9980469 9.0019531 L 7.9980469 15.001953 L 9.9980469 15.001953 L 9.9980469 9.0019531 L 7.9980469 9.0019531 z M 12.005859 9.0019531 L 12.005859 15.001953 L 14.005859 15.001953 L 14.005859 9.0019531 L 12.005859 9.0019531 z "
-	 class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <rect class="ColorScheme-Text" x="2.5" y="1.5" width="4" height="12" rx="1.25" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1"/>
+ <rect class="ColorScheme-Text" x="9.5" y="1.5" width="4" height="12" rx="1.25" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1"/>
+ <g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="m17.5 14.5c-.42459-.000461-.85677.01933-1.2627.06968l-1.4087.17467c-.37526.04655-.69275.29359-.92828.55927-.25678.28966-.40025.65819-.40026 1.0279v2.8116c-.000173.40052.18083.79217.49736 1.0754l7.5e-5 6.5e-5.000289.00032 1.0256.836c.31636.28302.75367.44509 1.2011.44509h2.5512c.4474 0 .88471-.16208 1.2011-.44509l1.0256-.836.000296-.000321 7.4e-5-6.6e-5c.31653-.28323.49754-.67489.49736-1.0754v-2.8116c-2.6e-5-.36972-.1435-.73825-.40027-1.0279-.23552-.26568-.55301-.51273-.92827-.55927l-1.4087-.17467c-.40597-.05035-.83815-.07013-1.2627-.06968" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="m16.5 12.5h2m-1 0v2" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="m16.5 16.9v2m2-2v2" opacity=".6" stroke="currentColor"/>
+ </g>
 </svg>

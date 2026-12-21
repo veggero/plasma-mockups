@@ -1,13 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-       d="M 8 2 C 4.6862928 2 2 4.6862997 2 8 C 2 11.3137 4.6862928 14 8 14 C 11.313707 14 14 11.3137 14 8 C 14 4.6862997 11.313707 2 8 2 z M 8 3 C 10.761424 3 13 5.2385763 13 8 C 13 9.199635 12.548037 10.263384 11.84375 11.125 L 4.875 4.15625 C 5.7366165 3.4519627 6.8003651 3 8 3 z M 4.15625 4.875 L 11.125 11.84375 C 10.263384 12.548037 9.199635 13 8 13 C 5.2385763 13 3 10.761424 3 8 C 3 6.8003651 3.4519627 5.7366165 4.15625 4.875 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-NegativeText { color:#da4453; }</style>
+ </defs>
+ <g transform="matrix(.78893 0 0 .78899 -.63851 -.65177)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width=".67155" style="stroke-width:1.2675" class="ColorScheme-NegativeText">
+  <path transform="matrix(1.8875 0 0 1.8875 2.7087 2.6311)" d="m.71724.75902-.28397-.28398m7.6102 7.6102-5.8602-5.8605c-.52428-.5243-.45718-1.295.17099-1.6885.35945-.22517 1.028-.45231 1.4597-.50503 1.2153-.14839 2.4879.23443 3.4754 1.1004 1.6407 1.4389 1.9633 3.8454.81374 5.6547m-1.2444 1.2842c-1.4419.97773-3.383 1.0335-4.906.01587-1.8801-1.2563-2.4928-3.7273-1.4407-5.7095.02475-.04664.30439-.51901.53078-.79081" stroke="currentColor" class="ColorScheme-NegativeText" style="stroke-width:0.671518613;stroke-dasharray:none"/>
+ </g>
 </svg>

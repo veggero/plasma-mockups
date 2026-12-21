@@ -1,14 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-    style="fill:currentColor;fill-opacity:1;stroke:none" 
-    d="M 3 3 L 3 7 L 3 8 L 3 18 L 3 19 L 19 19 L 19 18 L 19 17 L 19 16 L 19 8 L 19 7 L 19 4.9003906 L 7 6 L 7 5 L 19 4 L 19 3 L 7 3 L 3 3 z M 4 8 L 18 8 L 18 10 L 4 10 L 4 8 z M 4 11 L 7 11 L 7 14 L 4 14 L 4 11 z M 8 11 L 14 11 L 14 14 L 8 14 L 8 11 z M 15 11 L 18 11 L 18 14 L 15 14 L 15 11 z M 4 15 L 14 15 L 14 16 L 4 16 L 4 15 z M 15 15 L 18 15 L 18 16 L 15 16 L 15 15 z M 4 17 L 14 17 L 15 17 L 18 17 L 18 18 L 4 18 L 4 17 z "
-    class="ColorScheme-Text"
-    />  
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="m21 3v4h-20v-4z" fill="currentColor" fill-rule="evenodd" opacity=".1" stroke-linecap="round" stroke-linejoin="round" style="opacity:.1" paint-order="stroke fill markers"/>
+ <path d="M.5 7.5V17Q.5 18.5 2 18.5h18Q21.5 18.5 21.5 17V3.5Q21.5 1.5 19.5 1.5H2Q.5 1.5 .5 3V5Q.5 6.5 2 6.5H19.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="m 9.4101562,7.1699219 c -0.216,0.013389 -0.4265459,0.073355 -0.6171874,0.1757812 C 8.305659,7.6061818 8.0009926,8.1134588 8,8.6660156 v 4.6679684 c 2.567e-4,1.19788 1.3352004,1.91231 2.332031,1.248047 l 3.5,-2.333984 c 0.890382,-0.593825 0.890382,-1.902269 0,-2.4960939 l -3.5,-2.3339843 C 10.059948,7.237107 9.7362599,7.1500128 9.4101562,7.1699219 Z m 0.1152344,0.9980469 c 0.089833,0.00419 0.1768731,0.032529 0.2519532,0.082031 l 3.5000002,2.3339842 c 0.296795,0.197942 0.296795,0.63409 0,0.832032 L 9.7773438,13.75 C 9.4450668,13.971421 9.0000853,13.733277 9,13.333984 V 8.6660156 C 9.0004415,8.4822035 9.1016925,8.3134518 9.2636719,8.2265625 9.3439485,8.1835641 9.4344432,8.1633041 9.5253906,8.1679688 Z" transform="translate(-.5 1.5)" fill="currentColor"/>
+ <path d="M 9.5253906,8.1679688 C 9.6152236,8.1721588 9.7022637,8.2004978 9.7773438,8.249999800000001 L 13.277344000000001,10.583984000000001 C 13.574139,10.781926 13.574139,11.218074000000001 13.277344000000001,11.416016 L 9.7773438,13.75 C 9.4450668,13.971421 9.0000853,13.733277 9.0,13.333984 L 9.0,8.6660156 C 9.0004415,8.4822035 9.1016925,8.3134518 9.2636719,8.2265625 C 9.3439485,8.1835641 9.4344432,8.1633041 9.5253906,8.1679688" transform="translate(-.5 1.5)" class="ColorScheme-Text" fill="currentColor" opacity=".1"/>
 </svg>

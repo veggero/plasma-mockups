@@ -1,14 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      </style>
-  </defs>
- <path 
-     style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 3 3 L 3 4 L 3 6 L 4 6 L 4 4 L 8 4 L 8 13 L 7 13 L 7 14 L 10 14 L 10 13 L 9 13 L 9 4 L 13 4 L 13 6 L 14 6 L 14 3 L 4 3 L 3 3 z M 16 14 L 16 16 L 14 16 L 14 17 L 16 17 L 16 19 L 17 19 L 17 17 L 19 17 L 19 16 L 17 16 L 17 14 L 16 14 z "
-     class="ColorScheme-Text"
-     />
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g transform="translate(-1.603 -1.192)">
+  <path class="ColorScheme-Highlight" d="m16.703 15.692h2.5493c.41459 0 .75068.33609.75068.75068v2.4696c0 .43064-.34911.77975-.77975.77975h-2.3405c-.43064 0-.77975-.34911-.77975-.77975v-2.6202c0-.33137.26863-.6.6-.6z" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
+ </g>
+ <g transform="matrix(.95273 0 0 -.92481 -13.654 12.782)" style="stroke-width:1.0653">
+  <path class="ColorScheme-Highlight" d="m18.425 7.7734h1.3722c.22316 0 .40406.1817.40406.40583v1.3351c0 .23281-.18791.42155-.41971.42155h-1.2598c-.2318 0-.41971-.18874-.41971-.42155v-1.4165c0-.17914.14459-.32437.32296-.32437z" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.0653" stroke="currentColor"/>
+ </g>
+ <g transform="translate(-.87308 -3.8723)">
+  <g transform="translate(-21.5,-12.499)">
+   <path class="ColorScheme-Text" d="m32.484 33.871.92745-.38645a.75001.75001 123.69 00.46154-.69231v-9.0196a1.9017 1.9017 45 00-1.9017-1.9017h-2.0983a1.2071 1.2071 157.5 00-.85355.35355l-.14645.14645m5.6-.5 3.317.02533a1.4324 1.4324 19.68 01.88898.31795l.19406.15671" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
+  </g>
+ </g>
 </svg>

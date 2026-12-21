@@ -1,15 +1,8 @@
-<!DOCTYPE svg>
-<svg viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-        <style type="text/css" id="current-color-scheme">
-            .ColorScheme-Text {
-                color:#232629;
-            }
-            .ColorScheme-Accent {
-                color:#3daee9;
-            }
-        </style>
-    </defs>
-    <path class="ColorScheme-Text" style="fill:currentColor; fill-opacity:1; stroke:none" d="M 3 2 L 3 5 L 13 5 L 13 2 L 3 2 Z M 4 3 L 12 3 L 12 4 L 4 4 L 4 3 Z M 3 14 L 3 8 L 10 8 L 13 11 L 13 14 L 3 14 Z M 4 13 L 12 13 L 12 12 L 9 12 L 9 9 L 4 9 L 4 13 Z"/>
-    <path class="ColorScheme-Accent" style="fill:currentColor; fill-opacity:1; stroke:none" d="M 2 6 L 2 7 L 4 7 L 4 6 L 2 6 Z M 7 6 L 7 7 L 9 7 L 9 6 L 7 6 Z M 12 6 L 12 7 L 14 7 L 14 6 L 12 6 Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="m 0.5,0.5 v 4 a 1,1 45 0 0 1,1 h 13 a 1,1 135 0 0 1,-1 v -4 m -15,15 v -4 a 1,1 135 0 1 1,-1 h 12 a 2,2 45 0 1 2,2 v 3" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path class="ColorScheme-Text" d="M3.5 2.5h9M3.5 13.5h5" fill="none" stroke="currentColor" opacity=".5" stroke-linecap="round"/>
+ <path class="ColorScheme-Highlight" d="M.5 8.5h3m2 0h4m3 0h3" fill="none" stroke="currentColor" stroke-linecap="round"/>
 </svg>

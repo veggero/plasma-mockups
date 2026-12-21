@@ -1,11 +1,18 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="svg1" width="22" height="22" version="1.1" xmlns="http://www.w3.org/2000/svg">
- <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
-     color:#555555;
-   }</style>
- <path id="path1" class="ColorScheme-Text" d="m2 3v17h17v-17zm1 3h15v13h-15z" fill="currentColor"/>
- <rect id="rect1" x="11" y="8" width="4" height="4" fill="#555" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
- <rect id="rect2" x="6" y="8" width="4" height="4" fill="#555" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
- <rect id="rect3" x="11" y="13" width="4" height="4" fill="#555" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
- <rect id="rect4" x="6" y="13" width="4" height="4" fill="#555" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M2.5 1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5Z" fill="currentColor" fill-opacity=".05"/>
+  <path class="ColorScheme-Text" d="M2.5 16.5V1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5V18.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M4.5 3.5H9.5V6.5H4.5V3.5Z" fill="currentColor" fill-opacity=".35"/>
+  <path class="ColorScheme-Highlight" d="M4.5 3.5H9.5V6.5H4.5V3.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M11.5 3.5H16.5V6.5H11.5V3.5Z" fill="currentColor" fill-opacity=".35"/>
+  <path class="ColorScheme-Highlight" d="M11.5 3.5H16.5V6.5H11.5V3.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M4.5 8.5H9.5V11.5H4.5V8.5Z" fill="currentColor" fill-opacity=".35"/>
+  <path class="ColorScheme-Highlight" d="M4.5 8.5H9.5V11.5H4.5V8.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M11.5 8.5H16.5V11.5H11.5V8.5Z" fill="currentColor" fill-opacity=".35"/>
+  <path class="ColorScheme-Highlight" d="M11.5 8.5H16.5V11.5H11.5V8.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M6.5 14.5L3.5 14.5L3.5 18.5L6.5 18.5M3.5 16.5L6 16.5M8.5 14.5L11.5 18.5M11.5 14.5L8.5 18.5M16.5 14.5L13.5 14.5L13.5 18.5L16.5 18.5M13.5 16.5L16 16.5" fill="none" stroke="currentColor"/>
+ </g>
 </svg>

@@ -1,1 +1,16 @@
-<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><style type="text/css" id="current-color-scheme">.ColorScheme-Text{color:#232629;}</style><g style="fill:currentColor;fill-opacity:1;stroke:none" class="ColorScheme-Text"><path d="m2 2v28h19v-1h-18v-26h13v2h2v-2h11v15h1v-16zm14 3h-2v2h2zm0 2v2h2v-2zm0 2h-2v2h2zm0 2v2h2v-2zm0 2h-2v2 2h2 2v-2h-2z"/><path d="m25.5 17.996094-4.5 4.5.707031.707031 3.292969-3.292969v10.089844h1v-10.089844l3.292969 3.292969.707031-.707031z"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" transform="matrix(.64706 0 0 .64706 5.6471 -3.2941)" d="m.92637 19.115 1.9373-3.014c.76121-1.1843 1.7606-2.483 3.3604-2.483h18.47m7.5332 19.84-7.3e-5 12.532a1.6003 1.6003 135 01-1.6003 1.6003l-31.024 1e-4m0 0c-.75999 0-1.3761-.61609-1.3761-1.3761v-20.42c0-2.4725 2.0044-4.4769 4.4769-4.4769" stroke="currentColor" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5454"/>
+ <path class="ColorScheme-Text" d="m15.5 7v2" stroke="currentColor" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round"/>
+ <g transform="translate(2.7499 9.9994)">
+  <g transform="matrix(-1,0,0,1,31.003,6.5)">
+   <g transform="matrix(.78694 0 0 .78694 2.4139 1.9408)" style="stroke-width:1.2708">
+    <g class="ColorScheme-Text" transform="translate(9.9968,9.4707)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:1.2708">
+     <path class="ColorScheme-Text" d="m6.5373-15.748h-7.174l1.8692 1.8194c.63292.61606.62455 1.6371 0 2.2617l-.73832.73832c-.61954.61954-1.6281.60592-2.2307-.03013l-5.2432-5.5344c-.61736-.65164-.61897-1.6718-.00367-2.3254l5.2506-5.5773c.6-.63734 1.6081-.65254 2.2271-.03359l.73832.73832c.62351.62351.62064 1.6353-.0064 2.2553l-1.897 1.8756h21.135" stroke="currentColor" style="stroke-width:1.2708"/>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

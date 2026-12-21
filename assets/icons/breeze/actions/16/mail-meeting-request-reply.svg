@@ -1,21 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-  <defs id="defs3051">
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#232629;
-      }
-      .ColorScheme-NeutralText {
-        color:#f67400;
-      }
-      </style>
-  </defs>
-  <path style="fill:currentColor;fill-opacity:1;stroke:none" 
-     d="M 7,2 C 5.343,2 4,3.343 4,5 4,6.657 5.343,8 7,8 8.657,8 10,6.657 10,5 10,3.343 8.657,2 7,2 M 7,3 C 8.105,3 9,3.895 9,5 9,6.105 8.105,7 7,7 5.895,7 5,6.105 5,5 5,3.895 5.895,3 7,3 m 0,6 c -2.761,0 -5,2.01 -5,4.5 10e-4,0.167 0.012,0.334 0.033,0.5 l 9.93,0 C 11.986,13.834 11.998,13.667 12,13.5 12,11.015 9.761,9 7,9 m 0,1 c 1.987,0.002 3.671,1.279 3.955,3 l -7.91,0 C 3.329,11.279 5.013,10.002 7,10"
-     class="ColorScheme-Text"
-     />
-  <path 
-      d="m 13,2 0,4 1,0 0,-4 -1,0 z m 0,5 0,1 1,0 0,-1 -1,0 z"
-     style="fill:currentColor;fill-opacity:1;stroke:none" 
-     class="ColorScheme-NeutralText"
-   />
+<svg xmlns="http://www.w3.org/2000/svg" class="ColorScheme-Text" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path class="ColorScheme-Text" d="m2.702 4.8271c-.26038-.97996.20194-2.0089 1.1042-2.4576.9023-.44871 1.9933-.19219 2.6057.61269.61244.80488.57579 1.9339-.087543 2.6967-.5592.64302-1.4325.87474-2.2234.62268-.24792-.07901-.5862-.047238-.76757.1413-2.0274 2.1075-2.642 4.7317-2.8284 7.0494-.048202.59941.33289 1.3099.88065 1.5476 2.2741.63274 4.4389.59821 6.6783 0 .18431-.07997.35169-.21366.49017-.37864.27309-.32533.42225-.77121.39048-1.1689-.195-2.4414-.60886-4.6666-1.9665-6.2512" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
+ <path d="m12.5 1.5v7" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+ <path d="m12.5 10.5v.24148" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
 </svg>

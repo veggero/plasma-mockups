@@ -1,59 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <path fill="url(#0)" id="H" d="m24 8c-8.863992 0-16 7.136008-16 16h16v-16"/>
-  <path fill="url(#3)" id="I" d="m408.57143 539.798c8.86399 0 16-7.13601 16-16h-16v16"/>
-  <path fill="url(#1)" id="J" d="m408.57143 539.798c-8.86399 0-16-7.13601-16-16h16v16"/>
-  <linearGradient id="3" y1="523.8" y2="539.8" x1="424.57" x2="408.57" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#c1cc00"/>
-   <stop offset="0.312" stop-color="#dfcd00"/>
-   <stop offset="0.562" stop-color="#f0cc00"/>
-   <stop offset="0.75" stop-color="#fd8c08"/>
-   <stop offset="1" stop-color="#f25c13"/>
-  </linearGradient>
-  <linearGradient id="0" y1="24" y2="8" x1="8" x2="24" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#e81877"/>
-   <stop offset="0.312" stop-color="#dd1d8c"/>
-   <stop offset="0.562" stop-color="#6d57b1"/>
-   <stop offset="0.75" stop-color="#2a78c1"/>
-   <stop offset="1" stop-color="#018dcb"/>
-  </linearGradient>
-  <linearGradient id="2" y1="523.8" y2="507.8" x1="424.57" x2="408.57" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#bec900"/>
-   <stop offset="0.312" stop-color="#9ec80a"/>
-   <stop offset="0.562" stop-color="#71b93d"/>
-   <stop offset="0.75" stop-color="#35a48f"/>
-   <stop offset="1" stop-color="#018fca"/>
-  </linearGradient>
-  <linearGradient id="1" y1="523.8" y2="539.8" x1="392.57" x2="408.57" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#e51561"/>
-   <stop offset="0.312" stop-color="#e4156c"/>
-   <stop offset="0.562" stop-color="#e71e2c"/>
-   <stop offset="0.75" stop-color="#e8301e"/>
-   <stop offset="1" stop-color="#e6320e"/>
-  </linearGradient>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <g transform="matrix(1.24886 0 0 1.24887 -2.738 -1289.52)">
-  <g transform="matrix(0.38637 0.10353 -0.10353 0.38637 -92.63 796.68)">
-   <use xlink:href="#H" clip-path="url(#5)" transform="matrix(1 0 0 1 384.57 499.8)"/>
-   <use xlink:href="#J" clip-path="url(#6)"/>
-   <path fill="url(#2)" d="m408.57143 507.798c8.86399 0 16 7.13601 16 16h-16v-16" clip-path="url(#7)"/>
-   <use xlink:href="#I" clip-path="url(#8)"/>
-  </g>
-  <g opacity="0.7" transform="matrix(0.4 0 0 0.4 -152.43 831.84)">
-   <use filter="url(#4)" xlink:href="#H" clip-path="url(#9)" transform="matrix(1 0 0 1 384.57 499.8)"/>
-   <use filter="url(#4)" xlink:href="#J" clip-path="url(#A)"/>
-   <use filter="url(#4)" xlink:href="#I" clip-path="url(#B)"/>
-   <path fill="url(#2)" filter="url(#4)" d="m408.57143 507.798c8.86399 0 16 7.13601 16 16h-16v-16" clip-path="url(#C)"/>
-  </g>
-  <use opacity="0.35" xlink:href="#H" clip-path="url(#9)" transform="matrix(0.28284 0.28284 -0.28284 0.28284 11 1027.79)"/>
-  <path opacity="0.35" fill="url(#1)" d="m408.57143 539.798c-8.86399 0-16-7.13601-16-16h16v16" clip-path="url(#A)" transform="matrix(0.28284 0.28284 -0.28284 0.28284 43.591 777.65)"/>
-  <use opacity="0.35" xlink:href="#I" clip-path="url(#B)" transform="matrix(0.28284 0.28284 -0.28284 0.28284 43.591 777.65)"/>
-  <path opacity="0.35" fill="url(#2)" d="m408.57143 507.798c8.86399 0 16 7.13601 16 16h-16v-16" clip-path="url(#C)" transform="matrix(0.28284 0.28284 -0.28284 0.28284 43.591 777.65)"/>
-  <g transform="matrix(0.10353 0.38637 -0.38637 0.10353 171.08 829.27)">
-   <use opacity="0.3" xlink:href="#H" clip-path="url(#D)" transform="matrix(1 0 0 1 384.57 499.8)"/>
-   <use opacity="0.3" xlink:href="#J" clip-path="url(#E)"/>
-   <use opacity="0.3" xlink:href="#I" clip-path="url(#F)"/>
-   <path opacity="0.3" fill="url(#2)" d="m408.57143 507.798c8.86399 0 16 7.13601 16 16h-16v-16" clip-path="url(#G)"/>
-  </g>
- </g>
+ <path d="M 11.2179,8.5095 L 11.7408,2.5323 A 8.5,8.5 0 0 1 17.9628,6.1246 L 13.0479,9.5661 A 2.5,2.5 0 0 0 11.2179,8.5095 Z" fill="#ed333b" opacity=".12"/>
+ <path class="ColorScheme-Text" d="M 11.2179,8.5095 L 11.7408,2.5323 A 8.5,8.5 0 0 1 17.9628,6.1246 L 13.0479,9.5661 A 2.5,2.5 0 0 0 11.2179,8.5095 Z" fill="none" stroke="currentColor" stroke-linejoin="round"/>
+ <path d="M 11.2179,8.5095 L 11.7408,2.5323 A 8.5,8.5 0 0 1 17.9628,6.1246 L 13.0479,9.5661 A 2.5,2.5 0 0 0 11.2179,8.5095 Z" fill="none" stroke="#ed333b" stroke-opacity=".4" stroke-linejoin="round"/>
+ <path d="M 13.2658,9.9435 L 18.7036,7.4077 A 8.5,8.5 0 0 1 18.7036,14.5923 L 13.2658,12.0565 A 2.5,2.5 0 0 0 13.2658,9.9435 Z" fill="#f6a623" opacity=".12"/>
+ <path class="ColorScheme-Text" d="M 13.2658,9.9435 L 18.7036,7.4077 A 8.5,8.5 0 0 1 18.7036,14.5923 L 13.2658,12.0565 A 2.5,2.5 0 0 0 13.2658,9.9435 Z" fill="none" stroke="currentColor" stroke-linejoin="round"/>
+ <path d="M 13.2658,9.9435 L 18.7036,7.4077 A 8.5,8.5 0 0 1 18.7036,14.5923 L 13.2658,12.0565 A 2.5,2.5 0 0 0 13.2658,9.9435 Z" fill="none" stroke="#f6a623" stroke-opacity=".4" stroke-linejoin="round"/>
+ <path d="M 13.0479,12.4339 L 17.9628,15.8754 A 8.5,8.5 0 0 1 11.7408,19.4677 L 11.2179,13.4905 A 2.5,2.5 0 0 0 13.0479,12.4339 Z" fill="#d9c629" opacity=".12"/>
+ <path class="ColorScheme-Text" d="M 13.0479,12.4339 L 17.9628,15.8754 A 8.5,8.5 0 0 1 11.7408,19.4677 L 11.2179,13.4905 A 2.5,2.5 0 0 0 13.0479,12.4339 Z" fill="none" stroke="currentColor" stroke-linejoin="round"/>
+ <path d="M 13.0479,12.4339 L 17.9628,15.8754 A 8.5,8.5 0 0 1 11.7408,19.4677 L 11.2179,13.4905 A 2.5,2.5 0 0 0 13.0479,12.4339 Z" fill="none" stroke="#d9c629" stroke-opacity=".4" stroke-linejoin="round"/>
+ <path d="M 10.7821,13.4905 L 10.2592,19.4677 A 8.5,8.5 0 0 1 4.0372,15.8754 L 8.9521,12.4339 A 2.5,2.5 0 0 0 10.7821,13.4905 Z" fill="#27ae60" opacity=".12"/>
+ <path class="ColorScheme-Text" d="M 10.7821,13.4905 L 10.2592,19.4677 A 8.5,8.5 0 0 1 4.0372,15.8754 L 8.9521,12.4339 A 2.5,2.5 0 0 0 10.7821,13.4905 Z" fill="none" stroke="currentColor" stroke-linejoin="round"/>
+ <path d="M 10.7821,13.4905 L 10.2592,19.4677 A 8.5,8.5 0 0 1 4.0372,15.8754 L 8.9521,12.4339 A 2.5,2.5 0 0 0 10.7821,13.4905 Z" fill="none" stroke="#27ae60" stroke-opacity=".4" stroke-linejoin="round"/>
+ <path d="M 8.7342,12.0565 L 3.2964,14.5923 A 8.5,8.5 0 0 1 3.2964,7.4077 L 8.7342,9.9435 A 2.5,2.5 0 0 0 8.7342,12.0565 Z" fill="currentColor" opacity=".12" class="ColorScheme-Highlight"/>
+ <path class="ColorScheme-Text" d="M 8.7342,12.0565 L 3.2964,14.5923 A 8.5,8.5 0 0 1 3.2964,7.4077 L 8.7342,9.9435 A 2.5,2.5 0 0 0 8.7342,12.0565 Z" fill="none" stroke="currentColor" stroke-linejoin="round"/>
+ <path d="M 8.7342,12.0565 L 3.2964,14.5923 A 8.5,8.5 0 0 1 3.2964,7.4077 L 8.7342,9.9435 A 2.5,2.5 0 0 0 8.7342,12.0565 Z" fill="none" stroke="currentColor" stroke-opacity=".4" stroke-linejoin="round" class="ColorScheme-Highlight"/>
+ <path d="M 8.9521,9.5661 L 4.0372,6.1246 A 8.5,8.5 0 0 1 10.2592,2.5323 L 10.7821,8.5095 A 2.5,2.5 0 0 0 8.9521,9.5661 Z" fill="#9b59b6" opacity=".12"/>
+ <path class="ColorScheme-Text" d="M 8.9521,9.5661 L 4.0372,6.1246 A 8.5,8.5 0 0 1 10.2592,2.5323 L 10.7821,8.5095 A 2.5,2.5 0 0 0 8.9521,9.5661 Z" fill="none" stroke="currentColor" stroke-linejoin="round"/>
+ <path d="M 8.9521,9.5661 L 4.0372,6.1246 A 8.5,8.5 0 0 1 10.2592,2.5323 L 10.7821,8.5095 A 2.5,2.5 0 0 0 8.9521,9.5661 Z" fill="none" stroke="#9b59b6" stroke-opacity=".4" stroke-linejoin="round"/>
 </svg>

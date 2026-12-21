@@ -1,12 +1,23 @@
-<svg id="svg8" version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
-    <defs id="defs3051">
-        <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
-        color:#232629;
-      }
-      .ColorScheme-Accent {
-        color:#3daee9;
-      }</style>
-    </defs>
-    <path id="path4" class="ColorScheme-Text" d="m3 3v4h4v-4zm8 0v1h1v-1zm-7 1h2v2h-2zm7 2v1h1v-1zm0 3v1h1v-1zm5 0v4h4v-4zm1 1h2v2h-2zm-6 2v1h1v-1zm-8 3v4h4v-4zm8 0v1h1v-1zm-7 1h2v2h-2zm7 2v1h1v-1z" fill="currentColor"/>
-    <path id="path6" class="ColorScheme-Accent" d="m8 3v4l3-2zm7 6-3 2 3 2zm-7 6v4l3-2z" fill="currentColor"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="m5.4 10.5h1.8787a.87868.87868 0 00.62132-1.5l-.5-.5" style="fill:none;opacity:.5;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+ <path d="m9.4 10.5-2 2" style="fill:none;opacity:.5;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+ <path d="m10.5 20.417v-18.833" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+ <g transform="rotate(-90 3.8998 18)">
+  <g transform="matrix(0 1 1 0 -.29209 -.50298)">
+   <path class="ColorScheme-Highlight" d="m20.003 12.912c0 .43064-.34911.77975-.77975.77975h-2.3405c-.43064 0-.77975-.34911-.77975-.77975v-2.6202c0-.33137.26863-.6.6-.6l2e-5-8e-5h2.5493c.41459 0 .75068.33609.75068.75068" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
+  </g>
+ </g>
+ <path id="path71" d="m15.5 4.5h-1.8787a.87868.87868 0 01-.62132-1.5l.5-.5" style="fill:none;opacity:.5;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+ <path id="path72" d="m11.5 4.5 2 2" style="fill:none;opacity:.5;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+ <g id="g80" transform="matrix(0 -1 -1 0 35 15.9)">
+  <g transform="matrix(0 1 1 0 -.29209 -.50298)">
+   <path class="ColorScheme-Highlight" d="m20.003 12.912c0 .43064-.34911.77975-.77975.77975h-2.3405c-.43064 0-.77975-.34911-.77975-.77975v-2.6202c0-.33137.26863-.6.6-.6l2e-5-8e-5h2.5493c.41459 0 .75068.33609.75068.75068" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
+  </g>
+ </g>
+ <use transform="translate(2,12)" xlink:href="#path71"/>
+ <use transform="translate(2,12)" xlink:href="#path72"/>
+ <use transform="translate(2,12)" xlink:href="#g80"/>
 </svg>
