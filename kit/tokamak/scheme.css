@@ -108,8 +108,8 @@
   --tk-a-alt: rgb(240,244,249);
   --tk-well: rgb(234,240,246);
   --tk-b-rgb: 242 246 250;
-  --tk-accent-hi: hsl(213 78% 60%);
-  --tk-accent-lo: hsl(213 76% 54%);
+  --tk-accent-hi: hsl(213 77% 57.5%);
+  --tk-accent-lo: hsl(213 76% 56.5%);
 }
 [data-style="tokamak"][data-scheme="dark"], [data-style="tokamak"] [data-scheme="dark"] {
   --frame-contrast: 10%;
@@ -220,6 +220,6 @@
   --tk-a-alt: rgb(31,28,39);
   --tk-well: rgb(21,20,27);
   --tk-b-rgb: 33 28 45;
-  --tk-accent-hi: hsl(256 78% 63%);
-  --tk-accent-lo: hsl(256 76% 56%);
+  --tk-accent-hi: hsl(256 77% 60%);
+  --tk-accent-lo: hsl(256 76% 59%);
 }

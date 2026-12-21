@@ -134,8 +134,9 @@ def main():
         m = MATERIALS[scheme]
         lines += [f"  --tk-hue: {round(m['hue'])};", f"  --tk-a: rgb({c(m['a'])});", f"  --tk-a-alt: rgb({c(m['a_alt'])});",
                   f"  --tk-well: rgb({c(m['well'])});", f"  --tk-b-rgb: {' '.join(map(str, m['b']))};",
-                  f"  --tk-accent-hi: hsl({round(m['hue'])} 78% {60 if scheme == 'light' else 63}%);",
-                  f"  --tk-accent-lo: hsl({round(m['hue'])} 76% {54 if scheme == 'light' else 56}%);"]
+                  # the accent fill's gradient is barely there: one point of lightness top to bottom
+                  f"  --tk-accent-hi: hsl({round(m['hue'])} 77% {57.5 if scheme == 'light' else 60}%);",
+                  f"  --tk-accent-lo: hsl({round(m['hue'])} 76% {56.5 if scheme == 'light' else 59}%);"]
         css.append(sel + " {\n" + "\n".join(lines) + "\n}")
     (HERE / "scheme.css").write_text("\n".join(css) + "\n")
     print("wrote", HERE / "scheme.css")
