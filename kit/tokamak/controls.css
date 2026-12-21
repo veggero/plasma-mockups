@@ -55,7 +55,7 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
 [data-style="tokamak"] :is(.k-item, .k-delegate).selected.hover::before { --tk-rim-c: rgb(255 255 255 / .42); --tk-rim-m: var(--tk-rim-mask-set); }
 [data-style="tokamak"] :is(.k-item, .k-delegate).selected.hover { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%), var(--tk-accent-fill); }
 /* the current item without the selection (keyboard focus): a quiet accent ring */
-[data-style="tokamak"] .k-item.current:not(.selected) { box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55); background: hsl(var(--tk-hue) 82% 58% / .06); }
+[data-style="tokamak"] .k-item.current:not(.selected) { box-shadow: var(--tk-focus-ring); background: var(--tk-focus-fill); }
 
 /* ---- Lists: adjacent items keep 2px between them, so their highlights (hover, selection, focus, press) never
         touch. (!important: a page's own item margins set the inline inset, never this.) */
@@ -91,6 +91,7 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
 /* menu bar items, and runs of tool buttons and tabs, keep 2px between them, so their highlights never touch */
 [data-style="tokamak"] .k-menubar { gap: 2px; }
 [data-style="tokamak"] :is(.k-toolbutton, .k-tab, .k-qtab, .k-navtab, .p-toolbutton, .p-task) + :is(.k-toolbutton, .k-tab, .k-qtab, .k-navtab, .p-toolbutton, .p-task) { margin-left: 2px; }
+[data-style="tokamak"] .k-tabbar.static > .k-tab + .k-tab.active { margin-left: 2px; }   /* (Breeze zeroes the current one's margins) */
 [data-style="tokamak"] .k-menubar > span.hover { background: var(--tk-glaze-fill-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); border-radius: var(--tk-r-item); }
 
 /* ===== A-well: fields, combo boxes, spin boxes ============================================================== */
@@ -220,6 +221,7 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
 [data-style="tokamak"] .k-menuitem { margin: 0 6px; border-radius: var(--tk-r-item); }
 [data-style="tokamak"] .k-menuitem.hover { background: var(--tk-glaze-fill-n); box-shadow: none; }
 [data-style="tokamak"] .k-menuitem.hover::before { --tk-rim-c: var(--tk-rim-hi); }
+[data-style="tokamak"] .k-menuitem .submenu-arrow { margin-right: 1.2px; }   /* its tip (a rotated square) on the shortcuts' right edge */
 [data-style="tokamak"] .k-menuitem .shortcut { color: var(--tk-a-muted); font-family: var(--font-family); font-size: 11.5px; position: relative; top: 1px; }   /* smaller, so down onto the label's baseline */
 [data-style="tokamak"] .k-menu-separator { margin: 5px 14px; background: var(--tk-divider); }
 [data-style="tokamak"] .k-menu-section { color: var(--tk-a-muted); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; }

@@ -580,7 +580,7 @@ function tokamakGlaze() {
   if (!HOVER) return;
   // materials.html's D: accent on what selects or toggles, neutral ink on one-shot actions, white on what is set
   const ACCENT = ".k-item, .k-delegate, .p-listitem, .tk-sel, .k-navtab, .k-check, .k-radio, .k-switch, .k-slider > .handle, [data-highlight]";
-  const SET = ".selected, .default, .checked, .on, [data-highlight='selected']";
+  const SET = ".selected:not([data-highlight='focus']), .default, .checked, .on, .p-task.active, [data-highlight='selected']";
   // D is for buttons, items, menu items and tabs; scroll bars, sliders and fields (A-well) don't glaze
   const SKIP = ".tk-sel-on, .disabled, [disabled], .k-window, p-panel, .p-panel, html, body, .k-scrollbar, [class*=scrollbar], .k-slider, .k-textfield, .k-spinbox, .k-progress";
   // controls the stylesheets give no .hover look of their own that still react: toggles and slider knobs

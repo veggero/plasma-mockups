@@ -38,7 +38,7 @@
   background: var(--tk-accent-fill); color: #fff; border-radius: 6px; padding: 0 6px; margin: 0;
   box-shadow: var(--tk-accent-set);
 }
-[data-style="tokamak"] .dolphin .view .k-item.current:not(.selected) { box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55); background: hsl(var(--tk-hue) 82% 58% / .06); }
+[data-style="tokamak"] .dolphin .view .k-item.current:not(.selected) { box-shadow: var(--tk-focus-ring); background: var(--tk-focus-fill); }
 /* whole-pixel columns (136px pitch, 12px between tiles both ways), centred in the view, the first tile 13px from
    its top and left edges */
 [data-style="tokamak"] .dolphin .icons { padding: 13px 6px; grid-template-columns: repeat(auto-fill, 136px); justify-content: center; row-gap: 12px; }
@@ -57,11 +57,9 @@
 [data-style="tokamak"] .dolphin .details .r:nth-child(even)::before { content: ""; position: absolute; inset: 1px 6px; border-radius: var(--tk-r-item); background: rgb(var(--tk-ink) / .025); z-index: -1; }
 [data-style="tokamak"] .dolphin .details .r .exp { --tree: rgb(var(--tk-ink) / .18); }
 /* hover, focus and selection in the band's box (1px in from the row), so neighbouring rows keep 2px apart */
-[data-style="tokamak"] .dolphin .details .r .cell-main { border-radius: var(--tk-r-item); height: calc(100% - 2px); }
-[data-style="tokamak"] .dolphin .details .r .cell-main.current { border: 0; padding-left: 2px; box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55); background: hsl(var(--tk-hue) 82% 58% / .06); }
+[data-style="tokamak"] .dolphin .details .r .cell-main { border-radius: var(--tk-r-item); height: calc(100% - 2px); padding-left: 3px; }  /* the 48px icon 3px from every side of its band */
+[data-style="tokamak"] .dolphin .details .r .cell-main.current { border: 0; padding-left: 3px; box-shadow: var(--tk-focus-ring); background: var(--tk-focus-fill); }
 [data-style="tokamak"] .dolphin .details .r .cell-main.current .md { width: calc(var(--c-mod) + 2px); }
-/* keyboard focus reads on the dark A too: a little more fill and ring */
-[data-style="tokamak"][data-scheme="dark"] .dolphin :is(.view .k-item.current:not(.selected), .details .r .cell-main.current) { box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 62% / .75); background: hsl(var(--tk-hue) 82% 62% / .12); }
 [data-style="tokamak"] .dolphin .view { --info-fg: var(--tk-a-muted); }
 
 /* ===== Ark ==================================================================================================== */

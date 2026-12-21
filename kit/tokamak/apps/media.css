@@ -127,8 +127,7 @@
 [data-style="tokamak"] .elisa .entry .d { color: var(--tk-a-muted); font-size: 12px; padding-left: 8px; }
 [data-style="tokamak"] .elisa .entry .k-toolbutton { width: 28px; height: 28px; }
 /* the playing track is the playlist's current item, not a selection: the light focus look */
-[data-style="tokamak"] .elisa .entry.playing { background: hsl(var(--tk-hue) 82% 58% / .06); box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55), 0 0 12px hsl(var(--tk-hue) 82% 58% / .12); }
-[data-style="tokamak"][data-scheme="dark"] .elisa .entry.playing { background: hsl(var(--tk-hue) 82% 58% / .1); }
+[data-style="tokamak"] .elisa .entry.playing { background: var(--tk-focus-fill); box-shadow: var(--tk-focus-ring), 0 0 12px hsl(var(--tk-hue) 82% 58% / .12); }
 [data-style="tokamak"] .elisa .entry.playing :is(.t, .d) { font-weight: 650; color: var(--tk-a-fg); }
 [data-style="tokamak"] .elisa .entry.playing .num { --icon-fg: var(--tk-accent); }
 

@@ -381,3 +381,4 @@
 [data-style="tokamak"] .plasmoidviewer .sdk-buttons .k-button:nth-child(2) { width: 96px; }
 [data-style="tokamak"] .plasmoidviewer .sdk-buttons .k-button:nth-child(3) { width: 72px; }
 [data-style="tokamak"] .plasmoidviewer .sdk-buttons .k-button:nth-child(6) { width: 164px; }
+[data-style="tokamak"] .ss .ss-page > .k-pageheader .k-toolbutton + .k-toolbutton { margin-left: 2px; }   /* (app.css zeroes it) highlights never touch */

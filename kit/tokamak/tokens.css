@@ -34,6 +34,9 @@
   --tk-well-shadow: inset 0 1px 2px rgb(15 25 42 / .035);
   --tk-rest: rgb(15 25 42 / .035);          /* D at rest on things that must stay findable (push buttons, toggles off) */
   --tk-rest-border: rgb(15 25 42 / .085);
+  /* keyboard focus (the current result, the item Enter would open): the selection's light version, filled */
+  --tk-focus-fill: hsl(var(--tk-hue) 82% 58% / .16);
+  --tk-focus-ring: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55);
   --tk-rim-hi: rgb(15 25 42 / .28);  --tk-rim-mid: rgb(15 25 42 / .12);  --tk-rim-lo: rgb(15 25 42 / .03);
   --tk-fill-hi: rgb(15 25 42 / .075); --tk-fill-lo: rgb(15 25 42 / .025);
   --tk-press-hi: rgb(15 25 42 / .13); --tk-press-lo: rgb(15 25 42 / .05);
@@ -57,6 +60,8 @@
   --tk-well-shadow: inset 0 1px 2px rgb(0 0 0 / .24);
   --tk-rest: rgb(255 255 255 / .07);
   --tk-rest-border: rgb(255 255 255 / .12);
+  --tk-focus-fill: hsl(var(--tk-hue) 82% 62% / .24);
+  --tk-focus-ring: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 62% / .75);
   --tk-rim-hi: rgb(255 255 255 / .34); --tk-rim-mid: rgb(255 255 255 / .15); --tk-rim-lo: rgb(255 255 255 / .04);
   --tk-fill-hi: rgb(255 255 255 / .10); --tk-fill-lo: rgb(255 255 255 / .035);
   --tk-press-hi: rgb(255 255 255 / .16); --tk-press-lo: rgb(255 255 255 / .06);

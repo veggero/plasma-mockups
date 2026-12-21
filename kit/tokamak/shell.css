@@ -163,10 +163,9 @@
 /* keyboard focus (the result Enter would open, in Kickoff and KRunner): the light accent, a ring, normal text */
 [data-style="tokamak"] :is(.p-listitem, .kickoff .cell, .krunner .kr-row)[data-highlight="focus"]::before {
   content: ""; position: absolute; inset: 0; z-index: -1; border-radius: var(--tk-r-item); opacity: 1;
-  background: hsl(var(--tk-hue) 82% 58% / .06);
-  box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55), 0 0 10px hsl(var(--tk-hue) 82% 55% / .18);
+  background: var(--tk-focus-fill);
+  box-shadow: var(--tk-focus-ring), 0 0 10px hsl(var(--tk-hue) 82% 55% / .18);
 }
-[data-style="tokamak"][data-scheme="dark"] :is(.p-listitem, .kickoff .cell, .krunner .kr-row)[data-highlight="focus"]::before { background: hsl(var(--tk-hue) 82% 62% / .12); }
 [data-style="tokamak"] :is(.p-listitem, .kickoff .cell)[data-highlight="focus"]::after { content: none; }
 [data-style="tokamak"] .p-listitem .sub { color: var(--tk-a-muted); opacity: 1; }
 
