@@ -537,6 +537,124 @@ function tokamakVeils() {
   }
 }
 
+// ---- Tokamak: the glaze (D) follows the real pointer ------------------------------------------------------------
+// Whatever the stylesheets give a .hover look reacts to it: the thing under the pointer is hovered (bloom and rim
+// centred on the pointer), things within 80px catch a faint rim facing it, a press sets .down. The page's own
+// hovered things and anchored tooltips stand in for the pointer until a real one arrives and come back when it
+// leaves; a tooltip opens while its anchor is hovered. Renders never see a pointer, so they don't change.
+function splitTop(s, sep) {
+  const out = []; let depth = 0, from = 0;
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (c === "(" || c === "[") depth++; else if (c === ")" || c === "]") depth--;
+    else if (c === sep && !depth) { out.push(s.slice(from, i).trim()); from = i + 1; }
+  }
+  return [...out, s.slice(from).trim()];
+}
+// the selector of the elements a state class (.hover, .down) applies to: the rule's selector up to the compound
+// that holds the class, without the class and pseudo-elements
+function stateSelector(cls) {
+  const has = new RegExp(`\\.${cls}(?![\\w-])`), all = new RegExp(`\\.${cls}(?![\\w-])`, "g"), out = new Set();
+  const subject = s => {
+    let depth = 0, end = s.length;
+    for (let i = s.search(has); i < s.length; i++) {
+      const c = s[i];
+      if (c === "(" || c === "[") depth++; else if (c === ")" || c === "]") depth--;
+      else if (!depth && /[\s>+~]/.test(c)) { end = i; break; }
+    }
+    const comp = s.slice(0, end).replace(/::?(before|after|placeholder|marker)\b/g, "");
+    const last = comp.slice(comp.search(/[^\s>+~]*$/));
+    return last.replace(all, "").trim() ? comp.replace(all, "").trim() : null;
+  };
+  const walk = rules => { for (const r of rules) {
+    if (r.selectorText) { for (const s of splitTop(r.selectorText, ",")) if (has.test(s)) { const x = subject(s); if (x) out.add(x); } }
+    else if (r.styleSheet) { try { walk(r.styleSheet.cssRules); } catch {} }
+    else if (r.cssRules) walk(r.cssRules);
+  } };
+  for (const sh of document.styleSheets) { try { walk(sh.cssRules); } catch {} }
+  return [...out].filter(s => { try { document.querySelector(s); return true; } catch { return false; } }).join(", ");
+}
+function tokamakGlaze() {
+  const HOVER = stateSelector("hover"), DOWN = stateSelector("down"), R = 80;
+  if (!HOVER) return;
+  const statics = [...document.querySelectorAll(".hover")];
+  const tips = [...document.querySelectorAll("[anchor]")].map(tip => {
+    const veil = tip.previousElementSibling?.classList.contains("tk-veil") ? tip.previousElementSibling : null;
+    return { a: document.querySelector(tip.getAttribute("anchor")), els: [tip, veil].filter(Boolean) };
+  }).filter(t => t.a);
+  const showTip = (t, on) => t.els.forEach(el => el.style.visibility = on ? "" : "hidden");
+  const unpoint = el => { for (const p of ["--mx", "--my", "--tk-prox"]) el.style.removeProperty(p); };
+  const point = (el, r, x, y) => { el.style.setProperty("--mx", (x - r.left).toFixed(1) + "px"); el.style.setProperty("--my", (y - r.top).toFixed(1) + "px"); };
+  // a rim needs the ::before to be free and a positioned box (made relative only where nothing inside is placed by it)
+  const rimmable = el => {
+    if (el.closest(".tk-layer") || getComputedStyle(el, "::before").content !== "none") return false;
+    if (getComputedStyle(el).position !== "static") return true;
+    for (const d of el.querySelectorAll("*")) if (/absolute|fixed/.test(getComputedStyle(d).position)) return false;
+    el.style.position = "relative"; return true;
+  };
+  let live = false, items = [], near = new Set(), hovered = null, pt = null, raf = 0, idle = 0;
+  const goLive = () => {
+    if (live) return;
+    live = true;
+    statics.forEach(el => el.classList.remove("hover"));
+    tips.forEach(t => showTip(t, false));
+    items = [...document.querySelectorAll(HOVER)].filter(rimmable);
+  };
+  const goStatic = () => {
+    if (!live) return;
+    live = false; pt = null;
+    if (hovered) { hovered.classList.remove("hover", "down"); unpoint(hovered); hovered = null; }
+    for (const el of near) { el.classList.remove("tk-near"); unpoint(el); }
+    near.clear();
+    document.querySelectorAll(".down").forEach(el => el.classList.remove("down"));
+    statics.forEach(el => el.classList.add("hover"));
+    tips.forEach(t => showTip(t, true));
+  };
+  const frame = () => {
+    raf = 0;
+    if (!live || !pt) return;
+    const { x, y } = pt, el = document.elementFromPoint(x, y), h = el?.closest(HOVER) || null;
+    if (h !== hovered) {
+      if (hovered) { hovered.classList.remove("hover", "down"); unpoint(hovered); }
+      hovered = h;
+      if (h) { h.classList.add("hover"); h.classList.remove("tk-near"); near.delete(h); }
+      tips.forEach(t => showTip(t, !!h && (t.a === h || t.a.contains(h) || h.contains(t.a))));
+    }
+    if (h) point(h, h.getBoundingClientRect(), x, y);
+    for (const it of items) {
+      if (it === h) continue;
+      const r = it.getBoundingClientRect();
+      const d = r.width ? Math.hypot(x - Math.max(r.left, Math.min(x, r.right)), y - Math.max(r.top, Math.min(y, r.bottom))) : R;
+      if (d < R) {
+        point(it, r, x, y);
+        it.style.setProperty("--tk-prox", (Math.pow(1 - d / R, 1.8) * .55).toFixed(3));
+        if (!near.has(it)) { near.add(it); it.classList.add("tk-near"); }
+      } else if (near.has(it)) { near.delete(it); it.classList.remove("tk-near"); unpoint(it); }
+    }
+  };
+  const move = e => {
+    clearTimeout(idle);
+    pt = { x: e.clientX, y: e.clientY };
+    goLive();
+    if (!raf) raf = requestAnimationFrame(frame);
+  };
+  addEventListener("pointermove", e => { if (e.pointerType !== "touch" || e.buttons) move(e); }, { passive: true });
+  // an embedded page takes the pointer's events: the last one here, as it enters it, leaves nothing hovered here
+  addEventListener("pointerover", e => { if (e.target.tagName === "IFRAME" && e.pointerType !== "touch") move(e); }, { passive: true });
+  addEventListener("pointerdown", e => {
+    move(e); frame();
+    e.target.closest?.(DOWN || ":not(*)")?.classList.add("down");
+  }, { passive: true });
+  const up = e => {
+    document.querySelectorAll(".down").forEach(el => el.classList.remove("down"));
+    if (e.pointerType === "touch") idle = setTimeout(goStatic, 600);
+  };
+  addEventListener("pointerup", up); addEventListener("pointercancel", up);
+  html.addEventListener("pointerleave", goStatic);
+  addEventListener("blur", goStatic);
+  addEventListener("scroll", () => { if (live && !raf) raf = requestAnimationFrame(frame); }, { capture: true, passive: true });
+}
+
 // is this color the A the surface's layer paints?
 function sameColor(c, surf) {
   const probe = document.createElement("span");
@@ -556,7 +674,7 @@ async function settle() {
     for (let i = 0; i < 50 && pending.size; i++) await Promise.allSettled([...pending]);
   }
   anchorTooltips();
-  if (TOKAMAK) { tokamakSurfaces(); tokamakVeils(); }
+  if (TOKAMAK) { tokamakSurfaces(); tokamakVeils(); tokamakGlaze(); }
   await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
 }
 window.kitReady = new Promise(resolve => {

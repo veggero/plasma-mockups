@@ -10,11 +10,17 @@
 /* The rim is a ::before ring (1px, masked to the edge); the bloom is the background. Static pages draw the
    pointer at --mx/--my (tokens.css). */
 [data-style="tokamak"] :is(.k-item, .k-delegate, .k-button, .k-menuitem, .k-formdelegate, .k-deco-button, .k-navtab) { position: relative; }
-[data-style="tokamak"] :is(.k-item, .k-delegate, .k-button, .k-menuitem, .k-formdelegate).hover::before {
+[data-style="tokamak"] :is(.k-item, .k-delegate, .k-button, .k-menuitem, .k-formdelegate, .k-toolbutton).hover::before, [data-style="tokamak"] .tk-near::before {
   content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
   background: var(--tk-glaze-rim);
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
 }
+/* the live pointer (kit.js tokamakGlaze): what lies within 80px of it catches a faint rim facing it, accent on
+   what selects, neutral on actions, white on what is set */
+[data-style="tokamak"] .tk-near::before { background: var(--tk-glaze-rim-n); opacity: var(--tk-prox, 0); transition: opacity 110ms linear; }
+[data-style="tokamak"] :is(.k-item, .k-delegate, .k-navtab, .p-listitem).tk-near::before { background: var(--tk-glaze-rim); }
+[data-style="tokamak"] :is(.selected, .default, .checked).tk-near::before { background: var(--tk-glaze-rim-set); }
+[data-style="tokamak"] .tk-sel-on:is(.tk-near, .hover)::before { display: none; }
 
 /* ---- Selectable things: items and delegates (accent) ---------------------------------------------------- */
 [data-style="tokamak"] :is(.k-item, .k-delegate) { border-radius: var(--tk-r-item); box-shadow: none; }
@@ -52,8 +58,9 @@
 [data-style="tokamak"] :is(.k-button.disabled, .k-button[disabled]) { background: var(--tk-subtle); color: var(--fg-disabled); box-shadow: none; --icon-fg: var(--fg-disabled); }
 
 /* ---- Tool buttons: invisible at rest, neutral glaze; checked ones are set (accent) ------------------------ */
-[data-style="tokamak"] .k-toolbutton { border: 0; border-radius: var(--tk-r); }
-[data-style="tokamak"] .k-toolbutton.hover { background: var(--tk-glaze-fill-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); }
+[data-style="tokamak"] .k-toolbutton { border: 0; border-radius: var(--tk-r); position: relative; }
+[data-style="tokamak"] .k-toolbutton.hover { background: var(--tk-glaze-fill-n); box-shadow: none; }
+[data-style="tokamak"] .k-toolbutton.hover::before { background: var(--tk-glaze-rim-n); }
 [data-style="tokamak"] .k-toolbutton.down { background: var(--tk-glaze-press-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); }
 [data-style="tokamak"] .k-toolbutton.checked { background: hsl(var(--tk-hue) 80% 56% / .14); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .28); color: inherit; }
 [data-style="tokamak"] .k-menubar > span { border-radius: var(--tk-r-item); }
