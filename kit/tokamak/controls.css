@@ -10,17 +10,33 @@
 /* The rim is a ::before ring (1px, masked to the edge); the bloom is the background. Static pages draw the
    pointer at --mx/--my (tokens.css). */
 [data-style="tokamak"] :is(.k-item, .k-delegate, .k-button, .k-menuitem, .k-formdelegate, .k-deco-button, .k-navtab) { position: relative; }
-[data-style="tokamak"] :is(.k-item, .k-delegate, .k-button, .k-menuitem, .k-formdelegate, .k-toolbutton).hover::before, [data-style="tokamak"] .tk-near::before {
+[data-style="tokamak"] :is(.k-item, .k-delegate, .k-button, .k-menuitem, .k-formdelegate, .k-toolbutton).hover::before {
   content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
   background: var(--tk-glaze-rim);
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
 }
-/* the live pointer (kit.js tokamakGlaze): what lies within 80px of it catches a faint rim facing it, accent on
-   what selects, neutral on actions, white on what is set */
-[data-style="tokamak"] .tk-near::before { background: var(--tk-glaze-rim-n); opacity: var(--tk-prox, 0); transition: opacity 110ms linear; }
-[data-style="tokamak"] :is(.k-item, .k-delegate, .k-navtab, .p-listitem).tk-near::before { background: var(--tk-glaze-rim); }
-[data-style="tokamak"] :is(.selected, .default, .checked).tk-near::before { background: var(--tk-glaze-rim-set); }
-[data-style="tokamak"] .tk-sel-on:is(.tk-near, .hover)::before { display: none; }
+/* ---- the live pointer (kit.js tokamakGlaze), as materials.html's D: on a layer of its own over the page, one box
+   per lit thing. A 1px rim and a bloom centred on the pointer, fading in within 80px and full under it; accent on
+   what selects, neutral ink on actions, white on what is set. A press scales the thing to 99%. */
+[data-style="tokamak"] .tk-glazes { position: absolute; left: 0; top: 0; width: 0; height: 0; z-index: 2147483000; pointer-events: none; }
+[data-style="tokamak"] .tk-glaze { --mx: 50%; --my: 50%; position: absolute; pointer-events: none; transition: transform 140ms cubic-bezier(.22, 1, .36, 1); }
+[data-style="tokamak"] .tk-glaze::before, [data-style="tokamak"] .tk-glaze::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; }
+[data-style="tokamak"] .tk-glaze::before {
+  padding: 1px; opacity: var(--prox-rim, 0); transition: opacity 110ms linear;
+  background: radial-gradient(170px circle at var(--mx) var(--my), hsl(var(--tk-hue) 80% 56% / .56) 0%, hsl(var(--tk-hue) 75% 62% / .24) 50%, hsl(var(--tk-hue) 70% 66% / .06) 100%);
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+[data-style="tokamak"] .tk-glaze::after {
+  opacity: var(--prox-fill, 0); transition: opacity 120ms linear;
+  background: radial-gradient(240px circle at var(--mx) var(--my), hsl(var(--tk-hue) 82% 58% / .14) 0%, hsl(var(--tk-hue) 78% 62% / .04) 75%);
+}
+[data-style="tokamak"] .tk-glaze.neutral::before { background: radial-gradient(170px circle at var(--mx) var(--my), var(--tk-rim-hi) 0%, var(--tk-rim-mid) 50%, var(--tk-rim-lo) 100%); }
+[data-style="tokamak"] .tk-glaze.neutral::after { background: radial-gradient(240px circle at var(--mx) var(--my), var(--tk-fill-hi) 0%, var(--tk-fill-lo) 75%); }
+[data-style="tokamak"] .tk-glaze.neutral.down::after { opacity: 1; background: radial-gradient(180px circle at var(--mx) var(--my), var(--tk-press-hi) 0%, var(--tk-press-lo) 78%); }
+[data-style="tokamak"] .tk-glaze.set::before { background: radial-gradient(150px circle at var(--mx) var(--my), rgb(255 255 255 / .42) 0%, rgb(255 255 255 / .12) 50%, rgb(255 255 255 / 0) 100%); }
+[data-style="tokamak"] .tk-glaze.set::after { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%); }
+[data-style="tokamak"] .tk-glaze.down, [data-style="tokamak"] .tk-down { transform: scale(.99); }
+[data-style="tokamak"] .tk-down { transition: transform 140ms cubic-bezier(.22, 1, .36, 1); }
 
 /* ---- Selectable things: items and delegates (accent) ---------------------------------------------------- */
 [data-style="tokamak"] :is(.k-item, .k-delegate) { border-radius: var(--tk-r-item); box-shadow: none; }

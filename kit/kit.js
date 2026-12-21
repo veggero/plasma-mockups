@@ -36,7 +36,7 @@ if (LAYER) {
   html.dataset.style = LAYER;
   await new Promise(resolve => {
     const link = document.createElement("link");
-    link.rel = "stylesheet"; link.href = new URL(`kit/${LAYER}/${LAYER}.css`, KIT_ROOT).href;
+    link.rel = "stylesheet"; link.href = new URL(`kit/${LAYER}/${LAYER}.css`, KIT_ROOT).href + new URL(import.meta.url).search;
     link.onload = link.onerror = resolve;
     document.head.append(link);
   });
@@ -575,61 +575,77 @@ function stateSelector(cls) {
   return [...out].filter(s => { try { document.querySelector(s); return true; } catch { return false; } }).join(", ");
 }
 function tokamakGlaze() {
-  const HOVER = stateSelector("hover"), DOWN = stateSelector("down"), R = 80;
+  const HOVER = stateSelector("hover"), R = 80;
   if (!HOVER) return;
-  const statics = [...document.querySelectorAll(".hover")];
+  // materials.html's D: accent on what selects or toggles, neutral ink on one-shot actions, white on what is set
+  const ACCENT = ".k-item, .k-delegate, .p-listitem, .tk-sel, .k-navtab, .k-check, .k-radio, .k-switch, [data-highlight]";
+  const SET = ".selected, .default, .checked, .on, [data-highlight='selected']";
+  const SKIP = ".tk-sel-on, .disabled, [disabled], .k-window, p-panel, .p-panel, html, body";
+  const INK = ["--tk-hue", "--tk-rim-hi", "--tk-rim-mid", "--tk-rim-lo", "--tk-fill-hi", "--tk-fill-lo", "--tk-press-hi", "--tk-press-lo"];
+  // [data-highlight] marks a highlight drawn with .hover that isn't the pointer (Plasma's current item): it stays
+  const statics = [...document.querySelectorAll(".hover:not([data-highlight])")];
   const tips = [...document.querySelectorAll("[anchor]")].map(tip => {
     const veil = tip.previousElementSibling?.classList.contains("tk-veil") ? tip.previousElementSibling : null;
     return { a: document.querySelector(tip.getAttribute("anchor")), els: [tip, veil].filter(Boolean) };
   }).filter(t => t.a);
   const showTip = (t, on) => t.els.forEach(el => el.style.visibility = on ? "" : "hidden");
-  const unpoint = el => { for (const p of ["--mx", "--my", "--tk-prox"]) el.style.removeProperty(p); };
-  const point = (el, r, x, y) => { el.style.setProperty("--mx", (x - r.left).toFixed(1) + "px"); el.style.setProperty("--my", (y - r.top).toFixed(1) + "px"); };
-  // a rim needs the ::before to be free and a positioned box (made relative only where nothing inside is placed by it)
-  const rimmable = el => {
-    if (el.closest(".tk-layer") || getComputedStyle(el, "::before").content !== "none") return false;
-    if (getComputedStyle(el).position !== "static") return true;
-    for (const d of el.querySelectorAll("*")) if (/absolute|fixed/.test(getComputedStyle(d).position)) return false;
-    el.style.position = "relative"; return true;
+  // the glazes are drawn on a layer of their own over the page, one box per lit element, so no page CSS meets them
+  const layer = document.createElement("div");
+  layer.className = "tk-glazes";
+  const lit = new Map();   // element -> its glaze box
+  const glaze = el => {
+    let g = lit.get(el);
+    if (g) return g;
+    g = document.createElement("div");
+    const cs = getComputedStyle(el);
+    g.className = "tk-glaze" + (el.matches(SET) ? " set" : el.matches(ACCENT) ? "" : " neutral");
+    g.style.borderRadius = cs.borderRadius;
+    for (const p of INK) g.style.setProperty(p, cs.getPropertyValue(p));
+    layer.appendChild(g); lit.set(el, g);
+    return g;
   };
-  let live = false, items = [], near = new Set(), hovered = null, pt = null, raf = 0, idle = 0;
+  const unlight = el => { const g = lit.get(el); lit.delete(el); if (!g) return; g.style.setProperty("--prox-rim", 0); g.style.setProperty("--prox-fill", 0); setTimeout(() => g.remove(), 160); };
+  let live = false, items = [], hovered = null, pt = null, raf = 0, idle = 0;
   const goLive = () => {
     if (live) return;
     live = true;
     statics.forEach(el => el.classList.remove("hover"));
     tips.forEach(t => showTip(t, false));
-    items = [...document.querySelectorAll(HOVER)].filter(rimmable);
+    document.body.appendChild(layer);
+    items = [...document.querySelectorAll(HOVER)].filter(el => !el.matches(SKIP) && !el.closest(".tk-layer"));
   };
   const goStatic = () => {
     if (!live) return;
-    live = false; pt = null;
-    if (hovered) { hovered.classList.remove("hover", "down"); unpoint(hovered); hovered = null; }
-    for (const el of near) { el.classList.remove("tk-near"); unpoint(el); }
-    near.clear();
-    document.querySelectorAll(".down").forEach(el => el.classList.remove("down"));
+    live = false; pt = null; hovered = null;
+    for (const el of [...lit.keys()]) unlight(el);
+    document.querySelectorAll(".tk-down").forEach(el => el.classList.remove("tk-down"));
     statics.forEach(el => el.classList.add("hover"));
     tips.forEach(t => showTip(t, true));
   };
   const frame = () => {
     raf = 0;
     if (!live || !pt) return;
-    const { x, y } = pt, el = document.elementFromPoint(x, y), h = el?.closest(HOVER) || null;
+    const { x, y } = pt, top = document.elementFromPoint(x, y), lr = layer.getBoundingClientRect();
+    const h = top?.closest(HOVER) || null, hot = h && items.includes(h) ? h : null;
     if (h !== hovered) {
-      if (hovered) { hovered.classList.remove("hover", "down"); unpoint(hovered); }
       hovered = h;
-      if (h) { h.classList.add("hover"); h.classList.remove("tk-near"); near.delete(h); }
       tips.forEach(t => showTip(t, !!h && (t.a === h || t.a.contains(h) || h.contains(t.a))));
     }
-    if (h) point(h, h.getBoundingClientRect(), x, y);
-    for (const it of items) {
-      if (it === h) continue;
-      const r = it.getBoundingClientRect();
-      const d = r.width ? Math.hypot(x - Math.max(r.left, Math.min(x, r.right)), y - Math.max(r.top, Math.min(y, r.bottom))) : R;
-      if (d < R) {
-        point(it, r, x, y);
-        it.style.setProperty("--tk-prox", (Math.pow(1 - d / R, 1.8) * .55).toFixed(3));
-        if (!near.has(it)) { near.add(it); it.classList.add("tk-near"); }
-      } else if (near.has(it)) { near.delete(it); it.classList.remove("tk-near"); unpoint(it); }
+    for (const el of items) {
+      const r = el.getBoundingClientRect();
+      if (!r.width || !r.height || r.width * r.height > 250000) { if (lit.has(el)) unlight(el); continue; }
+      const cx = Math.max(r.left, Math.min(x, r.right)), cy = Math.max(r.top, Math.min(y, r.bottom));
+      const d = el === hot ? 0 : Math.hypot(x - cx, y - cy);
+      // only what can be seen there: not under a menu, not scrolled out of its view
+      const seen = el === hot || (d < R && el.contains(document.elementFromPoint(Math.max(r.left + 1, Math.min(cx, r.right - 1)), Math.max(r.top + 1, Math.min(cy, r.bottom - 1)))));
+      if (d >= R || !seen) { if (lit.has(el)) unlight(el); continue; }
+      const g = glaze(el), p = d === 0 ? 1 : Math.pow(1 - d / R, 1.8);
+      Object.assign(g.style, { left: r.left - lr.left + "px", top: r.top - lr.top + "px", width: r.width + "px", height: r.height + "px" });
+      g.style.setProperty("--mx", (x - r.left).toFixed(1) + "px");
+      g.style.setProperty("--my", (y - r.top).toFixed(1) + "px");
+      g.style.setProperty("--prox-rim", d === 0 ? 1 : (p * .55).toFixed(3));
+      g.style.setProperty("--prox-fill", d === 0 ? 1 : (p * .14).toFixed(3));
+      g.classList.toggle("down", el.classList.contains("tk-down"));
     }
   };
   const move = e => {
@@ -642,11 +658,14 @@ function tokamakGlaze() {
   // an embedded page takes the pointer's events: the last one here, as it enters it, leaves nothing hovered here
   addEventListener("pointerover", e => { if (e.target.tagName === "IFRAME" && e.pointerType !== "touch") move(e); }, { passive: true });
   addEventListener("pointerdown", e => {
-    move(e); frame();
-    e.target.closest?.(DOWN || ":not(*)")?.classList.add("down");
+    move(e);
+    const el = e.target.closest?.(HOVER);
+    if (el && items.includes(el)) el.classList.add("tk-down");
+    frame();
   }, { passive: true });
   const up = e => {
-    document.querySelectorAll(".down").forEach(el => el.classList.remove("down"));
+    document.querySelectorAll(".tk-down").forEach(el => el.classList.remove("tk-down"));
+    if (live && !raf) raf = requestAnimationFrame(frame);
     if (e.pointerType === "touch") idle = setTimeout(goStatic, 600);
   };
   addEventListener("pointerup", up); addEventListener("pointercancel", up);

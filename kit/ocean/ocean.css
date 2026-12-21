@@ -8,8 +8,8 @@
  *   shell.css   Plasma shell: the Ocean Plasma Style
  *   app-fixes.css  per-app details that the app pages draw themselves
  */
-@import url(scheme.css);
-@import url(tokens.css);
-@import url(apps.css);
-@import url(shell.css);
-@import url(app-fixes.css);
+@import url(scheme.css?v=1797851628);
+@import url(tokens.css?v=1797851628);
+@import url(apps.css?v=1797851628);
+@import url(shell.css?v=1797851628);
+@import url(app-fixes.css?v=1797851628);
