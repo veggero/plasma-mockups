@@ -1,0 +1,8 @@
+.tile.label { background: none; border-radius: 0; overflow: visible; }
+.label .name { display: block; padding-top: 12px; font: 600 17px/22px "Noto Sans", sans-serif; color: var(--tk-a-fg); }
+.card { position: absolute; background: var(--tk-a); border-radius: 10px; padding: 8px 6px; box-shadow: 0 0 0 1px rgb(var(--tk-ink) / .08), 0 12px 28px rgb(0 0 0 / .18); color: var(--tk-a-fg); }
+.card .section { padding: 4px 8px 6px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--tk-a-muted); }
+.card .k-item { display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 8px; }
+.card .row { display: flex; gap: 6px; padding: 4px 4px 10px; }
+.card .toggles { display: flex; flex-direction: column; gap: 8px; padding: 10px 8px 4px; }
+.k-item.selected { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); color: #fff; }

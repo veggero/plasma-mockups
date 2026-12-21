@@ -1,0 +1,45 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Materials: where Plasma uses the glaze</title>
+<meta name="mockup-size" content="960x612">
+<meta name="mockup-schemes" content="light dark">
+<link rel="stylesheet" href="../../kit/kit.css?v=1797878007">
+<link rel="stylesheet" href="../apps/dolphin/app.css?v=1797878007">
+<link rel="stylesheet" href="figures.css?v=1797878007">
+<link rel="stylesheet" href="hero.css?v=1797878007">
+<style>
+  .card.settings { padding: 10px 14px 12px; }
+  .settings .section { padding: 6px 0 4px; }
+  .settings .opt { display: flex; align-items: center; justify-content: space-between; height: 34px; }
+  .settings hr { border: 0; border-top: 1px solid rgb(var(--tk-ink) / .1); margin: 8px 0 4px; }
+</style>
+<script type="module">
+import { bento, dolphin, menu, pointer } from "./figures.js?v=1797878007";
+const dialog = `<k-window class="kmb" title="Close Document — Kate" icon="kate" buttons="close" x="50" y="44" w="460">
+  <div class="msg"><k-icon name="dialog-warning" size="48"></k-icon>
+    <div class="text">The document "main.cpp" has been modified. Do you want to save your changes or discard them?</div></div>
+  <div class="ask"><span class="k-check">Do not ask again</span></div>
+  <div class="bottom"><span class="k-button default"><k-icon name="document-save" size="16"></k-icon>Save</span>
+    <span class="k-button hover" data-highlight><k-icon name="edit-delete" size="16"></k-icon>Discard</span>
+    <span class="k-button"><k-icon name="dialog-cancel" size="16"></k-icon>Cancel</span></div></k-window>`;
+const opt = (label, ctl) => `<div class="opt"><span>${label}</span>${ctl}</div>`;
+const settings = `<div class="card settings" style="left: 77px; top: 34px; width: 292px">
+  <div class="section">Output devices</div>
+  <span class="k-radio on">Speakers</span><br><span class="k-radio">Headphones</span>
+  <hr>
+  ${opt("Wi-Fi", `<span class="k-switch on"></span>`)}${opt("Bluetooth", `<span class="k-switch"></span>`)}
+  <hr>
+  <span class="k-check on">Show battery percentage</span></div>`;
+// a hovered button, a hovered menu item, a hovered and a selected item, toggles; the pointer on each hovered thing
+bento([
+  { x: 0, y: 0, w: 560, h: 300, html: dialog, cls: "point" },
+  { x: 572, y: 0, w: 388, h: 300, html: menu(94, 30, "Copy"), cls: "point" },
+  { x: 0, y: 312, w: 474, h: 300, html: dolphin({ x: 24, y: 24, w: 720, h: 520, hover: "Music" }), cls: "point" },
+  { x: 486, y: 312, w: 474, h: 300, html: settings },
+], () => document.querySelectorAll(".point").forEach(t => {
+  const h = t.querySelector(".hover").getBoundingClientRect(), o = t.getBoundingClientRect();
+  t.insertAdjacentHTML("beforeend", pointer(h.left - o.left + h.width * .62, h.top - o.top + h.height * .58));
+}));
+</script>
+<script type="module" src="../../kit/plasma.js?v=1797878007"></script>
+</head><body><div id="bento"></div></body></html>

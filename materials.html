@@ -2,373 +2,111 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>Tokamak Materials</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="The four materials Tokamak draws Plasma with: solid pastel, vibrant frost, the focus veil and the specular glaze.">
+<meta name="description" content="The four materials Tokamak draws Plasma with: Pastel, Frost, Veil and Glaze.">
 <script>
   // this page is Tokamak's: the kit reads ?style when it loads
   (() => {
     const p = new URLSearchParams(location.search);
     if (p.get("style") !== "tokamak") { p.set("style", "tokamak"); location.replace("?" + p + location.hash); }
   })();
-  // the kit's --wallpaper is relative to kit/, so this page names its own
-  (() => {
-    const h = document.documentElement, set = () => h.style.setProperty("--page-wall",
-      `url(assets/wallpapers/${h.dataset.wall || "next"}-${h.dataset.scheme === "dark" ? "dark" : "light"}.jpg)`);
-    set(); new MutationObserver(set).observe(h, { attributes: true, attributeFilter: ["data-wall", "data-scheme"] });
-  })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1797875926">
-<script type="module" src="kit/plasma.js?v=1797875926"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1797878007">
+<script type="module" src="kit/plasma.js?v=1797878007"></script>
 <style>
   html, body { margin: 0; }
   html { background: var(--tk-a); }
   html body { background: var(--tk-a); color: var(--tk-a-fg); font: 16.5px/1.65 "Noto Sans", system-ui, sans-serif; overflow-x: clip; }
-  .doc a { color: hsl(var(--tk-hue) 70% 42%); }
-  [data-scheme="dark"] .doc a { color: hsl(var(--tk-hue) 85% 72%); }
   :root { --line: rgb(var(--tk-ink) / .12); --muted: var(--tk-a-muted); }
+  a { color: hsl(var(--tk-hue) 70% 42%); }
+  [data-scheme="dark"] a { color: hsl(var(--tk-hue) 85% 72%); }
 
-  /* ---- the document ---------------------------------------------------------------------------------------- */
-  .doc { max-width: 1060px; margin: 0 auto; padding: 0 24px 80px; display: grid; grid-template-columns: minmax(0, 720px) 180px; gap: 0 72px; justify-content: center; }
+  .doc { max-width: 1008px; margin: 0 auto; padding: 0 24px 80px; display: grid; grid-template-columns: minmax(0, 720px) 180px; gap: 0 72px; justify-content: center; }
+  .doc > header { grid-column: 1 / -1; }
   main { min-width: 0; }
-  .crumb { grid-column: 1 / -1; padding: 24px 0 0; font-size: 14px; color: var(--muted); }
-  .doc .crumb a { color: inherit; text-decoration: none; }
-  .doc .crumb a:hover { color: var(--tk-a-fg); text-decoration: underline; }
-  h1 { font-size: 40px; line-height: 1.1; letter-spacing: -.02em; font-weight: 600; margin: 40px 0 16px; }
+  .crumb { padding: 24px 0 0; font-size: 14px; color: var(--muted); }
+  .crumb a { color: inherit; text-decoration: none; }
+  .crumb a:hover { color: var(--tk-a-fg); text-decoration: underline; }
+  h1 { font-size: 40px; line-height: 1.1; letter-spacing: -.02em; font-weight: 600; margin: 40px 0 14px; }
+  .lead { font-size: 19px; line-height: 1.55; margin: 0 0 32px; max-width: 720px; }
   h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.012em; font-weight: 600; margin: 64px 0 12px; padding-top: 28px; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
-  h2 .l { color: var(--muted); font-weight: 400; margin-right: .3em; }
-  h3 { font-size: 18.5px; font-weight: 600; margin: 36px 0 6px; }
   main > p { margin: 0 0 14px; }
-  .lead { font-size: 19px; line-height: 1.55; }
-  ul.plain { margin: 0 0 14px; padding-left: 1.2em; }
-  ul.plain li { margin: 4px 0; }
-  table.mats { width: 100%; border-collapse: collapse; margin: 24px 0 8px; font-size: 15px; line-height: 1.45; }
-  .mats th, .mats td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
-  .mats th { font-weight: 600; font-size: 13.5px; color: var(--muted); }
-  .mats td:first-child { white-space: nowrap; font-weight: 600; }
-  .mats td:first-child .l { color: var(--muted); font-weight: 400; margin-right: .35em; }
-  aside { position: sticky; top: 24px; align-self: start; margin-top: 128px; font-size: 14px; }
+
+  /* the figures: renders at 2x, shown at no more than half their width; the light or the dark one, as this page */
+  .fig { display: block; margin: 28px 0 0; }
+  .fig img { display: block; width: 100%; height: auto; }
+  .fig .d, [data-scheme="dark"] .fig .l { display: none; }
+  [data-scheme="dark"] .fig .d { display: block; }
+  .hero img { max-width: 1008px; }
+
+  aside { position: sticky; top: 24px; align-self: start; margin-top: 92px; font-size: 14px; }
   aside b { display: block; font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 8px; }
-  .doc aside a { display: block; padding: 4px 0 4px 12px; border-left: 1px solid var(--line); color: var(--muted); text-decoration: none; }
-  .doc aside a:hover { color: var(--tk-a-fg); border-left-color: var(--tk-a-fg); }
+  aside a { display: block; padding: 4px 0 4px 12px; border-left: 1px solid var(--line); color: var(--muted); text-decoration: none; }
+  aside a:hover { color: var(--tk-a-fg); border-left-color: var(--tk-a-fg); }
   footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14.5px; }
+
   @media (max-width: 1100px) { .doc { grid-template-columns: minmax(0, 720px); } aside { display: none; } }
   @media (max-width: 600px) {
     .doc { padding: 0 16px 56px; }
     h1 { font-size: 32px; margin-top: 28px; }
+    .lead { font-size: 17.5px; margin-bottom: 24px; }
     h2 { font-size: 24px; margin-top: 48px; }
-    .lead { font-size: 17.5px; }
     html body { font-size: 16px; }
-    table.mats { font-size: 14px; }
-    .mats th:nth-child(2), .mats td:nth-child(2) { display: none; }
+    .fig { margin-top: 22px; }
   }
-
-  /* ---- figures: the kit's own windows, menus and shell at their real size, scaled to the column ---------------- */
-  figure { margin: 24px 0 30px; }
-  figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--muted); }
-  .shot { position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); isolation: isolate; }
-  /* what's inside a figure is Plasma: its fonts and sizes, not the document's */
-  .scene { font: round(var(--font-size), 1px) / var(--line-height) var(--font-family); color: var(--window-foreground-normal); text-rendering: geometricPrecision; }
-  .doc :is(.k-stage, .p-screen) { background: var(--page-wall) center / cover no-repeat; }
-  .tag { font-size: 13.5px; color: var(--muted); margin: 0 0 6px; }
-  .tag + .cut + .tag { margin-top: 14px; }
-
-  /* a region of a render in renders-tokamak/ (--x --y --w --h of a --W wide page), at most at its real size;
-     the light or the dark render, as this page */
-  .cut { position: relative; display: block; overflow: hidden; border-radius: 10px; aspect-ratio: var(--w) / var(--h); max-width: calc(var(--w) * 1px); }
-  .cut::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--line); pointer-events: none; }
-  .cut img { position: absolute; max-width: none; height: auto; width: calc(var(--W) / var(--w) * 100%); left: calc(var(--x) / var(--w) * -100%); top: calc(var(--y) / var(--h) * -100%); }
-  .cut .d, [data-scheme="dark"] .cut .l { display: none; }
-  [data-scheme="dark"] .cut .d { display: block; }
-  /* close-ups from the mockups */
-  .ex { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; margin: 16px 0 30px; }
-  .ex figure { margin: 0; }
-  .ex figcaption { margin-top: 8px; }
-  @media (max-width: 600px) { .ex { grid-template-columns: minmax(0, 1fr); gap: 22px; } }
-
-  /* A: the same window on three wallpapers */
-  .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-  .three .name { margin-top: 6px; font-size: 13px; color: var(--muted); }
-  @media (max-width: 600px) { .three { gap: 6px; } }
-
-  /* B's recipe: one strip of the wallpaper, each step on top of the last */
-  .chain { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
-  .chain .sw { position: relative; aspect-ratio: 1; overflow: hidden; container-type: size; border-radius: 8px; box-shadow: 0 0 0 1px var(--line); isolation: isolate; }
-  .chain .sw i { position: absolute; inset: 0; }
-  /* the same crop of the wallpaper in each, at half a 1920px screen (and so is the blur) */
-  .chain .sw i.img { inset: -60px; background: var(--page-wall) calc(60px + 50cqw - 528px) calc(60px + 50cqh - 227px) / 960px auto; }
-  .chain .sw span { position: absolute; inset: 0; display: grid; place-items: center; font: 600 14px "Noto Sans", sans-serif; color: var(--tk-a-fg); }
-  .chain-cap { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin-top: 8px; font-size: 13.5px; line-height: 1.35; }
-  .chain-cap span { padding-left: 2px; }
-  .chain-cap small { display: block; color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
-  @media (max-width: 600px) { .chain, .chain-cap { gap: 4px; } .chain-cap { font-size: 11.5px; } .chain-cap small { font-size: 11px; } }
-
-  /* C's fade */
-  .plot { display: block; }
-  .plot text { font: 12.5px "Noto Sans", sans-serif; fill: var(--muted); font-variant-numeric: tabular-nums; }
-  .plot .grid { stroke: rgb(var(--tk-ink) / .09); }
-  .plot .ax { stroke: rgb(var(--tk-ink) / .3); }
-  .plot .c1 { fill: none; stroke: hsl(var(--tk-hue) 75% 52%); stroke-width: 2.5; stroke-linecap: round; }
-  .plot .c1f { fill: hsl(var(--tk-hue) 75% 52% / .1); }
-  .plot .c2 { fill: none; stroke: hsl(var(--tk-hue) 75% 52%); stroke-width: 2; stroke-dasharray: 1 5; stroke-linecap: round; }
-  .plot .k { fill: var(--tk-a-fg); font-weight: 600; }
-  .plot-box { padding: 20px 20px 12px; background: var(--tk-a); }
-
-  /* D */
-  .d-stage { width: auto; height: auto; position: relative; display: grid; place-items: center; padding: 40px 12px; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); touch-action: pan-y; }
-  .d-stage > k-window.kmb { position: relative; left: auto; top: auto; width: min(470px, 100%); }
-  .kmb .msg { display: flex; gap: 14px; padding: 16px 18px 6px; align-items: flex-start; }
-  .kmb .msg .text { line-height: 1.45; padding-top: 4px; }
-  .kmb .ask { padding: 8px 18px 14px 80px; }
-  .kmb .bottom { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 6px; padding: 8px 10px 10px; }
-  .states { display: grid; grid-template-columns: auto repeat(3, minmax(0, 1fr)); gap: 14px 16px; align-items: center; padding: 22px 24px; background: var(--tk-a); }
-  .states .h { color: var(--muted); font: 13px "Noto Sans", sans-serif; }
-  .states .k-item { display: flex; align-items: center; gap: 8px; height: 28px; padding: 0 6px; white-space: nowrap; }
-  .states .k-item.selected { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); color: #fff; }
-  .states .k-button { justify-self: start; }
-  @media (max-width: 600px) { .kmb .ask { padding-left: 18px; } .states { gap: 12px 8px; padding: 16px 10px; } .states .k-item { gap: 6px; padding: 0 5px; } }
 </style>
 </head><body>
 <div class="doc">
-  <div class="crumb"><a href="./?style=tokamak">Plasma mockups</a> / Tokamak</div>
-  <main>
+  <header>
+    <div class="crumb"><a href="./?style=tokamak">Plasma mockups</a> / Tokamak</div>
     <h1>Materials</h1>
-    <p class="lead">Tokamak draws every surface in Plasma with one of four materials. Each has one job.</p>
+    <p class="lead">Tokamak draws every surface in Plasma with one of four materials: Pastel, Frost, Veil and Glaze. Each has one job.</p>
+    <div class="fig hero">
+      <picture class="l"><source media="(max-width: 600px)" srcset="renders-tokamak/materials/hero-grid.png" width="496" height="696"><img src="renders-tokamak/materials/hero.png" width="1008" height="340" alt="Pastel, Frost, Veil and Glaze side by side on the same piece of the wallpaper"></picture>
+      <picture class="d"><source media="(max-width: 600px)" srcset="renders-tokamak/materials/hero-grid-dark.png" width="496" height="696"><img src="renders-tokamak/materials/hero-dark.png" width="1008" height="340" alt="Pastel, Frost, Veil and Glaze side by side on the same piece of the wallpaper" loading="lazy"></picture>
+    </div>
+  </header>
 
-    <table class="mats">
-      <thead><tr><th>Material</th><th>What it is</th><th>Used for</th></tr></thead>
-      <tbody>
-        <tr><td><span class="l">A</span>Solid pastel</td><td>Opaque colour, tinted toward the wallpaper</td><td>Window content and side bars</td></tr>
-        <tr><td><span class="l">B</span>Vibrant frost</td><td>Heavy blur with the colour pushed back up</td><td>Bars, the panel, popups, menus, tooltips, dialogs, notifications, OSDs</td></tr>
-        <tr><td><span class="l">C</span>Focus veil</td><td>A light blur that fades out around focus</td><td>Around popups, menus, KRunner and the active window</td></tr>
-        <tr><td><span class="l">D</span>Specular glaze</td><td>Light from the pointer</td><td>Buttons, items, menu items, tabs and toggles</td></tr>
-      </tbody>
-    </table>
-
-    <figure>
-      <div class="cut" style="--x: 0; --y: 0; --w: 790; --h: 530; --W: 790"><img class="l" src="renders-tokamak/materials/layers.png" alt="Dolphin with a context menu, its layers taken apart" loading="lazy"><img class="d" src="renders-tokamak/materials/layers-dark.png" alt="Dolphin with a context menu, its layers taken apart" loading="lazy"></div>
-      <figcaption>Dolphin with a context menu open, taken apart. The veil lies between the wallpaper and the window; the glaze is on top.</figcaption>
-    </figure>
-
-    <!-- A ================================================================================================= -->
-    <h2 id="a"><span class="l">A</span>Solid pastel</h2>
-    <p>Solid pastel is the material for content: the inside of a window and its side bars. It is opaque, so text always sits on a calm colour that doesn't change behind it.</p>
-    <p>It is tinted 10% toward the hue of the wallpaper. Windows look like they belong to their desktop without letting the desktop through.</p>
-    <figure>
-      <div class="three">
-        <div><div class="cut" style="--x: 0; --y: 0; --w: 250; --h: 330; --W: 774"><img class="l" src="renders-tokamak/materials/pastel-walls.png" alt="System Settings on Next" loading="lazy"><img class="d" src="renders-tokamak/materials/pastel-walls-dark.png" alt="System Settings on Next" loading="lazy"></div><div class="name">Next</div></div>
-        <div><div class="cut" style="--x: 262; --y: 0; --w: 250; --h: 330; --W: 774"><img class="l" src="renders-tokamak/materials/pastel-walls.png" alt="System Settings on Scarlet Tree" loading="lazy"><img class="d" src="renders-tokamak/materials/pastel-walls-dark.png" alt="System Settings on Scarlet Tree" loading="lazy"></div><div class="name">Scarlet Tree</div></div>
-        <div><div class="cut" style="--x: 524; --y: 0; --w: 250; --h: 330; --W: 774"><img class="l" src="renders-tokamak/materials/pastel-walls.png" alt="System Settings on Path" loading="lazy"><img class="d" src="renders-tokamak/materials/pastel-walls-dark.png" alt="System Settings on Path" loading="lazy"></div><div class="name">Path</div></div>
-      </div>
-      <figcaption>System Settings on three wallpapers. The pastel takes a little of each wallpaper's hue, and the accent follows it.</figcaption>
-    </figure>
-
-    <h3>Wells</h3>
+  <main>
+    <h2 id="pastel">Pastel</h2>
+    <p>Pastel is the material for content: the inside of a window and its side bars. It is opaque, so text always sits on a calm colour that doesn't change behind it. It is tinted 10% toward the hue of the wallpaper, so a window belongs to its desktop without letting the desktop through.</p>
     <p>Fields, slider tracks and grouped cards are wells: one step deeper than the pastel, with a hairline and a soft inner shadow.</p>
-    <figure>
-      <a class="cut" href="mockups/apps/systemsettings/home.html?style=tokamak" style="--x: 326; --y: 336; --w: 592; --h: 254; --W: 994"><img class="l" src="renders-tokamak/apps/systemsettings/home.png" alt="The Behavior card in System Settings" loading="lazy"><img class="d" src="renders-tokamak/apps/systemsettings/home-dark.png" alt="The Behavior card in System Settings" loading="lazy"></a>
-      <figcaption>The Behavior card in System Settings is a well, and so is the slider's track inside it.</figcaption>
-    </figure>
-
-    <h3>In Plasma</h3>
-    <div class="ex">
-      <figure><a class="cut" href="mockups/apps/dolphin/icons.html?style=tokamak" style="--x: 0; --y: 60; --w: 352; --h: 264; --W: 824"><img class="l" src="renders-tokamak/apps/dolphin/icons.png" alt="Dolphin" loading="lazy"><img class="d" src="renders-tokamak/apps/dolphin/icons-dark.png" alt="Dolphin" loading="lazy"></a>
-        <figcaption><a href="mockups/apps/dolphin/icons.html?style=tokamak">Dolphin</a>: the places panel and the view.</figcaption></figure>
-      <figure><a class="cut" href="mockups/apps/kate/editor.html?style=tokamak" style="--x: 60; --y: 150; --w: 352; --h: 264; --W: 1164"><img class="l" src="renders-tokamak/apps/kate/editor.png" alt="Kate" loading="lazy"><img class="d" src="renders-tokamak/apps/kate/editor-dark.png" alt="Kate" loading="lazy"></a>
-        <figcaption><a href="mockups/apps/kate/editor.html?style=tokamak">Kate</a>: the editor.</figcaption></figure>
-      <figure><a class="cut" href="mockups/apps/okular/contents.html?style=tokamak" style="--x: 20; --y: 150; --w: 352; --h: 264; --W: 1164"><img class="l" src="renders-tokamak/apps/okular/contents.png" alt="Okular" loading="lazy"><img class="d" src="renders-tokamak/apps/okular/contents-dark.png" alt="Okular" loading="lazy"></a>
-        <figcaption><a href="mockups/apps/okular/contents.html?style=tokamak">Okular</a>: the contents side bar.</figcaption></figure>
-      <figure><a class="cut" href="mockups/apps/elisa/albums.html?style=tokamak" style="--x: 30; --y: 260; --w: 352; --h: 264; --W: 1164"><img class="l" src="renders-tokamak/apps/elisa/albums.png" alt="Elisa" loading="lazy"><img class="d" src="renders-tokamak/apps/elisa/albums-dark.png" alt="Elisa" loading="lazy"></a>
-        <figcaption><a href="mockups/apps/elisa/albums.html?style=tokamak">Elisa</a>: the side bar and the albums.</figcaption></figure>
+    <div class="fig">
+      <img class="l" src="renders-tokamak/materials/pastel.png" width="960" height="642" loading="lazy" alt="Dolphin, System Settings, Kate and Okular, each on a different wallpaper">
+      <img class="d" src="renders-tokamak/materials/pastel-dark.png" width="960" height="642" loading="lazy" alt="Dolphin, System Settings, Kate and Okular, each on a different wallpaper">
     </div>
 
-    <h3>Where it's used</h3>
-    <ul class="plain">
-      <li>The content area of windows, and their side bars.</li>
-      <li>Solid pastel never reacts to the pointer. What reacts is drawn on it with the glaze.</li>
-    </ul>
-
-    <!-- B ================================================================================================= -->
-    <h2 id="b"><span class="l">B</span>Vibrant frost</h2>
-    <p>Vibrant frost is glass. It frames content (title bars, tool bars, status bars and the panel) and it carries everything that comes and goes: popups, menus, tooltips, dialogs, notifications and OSDs.</p>
-    <figure>
-      <a class="cut" href="mockups/plasma/notification.html?style=tokamak" style="--x: 560; --y: 470; --w: 720; --h: 330; --W: 1280"><img class="l" src="renders-tokamak/plasma/notification.png" alt="A notification over the panel" loading="lazy"><img class="d" src="renders-tokamak/plasma/notification-dark.png" alt="A notification over the panel" loading="lazy"></a>
-      <figcaption>A <a href="mockups/plasma/notification.html?style=tokamak">notification</a> and the panel. The wallpaper's colours come through the frost; its shapes don't.</figcaption>
-    </figure>
-
-    <h3>How it's made</h3>
-    <p>The frost blurs what is behind it heavily, then pushes the colour back up, so the wallpaper glows through instead of turning grey. A tint on top keeps text readable on any wallpaper.</p>
-    <figure>
-      <div class="chain" id="chain"></div>
-      <div class="chain-cap"><span>Wallpaper<small>behind</small></span><span>Blur<small>27px</small></span><span>Saturate<small>215%</small></span><span>Contrast<small>128%</small></span><span>Brightness<small>96%</small></span><span>Tint<small>88%</small></span></div>
-      <figcaption>The recipe, step by step, on the same piece of the wallpaper. Each step is applied on top of the ones before it.</figcaption>
-    </figure>
-
-    <h3>In Plasma</h3>
-    <div class="ex">
-      <figure><a class="cut" href="mockups/apps/dolphin/icons.html?style=tokamak" style="--x: 472; --y: 0; --w: 352; --h: 264; --W: 824"><img class="l" src="renders-tokamak/apps/dolphin/icons.png" alt="Dolphin" loading="lazy"><img class="d" src="renders-tokamak/apps/dolphin/icons-dark.png" alt="Dolphin" loading="lazy"></a>
-        <figcaption><a href="mockups/apps/dolphin/icons.html?style=tokamak">Dolphin</a>: the title bar and the tool bar.</figcaption></figure>
-      <figure><a class="cut" href="mockups/apps/kate/editor.html?style=tokamak" style="--x: 812; --y: 528; --w: 352; --h: 264; --W: 1164"><img class="l" src="renders-tokamak/apps/kate/editor.png" alt="Kate" loading="lazy"><img class="d" src="renders-tokamak/apps/kate/editor-dark.png" alt="Kate" loading="lazy"></a>
-        <figcaption><a href="mockups/apps/kate/editor.html?style=tokamak">Kate</a>: the status bar.</figcaption></figure>
-      <figure><a class="cut" href="mockups/plasma/osd.html?style=tokamak" style="--x: 464; --y: 370; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/osd.png" alt="The volume OSD" loading="lazy"><img class="d" src="renders-tokamak/plasma/osd-dark.png" alt="The volume OSD" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/osd.html?style=tokamak">Volume OSD</a>.</figcaption></figure>
-      <figure><a class="cut" href="mockups/plasma/tray-network.html?style=tokamak" style="--x: 770; --y: 260; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/tray-network.png" alt="The Networks popup" loading="lazy"><img class="d" src="renders-tokamak/plasma/tray-network-dark.png" alt="The Networks popup" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/tray-network.html?style=tokamak">Networks</a>, a tray popup.</figcaption></figure>
+    <h2 id="frost">Frost</h2>
+    <p>Frost is glass. It frames content (title bars, tool bars, status bars and the panel) and carries everything that comes and goes: popups, menus, tooltips, dialogs, notifications and OSDs.</p>
+    <p>It blurs what is behind it by 27px, then pushes the colour back up (saturation 215%, contrast 128%, brightness 96%), so the wallpaper glows through instead of turning grey. An 88% tint on top keeps text readable on any wallpaper.</p>
+    <div class="fig">
+      <img class="l" src="renders-tokamak/materials/frost.png" width="960" height="702" loading="lazy" alt="A notification over the panel, Okular's title bar and tool bars, the volume OSD and the Volume popup">
+      <img class="d" src="renders-tokamak/materials/frost-dark.png" width="960" height="702" loading="lazy" alt="A notification over the panel, Okular's title bar and tool bars, the volume OSD and the Volume popup">
     </div>
 
-    <h3>Where it's used</h3>
-    <ul class="plain">
-      <li>Title bars, tool bars and status bars of windows, and the panel.</li>
-      <li>Popups, menus, tooltips, dialogs, notifications and OSDs.</li>
-    </ul>
-
-    <!-- C ================================================================================================= -->
-    <h2 id="c"><span class="l">C</span>Focus veil</h2>
-    <p>The focus veil lies around whatever has focus: an open popup or menu, KRunner, the active window. It blurs what is behind by 2px and takes a little colour out (saturation 88%), and fades to nothing 200px out, or 110px around a tooltip.</p>
+    <h2 id="veil">Veil</h2>
+    <p>The veil lies around whatever has focus: an open popup or menu, KRunner, the active window. It blurs what is behind by 2px, takes a little colour out (saturation 88%) and fades to nothing 200px out, or 110px around a tooltip. A dialog veils its whole parent window.</p>
     <p>Nothing is dimmed and nothing is hidden. The rest of the screen just steps back a little.</p>
-    <figure>
-      <p class="tag">Without the veil</p>
-      <div class="cut" style="--x: 0; --y: 0; --w: 760; --h: 400; --W: 760"><img class="l" src="renders-tokamak/materials/veil-menu.png" alt="Dolphin with a context menu, without the veil" loading="lazy"><img class="d" src="renders-tokamak/materials/veil-menu-dark.png" alt="Dolphin with a context menu, without the veil" loading="lazy"></div>
-      <p class="tag">With the veil</p>
-      <div class="cut" style="--x: 0; --y: 416; --w: 760; --h: 400; --W: 760"><img class="l" src="renders-tokamak/materials/veil-menu.png" alt="Dolphin with a context menu, with the veil" loading="lazy"><img class="d" src="renders-tokamak/materials/veil-menu-dark.png" alt="Dolphin with a context menu, with the veil" loading="lazy"></div>
-      <figcaption>A context menu opened on Documents. With the veil, the folders around the menu and the wallpaper around the window go soft; Documents, which the menu was opened on, stays sharp.</figcaption>
-    </figure>
-
-    <h3>How it fades</h3>
-    <p>The veil's strength falls off with distance. It is not a blurred copy faded over a sharp one: it is a stack of thin blurs, 1px each, and each covers a slightly wider area than the one above. Next to the focused thing they all add up; further out, fewer and fewer of them are left.</p>
-    <figure>
-      <div class="shot plot-box"><svg class="plot" id="plot" width="100%" role="img" aria-label="Blur by distance from the edge of a menu and of a tooltip"></svg></div>
-      <figcaption>How much blur the veil adds, by distance from the edge of what has focus.</figcaption>
-    </figure>
-
-    <h3>In Plasma</h3>
-    <figure>
-      <p class="tag">Before the dialog</p>
-      <a class="cut" href="mockups/apps/kate/editor.html?style=tokamak" style="--x: 96; --y: 120; --w: 720; --h: 380; --W: 1164"><img class="l" src="renders-tokamak/apps/kate/editor.png" alt="Kate" loading="lazy"><img class="d" src="renders-tokamak/apps/kate/editor-dark.png" alt="Kate" loading="lazy"></a>
-      <p class="tag">With the dialog</p>
-      <a class="cut" href="mockups/apps/kate/close-dialog.html?style=tokamak" style="--x: 96; --y: 120; --w: 720; --h: 380; --W: 1164"><img class="l" src="renders-tokamak/apps/kate/close-dialog.png" alt="Kate with its Close Document dialog" loading="lazy"><img class="d" src="renders-tokamak/apps/kate/close-dialog-dark.png" alt="Kate with its Close Document dialog" loading="lazy"></a>
-      <figcaption><a href="mockups/apps/kate/close-dialog.html?style=tokamak">Kate's Close Document dialog</a> veils its whole parent window.</figcaption>
-    </figure>
-    <div class="ex">
-      <figure><a class="cut" href="mockups/plasma/desktop-context-menu.html?style=tokamak" style="--x: 660; --y: 220; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/desktop-context-menu.png" alt="The desktop context menu" loading="lazy"><img class="d" src="renders-tokamak/plasma/desktop-context-menu-dark.png" alt="The desktop context menu" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/desktop-context-menu.html?style=tokamak">Desktop menu</a>: the starburst next to it goes soft.</figcaption></figure>
-      <figure><a class="cut" href="mockups/plasma/krunner.html?style=tokamak" style="--x: 700; --y: 0; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/krunner.png" alt="KRunner" loading="lazy"><img class="d" src="renders-tokamak/plasma/krunner-dark.png" alt="KRunner" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/krunner.html?style=tokamak">KRunner</a>.</figcaption></figure>
-      <figure><a class="cut" href="mockups/plasma/kickoff.html?style=tokamak" style="--x: 440; --y: 200; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/kickoff.png" alt="Kickoff" loading="lazy"><img class="d" src="renders-tokamak/plasma/kickoff-dark.png" alt="Kickoff" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/kickoff.html?style=tokamak">Kickoff</a>.</figcaption></figure>
-      <figure><a class="cut" href="mockups/plasma/tray-volume.html?style=tokamak" style="--x: 570; --y: 290; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/tray-volume.png" alt="The Volume popup" loading="lazy"><img class="d" src="renders-tokamak/plasma/tray-volume-dark.png" alt="The Volume popup" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/tray-volume.html?style=tokamak">Volume</a>, a tray popup.</figcaption></figure>
-      <figure><a class="cut" href="mockups/apps/dolphin/tooltip.html?style=tokamak" style="--x: 452; --y: 24; --w: 352; --h: 264; --W: 824"><img class="l" src="renders-tokamak/apps/dolphin/tooltip.png" alt="A tooltip in Dolphin" loading="lazy"><img class="d" src="renders-tokamak/apps/dolphin/tooltip-dark.png" alt="A tooltip in Dolphin" loading="lazy"></a>
-        <figcaption><a href="mockups/apps/dolphin/tooltip.html?style=tokamak">A tooltip in Dolphin</a>: its veil reaches 110px.</figcaption></figure>
-      <figure><a class="cut" href="mockups/plasma/task-tooltip.html?style=tokamak" style="--x: 0; --y: 400; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/task-tooltip.png" alt="A task manager tooltip" loading="lazy"><img class="d" src="renders-tokamak/plasma/task-tooltip-dark.png" alt="A task manager tooltip" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/task-tooltip.html?style=tokamak">A task tooltip</a>: the window behind goes soft near it.</figcaption></figure>
+    <div class="fig">
+      <img class="l" src="renders-tokamak/materials/veil.png" width="960" height="1004" loading="lazy" alt="KRunner, Kate's Close Document dialog over its window, the desktop menu and a task tooltip">
+      <img class="d" src="renders-tokamak/materials/veil-dark.png" width="960" height="1004" loading="lazy" alt="KRunner, Kate's Close Document dialog over its window, the desktop menu and a task tooltip">
     </div>
 
-    <h3>Where it's used</h3>
-    <ul class="plain">
-      <li>Around an open popup or menu, KRunner and the active window.</li>
-      <li>A dialog veils its whole parent window.</li>
-      <li>Windows tiled beside the active one stay sharp.</li>
-      <li>The item a context menu was opened on stays sharp.</li>
-    </ul>
-
-    <!-- D ================================================================================================= -->
-    <h2 id="d"><span class="l">D</span>Specular glaze</h2>
-    <p>The glaze is light from the pointer, and the only material that reacts. At rest it isn't there. On the thing under the pointer it draws a 1px rim, lit from the pointer's side, and a soft bloom under it. Things within 80px catch a faint rim.</p>
-    <figure>
-      <div class="d-stage k-stage scene">
-        <k-window class="kmb" title="Close Document — Kate" icon="kate" buttons="close">
-          <div class="msg">
-            <k-icon name="dialog-warning" size="48"></k-icon>
-            <div class="text">The document "main.cpp" has been modified. Do you want to save your changes or discard them?</div>
-          </div>
-          <div class="ask"><span class="k-check">Do not ask again</span></div>
-          <div class="bottom">
-            <span class="k-button default"><k-icon name="document-save" size="16"></k-icon>Save</span>
-            <span class="k-button hover"><k-icon name="edit-delete" size="16"></k-icon>Discard</span>
-            <span class="k-button"><k-icon name="dialog-cancel" size="16"></k-icon>Cancel</span>
-          </div>
-        </k-window>
-      </div>
-      <figcaption id="d-cap">Point at the buttons and the check box: the glaze follows the pointer.</figcaption>
-    </figure>
-
-    <h3>Colour and shape</h3>
-    <p>Toggles and selection glaze in the accent colour; one-shot actions glaze in neutral ink. A thing looks the same shape when it is hovered, selected or pressed.</p>
-    <figure>
-      <div class="shot states scene">
-        <span></span><span class="h">At rest</span><span class="h">Hovered</span><span class="h">Pressed or selected</span>
-        <span class="h">Button</span>
-        <span class="k-button" data-highlight><k-icon name="document-save" size="16"></k-icon>Save</span>
-        <span class="k-button hover" data-highlight><k-icon name="document-save" size="16"></k-icon>Save</span>
-        <span class="k-button down" data-highlight><k-icon name="document-save" size="16"></k-icon>Save</span>
-        <span class="h">Item</span>
-        <span class="k-item" data-highlight><k-icon name="folder-music" size="22"></k-icon>Music</span>
-        <span class="k-item hover" data-highlight><k-icon name="folder-music" size="22"></k-icon>Music</span>
-        <span class="k-item selected" data-highlight><k-icon name="folder-music" size="22"></k-icon>Music</span>
-      </div>
-      <figcaption>A push button glazes in ink, a list item in the accent. Hover, press and selection fill the same shape.</figcaption>
-    </figure>
-
-    <h3>In Plasma</h3>
-    <div class="ex">
-      <figure><a class="cut" href="mockups/plasma/kickoff.html?style=tokamak" style="--x: 120; --y: 220; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/kickoff.png" alt="Kickoff" loading="lazy"><img class="d" src="renders-tokamak/plasma/kickoff-dark.png" alt="Kickoff" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/kickoff.html?style=tokamak">Kickoff</a>: the highlighted favourite.</figcaption></figure>
-      <figure><a class="cut" href="mockups/plasma/krunner-results.html?style=tokamak" style="--x: 380; --y: 0; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/krunner-results.png" alt="KRunner" loading="lazy"><img class="d" src="renders-tokamak/plasma/krunner-results-dark.png" alt="KRunner" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/krunner-results.html?style=tokamak">KRunner</a>: the result Enter would open.</figcaption></figure>
-      <figure><a class="cut" href="mockups/plasma/calendar.html?style=tokamak" style="--x: 900; --y: 300; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/calendar.png" alt="The calendar" loading="lazy"><img class="d" src="renders-tokamak/plasma/calendar-dark.png" alt="The calendar" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/calendar.html?style=tokamak">Calendar</a>: today, and the selected tab.</figcaption></figure>
-      <figure><a class="cut" href="mockups/plasma/tray-volume.html?style=tokamak" style="--x: 760; --y: 536; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/tray-volume.png" alt="The Volume popup" loading="lazy"><img class="d" src="renders-tokamak/plasma/tray-volume-dark.png" alt="The Volume popup" loading="lazy"></a>
-        <figcaption><a href="mockups/plasma/tray-volume.html?style=tokamak">Volume</a>: radio buttons, a switch and the open popup's tray icon.</figcaption></figure>
+    <h2 id="glaze">Glaze</h2>
+    <p>Glaze is light from the pointer, and the only material that reacts. At rest it isn't there. On the thing under the pointer it draws a 1px rim, lit from the pointer's side, and a soft bloom under it; things within 80px catch a faint rim.</p>
+    <p>Toggles and selection glaze in the accent colour; one-shot actions glaze in neutral ink.</p>
+    <div class="fig">
+      <img class="l" src="renders-tokamak/materials/glaze.png" width="960" height="612" loading="lazy" alt="A hovered button in a dialog, a hovered menu item, a hovered and a selected place in Dolphin, and switches, radio buttons and a check box">
+      <img class="d" src="renders-tokamak/materials/glaze-dark.png" width="960" height="612" loading="lazy" alt="A hovered button in a dialog, a hovered menu item, a hovered and a selected place in Dolphin, and switches, radio buttons and a check box">
     </div>
-
-    <h3>Where it's used</h3>
-    <ul class="plain">
-      <li>Buttons, items, menu items and tabs.</li>
-      <li>Switches, check boxes and radio buttons.</li>
-    </ul>
 
     <footer><a href="./?style=tokamak">All mockups in Tokamak</a></footer>
   </main>
   <aside>
     <b>On this page</b>
-    <a href="#a">Solid pastel</a>
-    <a href="#b">Vibrant frost</a>
-    <a href="#c">Focus veil</a>
-    <a href="#d">Specular glaze</a>
+    <a href="#pastel">Pastel</a>
+    <a href="#frost">Frost</a>
+    <a href="#veil">Veil</a>
+    <a href="#glaze">Glaze</a>
   </aside>
 </div>
-
-<script type="module">
-const $ = s => document.querySelector(s);
-
-// B: the recipe, each swatch one more step
-$("#chain").innerHTML = ["", "blur(13.5px)", "saturate(215%)", "contrast(128%)", "brightness(96%)", ""].map((f, k, all) => {
-  const chain = all.slice(0, k + 1).join(" ").trim() || "none";
-  return `<div class="sw"><i class="img" style="filter: ${chain}"></i>${k === 5 ? `<i style="background: rgb(var(--tk-b-rgb) / .88)"></i><span>Aa</span>` : ""}</div>`;
-}).join("");
-if (matchMedia("(hover: none)").matches) $("#d-cap").textContent = "Touch the buttons and the check box and slide across them: the glaze follows your finger.";
-
-// ---- C: how much blur the veil adds at a distance from the edge. Each of its n layers blurs by 2px/√n and is masked
-// to a rect grown by g_k, softened by a Gaussian of σ = reach/n/2; k layers on top of each other blur by 2px·√(k/n).
-const N = 4, erf = x => { const t = 1 / (1 + .3275911 * Math.abs(x)), y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - .284496736) * t + .254829592) * t * Math.exp(-x * x); return x < 0 ? -y : y; };
-const blurAt = (d, reach) => { let s = 0; for (let j = 1; j <= N; j++) s += .5 * (1 + erf((reach * (1 - Math.sqrt((j - .5) / N)) - d) / (reach / N * .5 * Math.SQRT2))); return 2 * Math.sqrt(s / N); };
-const plot = () => {
-  const el = $("#plot"), w = Math.round(Math.max(320, Math.min(680, el.parentElement.clientWidth - 40))), narrow = w < 500, h = narrow ? 220 : 250;
-  el.setAttribute("viewBox", `0 0 ${w} ${h}`);
-  const L = 40, R = w - 8, T = 10, B = h - 44, X = d => L + d / 240 * (R - L), Y = v => B - v / 2 * (B - T);
-  const pts = reach => Array.from({ length: 121 }, (_, i) => [X(i * 2), Y(blurAt(i * 2, reach))]);
-  const line = p => p.map(([x, y], i) => `${i ? "L" : "M"}${x.toFixed(1)} ${y.toFixed(1)}`).join("");
-  let s = "";
-  for (const d of [0, 50, 100, 150, 200]) s += `<line class="grid" x1="${X(d)}" y1="${T}" x2="${X(d)}" y2="${B}"/><text x="${X(d)}" y="${B + 20}" text-anchor="${d ? "middle" : "start"}">${d}${d === 200 ? " px" : ""}</text>`;
-  for (const v of [1, 2]) s += `<line class="grid" x1="${L}" y1="${Y(v)}" x2="${R}" y2="${Y(v)}"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${v} px</text>`;
-  const menu = pts(200), tip = pts(110);
-  s += `<path class="c1f" d="${line(menu)}L${R} ${B}L${L} ${B}Z"/><line class="ax" x1="${L}" y1="${B}" x2="${R}" y2="${B}"/><path class="c2" d="${line(tip)}"/><path class="c1" d="${line(menu)}"/>`
-    + `<text class="k" x="${X(narrow ? 92 : 118)}" y="${Y(blurAt(narrow ? 92 : 118, 200)) - 10}">Menu</text>`
-    + `<text class="k" x="${X(narrow ? 66 : 74)}" y="${Y(blurAt(narrow ? 66 : 74, 110)) + 2}" dx="-12" text-anchor="end">Tooltip</text>`
-    + `<text x="${R}" y="${B + 38}" text-anchor="end">distance from the edge</text><text x="${L - 8}" y="${B + 4}" text-anchor="end">0</text>`;
-  el.innerHTML = s;
-};
-
-addEventListener("resize", plot);
-plot();
-</script>
 </body></html>

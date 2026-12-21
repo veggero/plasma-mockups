@@ -2,7 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M18.5 12.65L18.5 8.276C18.502 6.191 16.598 4.501 14.5 4.501L14.5 4.5L5.396 4.5C4.349 4.5 3.5 5.343 3.5 6.383L3.5 11.29C3.5 13.43 5.246 15.5 7.4 15.5L14.334 15.5C15.062 15.5 15.76 15.452 16.275 15.964L17.689 17.369C17.986 17.664 18.5 17.455 18.5 17.038L18.5 14.594" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.5 11.25L9.5 11.562C9.5 12.08 9.097 12.5 8.6 12.5L7.958 12.5C7.153 12.5 6.5 11.82 6.5 10.981L6.5 9.019C6.5 8.18 7.153 7.5 7.958 7.5L8.6 7.5C9.097 7.5 9.5 7.92 9.5 8.438L9.5 8.75" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
- <path d="M15.5 11.25L15.5 11.562C15.5 12.08 15.097 12.5 14.6 12.5L13.958 12.5C13.153 12.5 12.5 11.82 12.5 10.981L12.5 9.019C12.5 8.18 13.153 7.5 13.958 7.5L14.6 7.5C15.097 7.5 15.5 7.92 15.5 8.438L15.5 8.75" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M5.5 4.5L16.5 4.5C17.605 4.5 18.5 5.395 18.5 6.5L18.5 13.5C18.5 14.605 17.605 15.5 16.5 15.5L16.5 18.5L13.5 15.5L5.5 15.5C4.395 15.5 3.5 14.605 3.5 13.5L3.5 6.5C3.5 5.395 4.395 4.5 5.5 4.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M5.5 4.5L16.5 4.5C17.605 4.5 18.5 5.395 18.5 6.5L18.5 13.5C18.5 14.605 17.605 15.5 16.5 15.5L16.5 18.5L13.5 15.5L5.5 15.5C4.395 15.5 3.5 14.605 3.5 13.5L3.5 6.5C3.5 5.395 4.395 4.5 5.5 4.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.268 11.768A2.5 2.5 0 1 1 10.268 8.232" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M15.768 11.768A2.5 2.5 0 1 1 15.768 8.232" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

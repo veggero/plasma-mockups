@@ -1,8 +1,18 @@
 /* shared by the figures of materials.html */
-html, body { margin: 0; overflow: hidden; }
+html { overflow: hidden; } body { margin: 0; }
 body { background: var(--tk-a); font: round(var(--font-size), 1px) / var(--line-height) var(--font-family); color: var(--window-foreground-normal); }
 :root { --page-wall: url(../../assets/wallpapers/next-light.jpg); }
 :root[data-scheme="dark"] { --page-wall: url(../../assets/wallpapers/next-dark.jpg); }
 .k-stage { background: var(--page-wall) center / cover no-repeat; }
 .ctx .k-menuitem { height: 29px; padding-left: 13px; gap: 4px; }
 .ctx .k-menu-separator { margin: 3px 6px 1px 8px; }
+#bento { position: relative; }
+.tile { position: absolute; overflow: hidden; border-radius: 12px; isolation: isolate; }
+.tile.k-stage { width: auto; height: auto; }
+.tile > img { position: absolute; max-width: none; }
+.tile iframe { position: absolute; border: 0; }
+/* Kate's KMessageBox (as apps/kate/close-dialog.html) */
+.kmb .msg { display: flex; gap: 14px; padding: 16px 18px 12px; align-items: flex-start; }
+.kmb .msg .text { line-height: 1.45; padding-top: 4px; }
+.kmb .bottom { display: flex; justify-content: flex-end; gap: 6px; padding: 8px 10px 10px; }
+.kmb .ask { padding: 0 18px 10px 80px; }
