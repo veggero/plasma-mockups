@@ -104,7 +104,7 @@
 [data-style="tokamak"] :is(.p-applet.expanded, .p-tray .item.expanded)::after { content: none; }
 [data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded { color: #fff; --fg: #fff; --icon-fg: #fff; }
 /* the active applet stands up from the panel: lit at the top, shaded at the bottom, a soft accent shadow (no outline) */
-[data-style="tokamak"] .p-panel { --tk-panel-set: linear-gradient(rgb(255 255 255 / .16), rgb(255 255 255 / 0) 45%, rgb(0 0 0 / .1)), var(--tk-accent-fill); --tk-panel-set-shadow: 0 2px 10px hsl(var(--tk-hue) 70% 40% / .35); }
+[data-style="tokamak"] .p-panel { --tk-panel-set: linear-gradient(rgb(255 255 255 / .08), rgb(255 255 255 / 0) 50%, rgb(0 0 0 / .05)), var(--tk-accent-fill); --tk-panel-set-shadow: 0 2px 10px hsl(var(--tk-hue) 70% 40% / .35); }
 [data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded::before { background: var(--tk-panel-set); box-shadow: var(--tk-panel-set-shadow); }
 [data-style="tokamak"] .p-tray .item.expanded > k-icon, [data-style="tokamak"] .p-task.hover > k-icon { filter: none; }
 [data-style="tokamak"] .p-tray.expanded .item.arrow::before { background: var(--tk-glaze-fill-n); box-shadow: none; }
