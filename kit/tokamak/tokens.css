@@ -17,7 +17,7 @@
   /* B: vibrant frosted glass */
   --tk-b-filter: blur(27px) saturate(215%) contrast(128%) brightness(96%);
   /* C: focus veil */
-  --tk-c-filter: blur(1.5px) saturate(88%);
+  --tk-c-filter: blur(2px) saturate(88%);
   --tk-ease: cubic-bezier(.22, 1, .36, 1);
 }
 

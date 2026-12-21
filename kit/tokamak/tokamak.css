@@ -8,7 +8,7 @@
  *   B  vibrant frost     blur 27px, saturation 215%, contrast 128%, brightness 96% under the B tint at
  *                        88%: window headers and footers, and everything volatile (popups, menus,
  *                        tooltips, dialogs, notifications, OSDs).
- *   C  focus veil        blur 1.5px, saturation 88%: what lies behind the surface that has focus
+ *   C  focus veil        blur 2px, saturation 88%: what lies behind the surface that has focus
  *                        (inactive windows, the desktop under an open popup).
  *   D  specular glaze    the only reactive material: invisible at rest, a cursor-facing 1px rim and a
  *                        bloom on hover; accent for things that toggle or select (and the accent fill
@@ -22,12 +22,12 @@
  *   apps.css     app pages, where an app paints its areas itself
  *   apps/*.css   per-app streamlining: files, media, system
  */
-@import url(scheme.css?v=1797861318);
-@import url(tokens.css?v=1797861318);
-@import url(frame.css?v=1797861318);
-@import url(controls.css?v=1797861318);
-@import url(shell.css?v=1797861318);
-@import url(apps.css?v=1797861318);
-@import url(apps/files.css?v=1797861318);
-@import url(apps/media.css?v=1797861318);
-@import url(apps/system.css?v=1797861318);
+@import url(scheme.css?v=1797861602);
+@import url(tokens.css?v=1797861602);
+@import url(frame.css?v=1797861602);
+@import url(controls.css?v=1797861602);
+@import url(shell.css?v=1797861602);
+@import url(apps.css?v=1797861602);
+@import url(apps/files.css?v=1797861602);
+@import url(apps/media.css?v=1797861602);
+@import url(apps/system.css?v=1797861602);

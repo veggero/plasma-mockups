@@ -535,7 +535,7 @@ function anchorTooltips() {
 // screen. The blur's strength itself fades (no blurred copy faded over a sharp one): n thin veils are stacked, each
 // blurring by C/√n and masked to a soft rounded rect a little wider than the last, so next to the thing they add up
 // to all of C and further out fewer and fewer of them are left: the blur falls off to none at `reach`. (Chrome
-// skips a blur under ~0.8px and rounds small ones, so each veil blurs by 1px or more: C's 1.5px is two veils.)
+// skips a blur under ~0.8px and rounds small ones, so each veil blurs by 1px or more: C's 2px is four veils.)
 function tokamakHalo(host, before, rect, reach, { radius = 9, hole = null, z = 0 } = {}) {
   const c = getComputedStyle(html).getPropertyValue("--tk-c-filter");
   const blur = parseFloat(/blur\(([\d.]+)px\)/.exec(c)?.[1] ?? 1.5), sat = parseFloat(/saturate\(([\d.]+)%\)/.exec(c)?.[1] ?? 88) / 100;
@@ -572,19 +572,19 @@ function tokamakVeils() {
     for (const w of wins) {
       if (w === dialog) continue;
       if (!dialog && w.getAttribute("active") === "false") continue;
-      tokamakHalo(stage, dialog ?? w, w.getBoundingClientRect(), 120, { radius: radiusOf(w) || 9, z: dialog ? 1 : 0 });
+      tokamakHalo(stage, dialog ?? w, w.getBoundingClientRect(), 200, { radius: radiusOf(w) || 9, z: dialog ? 1 : 0 });
     }
   }
   // an open popup or menu (KRunner too); the panel, which opened it, stays sharp over its veil
   for (const pop of document.querySelectorAll(".p-screen > :is(.p-popup:not(.notification, .osd), .k-menu)"))
-    tokamakHalo(pop.parentElement, pop, pop.getBoundingClientRect(), 120, { radius: radiusOf(pop) });
+    tokamakHalo(pop.parentElement, pop, pop.getBoundingClientRect(), 200, { radius: radiusOf(pop) });
   // a tooltip: not over what it belongs to
   for (const tip of document.querySelectorAll("[anchor]")) {
     const a = document.querySelector(tip.getAttribute("anchor")), host = tip.parentElement;
     if (!a || !host) continue;
     const hr = host.getBoundingClientRect(), ar = a.getBoundingClientRect(), r = Math.min(radiusOf(a), ar.height / 2);
     const hole = roundRect(ar.left - hr.left, ar.top - hr.top, ar.right - hr.left, ar.bottom - hr.top, r);
-    tip.tkVeils = tokamakHalo(host, tip, tip.getBoundingClientRect(), 64, { radius: radiusOf(tip), hole, z: 5 });
+    tip.tkVeils = tokamakHalo(host, tip, tip.getBoundingClientRect(), 110, { radius: radiusOf(tip), hole, z: 5 });
     tip.classList.add("tk-over-veil");
   }
 }
