@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>Tokamak Materials</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Tokamak's four materials for Plasma: solid pastel, vibrant frost, the focus veil and the specular glaze.">
+<meta name="description" content="The four materials Tokamak draws Plasma with: solid pastel, vibrant frost, the focus veil and the specular glaze.">
 <script>
   // this page is Tokamak's: the kit reads ?style when it loads
   (() => {
@@ -16,768 +16,451 @@
     set(); new MutationObserver(set).observe(h, { attributes: true, attributeFilter: ["data-wall", "data-scheme"] });
   })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1797871933">
-<script type="module" src="kit/plasma.js?v=1797871933"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1797873208">
+<script type="module" src="kit/plasma.js?v=1797873208"></script>
 <style>
-  /* The page is material A: the solid pastel of the current wallpaper. The wallpaper only shows through the demos. */
   html, body { margin: 0; }
   html { background: var(--tk-a); }
-  html body {
-    background: var(--tk-a); color: var(--tk-a-fg); overflow-x: clip;
-    font: 16px/1.55 "Noto Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased;
-  }
-  a { color: inherit; }
-  :root { --gut: 32px; --line: rgb(var(--tk-ink) / .11); --acc: hsl(var(--tk-hue) 78% 55%); }
-  [data-scheme="dark"] { --acc: hsl(var(--tk-hue) 85% 68%); }
-  .wrap { max-width: 1216px; margin: 0 auto; padding: 0 var(--gut); box-sizing: border-box; }
-  .g { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: 56px; }
+  html body { background: var(--tk-a); color: var(--tk-a-fg); font: 16.5px/1.65 "Noto Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  a { color: hsl(var(--tk-hue) 70% 45%); }
+  [data-scheme="dark"] a { color: hsl(var(--tk-hue) 85% 72%); }
+  :root { --line: rgb(var(--tk-ink) / .12); --muted: var(--tk-a-muted); }
 
-  /* ---- type ---------------------------------------------------------------------------------------------- */
-  .crumb { padding: 26px 0 0; font-size: 14px; color: var(--tk-a-muted); }
-  .crumb a { text-decoration: none; }
+  /* ---- the document ---------------------------------------------------------------------------------------- */
+  .doc { max-width: 1060px; margin: 0 auto; padding: 0 24px 80px; display: grid; grid-template-columns: minmax(0, 720px) 180px; gap: 0 72px; justify-content: center; }
+  main { min-width: 0; }
+  .crumb { grid-column: 1 / -1; padding: 24px 0 0; font-size: 14px; color: var(--muted); }
+  .crumb a { color: inherit; text-decoration: none; }
   .crumb a:hover { color: var(--tk-a-fg); text-decoration: underline; }
-  h1 { font-size: 46px; line-height: 1.05; letter-spacing: -.022em; font-weight: 600; margin: 0 0 14px; }
-  h2 { font-size: 30px; line-height: 1.15; letter-spacing: -.015em; font-weight: 600; margin: 0 0 12px; }
-  .l { display: inline-block; width: 1.05em; font-weight: 400; color: var(--tk-a-muted); }
-  .def { font-size: 18px; line-height: 1.45; margin: 0; max-width: 30em; }
-  .facts { display: grid; grid-template-columns: 6.6em minmax(0, 1fr); margin: 30px 0 0; font-size: 14.5px; line-height: 1.45; border-top: 1px solid var(--line); }
-  .facts dt, .facts dd { margin: 0; padding: 9px 0 10px; border-bottom: 1px solid var(--line); }
-  .facts dt { color: var(--tk-a-muted); padding-right: 12px; }
-  .num { font-variant-numeric: tabular-nums; }
-  .hint { font-size: 13.5px; color: var(--tk-a-muted); }
-
-  /* ---- the overview ------------------------------------------------------------------------------------ */
-  .top { padding-block: 64px 96px; align-items: start; grid-template-areas: "intro scene" "keys scene"; grid-template-rows: auto 1fr; }
-  .top .intro { grid-area: intro; } .top .keys { grid-area: keys; } .top .scene-wrap { grid-area: scene; }
-  .top .intro p { font-size: 18px; margin: 0; max-width: 22em; }
-  .keys { list-style: none; margin: 40px 0 0; padding: 0; border-top: 1px solid var(--line); }
-  .keys button {
-    all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 1.6em minmax(0, 1fr); width: 100%;
-    padding: 12px 0 13px 14px; border-bottom: 1px solid var(--line); color: var(--tk-a-muted); position: relative;
+  h1 { font-size: 40px; line-height: 1.1; letter-spacing: -.02em; font-weight: 600; margin: 40px 0 16px; }
+  h2 { font-size: 28px; line-height: 1.2; letter-spacing: -.012em; font-weight: 600; margin: 64px 0 12px; padding-top: 28px; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+  h2 .l { color: var(--muted); font-weight: 400; margin-right: .3em; }
+  h3 { font-size: 18.5px; font-weight: 600; margin: 36px 0 6px; }
+  p { margin: 0 0 14px; }
+  .lead { font-size: 19px; line-height: 1.55; }
+  ul.plain { margin: 0 0 14px; padding-left: 1.2em; }
+  ul.plain li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 24px 0 8px; font-size: 15px; line-height: 1.45; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; font-size: 13.5px; color: var(--muted); }
+  td:first-child { white-space: nowrap; font-weight: 600; }
+  td:first-child .l { color: var(--muted); font-weight: 400; margin-right: .35em; }
+  aside { position: sticky; top: 24px; align-self: start; margin-top: 128px; font-size: 14px; }
+  aside b { display: block; font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 8px; }
+  aside a { display: block; padding: 4px 0 4px 12px; border-left: 1px solid var(--line); color: var(--muted); text-decoration: none; }
+  aside a:hover { color: var(--tk-a-fg); border-left-color: var(--tk-a-fg); }
+  footer { grid-column: 1; margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--muted); }
+  @media (max-width: 1100px) { .doc { grid-template-columns: minmax(0, 720px); } aside { display: none; } }
+  @media (max-width: 600px) {
+    .doc { padding: 0 16px 56px; }
+    h1 { font-size: 32px; margin-top: 28px; }
+    h2 { font-size: 24px; margin-top: 48px; }
+    .lead { font-size: 17.5px; }
+    html body { font-size: 16px; }
+    table { font-size: 14px; }
+    th:nth-child(2), td:nth-child(2) { display: none; }
   }
-  .keys button::before { content: ""; position: absolute; left: 0; top: 12px; bottom: 13px; width: 2px; border-radius: 1px; background: transparent; }
-  .keys button:hover { color: var(--tk-a-fg); }
-  .keys button:focus-visible { outline: 2px solid var(--acc); outline-offset: -2px; border-radius: 4px; }
-  .keys button[aria-pressed="true"] { color: var(--tk-a-fg); }
-  .keys button[aria-pressed="true"]::before { background: var(--acc); }
-  .keys b { font-weight: 600; font-size: 16px; }
-  .keys .l { width: auto; font-size: 16px; }
-  .keys small { grid-column: 2; font-size: 14px; line-height: 1.4; }
-  .keys a { grid-column: 2; }
-  .scene-box { position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); }
-  .scene-foot { display: flex; justify-content: space-between; gap: 16px; margin-top: 12px; }
-  .scene-foot a { text-decoration: none; }
-  .scene-foot a:hover { text-decoration: underline; }
 
-  /* the scene: a desktop drawn at a fixed size and scaled to fit (kit.js lays nothing out here) */
-  .scene { position: absolute; left: 0; top: 0; transform-origin: 0 0; font-size: 12px; line-height: 1.3; color: var(--tk-a-fg); overflow: hidden; }
-  .scene .wall { position: absolute; inset: 0; background: var(--page-wall) center / cover; }
-  .scene .p { position: absolute; }
-  .scene [hidden] { display: none !important; }
+  /* ---- figures ---------------------------------------------------------------------------------------------- */
+  figure { margin: 24px 0 30px; }
+  figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+  .frame { position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); isolation: isolate; }
+  .wall { position: absolute; inset: 0; background: var(--page-wall) center / cover; z-index: -1; }
+  .fit { position: relative; overflow: hidden; }
+  .fit > .s { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .pair .tag { font-size: 13.5px; color: var(--muted); margin-bottom: 6px; }
+  @media (max-width: 600px) { .pair { grid-template-columns: 1fr; } }
+
+  /* materials, as the kit's tokens paint them */
   .mat-a { background: var(--tk-a); }
   .mat-b { background: var(--tk-b-strong); backdrop-filter: var(--tk-b-filter); -webkit-backdrop-filter: var(--tk-b-filter); }
-  .win { position: absolute; border-radius: 9px; overflow: hidden; box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-window);
-    display: grid; grid-template-columns: var(--side) minmax(0, 1fr); grid-template-rows: 30px auto minmax(0, 1fr) auto; }
-  .win.inactive { box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-window-inactive); }
-  .win > .title { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; padding: 0 10px; font-size: 11.5px; font-weight: 600; }
-  .win > .title .t { flex: 1; text-align: center; }
-  .win.inactive > .title .t { color: var(--tk-a-muted); font-weight: 500; }
-  .win > .title .wb { width: 10px; height: 10px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px rgb(var(--tk-ink) / .35); }
-  .win > .tool { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; padding: 0 8px 6px; border-bottom: 1px solid var(--tk-divider); height: 32px; }
-  .win > .tool .path { flex: 1; font-size: 12px; padding-left: 4px; }
-  .win > .tool .field { width: 30%; height: 24px; border-radius: 7px; display: flex; align-items: center; padding: 0 8px; color: var(--tk-a-muted); font-size: 11px; box-sizing: border-box; }
   .well { background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
-  .win > .side { grid-column: 1; border-right: 1px solid var(--tk-divider); padding: 8px 6px; display: grid; gap: 2px; align-content: start; }
-  .win > .side .it { height: 24px; display: flex; align-items: center; gap: 7px; padding: 0 7px; border-radius: 7px; font-size: 11.5px; white-space: nowrap; overflow: hidden; }
-  .win > .side .it.sel { color: #fff; }
-  .sel-fill { position: absolute; border-radius: 7px; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
-  .win > .main { grid-column: 2; padding: 12px; display: grid; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); gap: 10px 8px; align-content: start; }
-  .win > .main .f { display: grid; justify-items: center; gap: 3px; padding: 2px 2px 4px; border-radius: 8px; font-size: 10.5px; text-align: center; color: var(--tk-a-fg); white-space: nowrap; }
-  .win > .main .f.sel { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); color: #fff; }
-  .win > .main .f i { width: 46px; height: 40px; border-radius: 4px; background: center / cover; box-shadow: 0 1px 3px rgb(0 0 0 / .2); margin: 3px 0; }
-  .win > .status { grid-column: 1 / -1; height: 26px; display: flex; align-items: center; padding: 0 10px; gap: 10px; font-size: 11px; color: var(--tk-a-muted); border-top: 1px solid var(--tk-divider); }
-  .win > .status .trk { margin-left: auto; width: 70px; height: 5px; border-radius: 3px; }
-  .win > .body { grid-column: 1 / -1; padding: 14px 16px; display: grid; gap: 7px; align-content: start; font: 11px/1.2 "Hack", ui-monospace, monospace; color: var(--tk-a-muted); }
-  .win > .body i { display: block; height: 6px; border-radius: 3px; background: rgb(var(--tk-ink) / .13); }
-  .menu { position: absolute; border-radius: 9px; padding: 5px; box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), var(--tk-shadow-popup); }
-  .menu .mi { position: relative; height: 26px; display: flex; align-items: center; gap: 8px; padding: 0 8px; border-radius: 7px; font-size: 12px; }
+  .win { position: absolute; border-radius: 9px; overflow: hidden; color: var(--tk-a-fg); font-size: 12px; line-height: 1.3;
+    box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-window); display: grid; grid-template-rows: 30px minmax(0, 1fr); }
+  .win .tb { display: flex; align-items: center; gap: 8px; padding: 0 10px; font-weight: 600; font-size: 11.5px; border-bottom: 1px solid var(--tk-divider); }
+  .win .tb .t { flex: 1; text-align: center; }
+  .win .tb .wb { width: 10px; height: 10px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px rgb(var(--tk-ink) / .35); }
+  .menu { position: absolute; border-radius: 9px; padding: 5px; font-size: 12px; color: var(--tk-a-fg); box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), var(--tk-shadow-popup); }
+  .menu .mi { height: 26px; display: flex; align-items: center; gap: 8px; padding: 0 8px; border-radius: 7px; }
   .menu .mi + .mi { margin-top: 2px; }
   .menu hr { border: 0; height: 1px; background: var(--tk-divider); margin: 4px 6px; }
-  .glz { position: absolute; inset: 0; border-radius: 7px; pointer-events: none; --mx: 30%; --my: 60%; }
-  .glz::before { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 1px solid var(--tk-rim-hi);
-    mask: radial-gradient(170px circle at var(--mx) var(--my), #000, rgb(0 0 0 / .43) 50%, rgb(0 0 0 / .11)); opacity: var(--r, 1); }
-  .glz::after { content: ""; position: absolute; inset: 0; border-radius: inherit; opacity: var(--f, 1);
-    background: radial-gradient(240px circle at var(--mx) var(--my), var(--tk-fill-hi), var(--tk-fill-lo) 75%); }
-  .panel { position: absolute; border-radius: 9px; display: flex; align-items: center; gap: 4px; padding: 0 5px; box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), var(--tk-shadow-panel); }
-  .panel .ap { position: relative; width: 34px; height: 100%; display: grid; place-items: center; }
-  .panel .ap.on { color: #fff; }
-  .panel .ap .run { position: absolute; bottom: 3px; left: 50%; width: 12px; height: 2.5px; margin-left: -6px; border-radius: 2px; background: hsl(var(--tk-hue) 80% 56%); }
-  .panel .sp { flex: 1; }
-  .panel .clock { font-size: 11.5px; font-weight: 500; padding: 0 8px 0 6px; font-variant-numeric: tabular-nums; }
-  .ptr { position: absolute; width: 15px; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .45)); pointer-events: none; }
-  .veils > div { position: absolute; inset: 0; pointer-events: none; }
+  .veils > div { position: absolute; left: 0; right: 0; pointer-events: none; }
 
-  /* one material at a time: the rest is drawn as outlines */
-  /* one material at a time: the rest turns to clay */
-  .scene { --clay: rgb(214 218 225); --clay-ink: rgb(15 25 42 / .34); }
-  [data-scheme="dark"] .scene { --clay: rgb(64 68 77); --clay-ink: rgb(255 255 255 / .3); }
-  .scene[data-show] .win { --tk-divider: rgb(var(--tk-ink) / .1); }
-  .scene[data-show] :is(.mat-a, .mat-b):not(.on) { background: var(--clay); backdrop-filter: none; -webkit-backdrop-filter: none; color: var(--clay-ink); }
-  .scene[data-show] .well:not(.on) { background: rgb(var(--tk-ink) / .05); box-shadow: none; }
-  .scene[data-show] .well.on { background: var(--tk-well-solid); }
-  .scene[data-show] :is(.mat-a, .mat-b):not(.on) :is(k-icon, .f i, .body i, .wb, .run) { opacity: .22; filter: grayscale(1); }
-  .scene[data-show="d"] :is(.it.sel, .ap.on, .f.sel) { color: #fff; }
-  .scene[data-show="d"] :is(.it.sel, .ap.on) k-icon { opacity: 1; filter: none; }
-  .scene[data-show]:not([data-show="d"]) :is(.glz, .sel-fill, .ptr) { display: none; }
-  .scene[data-show]:not([data-show="d"]) :is(.it.sel, .ap.on) { color: inherit; }
-  .scene[data-show]:not([data-show="d"]) .f.sel { background: none; box-shadow: inset 0 0 0 1.5px var(--clay-ink); color: inherit; }
-  .scene[data-show="a"] .f.sel { box-shadow: none; }
-  .scene[data-show]:not([data-show="c"]) .veils { display: none; }
-  .scene[data-show="c"] .veils > div { background: hsl(var(--tk-hue) 90% 58% / .2); }
+  /* layers, taken apart: flat 2D projections (a backdrop doesn't work in a 3D scene) */
+  .stackfig { background: rgb(var(--tk-ink) / .035); }
+  .stack .pl { position: absolute; left: 140px; width: 260px; height: 160px; border-radius: 10px; transform: matrix(.8, .32, -.8, .32, 0, 0); transform-origin: 0 0; }
+  .stack .pl.ghost { box-shadow: inset 0 0 0 1.5px rgb(var(--tk-ink) / .2); overflow: hidden; }
+  .stack .pl.solid { background: var(--tk-a); box-shadow: 0 0 0 1px rgb(var(--tk-ink) / .14), 0 8px 20px rgb(0 0 0 / .12); }
+  .stack .frost { position: absolute; background: hsl(var(--tk-hue) 60% 70% / .28); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 50% 50% / .35); }
+  .stack .glow { position: absolute; left: 36px; top: -40px; width: 278px; height: 266px; border-radius: 50%;
+    background: radial-gradient(closest-side, hsl(var(--tk-hue) 80% 58% / .55), hsl(var(--tk-hue) 80% 58% / .22) 55%, transparent); }
+  .stack .glint { position: absolute; left: 136px; top: 64px; width: 80px; height: 18px; border-radius: 6px;
+    background: radial-gradient(70px circle at 30% 60%, hsl(var(--tk-hue) 82% 58% / .4), hsl(var(--tk-hue) 82% 58% / .1));
+    box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 85% 60% / .75), 0 0 14px hsl(var(--tk-hue) 85% 60% / .5); }
+  .stack .tick { position: absolute; left: 356px; width: 20px; height: 1px; background: rgb(var(--tk-ink) / .3); }
+  .stack .lbl { position: absolute; left: 386px; font-size: 16px; line-height: 22px; white-space: nowrap; }
+  .stack .lbl b { font-weight: 600; } .stack .lbl span { display: block; color: var(--muted); font-size: 14px; line-height: 18px; }
 
-  /* ---- sections ------------------------------------------------------------------------------------------ */
-  section { padding: 72px 0 88px; border-top: 1px solid var(--line); scroll-margin-top: 0; }
-  .txt { padding-top: 2px; }
-  .stage { position: relative; height: 460px; border-radius: 12px; overflow: hidden; isolation: isolate; box-shadow: 0 0 0 1px var(--line); }
-  .stage > .bg { position: absolute; inset: 0; background: var(--page-wall) center / cover; z-index: -1; }
-  .ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 16px; min-height: 28px; }
-  .ctl .hint { margin-right: auto; }
-  .ctl .k-switch { cursor: pointer; user-select: none; -webkit-user-select: none; }
+  /* B's filter chain */
+  .chain { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+  .chain .sw { container-type: size; position: relative; aspect-ratio: 1; border-radius: 8px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); isolation: isolate; }
+  .chain .sw i { position: absolute; inset: 0; }
+  /* the wallpaper at half a 1920px screen, the fireworks of Next in the middle of each swatch */
+  .chain .sw i.img { inset: -60px; background: var(--page-wall) calc(60px + 50cqw - 528px) calc(60px + 50cqh - 150px) / 960px auto; }
+  .chain .sw span { position: absolute; left: 0; right: 0; top: 50%; translate: 0 -50%; text-align: center; font-size: 12px; font-weight: 600; color: var(--tk-a-fg); }
+  .chain .cap { margin-top: 6px; font-size: 13px; line-height: 1.35; text-align: center; }
+  .chain .cap small { display: block; color: var(--muted); font-size: 12.5px; }
+  @media (max-width: 600px) { .chain { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 10px; } }
 
-  /* A */
-  #a-stage { --tk-b: rgb(var(--tk-b-rgb) / .88); --tk-b-strong: rgb(var(--tk-b-rgb) / .94); --tk-accent-fill: linear-gradient(180deg, var(--tk-accent-hi), var(--tk-accent-lo)); }
-  #a-stage.plain { --tk-a: oklch(from var(--a0) l 0 h); --tk-well: oklch(from var(--w0) l 0 h / alpha); --tk-b-strong: oklch(from rgb(var(--tk-b-rgb)) l 0 h / .94); }
-  #a-stage:not(.plain) { --tk-a: var(--a0); --tk-well: var(--w0); }
-  .a-win { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: min(86%, 600px); height: min(80%, 360px);
-    border-radius: 9px; overflow: hidden; box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-window);
-    display: grid; grid-template-columns: minmax(0, 32%) minmax(0, 1fr); grid-template-rows: 32px minmax(0, 1fr); font-size: 13px; color: var(--tk-a-fg); }
-  .a-win > .title { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; border-bottom: 1px solid var(--tk-divider); }
-  .a-win > .side { background: var(--tk-a); border-right: 1px solid var(--tk-divider); padding: 10px 8px; display: grid; gap: 2px; align-content: start; }
-  .a-win > .side span { position: relative; height: 28px; display: flex; align-items: center; gap: 8px; padding: 0 8px; border-radius: 8px; white-space: nowrap; overflow: hidden; }
-  .a-win > .side span.on { color: #fff; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
-  .a-win > .main { background: var(--tk-a); padding: 16px 18px; display: grid; gap: 14px; align-content: start; overflow: hidden; }
-  .a-win h3 { margin: 0; font-size: 15px; font-weight: 600; }
-  .a-field { height: 32px; border-radius: 9px; display: flex; align-items: center; gap: 8px; padding: 0 10px; color: var(--tk-a-muted); }
-  .a-row { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 14px; }
-  .a-track { height: 6px; border-radius: 3px; position: relative; }
-  .a-track::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 60%; border-radius: inherit; background: var(--tk-accent-fill); }
-  .a-card { border-radius: 8px; }
-  .a-card > div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 12px; white-space: nowrap; }
-  .a-card > div + div { border-top: 1px solid var(--tk-divider); }
-  .a-card span:last-child { color: var(--tk-a-muted); overflow: hidden; text-overflow: ellipsis; }
-  .walls { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px; flex: 1 1 360px; max-width: 520px; }
-  .walls button { all: unset; cursor: pointer; display: grid; border-radius: 6px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); }
-  .walls button .th { aspect-ratio: 16 / 10; background: center / cover; }
-  .walls button .sw { height: 14px; }
-  .walls button[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--acc); }
-  .walls button:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+  /* A on three wallpapers */
+  .minis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .mini { position: relative; aspect-ratio: 4 / 3.2; border-radius: 9px; overflow: hidden; isolation: isolate; box-shadow: 0 0 0 1px var(--line); }
+  .mini > .bgi { position: absolute; inset: 0; background: center / cover; z-index: -1; }
+  .mini .win { inset: 14% 10% 12%; box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-window-inactive); grid-template-rows: 20px minmax(0, 1fr); }
+  .mini .win .tb { height: 20px; padding: 0 6px; }
+  .mini .body { display: grid; grid-template-columns: 30% 1fr; }
+  .mini .body { min-height: 0; overflow: hidden; }
+  .mini .side { border-right: 1px solid var(--tk-divider); padding: 7px 5px; display: grid; gap: 4px; align-content: start; }
+  .mini .side i { height: 7px; border-radius: 3px; background: rgb(var(--tk-ink) / .1); }
+  .mini .side i.on { background: var(--tk-accent-fill); }
+  .mini .main { padding: 7px; display: grid; gap: 6px; align-content: start; }
+  .mini .main .f { height: 12px; border-radius: 4px; }
+  .mini .main .c { height: 30px; border-radius: 5px; }
+  .mini-cap { margin-top: 6px; font-size: 13px; color: var(--muted); }
+  @media (max-width: 600px) { .minis { gap: 6px; } .mini .win { inset: 10% 6% 8%; } .mini .main { padding: 5px; gap: 5px; } .mini .main .c { height: 26px; } }
 
-  /* B */
-  #b-stage .bg { inset: -8%; animation: drift 26s ease-in-out infinite alternate; }
-  @keyframes drift { from { transform: translate(-4%, -3%) scale(1.02); } to { transform: translate(4%, 3%) scale(1.1); } }
-  .b-pane { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: min(84%, 400px); border-radius: 9px; overflow: hidden;
-    box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-popup); color: var(--tk-a-fg); }
-  .b-pane .tint { position: absolute; inset: 0; background: rgb(var(--tk-b-rgb) / .88); opacity: 0; }
-  .b-pane .in { position: relative; display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 4px 14px; padding: 16px 18px 18px; }
-  .b-pane k-icon { grid-row: span 3; }
-  .b-pane b { font-size: 15px; }
-  .b-pane .when { font-weight: 400; color: var(--tk-a-muted); font-size: 13px; float: right; }
-  .b-pane p { margin: 0; font-size: 13.5px; line-height: 1.45; }
-  .b-pane .acts { display: flex; gap: 8px; margin-top: 8px; }
-  .b-pane .acts span { padding: 5px 12px; border-radius: 8px; font-size: 13px; box-shadow: inset 0 0 0 1px rgb(var(--tk-ink) / .14); }
-  .steps { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin-top: 20px; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: pointer; }
-  .steps::before, .steps .fill { content: ""; position: absolute; top: 7px; left: calc(100% / 12); height: 2px; border-radius: 1px; background: var(--line); }
-  .steps::before { right: calc(100% / 12); }
-  .steps .fill { background: var(--acc); width: calc((100% - 100% / 6) * var(--p, 0)); }
-  .steps button { all: unset; position: relative; display: grid; justify-items: center; text-align: center; gap: 2px; padding-top: 24px; font-size: 13.5px; line-height: 1.3; color: var(--tk-a-muted); }
-  .steps button::before { content: ""; position: absolute; top: 2px; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; box-sizing: border-box;
-    background: var(--tk-a); box-shadow: inset 0 0 0 2px var(--line); }
-  .steps button.done::before { background: var(--acc); box-shadow: none; }
-  .steps button.now { color: var(--tk-a-fg); }
-  .steps button.now::before { box-shadow: 0 0 0 4px hsl(var(--tk-hue) 80% 56% / .22); background: var(--acc); }
-  .steps button span { font-size: 12.5px; }
-  .steps button:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; border-radius: 4px; }
+  /* the wells close up */
+  .form { display: grid; gap: 14px; padding: 22px 24px; font-size: 14px; color: var(--tk-a-fg); }
+  .form .fld { height: 34px; border-radius: 9px; display: flex; align-items: center; padding: 0 12px; color: var(--tk-a-muted); }
+  .form .row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: center; }
+  .form .trk { height: 6px; border-radius: 3px; position: relative; }
+  .form .trk::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 55%; border-radius: inherit; background: var(--tk-accent-fill); }
+  .form .card { border-radius: 8px; }
+  .form .card > div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 12px; }
+  .form .card > div + div { border-top: 1px solid var(--tk-divider); }
+  .form .card span + span { color: var(--tk-a-muted); }
+  .form .note { font-size: 12.5px; color: var(--tk-a-muted); }
 
   /* C */
-  #c-stage { touch-action: pan-y; }
-  .c-win { position: absolute; left: 6%; top: 8%; width: min(64%, 470px); height: 74%; --side: 0px; --cols: 4; }
-  .c-win > .main { overflow: hidden; }
-  #c-veils > div { position: absolute; inset: 0; pointer-events: none; }
-  #c-lines { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
-  #c-lines rect { fill: none; stroke: #fff; stroke-width: 1.25; stroke-dasharray: 4 3; }
-  #c-lines rect.hole { stroke-dasharray: none; stroke-width: 1.5; }
-  #c-lines .lbl { font: 600 11px "Noto Sans", sans-serif; fill: #fff; paint-order: stroke; stroke: rgb(0 0 0 / .45); stroke-width: 3px; stroke-dasharray: none; }
-  .c-menu { cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; width: 190px; z-index: 2; }
-  .c-menu:active { cursor: grabbing; }
-  .c-note { font-size: 13.5px; color: var(--tk-a-muted); }
+  .files { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 6px; padding: 10px; align-content: start; }
+  .files .f { display: grid; justify-items: center; gap: 3px; padding: 3px 2px 4px; border-radius: 8px; font-size: 10.5px; white-space: nowrap; }
+  .files .f i { width: 44px; height: 36px; border-radius: 4px; background: center / cover; box-shadow: 0 1px 3px rgb(0 0 0 / .2); margin-top: 2px; }
+  .files .f.sel { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); color: #fff; }
+  .plot text { font: 12px "Noto Sans", sans-serif; fill: var(--muted); }
+  .plot .ax { stroke: rgb(var(--tk-ink) / .25); }
+  .plot .grid { stroke: rgb(var(--tk-ink) / .08); }
+  .plot .c1 { fill: none; stroke: hsl(var(--tk-hue) 78% 55%); stroke-width: 2.5; }
+  .plot .c1f { fill: hsl(var(--tk-hue) 78% 55% / .1); }
+  .plot .c2 { fill: none; stroke: hsl(var(--tk-hue) 78% 55%); stroke-width: 2; stroke-dasharray: 5 4; }
+  .plot .k text { fill: var(--tk-a-fg); }
 
   /* D */
-  #d-stage { display: grid; place-items: center; padding: 24px 16px; box-sizing: border-box; }
-  .board { touch-action: pan-y; width: min(100%, 520px); border-radius: 9px; overflow: hidden; box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-window); color: var(--tk-a-fg); }
-  .board > .title { height: 32px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; border-bottom: 1px solid var(--tk-divider); }
-  .board > .body { background: var(--tk-a); padding: 18px 20px 20px; display: grid; gap: 16px; }
-  .board .grp { display: grid; gap: 10px; }
-  .board .rule { height: 1px; background: var(--tk-divider); }
-  .board .lbl { font-size: 12.5px; color: var(--tk-a-muted); }
+  .board { position: relative; margin: 34px auto; width: min(88%, 480px); border-radius: 9px; overflow: hidden; color: var(--tk-a-fg);
+    box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-window); touch-action: pan-y; }
+  .board .tb { height: 30px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; border-bottom: 1px solid var(--tk-divider); }
+  .board .bd { padding: 18px 20px 20px; display: grid; gap: 14px; }
   .board .line { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
-  .ghost { position: absolute; left: 0; top: 0; width: 17px; z-index: 40; pointer-events: none; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .45)); }
-  .ghost.off { opacity: 0; }
-
-  footer { border-top: 1px solid var(--line); padding: 28px 0 56px; }
-  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; font-size: 14px; color: var(--tk-a-muted); }
-  footer a { color: var(--tk-a-fg); font-weight: 600; text-decoration: none; }
-  footer a:hover { text-decoration: underline; }
-
-  @media (max-width: 960px) {
-    .g { grid-template-columns: minmax(0, 1fr); }
-    .top { padding-block: 40px 64px; }
-    .top { grid-template-areas: "intro" "scene" "keys"; grid-template-rows: auto; }
-    .top .scene-wrap { margin-top: 28px; }
-    .keys { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; border-top: 0; margin-top: 20px; }
-    .keys li { border-top: 1px solid var(--line); }
-    .txt { margin-bottom: 32px; }
-    .def { max-width: 36em; }
-    .facts { max-width: 40em; }
-  }
-  @media (max-width: 600px) {
-    :root { --gut: 16px; }
-    h1 { font-size: 36px; }
-    h2 { font-size: 26px; }
-    .def, .top .intro p { font-size: 17px; }
-    .top { padding-block: 28px 48px; }
-    section { padding: 48px 0 60px; }
-    .keys { column-gap: 16px; }
-    .keys button { padding-left: 10px; grid-template-columns: 1.4em minmax(0, 1fr); }
-    .keys small { font-size: 13px; }
-    .stage { height: 380px; }
-    #c-stage { height: 420px; }
-    .a-win { width: 92%; height: 84%; grid-template-columns: minmax(0, 1fr); }
-    .a-win > .side { display: none; }
-    .c-win { left: 4%; top: 5%; width: 80%; height: 62%; --cols: 3; }
-    .walls { flex-basis: 100%; max-width: none; gap: 4px; }
-    .ctl .hint { flex-basis: 100%; }
-    .steps button { font-size: 12.5px; }
-    .steps button span { font-size: 11.5px; }
-    .facts { grid-template-columns: 6em minmax(0, 1fr); font-size: 14px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    #b-stage .bg { animation: none; }
-  }
+  .board .rule { height: 1px; background: var(--tk-divider); }
+  .states { display: grid; grid-template-columns: auto repeat(3, minmax(0, 1fr)); gap: 12px 16px; align-items: center; padding: 22px 24px; font-size: 13.5px; }
+  .states .h { color: var(--muted); font-size: 13px; }
+  .states .k-item { display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 10px; white-space: nowrap; }
+  .states .k-button { justify-self: start; }
+  @media (max-width: 600px) { .states { gap: 10px 8px; padding: 16px 12px; font-size: 12.5px; } .states .k-item { padding: 0 6px; gap: 5px; } .states .k-item k-icon { display: none; } }
 </style>
 </head><body>
-
-<header class="wrap">
+<div class="doc">
   <div class="crumb"><a href="./?style=tokamak">Plasma mockups</a> / Tokamak</div>
-</header>
+  <main>
+    <h1>Materials</h1>
+    <p class="lead">Tokamak draws every surface in Plasma with one of four materials. Each has one job.</p>
 
-<div class="wrap g top">
-  <div class="intro">
-    <h1>Four materials</h1>
-    <p>Every surface in Tokamak is made of one of them.</p>
-  </div>
-  <ul class="keys" id="keys">
-      <li><button data-m="a"><span class="l">A</span><b>Solid pastel</b><small>Window content and side bars</small></button></li>
-      <li><button data-m="b"><span class="l">B</span><b>Vibrant frost</b><small>Bars, the panel, popups, menus</small></button></li>
-      <li><button data-m="c"><span class="l">C</span><b>Focus veil</b><small>Around whatever has focus</small></button></li>
-      <li><button data-m="d"><span class="l">D</span><b>Specular glaze</b><small>Where the pointer is</small></button></li>
-  </ul>
-  <div class="scene-wrap">
-    <div class="scene-box" id="scene-box">
-      <div class="scene" id="scene">
-        <div class="wall"></div>
-        <div class="win inactive p" id="s-kate" style="--side: 0px">
-          <div class="title mat-b"><k-icon name="kate" size="16"></k-icon><span class="t">notes.md — Kate</span><span class="wb"></span><span class="wb"></span><span class="wb"></span></div>
-          <div class="body mat-a"><span># Tokamak</span><i style="width: 80%"></i><i style="width: 64%"></i><i style="width: 72%"></i><i style="width: 40%"></i><span>## Materials</span><i style="width: 76%"></i><i style="width: 58%"></i><i style="width: 69%"></i><i style="width: 30%"></i><i style="width: 61%"></i></div>
-        </div>
-        <div class="win p" id="s-dol">
-          <div class="title mat-b"><k-icon name="system-file-manager" size="16"></k-icon><span class="t">Pictures — Dolphin</span><span class="wb"></span><span class="wb"></span><span class="wb"></span></div>
-          <div class="tool mat-b"><k-icon name="go-previous" size="16"></k-icon><k-icon name="go-next" size="16"></k-icon><span class="path">Home › Pictures</span><span class="field well">Search…</span></div>
-          <div class="side mat-a">
-            <span class="it"><k-icon name="user-home" size="16"></k-icon>Home</span>
-            <span class="it"><k-icon name="user-desktop" size="16"></k-icon>Desktop</span>
-            <span class="it"><k-icon name="folder-documents" size="16"></k-icon>Documents</span>
-            <span class="it"><k-icon name="folder-download" size="16"></k-icon>Downloads</span>
-            <span class="it sel" id="s-sel"><k-icon name="folder-pictures" size="16"></k-icon>Pictures</span>
-            <span class="it"><k-icon name="folder-music" size="16"></k-icon>Music</span>
+    <table>
+      <thead><tr><th>Material</th><th>What it is</th><th>Used for</th></tr></thead>
+      <tbody>
+        <tr><td><span class="l">A</span>Solid pastel</td><td>Opaque colour, tinted toward the wallpaper</td><td>Window content and side bars</td></tr>
+        <tr><td><span class="l">B</span>Vibrant frost</td><td>Heavy blur with the colour pushed back up</td><td>Bars, the panel, popups, menus, tooltips, dialogs, notifications, OSDs</td></tr>
+        <tr><td><span class="l">C</span>Focus veil</td><td>A light blur that fades out around focus</td><td>Around popups, menus, KRunner and the active window</td></tr>
+        <tr><td><span class="l">D</span>Specular glaze</td><td>Light from the pointer</td><td>Buttons, items, menu items, tabs and toggles</td></tr>
+      </tbody>
+    </table>
+
+    <figure>
+      <div class="frame fit stackfig" data-w="560" data-h="480">
+        <div class="s stack" style="width: 560px; height: 480px">
+          <div class="pl" style="top: 326px; background: var(--page-wall) center / cover"></div>
+          <div class="pl ghost" style="top: 248px"><div class="glow"></div></div>
+          <div class="pl solid" style="top: 170px">
+            <div style="position: absolute; left: 0; top: 26px; bottom: 20px; width: 64px; border-right: 1px solid var(--tk-divider)"></div>
+            <div class="well" style="position: absolute; left: 78px; top: 40px; width: 166px; height: 16px; border-radius: 5px"></div>
+            <div class="well" style="position: absolute; left: 78px; top: 66px; width: 166px; height: 64px; border-radius: 6px"></div>
           </div>
-          <div class="main mat-a" id="s-files"></div>
-          <div class="status mat-b"><span>9 items</span><span class="trk well"></span></div>
+          <div class="pl ghost" style="top: 92px">
+            <div class="frost" style="left: 0; right: 0; top: 0; height: 26px; border-radius: 10px 10px 0 0"></div>
+            <div class="frost" style="left: 0; right: 0; bottom: 0; height: 20px; border-radius: 0 0 10px 10px"></div>
+            <div class="frost" style="left: 130px; top: 58px; width: 92px; height: 76px; border-radius: 8px"></div>
+          </div>
+          <div class="pl ghost" style="top: 14px"><div class="glint"></div></div>
+          <i class="tick" style="top: 97px"></i><div class="lbl" style="top: 86px"><b>D</b> Specular glaze<span>under the pointer</span></div>
+          <i class="tick" style="top: 175px"></i><div class="lbl" style="top: 164px"><b>B</b> Vibrant frost<span>bars and the menu</span></div>
+          <i class="tick" style="top: 253px"></i><div class="lbl" style="top: 242px"><b>A</b> Solid pastel<span>the window's content</span></div>
+          <i class="tick" style="top: 331px"></i><div class="lbl" style="top: 320px"><b>C</b> Focus veil<span>around the menu</span></div>
+          <i class="tick" style="top: 409px"></i><div class="lbl" style="top: 398px">Wallpaper</div>
         </div>
-        <div class="veils p" id="s-veils" style="inset: 0"></div>
-        <div class="menu mat-b p" id="s-menu">
-          <div class="mi"><k-icon name="document-open" size="16"></k-icon>Open</div>
-          <div class="mi"><k-icon name="edit-copy" size="16"></k-icon>Copy</div>
-          <div class="mi"><k-icon name="document-share" size="16"></k-icon>Share</div>
-          <hr>
-          <div class="mi" id="s-hot"><k-icon name="edit-rename" size="16"></k-icon>Rename…</div>
-          <div class="mi"><k-icon name="document-properties" size="16"></k-icon>Properties</div>
-        </div>
-        <div class="panel mat-b p" id="s-panel">
-          <span class="ap"><k-icon name="start-here-kde" size="24"></k-icon></span>
-          <span class="ap on" id="s-task"><k-icon name="system-file-manager" size="24"></k-icon></span>
-          <span class="ap"><k-icon name="kate" size="24"></k-icon><i class="run"></i></span>
-          <span class="ap"><k-icon name="utilities-terminal" size="24"></k-icon></span>
-          <span class="ap"><k-icon name="systemsettings" size="24"></k-icon></span>
-          <span class="sp"></span>
-          <span class="ap"><k-icon name="audio-volume-high" size="16"></k-icon></span>
-          <span class="clock">10:42</span>
-        </div>
-        <svg class="ptr" id="s-ptr" viewBox="0 0 18 26"><path d="M1 1v20l5-5 4 9 3-1.5-4-8.5h7z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg>
       </div>
-    </div>
-    <div class="scene-foot hint"><span id="scene-say">All four together.</span></div>
-  </div>
+      <figcaption>A window with an open menu, taken apart. The veil lies between the wallpaper and the window; the glaze is on top.</figcaption>
+    </figure>
+
+    <!-- A ================================================================================================= -->
+    <h2 id="a"><span class="l">A</span>Solid pastel</h2>
+    <p>Solid pastel is the material for content: the inside of a window and its side bars. It is opaque, so text always sits on a calm colour that doesn't change behind it.</p>
+    <p>It is tinted 10% toward the hue of the wallpaper. Windows look like they belong to their desktop without letting the desktop through.</p>
+    <figure>
+      <div class="minis" id="minis"></div>
+      <figcaption>The same window on three wallpapers. Only the pastel's tint changes.</figcaption>
+    </figure>
+
+    <h3>Wells</h3>
+    <p>Fields, slider tracks and grouped cards are wells: one step deeper than the pastel, with a hairline and a soft inner shadow.</p>
+    <figure>
+      <div class="frame mat-a">
+        <div class="form">
+          <div class="fld well">Search settings…</div>
+          <div class="row"><span>Scale</span><div class="trk well"></div></div>
+          <div class="card well">
+            <div><span>Wallpaper</span><span>Next</span></div>
+            <div><span>Accent colour</span><span>From wallpaper</span></div>
+          </div>
+        </div>
+      </div>
+      <figcaption>A field, a slider track and a grouped card, each a well in the pastel.</figcaption>
+    </figure>
+
+    <h3>Where it's used</h3>
+    <ul class="plain">
+      <li>The content area of windows, and their side bars.</li>
+      <li>Solid pastel never reacts to the pointer. What reacts is drawn on it with the glaze.</li>
+    </ul>
+
+    <!-- B ================================================================================================= -->
+    <h2 id="b"><span class="l">B</span>Vibrant frost</h2>
+    <p>Vibrant frost is glass. It frames content (title bars, tool bars, status bars and the panel) and it carries everything that comes and goes: popups, menus, tooltips, dialogs, notifications and OSDs.</p>
+    <figure>
+      <div class="frame fit" data-w="720" data-h="330">
+        <div class="s" style="width: 720px; height: 330px">
+          <div class="wall"></div>
+          <div class="menu mat-b" style="left: 340px; top: 74px; width: 360px; padding: 14px 16px; display: grid; grid-template-columns: 44px 1fr; gap: 2px 12px; font-size: 13px">
+            <k-icon name="folder-pictures" size="44" style="grid-row: span 3"></k-icon>
+            <b style="font-size: 14px">Screenshot saved</b>
+            <span>Screenshot_20261221_104212.png was saved in Pictures.</span>
+            <span style="display: flex; gap: 8px; margin-top: 6px"><span style="padding: 3px 10px; border-radius: 7px; box-shadow: inset 0 0 0 1px rgb(var(--tk-ink) / .14)">Open</span><span style="padding: 3px 10px; border-radius: 7px; box-shadow: inset 0 0 0 1px rgb(var(--tk-ink) / .14)">Copy</span></span>
+          </div>
+          <div class="menu mat-b" style="left: 130px; right: 130px; bottom: 10px; height: 40px; padding: 0 8px; display: flex; align-items: center; gap: 10px; box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), var(--tk-shadow-panel)">
+            <k-icon name="start-here-kde" size="24"></k-icon><k-icon name="system-file-manager" size="24"></k-icon><k-icon name="kate" size="24"></k-icon><k-icon name="utilities-terminal" size="24"></k-icon><k-icon name="systemsettings" size="24"></k-icon>
+            <span style="flex: 1"></span><k-icon name="audio-volume-high" size="16"></k-icon><span style="font-size: 12px; font-weight: 500">10:42</span>
+          </div>
+        </div>
+      </div>
+      <figcaption>A notification and the panel. Both are frost: the wallpaper's colours come through, its shapes don't.</figcaption>
+    </figure>
+
+    <h3>How it's made</h3>
+    <p>The frost blurs what is behind it heavily, then pushes the colour back up, so the wallpaper glows through instead of turning grey. A tint on top keeps text readable on any wallpaper.</p>
+    <figure>
+      <div class="chain" id="chain"></div>
+      <figcaption>The recipe, one step at a time. Each step is applied on top of the one before.</figcaption>
+    </figure>
+
+    <h3>Where it's used</h3>
+    <ul class="plain">
+      <li>Title bars, tool bars and status bars of windows, and the panel.</li>
+      <li>Popups, menus, tooltips, dialogs, notifications and OSDs.</li>
+    </ul>
+
+    <!-- C ================================================================================================= -->
+    <h2 id="c"><span class="l">C</span>Focus veil</h2>
+    <p>The focus veil lies around whatever has focus: an open popup or menu, KRunner, the active window. It blurs what is behind by 2px and takes a little colour out (saturation 88%), and fades to nothing 200px out, or 110px around a tooltip.</p>
+    <p>Nothing is dimmed and nothing is hidden. The rest of the screen just steps back a little.</p>
+    <figure>
+      <div class="pair">
+        <div><div class="tag">Without the veil</div><div class="frame fit" data-max="1.2" data-w="340" data-h="270"><div class="s veil-scene" style="width: 340px; height: 270px"></div></div></div>
+        <div><div class="tag">With the veil</div><div class="frame fit" data-max="1.2" data-w="340" data-h="270"><div class="s veil-scene" data-veil style="width: 340px; height: 270px"></div></div></div>
+      </div>
+      <figcaption>A context menu opened on a photo. With the veil, the files around the menu go soft; the photo it was opened on stays selected and sharp.</figcaption>
+    </figure>
+
+    <h3>How it fades</h3>
+    <p>The veil's strength falls off with distance. It is not a blurred copy faded over a sharp one: it is a stack of thin blurs, 1px each, and each covers a slightly wider area than the one above. Next to the focused thing all of them overlap; further out, fewer and fewer do.</p>
+    <figure>
+      <div class="frame mat-a" style="padding: 18px 18px 10px">
+        <svg class="plot" id="plot" width="100%" role="img" aria-label="Veil strength by distance"></svg>
+      </div>
+      <figcaption>How much of the veil covers each point, by distance from the edge of a menu (solid) and of a tooltip (dashed).</figcaption>
+    </figure>
+
+    <h3>Where it's used</h3>
+    <ul class="plain">
+      <li>Around an open popup or menu, KRunner and the active window.</li>
+      <li>A dialog veils its whole parent window.</li>
+      <li>Windows tiled beside the active one stay sharp.</li>
+      <li>The item a context menu was opened on stays sharp.</li>
+    </ul>
+
+    <!-- D ================================================================================================= -->
+    <h2 id="d"><span class="l">D</span>Specular glaze</h2>
+    <p>The glaze is light from the pointer, and the only material that reacts. At rest it isn't there. On the thing under the pointer it draws a 1px rim, lit from the pointer's side, and a soft bloom under it. Things within 80px catch a faint rim.</p>
+    <figure>
+      <div class="frame">
+        <div class="wall"></div>
+        <div class="board">
+          <div class="tb mat-b">Copy files</div>
+          <div class="bd mat-a">
+            <div class="line"><span class="k-button hover">Copy</span><span class="k-button">Paste</span><span class="k-button">Share</span></div>
+            <div class="rule"></div>
+            <div class="line"><span class="k-switch on"></span><span class="k-check on">Keep dates</span><span class="k-check">Hidden files</span></div>
+            <div class="line"><span class="k-radio on">Icons</span><span class="k-radio">Compact</span><span class="k-radio">Details</span></div>
+          </div>
+        </div>
+      </div>
+      <figcaption id="d-cap">Point at the controls: the glaze follows the pointer.</figcaption>
+    </figure>
+
+    <h3>Colour and shape</h3>
+    <p>Toggles and selection glaze in the accent colour; one-shot actions glaze in neutral ink. A thing looks the same shape when it is hovered, selected or pressed.</p>
+    <figure>
+      <div class="frame mat-a">
+        <div class="states">
+          <span></span><span class="h">At rest</span><span class="h">Hovered</span><span class="h">Pressed or selected</span>
+          <span class="h">Action</span>
+          <span class="k-button" data-highlight>Save</span>
+          <span class="k-button hover" data-highlight>Save</span>
+          <span class="k-button down" data-highlight>Save</span>
+          <span class="h">Item</span>
+          <span class="k-item" data-highlight><k-icon name="folder-pictures" size="16"></k-icon>Pictures</span>
+          <span class="k-item hover" data-highlight><k-icon name="folder-pictures" size="16"></k-icon>Pictures</span>
+          <span class="k-item selected" data-highlight><k-icon name="folder-pictures" size="16"></k-icon>Pictures</span>
+        </div>
+      </div>
+      <figcaption>A push button glazes in ink, a list item in the accent. Hover, press and selection fill the same shape.</figcaption>
+    </figure>
+
+    <h3>Where it's used</h3>
+    <ul class="plain">
+      <li>Buttons, items, menu items and tabs.</li>
+      <li>Switches, check boxes and radio buttons.</li>
+          </ul>
+
+    <footer>
+      <a href="./?style=tokamak">All mockups in Tokamak</a>
+    </footer>
+  </main>
+  <aside>
+    <b>On this page</b>
+    <a href="#a">Solid pastel</a>
+    <a href="#b">Vibrant frost</a>
+    <a href="#c">Focus veil</a>
+    <a href="#d">Specular glaze</a>
+  </aside>
 </div>
 
-<!-- A ======================================================================================================= -->
-<section id="a">
-  <div class="wrap g">
-    <div class="txt">
-      <h2><span class="l">A</span>Solid pastel</h2>
-      <p class="def">Calm, opaque colour for everything you read and work in.</p>
-      <dl class="facts">
-        <dt>Used for</dt><dd>Window content and side bars</dd>
-        <dt>Colour</dt><dd>Tinted 10% toward the wallpaper's hue</dd>
-        <dt>Wells</dt><dd>Fields, tracks and grouped cards: one step deeper, with a hairline and a soft inner shadow</dd>
-        <dt>Reacts</dt><dd>Never</dd>
-      </dl>
-    </div>
-    <div class="demo">
-      <div class="stage" id="a-stage">
-        <div class="bg" id="a-bg"></div>
-        <div class="a-win">
-          <div class="title mat-b">Appearance — System Settings</div>
-          <div class="side">
-            <span class="on"><k-icon name="preferences-system" size="16"></k-icon>Appearance</span>
-            <span><k-icon name="user-desktop" size="16"></k-icon>Wallpaper</span>
-            <span><k-icon name="audio-volume-high" size="16"></k-icon>Sound</span>
-            <span><k-icon name="folder-documents" size="16"></k-icon>Files</span>
-          </div>
-          <div class="main">
-            <h3>Appearance</h3>
-            <div class="a-field well">Search…</div>
-            <div class="a-row"><span>Scale</span><div class="a-track well"></div></div>
-            <div class="a-card well">
-              <div><span>Wallpaper</span><span id="a-name">Next</span></div>
-              <div><span>Accent</span><span>From wallpaper</span></div>
-              <div><span>Font</span><span>Noto Sans 10</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="ctl">
-        <div class="walls" id="a-walls" aria-label="Wallpaper"></div>
-        <span class="k-switch on" id="a-tint" role="switch" aria-checked="true" tabindex="0">Tint</span>
-      </div>
-      <p class="hint" style="margin: 10px 0 0">Under each wallpaper, its A.</p>
-    </div>
-  </div>
-</section>
-
-<!-- B ======================================================================================================= -->
-<section id="b">
-  <div class="wrap g">
-    <div class="txt">
-      <h2><span class="l">B</span>Vibrant frost</h2>
-      <p class="def">Glass for the frame around content and for everything that comes and goes.</p>
-      <dl class="facts">
-        <dt>Used for</dt><dd>Title, tool and status bars, the panel, popups, menus, tooltips, dialogs, notifications, OSDs</dd>
-        <dt>Why</dt><dd>The colour pushed up after the blur makes the wallpaper glow through instead of going grey; the tint keeps text readable</dd>
-      </dl>
-    </div>
-    <div class="demo">
-      <div class="stage" id="b-stage">
-        <div class="bg"></div>
-        <div class="b-pane" id="b-pane">
-          <div class="tint"></div>
-          <div class="in">
-            <k-icon name="folder-pictures" size="48"></k-icon>
-            <b>Screenshot saved <span class="when">now</span></b>
-            <p>Screenshot_20261221_104212.png was saved in Pictures.</p>
-            <div class="acts"><span>Open</span><span>Copy</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="steps" id="b-steps"><i class="fill"></i></div>
-    </div>
-  </div>
-</section>
-
-<!-- C ======================================================================================================= -->
-<section id="c">
-  <div class="wrap g">
-    <div class="txt">
-      <h2><span class="l">C</span>Focus veil</h2>
-      <p class="def">A slight blur around whatever has focus, fading to nothing.</p>
-      <dl class="facts">
-        <dt>Used for</dt><dd>Around a popup, a menu, KRunner, the active window</dd>
-        <dt>Strength</dt><dd class="num">Blur 2px, saturation 88%</dd>
-        <dt>Reach</dt><dd class="num">200px, 110px around tooltips</dd>
-        <dt>Fade</dt><dd class="num">Thin blurs stacked, each wider than the last; never a blurred copy faded over a sharp one</dd>
-        <dt>Menus</dt><dd>The item a context menu was opened on stays sharp</dd>
-        <dt>Dialogs</dt><dd>Veil their whole parent window</dd>
-        <dt>Tiled</dt><dd>The windows beside the active one stay sharp</dd>
-      </dl>
-    </div>
-    <div class="demo">
-      <div class="stage" id="c-stage">
-        <div class="bg"></div>
-        <div class="win c-win" id="c-win">
-          <div class="title mat-b"><k-icon name="system-file-manager" size="16"></k-icon><span class="t">Pictures — Dolphin</span><span class="wb"></span><span class="wb"></span><span class="wb"></span></div>
-          <div class="tool mat-b"><k-icon name="go-previous" size="16"></k-icon><k-icon name="go-next" size="16"></k-icon><span class="path">Home › Pictures</span><span class="field well">Search…</span></div>
-          <div class="main mat-a" id="c-files"></div>
-          <div class="status mat-b"><span>9 items</span><span class="trk well"></span></div>
-        </div>
-        <div id="c-veils"></div>
-        <svg id="c-lines"></svg>
-        <div class="menu mat-b c-menu" id="c-menu">
-          <div class="mi"><k-icon name="document-open" size="16"></k-icon>Open</div>
-          <div class="mi"><k-icon name="edit-copy" size="16"></k-icon>Copy</div>
-          <div class="mi"><k-icon name="document-share" size="16"></k-icon>Share</div>
-          <hr>
-          <div class="mi"><k-icon name="edit-rename" size="16"></k-icon>Rename…</div>
-          <div class="mi"><k-icon name="document-properties" size="16"></k-icon>Properties</div>
-        </div>
-      </div>
-      <div class="ctl">
-        <span class="hint">Drag the menu.</span>
-        <span class="k-switch on" id="c-on" role="switch" aria-checked="true" tabindex="0">Veil</span>
-        <span class="k-switch" id="c-strong" role="switch" aria-checked="false" tabindex="0">Exaggerate</span>
-        <span class="k-switch" id="c-show" role="switch" aria-checked="false" tabindex="0">Layers</span>
-      </div>
-      <p class="c-note num" id="c-note" style="margin: 10px 0 0"></p>
-    </div>
-  </div>
-</section>
-
-<!-- D ======================================================================================================= -->
-<section id="d">
-  <div class="wrap g">
-    <div class="txt">
-      <h2><span class="l">D</span>Specular glaze</h2>
-      <p class="def">Light from the pointer. The only material that reacts.</p>
-      <dl class="facts">
-        <dt>At rest</dt><dd>Invisible</dd>
-        <dt>Hovered</dt><dd>A 1px rim lit from the pointer's side, and a soft bloom under it</dd>
-        <dt>Nearby</dt><dd class="num">Things within 80px catch a faint rim</dd>
-        <dt>Colour</dt><dd>Accent for toggles and selection, neutral ink for one-shot actions</dd>
-        <dt>Shape</dt><dd>Hover, selected and pressed share one shape</dd>
-      </dl>
-    </div>
-    <div class="demo">
-      <div class="stage" id="d-stage">
-        <div class="bg"></div>
-        <div class="board">
-          <div class="title mat-b">Copy files</div>
-          <div class="body">
-            <div class="grp">
-              <span class="lbl">Actions: neutral ink</span>
-              <div class="line"><span class="k-button">Copy</span><span class="k-button">Paste</span><span class="k-button">Share</span></div>
-            </div>
-            <i class="rule"></i>
-            <div class="grp">
-              <span class="lbl">Toggles and choices: accent</span>
-              <div class="line"><span class="k-switch on"></span><span class="k-switch"></span><span class="k-check on">Keep dates</span><span class="k-check">Hidden files</span></div>
-              <div class="line"><span class="k-radio on">Icons</span><span class="k-radio">Compact</span><span class="k-radio">Details</span></div>
-            </div>
-          </div>
-        </div>
-        <svg class="ghost off" id="d-ghost" viewBox="0 0 18 26"><path d="M1 1v20l5-5 4 9 3-1.5-4-8.5h7z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg>
-      </div>
-      <div class="ctl"><span class="hint" id="d-hint">Move the pointer over the controls.</span></div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <span>Light or dark and the wallpaper: the switch at the top right. Everything here follows it.</span>
-    <a href="./?style=tokamak">All mockups in Tokamak →</a>
-  </div>
-</footer>
-
 <script type="module">
-const $ = s => document.querySelector(s);
-const html = document.documentElement;
-const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const touchOnly = matchMedia("(hover: none)").matches;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const html = document.documentElement, scheme = () => html.dataset.scheme === "dark" ? "dark" : "light";
+
+// the C scenes: a Dolphin window, a menu opened on a photo (the opener, selected)
+const walls = ["next", "mountain", "flow", "nuvole", "kay", "path"], names = ["Akademy", "Holiday", "Lake", "Berlin", "Garden", "Snow"];
+for (const s of $$(".veil-scene")) s.innerHTML = `<div class="wall"></div>
+  <div class="win" style="left: 14px; top: 14px; width: 260px; height: 240px">
+    <div class="tb mat-b"><k-icon name="system-file-manager" size="16"></k-icon><span class="t">Pictures — Dolphin</span><span class="wb"></span></div>
+    <div class="files mat-a">${walls.map((w, k) => `<span class="f${k === 4 ? " sel" : ""}"><i style="background-image: url(assets/wallpapers/${w}-thumb.jpg)"></i>${names[k]}.jpg</span>`).join("")}</div>
+  </div>
+  <div class="veils"></div>
+  <div class="menu mat-b" style="left: 150px; top: 146px; width: 150px">
+    <div class="mi"><k-icon name="document-open" size="16"></k-icon>Open</div><div class="mi"><k-icon name="edit-copy" size="16"></k-icon>Copy</div>
+    <hr><div class="mi"><k-icon name="edit-rename" size="16"></k-icon>Rename…</div>
+  </div>`;
 await window.kitReady;
 
-const walls = await fetch("kit/wallpapers.json").then(r => r.json());
-const schemeCss = await fetch("kit/tokamak/scheme.css").then(r => r.text());
-const scheme = () => html.dataset.scheme === "dark" ? "dark" : "light";
-// the --tk-* values of one wallpaper in one scheme, as kit/tokamak/scheme.css has them
-const tokensOf = (wall, sch) => {
-  const sel = wall === "next" ? `[data-style="tokamak"][data-scheme="${sch}"], [data-style="tokamak"] [data-scheme="${sch}"] {`
-                              : `html[data-style="tokamak"][data-wall="${wall}"][data-scheme="${sch}"]`;
-  const i = schemeCss.indexOf(sel); if (i < 0) return {};
-  const body = schemeCss.slice(schemeCss.indexOf("{", i) + 1, schemeCss.indexOf("}", i)), out = {};
-  for (const m of body.matchAll(/(--tk-[\w-]+):\s*([^;]+);/g)) out[m[1]] = m[2].trim();
-  return out;
-};
-const files = ["next", "mountain", "flow", "nuvole", "kay", "path", "milkyway", "scarlettree", "onestandsout"];
-const fileGrid = el => {
-  const names = ["Akademy", "Holiday", "Lake", "Berlin", "Garden", "Snow", "Night", "Sunset", "Coast"];
-  el.innerHTML = files.map((f, k) => `<span class="f"><i style="background-image: url(assets/wallpapers/${f}-thumb.jpg)"></i>${names[k]}.jpg</span>`).join("");
-};
-fileGrid($("#s-files")); fileGrid($("#c-files"));
+// scale fixed-size figures to the column
+const fit = () => { for (const f of $$(".fit")) { const s = Math.min(f.dataset.max || 1, f.clientWidth / f.dataset.w); f.firstElementChild.style.transform = `translateX(${(f.clientWidth - f.dataset.w * s) / 2}px) scale(${s})`; f.style.height = f.dataset.h * s + "px"; } };
 
-// ---- the veil, as kit.js builds it: n thin blurs, each masked to a soft rounded rect a little wider than the last ----
-// hole: what the menu was opened on, left sharp ({x0, y0, x1, y1, r}, cut out of every layer as kit.js does)
-// clip: the part of the host on screen, [top, bottom]. Each layer covers only that part: Chrome on a phone (a fractional
-// device scale) shifts a masked backdrop that is partly scrolled out of view.
-function veil(box, W, H, r, { blur = 2, sat = .88, reach = 200, radius = 9, hole = null, clip = [0, H] } = {}) {
-  const n = Math.min(12, Math.max(1, Math.floor(blur * blur)));
-  const filter = `blur(${(blur / Math.sqrt(n)).toFixed(3)}px) saturate(${(100 * sat ** (1 / n)).toFixed(2)}%)`;
-  while (box.children.length < n) box.append(document.createElement("div"));
-  while (box.children.length > n) box.lastChild.remove();
-  const soft = reach / n * .5, rings = [];
-  [...box.children].forEach((v, k0) => {
-    const k = k0 + 1, g = reach * (1 - Math.sqrt((k - .5) / n));
-    const rr = { x: r.x0 - g, y: r.y0 - g, w: r.x1 - r.x0 + 2 * g, h: r.y1 - r.y0 + 2 * g, rx: radius + g };
-    rings.push(rr);
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><filter id="f" filterUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><feGaussianBlur stdDeviation="${soft.toFixed(2)}"/></filter>`
-      + (hole ? `<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#fff"/>`
-        + `<rect x="${hole.x0.toFixed(1)}" y="${hole.y0.toFixed(1)}" width="${(hole.x1 - hole.x0).toFixed(1)}" height="${(hole.y1 - hole.y0).toFixed(1)}" rx="${hole.r}"/></mask><g mask="url(#m)">` : "<g>")
-      + `<rect x="${rr.x.toFixed(1)}" y="${rr.y.toFixed(1)}" width="${rr.w.toFixed(1)}" height="${rr.h.toFixed(1)}" rx="${rr.rx.toFixed(1)}" filter="url(#f)"/></g></svg>`;
-    const mask = `url("data:image/svg+xml,${encodeURIComponent(svg)}") 0 0 / ${W}px ${H}px no-repeat`;
-    Object.assign(v.style, { backdropFilter: filter, webkitBackdropFilter: filter, webkitMask: mask, mask });
-    Object.assign(v.style, { top: clip[0] + "px", bottom: "auto", height: clip[1] - clip[0] + "px", webkitMaskPosition: `0 ${-clip[0]}px`, maskPosition: `0 ${-clip[0]}px` });
-  });
-  return { n, each: blur / Math.sqrt(n), satEach: sat ** (1 / n), rings };
-}
-
-// the selected file a menu was opened on: the one its top-left corner is on or nearest to, within 40px (as kit.js finds it)
-function opener(files, rel, x, y) {
-  let best = null, bd = 40;
-  for (const f of files) {
-    const r = rel(f), d = Math.hypot(Math.max(r.x0 - x, 0, x - r.x1), Math.max(r.y0 - y, 0, y - r.y1));
-    if (d < bd) { bd = d; best = f; }
+// ---- C: the veil, as kit.js builds it: n thin blurs, each masked to a soft rounded rect a little wider than the last,
+// with a hole for the item the menu was opened on. Each layer covers only the part of the figure on screen: Chrome on a
+// phone (fractional device scale) shifts a masked backdrop that is partly scrolled out of view.
+const BLUR = 2, SAT = .88, N = Math.min(12, Math.max(1, Math.floor(BLUR * BLUR)));
+const veil = scene => {
+  const box = scene.querySelector(".veils"), W = 340, H = 270, k = scene.getBoundingClientRect().width / W;
+  const rel = el => { const a = el.getBoundingClientRect(), b = scene.getBoundingClientRect(); return [(a.left - b.left) / k, (a.top - b.top) / k, (a.right - b.left) / k, (a.bottom - b.top) / k]; };
+  const [x0, y0, x1, y1] = rel(scene.querySelector(".menu")), [h0, i0, h1, i1] = rel(scene.querySelector(".f.sel"));
+  const top = scene.getBoundingClientRect().top, clip = [Math.max(0, Math.floor(-top / k)), Math.min(H, Math.ceil((innerHeight - top) / k))];
+  if (clip[1] <= clip[0]) return;
+  const reach = 200, soft = reach / N * .5, filter = `blur(${BLUR / Math.sqrt(N)}px) saturate(${100 * SAT ** (1 / N)}%)`;
+  box.innerHTML = "";
+  for (let j = 1; j <= N; j++) {
+    const g = reach * (1 - Math.sqrt((j - .5) / N)), v = document.createElement("div");
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><filter id="f" filterUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><feGaussianBlur stdDeviation="${soft}"/></filter>`
+      + `<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#fff"/><rect x="${h0}" y="${i0}" width="${h1 - h0}" height="${i1 - i0}" rx="8"/></mask>`
+      + `<g mask="url(#m)"><rect x="${x0 - g}" y="${y0 - g}" width="${x1 - x0 + 2 * g}" height="${y1 - y0 + 2 * g}" rx="${9 + g}" filter="url(#f)"/></g></svg>`;
+    const mask = `url("data:image/svg+xml,${encodeURIComponent(svg)}") 0 ${-clip[0]}px / ${W}px ${H}px no-repeat`;
+    Object.assign(v.style, { top: clip[0] + "px", height: clip[1] - clip[0] + "px", backdropFilter: filter, webkitBackdropFilter: filter, webkitMask: mask, mask });
+    box.append(v);
   }
-  files.forEach(f => f.classList.toggle("sel", f === best));
-  return best && { ...rel(best), r: 8 };
-}
-
-// ---- overview: a desktop, then one material at a time --------------------------------------------------------
-{
-  const box = $("#scene-box"), scene = $("#scene"), keys = [...document.querySelectorAll("#keys button")], say = $("#scene-say");
-  const L = {
-    wide:   { W: 760, H: 480, kate: [452, 52, 280, 240], dol: [34, 26, 474, 352, 120, 4], menu: [318, 166, 168], panel: [150, 432, 460, 38] },
-    narrow: { W: 400, H: 460, kate: null, dol: [14, 14, 372, 330, 0, 3], menu: [168, 132, 168], panel: [14, 410, 372, 38] },
-  };
-  const put = (el, [x, y, w, h]) => Object.assign(el.style, { left: x + "px", top: y + "px", width: w + "px", ...(h != null ? { height: h + "px" } : {}) });
-  const SAY = { a: "A: the solid pastel. Window content and the side bar.", b: "B: the frost. Title, tool and status bars, the menu, the panel.",
-                c: "C: the veil around the open menu. Denser means more blur.", d: "D: the glaze. The item under the pointer, faint rims on its neighbours, the selection." };
-  let lay = null, ovVeil = () => {}, ovRaf = 0;
-  addEventListener("scroll", () => { if (!ovRaf) ovRaf = requestAnimationFrame(() => { ovRaf = 0; ovVeil(); }); }, { passive: true });
-  const layout = () => {
-    const cw = box.clientWidth, name = cw < 560 ? "narrow" : "wide", l = L[name];
-    const s = Math.min(1.2, cw / l.W);
-    Object.assign(scene.style, { width: l.W + "px", height: l.H + "px", transform: `scale(${s})` });
-    box.style.height = l.H * s + "px";
-    if (lay === name) return; lay = name;
-    const kate = $("#s-kate"), dol = $("#s-dol");
-    kate.hidden = !l.kate; if (l.kate) put(kate, l.kate);
-    put(dol, l.dol); dol.style.setProperty("--side", l.dol[4] + "px"); dol.style.setProperty("--cols", l.dol[5]);
-    dol.querySelector(".side").hidden = !l.dol[4];
-    put($("#s-menu"), l.menu); put($("#s-panel"), l.panel);
-    requestAnimationFrame(() => {
-      const sr = scene.getBoundingClientRect(), k = sr.width / l.W, rel = el => { const r = el.getBoundingClientRect(); return { x0: (r.left - sr.left) / k, y0: (r.top - sr.top) / k, x1: (r.right - sr.left) / k, y1: (r.bottom - sr.top) / k }; };
-      const mr = rel($("#s-menu")), files = [...scene.querySelectorAll("#s-files .f")];
-      files.forEach(f => f.classList.remove("sel"));
-      const hole = opener(files, rel, mr.x0, mr.y0);
-      ovVeil = () => {
-        const sr = box.getBoundingClientRect(), k = sr.width / l.W;
-        const clip = [Math.max(0, Math.floor(-sr.top / k)), Math.min(l.H, Math.ceil((innerHeight - sr.top) / k))];
-        if (clip[1] > clip[0]) veil($("#s-veils"), l.W, l.H, mr, { hole, clip });
-      };
-      ovVeil();
-      // the glaze: full on the hovered item, a faint rim on the ones within 80px, the selection and active task set
-      const hot = $("#s-hot"), hr = rel(hot), px = hr.x0 + 52, py = hr.y0 + 15;
-      scene.querySelectorAll(".glz, .sel-fill").forEach(e => e.remove());
-      for (const it of scene.querySelectorAll(".menu .mi")) {
-        const r = rel(it), d = it === hot ? 0 : Math.hypot(px - Math.max(r.x0, Math.min(px, r.x1)), py - Math.max(r.y0, Math.min(py, r.y1)));
-        if (d >= 80) continue;
-        const p = d === 0 ? 1 : (1 - d / 80) ** 1.8, g = document.createElement("i");
-        g.className = "glz"; g.style.cssText = `--mx: ${(px - r.x0).toFixed(1)}px; --my: ${(py - r.y0).toFixed(1)}px; --r: ${d ? (p * .55).toFixed(3) : 1}; --f: ${d ? (p * .14).toFixed(3) : 1}`;
-        it.prepend(g);
-      }
-      for (const el of [$("#s-sel"), $("#s-task")]) {
-        if (!el.offsetParent) continue;
-        const f = document.createElement("i"), par = el.offsetParent;
-        f.className = "sel-fill";
-        Object.assign(f.style, { left: el.offsetLeft + "px", top: el.offsetTop + (el.id === "s-task" ? 2 : 0) + "px", width: el.offsetWidth + "px", height: el.offsetHeight - (el.id === "s-task" ? 4 : 0) + "px" });
-        el.parentElement.insertBefore(f, el.parentElement.firstChild);
-        el.style.position = "relative";
-      }
-      Object.assign($("#s-ptr").style, { left: px - 1 + "px", top: py - 1 + "px" });
-    });
-  };
-  // which parts are lit for each material
-  const PARTS = {
-    a: "#s-kate .body, #s-dol .side, #s-dol .main, .scene .well",
-    b: "#s-kate .title, #s-dol .title, #s-dol .tool, #s-dol .status, #s-menu, #s-panel",
-    c: "", d: "",
-  };
-  let show = null, auto = !reduce, seen = false;
-  const set = m => {
-    show = m;
-    if (m) scene.dataset.show = m; else delete scene.dataset.show;
-    scene.querySelectorAll(".on").forEach(e => e.classList.remove("on"));
-    if (m && PARTS[m]) scene.querySelectorAll(PARTS[m]).forEach(e => e.classList.add("on"));
-    keys.forEach(k => k.setAttribute("aria-pressed", k.dataset.m === m));
-    say.textContent = m ? SAY[m] : "All four together.";
-  };
-  keys.forEach(k => k.onclick = () => { auto = false; set(show === k.dataset.m ? null : k.dataset.m); });
-  layout(); set(null);
-  new ResizeObserver(layout).observe(box);
-  new IntersectionObserver(([e]) => seen = e.isIntersecting, { threshold: .4 }).observe(box);
-  const order = [null, "a", "b", "c", "d"];
-  if (!reduce) setInterval(() => { if (auto && seen && !document.hidden) set(order[(order.indexOf(show) + 1) % order.length]); }, 2600);
-}
-
-// small helper: a kit switch as a real toggle
-const toggle = (el, fn) => {
-  const flip = () => { const on = !el.classList.contains("on"); el.classList.toggle("on", on); el.setAttribute("aria-checked", on); fn(on); };
-  el.addEventListener("click", flip);
-  el.addEventListener("keydown", e => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); flip(); } });
 };
+const veils = () => $$(".veil-scene[data-veil]").forEach(veil);
 
-// ---- A: the window in each wallpaper's A ---------------------------------------------------------------------
+// ---- C: how much of the veil covers a point at distance d from the edge (each layer's mask is a rect blurred by `soft`)
 {
-  const stage = $("#a-stage"), bg = $("#a-bg"), box = $("#a-walls");
-  let cur = html.dataset.wall || "next";
-  const btns = walls.map(w => {
-    const b = document.createElement("button");
-    b.title = w.name; b.setAttribute("aria-label", w.name);
-    b.innerHTML = `<span class="th" style="background-image: url(assets/wallpapers/${w.thumb})"></span><span class="sw"></span>`;
-    b.onclick = () => { cur = w.id; show(); };
-    box.append(b);
-    return b;
-  });
-  const show = () => {
-    const sch = scheme(), w = walls.find(v => v.id === cur) || walls[0], t = tokensOf(w.id, sch);
-    bg.style.backgroundImage = `url(assets/wallpapers/${w[sch]})`;
-    for (const [k, v] of Object.entries(t)) if (k !== "--tk-a" && k !== "--tk-well") stage.style.setProperty(k, v);
-    stage.style.setProperty("--a0", t["--tk-a"]); stage.style.setProperty("--w0", t["--tk-well"]);
-    $("#a-name").textContent = w.name;
-    walls.forEach((v, k) => {
-      btns[k].setAttribute("aria-pressed", v.id === cur);
-      btns[k].querySelector(".sw").style.background = tokensOf(v.id, sch)["--tk-a"];
-    });
+  const erf = x => { const t = 1 / (1 + .3275911 * Math.abs(x)), y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - .284496736) * t + .254829592) * t * Math.exp(-x * x); return x < 0 ? -y : y; };
+  const cover = (d, reach) => { let s = 0; const soft = reach / N * .5; for (let j = 1; j <= N; j++) s += .5 * (1 + erf((reach * (1 - Math.sqrt((j - .5) / N)) - d) / (soft * Math.SQRT2))); return s / N; };
+  window.plot = () => {
+    const el = $("#plot"), w = Math.round(Math.max(320, Math.min(660, el.parentElement.clientWidth - 36))), h = w < 500 ? 230 : 250;
+    el.setAttribute("viewBox", `0 0 ${w} ${h}`);
+    const L = 46, R = w - 12, T = 14, B = h - 40, X = d => L + d / 240 * (R - L), Y = v => B - v * (B - T);
+    const path = reach => Array.from({ length: 121 }, (_, i) => `${i ? "L" : "M"}${X(i * 2).toFixed(1)} ${Y(cover(i * 2, reach)).toFixed(1)}`).join("");
+    let svg = "";
+    for (const d of [0, 50, 100, 150, 200]) svg += `<line class="grid" x1="${X(d)}" y1="${T}" x2="${X(d)}" y2="${B}"/><text x="${X(d)}" y="${B + 18}" text-anchor="middle">${d}px</text>`;
+    for (const v of [0, .5, 1]) svg += `<line class="grid" x1="${L}" y1="${Y(v)}" x2="${R}" y2="${Y(v)}"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${v * 100}%</text>`;
+    svg += `<line class="ax" x1="${L}" y1="${B}" x2="${R}" y2="${B}"/><path class="c1f" d="${path(200)}L${X(240)} ${B}L${L} ${B}Z"/><path class="c1" d="${path(200)}"/><path class="c2" d="${path(110)}"/>`
+      + `<text x="${R}" y="${B + 36}" text-anchor="end">distance from the edge</text>`;
+    el.innerHTML = svg;
   };
-  toggle($("#a-tint"), on => stage.classList.toggle("plain", !on));
-  show();
-  new MutationObserver(() => { cur = html.dataset.wall || "next"; show(); }).observe(html, { attributes: true, attributeFilter: ["data-scheme", "data-wall"] });
 }
 
-// ---- B: the frost, one step at a time -----------------------------------------------------------------------
+// ---- B: the recipe, each swatch one more step. The wallpaper is drawn at half a 1920px screen, so the blur is too.
 {
-  const steps = [["Clear", "glass", ""], ["Blur", "27px", "blur(27px)"], ["Saturate", "215%", "saturate(215%)"], ["Contrast", "128%", "contrast(128%)"], ["Brightness", "96%", "brightness(96%)"], ["Tint", "88%", null]];
-  const box = $("#b-steps"), pane = $("#b-pane"), tint = pane.querySelector(".tint");
-  const btns = steps.map(([name, val], k) => {
-    const b = document.createElement("button");
-    b.innerHTML = `${name}<span class="num">${val}</span>`;
-    b.onclick = () => { auto = false; go(k); };
-    box.append(b);
-    return b;
-  });
-  let at = 0, auto = !reduce, seen = false;
-  const go = k => {
-    at = k;
-    const f = steps.slice(1, k + 1).map(s => s[2]).filter(Boolean).join(" ") || "none";
-    pane.style.backdropFilter = pane.style.webkitBackdropFilter = f;
-    tint.style.opacity = k >= 5 ? 1 : 0;
-    btns.forEach((b, n) => { b.classList.toggle("done", n < k); b.classList.toggle("now", n === k); });
-    box.style.setProperty("--p", k / (steps.length - 1));
-  };
-  // drag along the steps (touch too: a sideways drag, the page still scrolls up and down)
-  let drag = false;
-  const at_x = e => { const r = box.getBoundingClientRect(); return Math.max(0, Math.min(steps.length - 1, Math.floor((e.clientX - r.left) / r.width * steps.length))); };
-  box.addEventListener("pointerdown", e => { drag = true; auto = false; box.setPointerCapture(e.pointerId); go(at_x(e)); });
-  box.addEventListener("pointermove", e => { if (drag) { const k = at_x(e); if (k !== at) go(k); } });
-  box.addEventListener("pointerup", () => drag = false); box.addEventListener("pointercancel", () => drag = false);
-  go(reduce ? 5 : 0);
-  new IntersectionObserver(([e]) => seen = e.isIntersecting, { threshold: .4 }).observe($("#b-stage"));
-  if (!reduce) setInterval(() => { if (auto && seen && !document.hidden) go((at + 1) % steps.length); }, 1500);
+  const z = 960 / 1920, steps = [["Behind", "the wallpaper", ""], ["Blur", "27px", `blur(${27 * z}px)`], ["Saturate", "215%", "saturate(215%)"],
+    ["Contrast", "128%", "contrast(128%)"], ["Brightness", "96%", "brightness(96%)"], ["Tint", "88%", ""]];
+  $("#chain").innerHTML = steps.map(([n, v], k) => {
+    const f = steps.slice(1, k + 1).map(s => s[2]).join(" ").trim() || "none";
+    return `<div><div class="sw"><i class="img" style="filter: ${f}"></i>${k === 5 ? `<i style="background: rgb(var(--tk-b-rgb) / .88)"></i><span>Aa</span>` : ""}</div><div class="cap">${n}<small>${v}</small></div></div>`;
+  }).join("");
 }
 
-// ---- C: the veil follows the menu ---------------------------------------------------------------------------
-{
-  const stage = $("#c-stage"), menu = $("#c-menu"), box = $("#c-veils"), lines = $("#c-lines"), note = $("#c-note"), files = [...document.querySelectorAll("#c-files .f")];
-  let on = true, strong = false, layers = false, drag = null, auto = !reduce, seen = false, t0 = performance.now(), last = "";
-  const place = (x, y) => {
-    const W = stage.clientWidth, H = stage.clientHeight;
-    menu.style.left = Math.max(8, Math.min(W - menu.offsetWidth - 8, x)) + "px";
-    menu.style.top = Math.max(8, Math.min(H - menu.offsetHeight - 8, y)) + "px";
-  };
-  const draw = () => {
-    const W = stage.clientWidth, H = stage.clientHeight;
-    const r = { x0: menu.offsetLeft, y0: menu.offsetTop, x1: menu.offsetLeft + menu.offsetWidth, y1: menu.offsetTop + menu.offsetHeight };
-    const sr0 = stage.getBoundingClientRect(), clip = [Math.max(0, Math.floor(-sr0.top)), Math.min(H, Math.ceil(innerHeight - sr0.top))];
-    if (clip[1] <= clip[0]) return;
-    const key = [W, H, r.x0, r.y0, on, strong, layers, clip].join();
-    if (key === last) return; last = key;
-    const blur = strong ? 6 : 2, sat = strong ? .4 : .88;
-    box.hidden = !on;
-    const sr = stage.getBoundingClientRect(), rel = el => { const q = el.getBoundingClientRect(); return { x0: q.left - sr.left, y0: q.top - sr.top, x1: q.right - sr.left, y1: q.bottom - sr.top }; };
-    const hole = opener(files, rel, r.x0, r.y0);
-    const v = veil(box, W, H, r, { blur, sat, hole, clip });
-    lines.setAttribute("viewBox", `0 0 ${W} ${H}`);
-    lines.innerHTML = layers ? v.rings.map((q, k) => `<rect x="${q.x}" y="${q.y}" width="${q.w}" height="${q.h}" rx="${q.rx}"/>`).join("")
-      + (hole ? `<rect class="hole" x="${hole.x0 - 2}" y="${hole.y0 - 2}" width="${hole.x1 - hole.x0 + 4}" height="${hole.y1 - hole.y0 + 4}" rx="10"/>` : "")
-      + `<text class="lbl" x="${Math.max(6, v.rings[0].x + v.rings[0].rx * .3 + 4).toFixed(1)}" y="${Math.max(16, v.rings[0].y + v.rings[0].rx * .3 - 4).toFixed(1)}">200px</text>` : "";
-    note.textContent = on ? `${v.n} layers of ${+v.each.toFixed(2)}px blur and ${+(100 * v.satEach).toFixed(1)}% saturation. All ${v.n} overlap next to the menu, fewer further out.${hole ? " The file it was opened on stays sharp." : ""}` : "Veil off.";
-  };
-  const tick = now => {
-    if (auto && seen && !drag) {
-      const t = (now - t0) / 1000, W = stage.clientWidth, H = stage.clientHeight, w = menu.offsetWidth, h = menu.offsetHeight;
-      place((W - w) / 2 + Math.sin(t * .35) * (W - w) * .36, (H - h) / 2 + Math.sin(t * .5 + 1) * (H - h) * .3);
-    }
-    if (seen) draw();
-    requestAnimationFrame(tick);
-  };
-  place(stage.clientWidth * .52, stage.clientHeight * .3);
-  menu.addEventListener("pointerdown", e => { auto = false; menu.setPointerCapture(e.pointerId); drag = { dx: e.clientX - menu.offsetLeft, dy: e.clientY - menu.offsetTop }; });
-  menu.addEventListener("pointermove", e => { if (drag) place(e.clientX - drag.dx, e.clientY - drag.dy); });
-  menu.addEventListener("pointerup", () => drag = null); menu.addEventListener("pointercancel", () => drag = null);
-  toggle($("#c-on"), v => on = v);
-  toggle($("#c-strong"), v => strong = v);
-  toggle($("#c-show"), v => layers = v);
-  addEventListener("resize", () => { last = ""; place(menu.offsetLeft, menu.offsetTop); });
-  new IntersectionObserver(([e]) => seen = e.isIntersecting, { threshold: 0 }).observe(stage);
-  draw();
-  requestAnimationFrame(tick);
-}
+// ---- A: the same window in three wallpapers' pastel (the values kit/tokamak/scheme.css has for each)
+const css = await fetch("kit/tokamak/scheme.css").then(r => r.text());
+const tokens = (wall, sch) => {
+  const sel = wall === "next" ? `[data-style="tokamak"][data-scheme="${sch}"], [data-style="tokamak"] [data-scheme="${sch}"] {` : `html[data-style="tokamak"][data-wall="${wall}"][data-scheme="${sch}"]`;
+  const i = css.indexOf(sel), body = i < 0 ? "" : css.slice(css.indexOf("{", i) + 1, css.indexOf("}", i));
+  return Object.fromEntries([...body.matchAll(/(--tk-[\w-]+):\s*([^;]+);/g)].map(m => [m[1], m[2].trim()]));
+};
+const minis = () => {
+  const sch = scheme(), list = [["next", "Next"], ["scarlettree", "Scarlet Tree"], ["path", "Path"]];
+  $("#minis").innerHTML = list.map(([w, n]) => {
+    const t = tokens(w, sch), vars = Object.entries(t).map(([k, v]) => `${k}: ${v}`).join("; ");
+    return `<div><div class="mini" style="${vars}; --tk-b-strong: rgb(${t["--tk-b-rgb"]} / .94); --tk-accent-fill: linear-gradient(${t["--tk-accent-hi"]}, ${t["--tk-accent-lo"]})">
+      <div class="bgi" style="background-image: url(assets/wallpapers/${w}-${sch}.jpg)"></div>
+      <div class="win"><div class="tb mat-b"><span class="t"></span></div><div class="body"><div class="side mat-a"><i class="on"></i><i></i><i></i></div>
+      <div class="main mat-a"><div class="f well"></div><div class="c well"></div></div></div></div></div><div class="mini-cap">${n}</div></div>`;
+  }).join("");
+};
+minis();
+new MutationObserver(minis).observe(html, { attributes: true, attributeFilter: ["data-scheme"] });
 
-// ---- D: a ghost pointer shows the glaze until a real one arrives ----------------------------------------------
-{
-  const stage = $("#d-stage"), ghost = $("#d-ghost"), targets = [...stage.querySelectorAll(".k-button, .k-switch, .k-check, .k-radio")];
-  if (touchOnly) $("#d-hint").textContent = "Touch the controls and slide sideways across them.";
-  let real = -1e9, visible = false, t0 = performance.now(), on = false;
-  addEventListener("pointermove", e => { if (e.isTrusted && e.pointerType === "mouse") real = performance.now(); }, { passive: true });
-  addEventListener("pointerdown", e => { if (e.isTrusted) real = performance.now() + (e.pointerType === "touch" ? 4000 : 0); }, { passive: true });
-  new IntersectionObserver(([e]) => visible = e.isIntersecting, { threshold: .3 }).observe(stage);
-  const path = t => {
-    // glide from one control to the next, resting on each
-    const k = Math.floor(t / 1.6) % targets.length, f = Math.min(1, (t % 1.6) / 1), e = f < .5 ? 2 * f * f : 1 - (-2 * f + 2) ** 2 / 2;
-    const r = el => { const b = el.getBoundingClientRect(); return [b.left + Math.min(b.width * .42, 26), b.top + b.height * .55]; };
-    const [ax, ay] = r(targets[k]), [bx, by] = r(targets[(k + 1) % targets.length]);
-    return [ax + (bx - ax) * e, ay + (by - ay) * e];
-  };
-  const tick = now => {
-    const want = !reduce && visible && now - real > 3000;
-    if (want) {
-      const [x, y] = path((now - t0) / 1000), sr = stage.getBoundingClientRect();
-      ghost.style.transform = `translate(${x - sr.left}px, ${y - sr.top}px)`;
-      (document.elementFromPoint(x, y) || document).dispatchEvent(new PointerEvent("pointermove", { clientX: x, clientY: y, bubbles: true, pointerType: "mouse" }));
-    } else if (on && !visible) {   // (a real pointer takes over by itself)
-      document.dispatchEvent(new PointerEvent("pointermove", { clientX: -999, clientY: -999, bubbles: true, pointerType: "mouse" }));
-    }
-    on = want; ghost.classList.toggle("off", !want);
-    requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
-}
+if (matchMedia("(hover: none)").matches) $("#d-cap").textContent = "Touch the controls and slide across them: the glaze follows your finger.";
+let raf = 0;
+const redo = () => { fit(); plot(); veils(); };
+addEventListener("resize", redo);
+addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; veils(); }); }, { passive: true });
+redo();
 </script>
 </body></html>
