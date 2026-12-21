@@ -1,6 +1,6 @@
 // The four materials side by side, each on the same piece of the wallpaper, named below.
 // layout "row" (4 x 1) or "grid" (2 x 2, for phones)
-import { dolphin, menu, pointAt, bento, MENU } from "./figures.js?v=1797883056";
+import { dolphin, menu, pointAt, bento, MENU } from "./figures.js?v=1797884260";
 
 const W = 240, H = 300, L = 40, G = 16;
 const wall = "background: var(--page-wall) -747px -190px / 1280px 800px";
@@ -10,11 +10,11 @@ const TILES = [
   ["Pastel", card(28, 46, 184, `<div class="section">Places</div>` + [["user-home", "Home"], ["user-desktop", "Desktop"], ["folder-documents", "Documents"],
     ["folder-download", "Downloads"], ["folder-music", "Music"], ["folder-pictures", "Pictures"]].map(([i, n]) => item(i, n)).join(""))],
   ["Frost", `<div class="frost">${menu(20, 52)}</div>`],
-  ["Veil", dolphin({ x: 16, y: 30, w: 208, h: 244, places: 208 }) + menu(108, 159, "", MENU.slice(2, 5), 118).replace("width: 118px", "width: 118px; min-width: 0")],
   // the glaze falls off with distance: the pointer is on Music, the rows next to it catch less and less of it
   ["Glaze", card(28, 40, 184, [["folder-documents", "Documents"], ["folder-music", "Music", "hot"], ["folder-download", "Downloads"], ["folder-pictures", "Pictures"],
     ["folder-videos", "Videos"], ["user-trash-full", "Trash"]].map(([i, n, c]) => `<div class="k-item ${c || ""}"><k-icon name="${i}" size="22"></k-icon>${n}</div>`).join("")
     + `<div class="row bottom"><span class="k-button"><k-icon name="list-add" size="16"></k-icon>Add</span><span class="k-button"><k-icon name="list-remove" size="16"></k-icon>Remove</span></div>`)],
+  ["Veil", dolphin({ x: 16, y: 30, w: 208, h: 244, places: 208 }) + menu(108, 159, "", MENU.slice(2, 5), 118).replace("width: 118px", "width: 118px; min-width: 0")],
 ];
 export function hero(layout) {
   const cols = layout === "grid" ? 2 : 4;

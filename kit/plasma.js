@@ -9,7 +9,7 @@
 //              labels (task manager with labels) pager="2" (desktops)></p-panel>
 //   </p-screen>
 
-import "./kit.js?v=1797883056";
+import "./kit.js?v=1797884260";
 
 // Default panel contents (plasma-desktop layout-templates/org.kde.plasma.desktop.defaultPanel).
 // Task launchers are the defaults from plasma-desktop's icontasks config (Discover, Dolphin, browser).
@@ -136,7 +136,7 @@ class PPanel extends HTMLElement {
 customElements.define("p-panel", PPanel);
 
 // ---- Popups ------------------------------------------------------------------------------------
-import { APPS, KICKOFF_FAVORITES, CATEGORIES, USER, RIG, avatarColor, initials } from "./data.js?v=1797883056";
+import { APPS, KICKOFF_FAVORITES, CATEGORIES, USER, RIG, avatarColor, initials } from "./data.js?v=1797884260";
 
 const icon = (name, size = 16) => `<k-icon name="${name}" size="${size}"></k-icon>`;
 // PlasmaComponents3.ToolButton: flat buttons default to a smallMedium (22px) icon

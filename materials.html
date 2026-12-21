@@ -10,8 +10,8 @@
     if (p.get("style") !== "tokamak") { p.set("style", "tokamak"); location.replace("?" + p + location.hash); }
   })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1797883056">
-<script type="module" src="kit/plasma.js?v=1797883056"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1797884260">
+<script type="module" src="kit/plasma.js?v=1797884260"></script>
 <style>
   html, body { margin: 0; }
   html { background: var(--tk-a); }
@@ -66,8 +66,8 @@
 
   <main>
     <h2 id="pastel">Pastel</h2>
-    <p>Pastel is for the surfaces that are always there and that you don't act on directly: the inside of a window and its side bars.</p>
-    <p>It is opaque, so text always sits on a calm colour that doesn't change behind it. It is tinted 10% toward the hue of the wallpaper, so a window belongs to its desktop without letting the desktop through.</p>
+    <p>Pastel is a solid surface for elements that are meant to be persistent and not to be interacted with; as an example, it's used as a background for windows content and sidebars.</p>
+    <p>It is fully opaque and provides maximum contrast and readability, but it is tinted slightly with the accent color of the wallpaper, so that it still feels part of a coherent design without letting the desktop through.</p>
     <div class="fig">
       <img class="l" src="renders-tokamak/materials/pastel.png" width="960" height="732" loading="lazy" alt="Dolphin, Info Center, KWrite and Elisa, each on a different wallpaper">
       <img class="d" src="renders-tokamak/materials/pastel-dark.png" width="960" height="732" loading="lazy" alt="Dolphin, Info Center, KWrite and Elisa, each on a different wallpaper">
@@ -81,29 +81,27 @@
     </div>
 
     <h2 id="frost">Frost</h2>
-    <p>Frost is for the surfaces that come and go, mostly with the pointer, and that may cover content: popups, menus, tooltips, dialogs, notifications and OSDs. It also makes the panel, and the title bars, tool bars and status bars around a window's content.</p>
-    <p>It blurs what is behind it by 27px, then pushes the colour back up (saturation 215%, contrast 128%, brightness 96%), so the wallpaper glows through instead of turning grey. An 88% tint on top keeps text readable on any wallpaper.</p>
+    <p>Frost is for the surfaces that come and go, have some interactive aspect, and that may cover content: popups, menus, tooltips, dialogs, notifications and OSDs. It also makes the panel, the header areas, and status bars around a window's content.</p>
+    <p>It is made of multiple layers: a strong blur, saturation/brightness/contrast boost to provide readability even on darker/lighter surfaces, and a 90% opaque tint on top.</p>
     <div class="fig">
       <img class="l" src="renders-tokamak/materials/frost.png" width="960" height="702" loading="lazy" alt="Okular's title bar and tool bars, a notification over the panel, the volume OSD and the Volume popup, each on a different wallpaper">
       <img class="d" src="renders-tokamak/materials/frost-dark.png" width="960" height="702" loading="lazy" alt="Okular's title bar and tool bars, a notification over the panel, the volume OSD and the Volume popup, each on a different wallpaper">
     </div>
 
-    <h2 id="veil">Veil</h2>
-    <p>Veil is a helper surface: it brings the eye to the thing that has focus.</p>
-    <p>It lies around an open popup or menu, KRunner and the active window. It blurs what is behind by 2px, takes a little colour out (saturation 88%) and fades to nothing 200px out, or 110px around a tooltip. A dialog veils its whole parent window.</p>
-    <p>Nothing is dimmed and nothing is hidden. The rest of the screen just steps back a little.</p>
-    <div class="fig">
-      <img class="l" src="renders-tokamak/materials/veil.png" width="960" height="812" loading="lazy" alt="KRunner with results over Konsole, a task tooltip over the desktop, Kate's Close Document dialog over its window and the desktop menu, each on a different wallpaper">
-      <img class="d" src="renders-tokamak/materials/veil-dark.png" width="960" height="812" loading="lazy" alt="KRunner with results over Konsole, a task tooltip over the desktop, Kate's Close Document dialog over its window and the desktop menu, each on a different wallpaper">
-    </div>
-
     <h2 id="glaze">Glaze</h2>
-    <p>Glaze is for the things that react directly to input and that you change with a click or a touch: buttons, items, menu items, tabs and toggles.</p>
-    <p>It is light from the pointer. At rest it isn't there. On the thing under the pointer it draws a 1px rim, lit from the pointer's side, and a soft bloom under it; things within 80px catch a faint rim.</p>
-    <p>Toggles and selection glaze in the accent colour; one-shot actions glaze in neutral ink.</p>
+    <p>Glaze is the element that directly react to user input and that you can change with a click or touch: buttons, items, menu items, tabs, and toggles.</p>
+    <p>It is directly lit from the pointer and reacts to it as it gets closer. It has different looks for focus/active/hover statutes, and different colors depending on whether button is toggleable. It's the most flexible element and can take various forms.</p>
     <div class="fig">
       <img class="l" src="renders-tokamak/materials/glaze.png" width="960" height="612" loading="lazy" alt="A hovered button in a dialog, a hovered menu item, a hovered and a selected place in Dolphin, and switches, radio buttons and a check box">
       <img class="d" src="renders-tokamak/materials/glaze-dark.png" width="960" height="612" loading="lazy" alt="A hovered button in a dialog, a hovered menu item, a hovered and a selected place in Dolphin, and switches, radio buttons and a check box">
+    </div>
+
+    <h2 id="veil">Veil</h2>
+    <p>Veil is a helper surface that helps the user focus on the active elements; it's fully transparent and it slightly blurs and de-saturates elements that are placed underneath.</p>
+    <p>It's placed around the active window, the current tooltip, the KRunner dialog; it covers the entire window when a dialog blocks the window's input. Its strength is stronger closer to the element it's meant to highlight.</p>
+    <div class="fig">
+      <img class="l" src="renders-tokamak/materials/veil.png" width="960" height="812" loading="lazy" alt="KRunner with results over Konsole, a task tooltip over the desktop, Kate's Close Document dialog over its window and the desktop menu, each on a different wallpaper">
+      <img class="d" src="renders-tokamak/materials/veil-dark.png" width="960" height="812" loading="lazy" alt="KRunner with results over Konsole, a task tooltip over the desktop, Kate's Close Document dialog over its window and the desktop menu, each on a different wallpaper">
     </div>
 
     <footer><a href="./?style=tokamak">All mockups in Tokamak</a></footer>
@@ -112,8 +110,8 @@
     <b>On this page</b>
     <a href="#pastel">Pastel</a>
     <a href="#frost">Frost</a>
-    <a href="#veil">Veil</a>
     <a href="#glaze">Glaze</a>
+    <a href="#veil">Veil</a>
   </aside>
 </div>
 </body></html>
