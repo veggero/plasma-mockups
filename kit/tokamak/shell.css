@@ -82,12 +82,12 @@
 [data-style="tokamak"] .p-panel:is(.left, .right) .p-tray { padding: 0; }
 [data-style="tokamak"] .p-panel:is(.bottom, .top) .p-tray .item + .item { margin-left: 2px; }
 [data-style="tokamak"] .p-panel:is(.left, .right) .p-tray .item + .item { margin-top: 2px; }
-[data-style="tokamak"] .p-panel:is(.bottom, .top) .p-clock { margin-left: 5px; }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) .p-clock { margin-left: 14px; }   /* (the same air around the clock as between other applets) */
 [data-style="tokamak"] .p-panel.fit .spacer { flex-basis: 3px; }
 [data-style="tokamak"] .p-panel.labels .p-task.launcher { margin: 0 2px; }
 [data-style="tokamak"] .p-panel:is(.left, .right) .p-task { margin: 2px 0; }
 [data-style="tokamak"] .p-panel:is(.left, .right) .p-task + .p-task { margin-left: 0; }
-[data-style="tokamak"] .p-panel:is(.left, .right) .p-clock { margin-top: 5px; padding: 5px 0; }
+[data-style="tokamak"] .p-panel:is(.left, .right) .p-clock { margin-top: 13px; padding: 5px 0; }
 [data-style="tokamak"] .p-panel:is(.bottom, .top) .p-showdesktop { margin-left: 4px; }
 [data-style="tokamak"] .p-panel:is(.left, .right) .p-showdesktop { margin-top: 4px; }
 /* the cells hold their icons with room on every side: app icons 28px in the 34px cells, tray icons 22px in 30px
@@ -187,6 +187,11 @@
 }
 [data-style="tokamak"] :is(.p-listitem, .kickoff .cell)[data-highlight="focus"]::after { content: none; }
 [data-style="tokamak"] .p-listitem .sub { color: var(--tk-a-muted); opacity: 1; }
+/* rows' highlights stay 4px apart (the rows themselves are 2px apart) */
+[data-style="tokamak"] :is(.p-listitem, .krunner .kr-row):is(.hover, .selected, [data-highlight])::before,
+[data-style="tokamak"] .p-listitem:is(.hover, .selected, [data-highlight])::after { inset: 1px 0; }
+[data-style="tokamak"] .tray-popup .items .p-listitem:is(.hover, .selected, [data-highlight])::before,
+[data-style="tokamak"] .tray-popup .items .p-listitem:is(.hover, .selected, [data-highlight])::after { inset: 1px; }
 
 /* section labels: small spaced capitals in the content column, no rule (the spacing groups the rows) */
 [data-style="tokamak"] .p-section-header { padding-left: calc(var(--tk-pop-text) - var(--tk-pop-in)); }
@@ -348,7 +353,7 @@
 [data-style="tokamak"] .calendar-popup .days .d { font-variant-numeric: tabular-nums; height: 52px; }
 [data-style="tokamak"] .calendar-popup .days .d.other { opacity: .32; }
 [data-style="tokamak"] .calendar-popup .days .d.today { color: #fff; font-weight: 600; }
-[data-style="tokamak"] .calendar-popup .days .d.today::before { inset: 5px 14px; border-radius: 12px; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .calendar-popup .days .d.today::before { inset: 6px 14px 4px; border-radius: 12px; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
 
 /* ===== Notifications: a frost head (app, close, the timeout along its foot) over the A message ================= */
 [data-style="tokamak"] .notification { padding-bottom: 0; }
