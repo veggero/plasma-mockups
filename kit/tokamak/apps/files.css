@@ -284,9 +284,11 @@
 [data-style="tokamak"] .kate .urlbar { height: 24px; padding-left: 12px; color: var(--tk-a-muted); }
 [data-style="tokamak"] .kate .urlbar .crumb.file { color: var(--tk-a-fg); }
 /* side bars: the strips draw their own hairlines */
-/* the side bar's tabs 7px in from the window edge, like the tool bar's buttons above them */
-[data-style="tokamak"] .kate .lsb { width: 54px; align-items: flex-start; border-right: 1px solid var(--tk-divider); }
-[data-style="tokamak"] .kate .lsb .k-toolbutton { border-radius: var(--tk-r-item); margin: 2px 0 0 7px; padding-inline: 7px !important; }
+/* the side bar is a strip of B cut from the body: kit.js draws its 1px divider and the current tab's notch (3px
+   past the item), so no border of its own across the notch. Notch 7px from the window edge like the tool bar's
+   buttons, its icon centred in it; the first tab 9px under the header so both fillets get their full 8px */
+[data-style="tokamak"] .kate .lsb { width: 56px; padding-top: 7px; align-items: flex-start; border-right: 0; }
+[data-style="tokamak"] .kate .lsb .k-toolbutton { border-radius: var(--tk-r-item); margin: 2px 0 0 10px; padding-inline: 5px 9px !important; }
 [data-style="tokamak"] .kate .panel { border-right: 1px solid var(--tk-divider); position: relative; z-index: 1; }
 [data-style="tokamak"] .kate .panel .ptools { height: 30px; border-bottom: 0; box-shadow: 0 1px 0 var(--tk-divider); padding: 0 6px; }
 [data-style="tokamak"] .kate .panel .ptools .sep { width: 13px; background: linear-gradient(var(--tk-divider), var(--tk-divider)) center / 1px 16px no-repeat; }
