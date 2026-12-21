@@ -584,10 +584,10 @@ function tokamakGlaze() {
   const ACCENT = ".k-item, .k-delegate, .p-listitem, .tk-sel, .k-navtab, .k-check, .k-radio, .k-switch, .p-switch, [data-highlight]";
   const SET = ".selected:not([data-highlight='focus']), .default, .checked, .on, .p-task.active, [data-highlight='selected']";
   // D is for buttons, items, menu items and tabs; scroll bars, sliders and fields (A-well) don't glaze
-  const SKIP = ".tk-sel-on, .disabled, [disabled], .k-window, p-panel, .p-panel, html, body, .k-scrollbar, [class*=scrollbar], .k-slider, .k-textfield, .k-spinbox, .k-progress";
-  // controls the stylesheets give no .hover look of their own that still react: toggles and slider knobs
+  const SKIP = ".tk-sel-on, .disabled, [disabled], .k-window, p-panel, .p-panel, html, body, .k-scrollbar, [class*=scrollbar], .k-slider, .k-slider *, .p-slider, .p-slider *, .k-textfield, .k-spinbox, .k-progress";
+  // controls the stylesheets give no .hover look of their own that still react: toggles
   const PART = ".k-check, .k-radio, .k-switch, .p-switch";
-  const LIVE = `${HOVER}, ${PART}, .k-slider > .handle`;
+  const LIVE = `${HOVER}, ${PART}`;
   const INK = ["--tk-hue", "--tk-rim-hi", "--tk-rim-mid", "--tk-rim-lo", "--tk-fill-hi", "--tk-fill-lo", "--tk-press-hi", "--tk-press-lo"];
   // [data-highlight] marks a highlight drawn with .hover that isn't the pointer (Plasma's current item): it stays
   const statics = [...document.querySelectorAll(".hover:not([data-highlight])")];
@@ -664,14 +664,8 @@ function tokamakGlaze() {
     const l = Math.min(A, F), rr = Math.max(A, F);
     return { dx: l - r.left, dy: -O, w: rr - l, h: r.height + 2 * O, radius: n.side === "right" ? `${C} 0 0 ${C}` : `0 ${C} ${C} 0` };
   };
-  // a slider's knob: a halo around it, never a wash over it
-  const knobShape = el => {
-    if (!el.matches(".k-slider > .handle")) return null;
-    const r = el.getBoundingClientRect(), H = 4;
-    return { dx: -H, dy: -H, w: r.width + 2 * H, h: r.height + 2 * H, radius: "50%", hole: { x: r.width / 2 + H, y: r.height / 2 + H, r: r.width / 2 } };
-  };
   const shapeOf = el => {
-    const part = partShape(el) || knobShape(el) || notchShape(el);
+    const part = partShape(el) || notchShape(el);
     if (part) return part;
     html.classList.add("tk-measuring");
     const pseudo = ["::before", "::after"], had = el.classList.contains("hover");
