@@ -2,8 +2,11 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M10.822 11.575C11.8 11.339 12.5 11.642 12.5 12.532C12.486 13.079 11.967 13.512 11.341 13.5L4.5 13.5M2.5 11.5L2.5 4.09C2.5 3.212 3.214 2.5 4.096 2.5L11.5 2.5M13.5 4.5L13.5 7.12" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
- <path d="M5.5 8.5C5.71 8.864 5.964 9.194 6.253 9.484M7.5 10.125C8.106 10.368 8.776 10.5 9.468 10.5C11.132 10.5 12.669 9.737 13.5 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
- <path d="M13.5 2.5L2.5 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
- <path d="M8.405 6.5C6.533 7.099 5.908 8.093 5.5 8.836M13.111 8.64C12.522 7.618 11.586 6.866 10.5 6.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.447"/>
+ <path d="M4.5 2.5H13.5L11.5 4.5H2.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M4.5 2.5H13.5L11.5 4.5H2.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+ <path d="M4.5 6.5H13.5L11.5 8.5H2.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M4.5 6.5H13.5L11.5 8.5H2.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+ <path d="M4.5 10.5H13.5L11.5 12.5H2.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M4.5 10.5H13.5L11.5 12.5H2.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+ <path d="M3.5 13.5L12.5 2.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

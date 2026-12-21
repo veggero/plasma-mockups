@@ -6,5 +6,5 @@
  <path d="M6.5 8.5V12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
  <path d="M8.5 13.5H13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
  <path d="M9.5 11.5A2 2 0 1 0 13.5 11.5A2 2 0 1 0 9.5 11.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.5 2.5A5 5 0 0 1 13.5 6.5M12 5.5L13.5 7L15 5.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.5 2.5A5 5 0 0 1 12.5 6.5M11 5.5L12.5 7L14 5.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

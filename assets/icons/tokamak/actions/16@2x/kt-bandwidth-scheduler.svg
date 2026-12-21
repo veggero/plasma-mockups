@@ -1,11 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M3.5 2.5L11.326 2.5Q12.5 2.5 12.5 3.576L12.5 7.5M7.5 12.5L3.576 12.5Q2.5 12.5 2.5 11.346L2.5 3.654Q2.5 2.5 3.576 2.5M4.5 4.5L11.088 4.5L11.5 4.864L11.5 8.5M7.5 10.5L5.668 10.5L5.5 10.125L5.5 9.375Q5.367 9.25 4.801 9.5L3.934 9.5Q3.5 9.25 3.5 8.625L3.5 4.875L3.934 4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5.5 5.5L5.5 7.071" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M6.5 5.5L6.5 7.071" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M8.5 5.5L8.5 7.071" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M13.5 11C13.5 12.381 12.381 13.5 11 13.5C9.619 13.5 8.5 12.381 8.5 11C8.5 9.619 9.619 8.5 11 8.5C12.381 8.5 13.5 9.619 13.5 11Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M9.755 8.836C8.664 9.465 8.208 10.804 8.691 11.966C9.173 13.128 10.443 13.753 11.66 13.428C12.878 13.102 13.664 11.926 13.5 10.679C13.336 9.432 12.76 8.5 11.5 8.5L11.5 10.672L11.278 11.207L12.392 12.009" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M2.5 7.5A5 5 0 1 0 12.5 7.5A5 5 0 1 0 2.5 7.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M2.5 7.5A5 5 0 1 0 12.5 7.5A5 5 0 1 0 2.5 7.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.5 4.5V7.5H10.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

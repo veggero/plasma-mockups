@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M12.5 8.5C12.5 5.739 10.261 3.5 7.5 3.5C4.739 3.5 2.5 5.739 2.5 8.5C2.5 11.261 4.739 13.5 7.5 13.5L9.318 13.5M7.5 2.5L7.5 3.413M7.5 6.5L7.5 9.24" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M6.5 2.5L8.327 2.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M8.5 11.5L10.753 11.5L10.047 12.301C9.795 12.515 9.798 12.869 10.047 13.086L10.341 13.342C10.587 13.557 10.989 13.552 11.228 13.331L13.315 11.411C13.561 11.185 13.562 10.831 13.317 10.604L11.227 8.669C10.988 8.448 10.587 8.443 10.341 8.658L10.047 8.914C9.799 9.13 9.8 9.481 10.049 9.696L10.804 10.5L8.633 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M6 4L10 8L6 12L2 8Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M6 4L10 8L6 12L2 8Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.5 5L14 8L11.5 11Z" class="ColorScheme-Text" fill="currentColor"/>
 </svg>

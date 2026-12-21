@@ -3,7 +3,7 @@
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
  <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M4.5 3.5Q2 8 4.5 12.5M11.5 3.5Q14 8 11.5 12.5" fill="none" stroke="currentColor" stroke-opacity=".25"/>
+  <path class="ColorScheme-Text" d="M4.5 2.5Q1.5 8 4.5 13.5M11.5 2.5Q14.5 8 11.5 13.5" fill="none" stroke="currentColor" stroke-opacity=".25"/>
   <path class="ColorScheme-Text" d="M6.5 11.5V4.5L9.5 11.5V4.5" fill="none" stroke="currentColor" stroke-opacity=".4"/>
  </g>
 </svg>

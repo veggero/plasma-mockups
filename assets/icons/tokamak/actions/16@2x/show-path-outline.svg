@@ -4,8 +4,8 @@
   <clipPath id="cut1"><path d="M0 0H16V16H0ZM8 6H14.5A2 2 0 0 1 16.5 8V14.5A2 2 0 0 1 14.5 16.5H8A2 2 0 0 1 6 14.5V8A2 2 0 0 1 8 6Z" clip-rule="evenodd"/></clipPath>
  </defs>
  <g clip-path="url(#cut1)">
-  <path d="M2.5 12.5C2.5 7 6 3.5 12 3.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M1.5 11.5h2v2h-2zM11.5 2.5h2v2h-2z" class="ColorScheme-Text" fill="currentColor"/>
+  <path d="M3.5 11.5C3.5 6.5 6.5 3.5 11.5 3.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M2.5 10.5h2v2h-2zM10.5 2.5h2v2h-2z" class="ColorScheme-Text" fill="currentColor"/>
  </g>
  <path d="M7 10.5C7.8 8.8 9.1 8 10.5 8S13.2 8.8 14 10.5C13.2 12.2 11.9 13 10.5 13S7.8 12.2 7 10.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
  <path d="M9.5 10.5A1 1 0 1 0 11.5 10.5A1 1 0 1 0 9.5 10.5Z" class="ColorScheme-Text" fill="currentColor"/>

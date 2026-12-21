@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M11.903 12.612L12.642 13.351C13.103 13.812 13.814 13.106 13.351 12.643L12.522 11.813L11.961 11.813L11.933 11.842L11.842 11.842L11.604 11.603C11.415 11.415 11.417 11.11 11.587 10.905C13.26 8.889 13.151 5.893 11.262 4.003C9.257 1.999 6.008 1.999 4.003 4.003C1.999 6.008 1.999 9.258 4.003 11.262C5.706 12.965 8.307 13.221 10.28 12.032" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.5 5.5L6.5 5.877" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M3.5 5.828L3.859 5.57L4.287 5.579L4.5 6.067L4.5 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.5 6.567L8.5 6.518C8.5 5.956 8.955 5.5 9.517 5.5C10.06 5.5 10.5 5.956 10.5 6.518L10.5 6.534C10.5 7.031 10.198 7.7 9.827 8.029L8.593 9.122L8.537 9.345L8.725 9.5L10.5 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.5 8.5L6.5 8.877" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M2.5 7.5A5 5 0 1 0 12.5 7.5A5 5 0 1 0 2.5 7.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M2.5 7.5A5 5 0 1 0 12.5 7.5A5 5 0 1 0 2.5 7.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.04 11.04L13.5 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4 5h1v5h-1zM3 6h1v1h-1zM6 6h1v1h-1zM6 8h1v1h-1zM8 5h3v1h-3zM10 6h1v1h-1zM8 7h3v1h-3zM8 8h1v1h-1zM8 9h3v1h-3z" class="ColorScheme-Highlight" fill="currentColor"/>
 </svg>

@@ -3,10 +3,10 @@
   <style id="current-color-scheme" type="text/css">.ColorScheme-Background { color:#eff0f1; } .ColorScheme-NeutralText { color:#f67400; }</style>
  </defs>
  <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Background" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="currentColor" fill-opacity=".3"/>
-  <path class="ColorScheme-NeutralText" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M8 5.48L8 8.72" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M7.4 10.52A.6 .6 0 0 1 8.6 10.52A.6 .6 0 0 1 7.4 10.52Z" fill="currentColor"/>
+  <path class="ColorScheme-Background" d="M8.5 1.5L15.5 15.5H1.5Z" fill="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M8.5 1.5L15.5 15.5H1.5Z" fill="currentColor" fill-opacity=".25"/>
+  <path class="ColorScheme-NeutralText" d="M8.5 1.5L15.5 15.5H1.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M8.5 6.5V10.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M7.75 13A.75 .75 0 0 1 9.25 13A.75 .75 0 0 1 7.75 13Z" fill="currentColor"/>
  </g>
 </svg>

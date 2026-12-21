@@ -3,10 +3,8 @@
   <style id="current-color-scheme" type="text/css">.ColorScheme-Background { color:#eff0f1; } .ColorScheme-NeutralText { color:#f67400; }</style>
  </defs>
  <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Background" d="M.5 4A3.5 3.5 0 0 1 7.5 4A3.5 3.5 0 0 1 .5 4Z" fill="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M.5 4A3.5 3.5 0 0 1 7.5 4A3.5 3.5 0 0 1 .5 4Z" fill="currentColor" fill-opacity=".3"/>
-  <path class="ColorScheme-NeutralText" d="M.5 4A3.5 3.5 0 0 1 7.5 4A3.5 3.5 0 0 1 .5 4Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M4 2.6L4 4.4" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M3.4 5.4A.6 .6 0 0 1 4.6 5.4A.6 .6 0 0 1 3.4 5.4Z" fill="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M4 1L7.5 7.5H.5Z" fill="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M4 1L7.5 7.5H.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Background" d="M3 3H5V5H3ZM3 6H5V7H3Z" fill="currentColor"/>
  </g>
 </svg>

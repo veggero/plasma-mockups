@@ -2,8 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-NeutralText { color:#f67400; }</style>
  </defs>
- <g stroke-linecap="round" stroke-linejoin="round" transform="matrix(-1 0 0 1 22 0)">
-  <path class="ColorScheme-NeutralText" d="M11 4.14L11 15.015L6.592 17.708L7.79 12.683L3.867 9.322L9.016 8.91L11 15.015Z" fill="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M11 4.14L12.984 8.91L18.133 9.322L14.21 12.683L15.408 17.708L11 15.015L6.592 17.708L7.79 12.683L3.867 9.322L9.016 8.91Z" fill="none" stroke="currentColor"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-NeutralText" d="M11 1.45L13.29 8.498L20.701 8.498L14.706 12.854L16.995 19.902L11 15.546L5.005 19.902L7.294 12.854L1.299 8.498L8.71 8.498Z" fill="currentColor" fill-opacity=".25"/>
+  <path class="ColorScheme-NeutralText" d="M11 1.45L13.29 8.498L20.701 8.498L14.706 12.854L16.995 19.902L11 15.546Z" fill="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M11 1.45L13.29 8.498L20.701 8.498L14.706 12.854L16.995 19.902L11 15.546L5.005 19.902L7.294 12.854L1.299 8.498L8.71 8.498Z" fill="none" stroke="currentColor"/>
  </g>
 </svg>

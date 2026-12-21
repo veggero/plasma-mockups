@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Highlight { color:#3daee9; } .ColorScheme-NeutralText { color:#f67400; }</style>
  </defs>
- <path d="M7.028 12.5C4.622 12.5 2.634 10.629 2.5 8.238C2.366 5.846 4.131 3.767 6.523 3.5C8.914 3.233 11.099 4.872 11.5 7.234M6.5 2.5L6.5 3.262M6.5 6.5L6.5 8.024" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M5.5 2.5L7.024 2.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M9.527 8.769L10 8.5L10.473 8.769L12.437 12.712L12.421 13.242L11.95 13.5L8.05 13.5L7.579 13.242L7.563 12.712L9.527 8.769Z" class="ColorScheme-NegativeText" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
- <path d="M10.5 10.5L10.5 11.643M10.496 12.5L10.504 12.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M6.5 2.5L10.5 6.5L6.5 10.5L2.5 6.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M6.5 2.5L10.5 6.5L6.5 10.5L2.5 6.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.5 9L14 13.5H9Z" class="ColorScheme-NeutralText" fill="currentColor" opacity="0.25"/>
+ <path d="M11.5 9L14 13.5H9Z" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

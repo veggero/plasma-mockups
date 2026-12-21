@@ -1,12 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewBox="0 0 8 8">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Background { color:#eff0f1; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Background { color:#eff0f1; } .ColorScheme-NeutralText { color:#f67400; }</style>
  </defs>
  <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Background" d="M.5 4A3.5 3.5 0 0 1 7.5 4A3.5 3.5 0 0 1 .5 4Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M.5 4A3.5 3.5 0 0 1 7.5 4A3.5 3.5 0 0 1 .5 4Z" fill="currentColor" fill-opacity=".15"/>
-  <path class="ColorScheme-Text" d="M.5 4A3.5 3.5 0 0 1 7.5 4A3.5 3.5 0 0 1 .5 4Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M3.95 4V3A1 1 0 0 1 5.55 3" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M2.75 4H5.25A.5 .5 0 0 1 5.75 4.5V5.5A.5 .5 0 0 1 5.25 6H2.75A.5 .5 0 0 1 2.25 5.5V4.5A.5 .5 0 0 1 2.75 4Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M0 4A4 4 0 0 1 8 4A4 4 0 0 1 0 4Z" fill="currentColor"/>
+  <path class="ColorScheme-Background" d="M5.5 4.5V3A1.5 1.5 0 0 0 2.5 3" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Background" d="M2 4H6V7H2Z" fill="currentColor"/>
  </g>
 </svg>

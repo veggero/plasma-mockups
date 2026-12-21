@@ -2,10 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <clipPath id="cut1">
+ <clipPath id="cut46">
   <path d="M0 0H22V22H0ZM12 9H17V20H12ZM9 12H20V17H9ZM17 17H20V20H17Z" clip-rule="evenodd"/>
  </clipPath>
- <g clip-path="url(#cut1)">
+ <g clip-path="url(#cut46)">
   <path d="M3.5 6V16A6 2.5 0 0 0 15.5 16V6Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
  </g>
  <path d="M9.5 3.5A6 2.5 0 0 1 9.5 8.5A6 2.5 0 0 1 9.5 3.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>

@@ -3,10 +3,10 @@
   <style id="current-color-scheme" type="text/css">.ColorScheme-Background { color:#eff0f1; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
  <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Background" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="currentColor"/>
-  <path class="ColorScheme-Highlight" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="currentColor" fill-opacity=".3"/>
-  <path class="ColorScheme-Highlight" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Highlight" d="M8 5.188L8.82 7.159L10.948 7.33L9.327 8.719L9.822 10.796L8 9.683L6.178 10.796L6.673 8.719L5.052 7.33L7.18 7.159Z" fill="currentColor" fill-opacity=".25"/>
-  <path class="ColorScheme-Highlight" d="M8 5.188L8.82 7.159L10.948 7.33L9.327 8.719L9.822 10.796L8 9.683L6.178 10.796L6.673 8.719L5.052 7.33L7.18 7.159Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Background" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="currentColor" fill-opacity=".25"/>
+  <path class="ColorScheme-Highlight" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M8.5 4.55L9.443 7.452L12.494 7.452L10.026 9.246L10.969 12.148L8.5 10.354L6.031 12.148L6.974 9.246L4.506 7.452L7.557 7.452Z" fill="currentColor" fill-opacity=".25"/>
+  <path class="ColorScheme-Highlight" d="M8.5 4.55L9.443 7.452L12.494 7.452L10.026 9.246L10.969 12.148L8.5 10.354L6.031 12.148L6.974 9.246L4.506 7.452L7.557 7.452Z" fill="none" stroke="currentColor"/>
  </g>
 </svg>

@@ -2,9 +2,7 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M2.5 10.5L2.5 9.14C2.5 8.514 2.996 8.5 3.608 8.5L8.126 8.5L7.473 8.656C7.253 8.875 7.256 9.24 7.473 9.462L7.731 9.726C7.947 9.947 8.299 9.942 8.509 9.715L10.338 7.625C10.553 7.393 10.554 7.119 10.339 6.886L8.508 4.791C8.299 4.564 7.947 4.558 7.731 4.779L7.473 5.043C7.256 5.265 7.257 5.626 7.476 5.847L8.137 6.5L5.064 6.5C4.452 6.5 3.5 6.009 3.5 5.383L3.5 3.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M11.5 3.652L11.717 3.532L11.977 3.537L12.105 3.762L12.105 5.35" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M11.5 6.984L11.5 6.962C11.5 6.707 11.707 6.5 11.961 6.5C12.208 6.5 12.408 6.707 12.408 6.962L12.408 6.969C12.408 7.195 12.271 7.498 12.102 7.648L11.542 8.144L11.517 8.245L11.602 8.305L12.407 8.315" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M11.5 9.701C11.635 9.507 11.761 9.495 12.093 9.5L12.467 9.879L12.467 9.935L12.093 10.309L11.693 10.309L12.093 10.309L12.471 10.684L12.473 11.054L12.102 11.433C11.737 11.439 11.691 11.436 11.5 11.249" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M3.5 3.967L3.5 2.5L11.962 2.5C12.811 2.5 13.5 3.157 13.5 3.967L13.5 12.033C13.5 12.843 12.811 13.5 11.962 13.5L3.5 13.5L3.5 9.833" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M2.5 3.5H8.5M2.5 9.5H8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 6.5H9.5M4.5 12.5H9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M12.5 3.5H13.5M12.5 6.5H13.5M12.5 9.5H13.5M12.5 12.5H13.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

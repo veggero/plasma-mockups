@@ -4,6 +4,6 @@
  </defs>
  <path d="M2.5 5.5A5.5 5.5 0 0 0 13.5 5.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
  <path d="M2.5 5.5A5.5 5.5 0 0 0 13.5 5.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M2.5 6.7A1.2 1.2 0 1 0 2.5 4.3A1.2 1.2 0 1 0 2.5 6.7Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M13.5 6.7A1.2 1.2 0 1 0 13.5 4.3A1.2 1.2 0 1 0 13.5 6.7Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M3 6.5A1 1 0 1 0 3 4.5A1 1 0 1 0 3 6.5Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M13 6.5A1 1 0 1 0 13 4.5A1 1 0 1 0 13 6.5Z" class="ColorScheme-Highlight" fill="currentColor"/>
 </svg>

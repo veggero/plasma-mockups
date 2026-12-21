@@ -3,8 +3,8 @@
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
  <path d="M3.5 17A1.5 1.5 0 1 0 6.5 17A1.5 1.5 0 1 0 3.5 17Z" class="ColorScheme-Text" fill="currentColor"/>
- <path d="M3.5 10.5A8 8 0 0 1 8.5 12.255" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M3.5 5.5A13 13 0 0 1 11.839 8.527" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 12.5A6 6 0 0 1 8.5 15.183" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 7.5A11 11 0 0 1 11.5 10.95" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
  <path d="M13.5 10.5H15.5V13.5H18.5V15.5H15.5V18.5H13.5V15.5H10.5V13.5H13.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
  <path d="M13.5 10.5H15.5V13.5H18.5V15.5H15.5V18.5H13.5V15.5H10.5V13.5H13.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -2,15 +2,15 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <clipPath id="cut8">
+ <clipPath id="cut36">
   <path d="M0 0H22V22H0ZM2 6H9V18H2Z" clip-rule="evenodd"/>
  </clipPath>
- <g clip-path="url(#cut8)">
-  <path d="M13.5 5.5A6.5 6.5 0 0 1 13.5 18.5A6.5 6.5 0 0 1 13.5 5.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <g clip-path="url(#cut36)">
+  <path d="M12.5 5.5A6.5 6.5 0 0 1 12.5 18.5A6.5 6.5 0 0 1 12.5 5.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
  </g>
- <path d="M9.5 6.877A6.5 6.5 0 0 1 13.5 5.5A6.5 6.5 0 1 1 9.5 17.123" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.5 3.5H14.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M13.5 3.5V5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M13.5 12V8" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.5 6.234A6.5 6.5 0 0 1 12.5 5.5A6.5 6.5 0 1 1 9.5 17.766" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.5 3.5H13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M12.5 3.5V5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M12.5 12V8" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
  <path d="M8 8L3 12L8 16Z" class="ColorScheme-Text" fill="currentColor"/>
 </svg>

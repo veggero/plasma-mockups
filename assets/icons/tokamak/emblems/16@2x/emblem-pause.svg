@@ -3,9 +3,9 @@
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Background { color:#eff0f1; }</style>
  </defs>
  <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Background" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="currentColor" fill-opacity=".15"/>
-  <path class="ColorScheme-Text" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M6.74 6.02L6.74 9.98M9.26 6.02L9.26 9.98" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Background" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="currentColor"/>
+  <path class="ColorScheme-Text" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="currentColor" fill-opacity=".1"/>
+  <path class="ColorScheme-Text" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Text" d="M6.5 5.5V11.5M10.5 5.5V11.5" fill="none" stroke="currentColor"/>
  </g>
 </svg>

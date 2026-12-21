@@ -2,17 +2,17 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <clipPath id="cut7">
+ <clipPath id="cut12">
   <path d="M0 0H22V22H0ZM9 10H20V19H9Z" clip-rule="evenodd"/>
  </clipPath>
- <g clip-path="url(#cut7)">
+ <g clip-path="url(#cut12)">
   <path d="M9.5 3.5A2.5 2.5 0 0 1 9.5 8.5A2.5 2.5 0 0 1 9.5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
  </g>
  <path d="M9.5 3.5A2.5 2.5 0 0 1 9.5 8.5A2.5 2.5 0 0 1 9.5 3.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <clipPath id="cut8">
+ <clipPath id="cut13">
   <path d="M0 0H22V22H0ZM9 10H20V19H9Z" clip-rule="evenodd"/>
  </clipPath>
- <g clip-path="url(#cut8)">
+ <g clip-path="url(#cut13)">
   <path d="M4 18.5V17.5L4.051 16.501L4.199 15.558L4.438 14.677L4.759 13.863L5.157 13.123L5.625 12.463L6.155 11.887L6.741 11.404L7.375 11.017L8.051 10.734L8.762 10.559L9.5 10.5L10.238 10.559L10.949 10.734L11.625 11.017L12.259 11.404L12.845 11.887L13.375 12.463L13.843 13.123L14.241 13.863L14.562 14.677L14.801 15.558L14.949 16.501L15 17.5V18.5H4Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
  </g>
  <path d="M8.5 18.5H4V17.5L4.051 16.501L4.199 15.558L4.438 14.677L4.759 13.863L5.157 13.123L5.625 12.463L6.155 11.887L6.741 11.404L7.375 11.017L8.051 10.734L8.5 10.624" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>

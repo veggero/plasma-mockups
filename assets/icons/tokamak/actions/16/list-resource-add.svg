@@ -2,7 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M5.232 4.521C5.027 3.778 5.391 2.997 6.103 2.657C6.814 2.316 7.674 2.511 8.157 3.122C8.64 3.732 8.611 4.589 8.088 5.167C7.647 5.655 6.959 5.831 6.335 5.639C6.14 5.579 5.873 5.604 5.73 5.747C4.132 7.345 3.647 9.336 3.5 11.094C3.462 11.548 3.762 12.087 4.194 12.268C5.064 12.533 6.064 12.575 7.064 12.407" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.5 7.5L8.5 9.076L8.092 9.5L6.5 9.5L6.5 10.5L8.092 10.5L8.5 10.65L8.5 12.5L9.5 12.5L9.5 10.65C9.5 10.438 9.88 10.5 10.095 10.5L11.5 10.5L11.5 9.5L10.095 9.5C9.88 9.5 9.5 9.289 9.5 9.076L9.5 7.5L8.48 7.5Z" class="ColorScheme-Highlight" fill="currentColor" fill-opacity=".25734"/>
- <path d="M11.622 9.5L10.434 9.5L10.5 9.569L10.5 7.848C10.5 7.656 10.098 7.5 9.905 7.5L9.101 7.5C8.908 7.5 8.5 7.656 8.5 7.848L8.5 9.569L8.569 9.5L6.848 9.5C6.656 9.5 6.5 9.908 6.5 10.101L6.5 10.9C6.5 11.092 6.656 11.5 6.848 11.5L8.569 11.5L8.5 11.433L8.5 13.152C8.5 13.344 8.908 13.5 9.101 13.5L9.898 13.5C10.091 13.5 10.5 13.344 10.5 13.152L10.5 11.509L10.507 11.5L12.152 11.5C12.344 11.5 12.5 11.098 12.5 10.906L12.5 10.597C12.5 10.12 12.113 9.5 11.636 9.5L10.74 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4 5A2.5 2.5 0 1 0 9 5A2.5 2.5 0 1 0 4 5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M2.5 13.5V12.5A3 3 0 0 1 5.5 9.5H7.5V13.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M4 5A2.5 2.5 0 1 0 9 5A2.5 2.5 0 1 0 4 5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M2.5 13.5V12.5A3 3 0 0 1 5.5 9.5H7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.5 8.5V14.5M8.5 11.5H14.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

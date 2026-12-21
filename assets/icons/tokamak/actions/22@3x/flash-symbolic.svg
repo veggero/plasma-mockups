@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M4.312 15.5L3.5 15.5L3.5 5.1C3.5 4.216 4.228 3.5 5.125 3.5L14.875 3.5C15.772 3.5 16.5 4.216 16.5 5.1" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
- <path d="M11.187 18.5L6.719 18.5C6.046 18.5 5.5 17.963 5.5 17.3L5.5 7.7C5.5 7.037 6.046 6.5 6.719 6.5L16.469 6.5C17.591 6.5 18.5 7.395 18.5 8.5L18.5 17.3C18.5 17.963 17.954 18.5 17.281 18.5L13.625 18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.967 10.5L10.191 10.558L13.302 12.205L13.302 12.793L10.191 14.44C9.896 14.597 9.5 14.429 9.5 14.147L9.5 10.852L9.734 10.541L9.967 10.5" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M10.271 9L9.715 9.15C9.311 9.354 9.001 9.844 9 10.277L9 13.935C9 14.874 10.277 15.521 11.102 15L14 13.171C14.737 12.705 14.737 11.506 14 11.041L11.102 9.212C10.877 9.07 10.541 8.984 10.271 9ZM10.284 10L10.42 10.045L13 11.794L13 12.251L10.42 14L10 13.771L10 10.274L10.143 10.032L10.284 10Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M3.5 13.5L3.5 5C3.5 4.172 4.172 3.5 5 3.5L14.5 3.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M8 6.5L17 6.5C17.828 6.5 18.5 7.172 18.5 8L18.5 16C18.5 16.828 17.828 17.5 17 17.5L8 17.5C7.172 17.5 6.5 16.828 6.5 16L6.5 8C6.5 7.172 7.172 6.5 8 6.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M8 6.5L17 6.5C17.828 6.5 18.5 7.172 18.5 8L18.5 16C18.5 16.828 17.828 17.5 17 17.5L8 17.5C7.172 17.5 6.5 16.828 6.5 16L6.5 8C6.5 7.172 7.172 6.5 8 6.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 9L15 12L10.5 15Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M10.5 9L15 12L10.5 15Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

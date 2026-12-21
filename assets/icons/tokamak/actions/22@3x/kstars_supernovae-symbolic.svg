@@ -4,5 +4,5 @@
  </defs>
  <path d="M11 5.5Q12.21 9.79 16.5 11Q12.21 12.21 11 16.5Q9.79 12.21 5.5 11Q9.79 9.79 11 5.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
  <path d="M11 5.5Q12.21 9.79 16.5 11Q12.21 12.21 11 16.5Q9.79 12.21 5.5 11Q9.79 9.79 11 5.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M4.5 4.5L6.5 6.5M17.5 4.5L15.5 6.5M4.5 17.5L6.5 15.5M17.5 17.5L15.5 15.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.5 3.5L5.5 5.5M18.5 3.5L16.5 5.5M3.5 18.5L5.5 16.5M18.5 18.5L16.5 16.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

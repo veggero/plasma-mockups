@@ -3,9 +3,7 @@
   <style id="current-color-scheme" type="text/css">.ColorScheme-Background { color:#eff0f1; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
  <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Background" d="M.5 4A3.5 3.5 0 0 1 7.5 4A3.5 3.5 0 0 1 .5 4Z" fill="currentColor"/>
-  <path class="ColorScheme-Highlight" d="M.5 4A3.5 3.5 0 0 1 7.5 4A3.5 3.5 0 0 1 .5 4Z" fill="currentColor" fill-opacity=".3"/>
-  <path class="ColorScheme-Highlight" d="M.5 4A3.5 3.5 0 0 1 7.5 4A3.5 3.5 0 0 1 .5 4Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Highlight" d="M4 2L4 5.5M2.4 4L4 5.5L5.6 4" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Highlight" d="M0 4A4 4 0 0 1 8 4A4 4 0 0 1 0 4Z" fill="currentColor"/>
+  <path class="ColorScheme-Background" d="M6.5 4A2.5 2.5 0 1 1 4 1.5M3 2.5L4 1.5L3 .5" fill="none" stroke="currentColor"/>
  </g>
 </svg>

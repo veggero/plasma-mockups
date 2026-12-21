@@ -2,9 +2,12 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M3.5 11.5C4.523 11.5 5.205 7.784 6.5 6.5M7.5 6.5C8.375 7.375 8.812 9.062 9.625 10.25M11.5 11.5C12.312 12.687 12.75 14.375 13.625 15.25M15.5 15.5C16.795 14.216 17.477 10.5 18.5 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M7.375 5.437C7.375 5.955 6.955 6.375 6.437 6.375C5.92 6.375 5.5 5.955 5.5 5.437C5.5 4.92 5.92 4.5 6.437 4.5C6.955 4.5 7.375 4.92 7.375 5.437Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M11.375 10.437C11.375 10.955 10.955 11.375 10.437 11.375C9.92 11.375 9.5 10.955 9.5 10.437C9.5 9.92 9.92 9.5 10.437 9.5C10.955 9.5 11.375 9.92 11.375 10.437Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M15.375 15.437C15.375 15.955 14.955 16.375 14.437 16.375C13.92 16.375 13.5 15.955 13.5 15.437C13.5 14.92 13.92 14.5 14.437 14.5C14.955 14.5 15.375 14.92 15.375 15.437Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M6.5 8.5L6.5 17.5M10.5 13.5L10.5 17.5M14.5 18.125L14.5 17.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" opacity="0.4"/>
+ <path d="M3.5 8.5C5 4 7 4 8.5 8C10 12 12 16 14 16C16 16 17 13 18.5 11" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+ <path d="M5.5 18.5L5.5 7M9.5 18.5L9.5 11M13.5 18.5L13.5 16" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M4.3 5.5A1.2 1.2 0 1 0 6.7 5.5A1.2 1.2 0 1 0 4.3 5.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M4.3 5.5A1.2 1.2 0 1 0 6.7 5.5A1.2 1.2 0 1 0 4.3 5.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M8.3 10.5A1.2 1.2 0 1 0 10.7 10.5A1.2 1.2 0 1 0 8.3 10.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M8.3 10.5A1.2 1.2 0 1 0 10.7 10.5A1.2 1.2 0 1 0 8.3 10.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M12.3 15.5A1.2 1.2 0 1 0 14.7 15.5A1.2 1.2 0 1 0 12.3 15.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
+ <path d="M12.3 15.5A1.2 1.2 0 1 0 14.7 15.5A1.2 1.2 0 1 0 12.3 15.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

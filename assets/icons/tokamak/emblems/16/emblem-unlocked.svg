@@ -1,12 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Background { color:#eff0f1; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Background { color:#eff0f1; } .ColorScheme-NeutralText { color:#f67400; }</style>
  </defs>
  <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Background" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="currentColor" fill-opacity=".15"/>
-  <path class="ColorScheme-Text" d="M1.5 8A6.5 6.5 0 0 1 14.5 8A6.5 6.5 0 0 1 1.5 8Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M7.75 8V6.2A1.8 1.8 0 0 1 10.95 6.2" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M5.35 8H10.65A.5 .5 0 0 1 11.15 8.5V11.1A.5 .5 0 0 1 10.65 11.6H5.35A.5 .5 0 0 1 4.85 11.1V8.5A.5 .5 0 0 1 5.35 8Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-Background" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="currentColor" fill-opacity=".25"/>
+  <path class="ColorScheme-NeutralText" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M10.5 8.5V6A2 2 0 0 0 6.5 6V6.5" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M6 8.5H11A.5 .5 0 0 1 11.5 9V12A.5 .5 0 0 1 11 12.5H6A.5 .5 0 0 1 5.5 12V9A.5 .5 0 0 1 6 8.5Z" fill="currentColor" fill-opacity=".25"/>
+  <path class="ColorScheme-NeutralText" d="M6 8.5H11A.5 .5 0 0 1 11.5 9V12A.5 .5 0 0 1 11 12.5H6A.5 .5 0 0 1 5.5 12V9A.5 .5 0 0 1 6 8.5Z" fill="none" stroke="currentColor"/>
+  <path class="ColorScheme-NeutralText" d="M8.5 10.5V10.5" fill="none" stroke="currentColor"/>
  </g>
 </svg>

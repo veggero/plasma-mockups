@@ -2,7 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M10.071 11.248C11.158 10.754 13.5 10.572 13.5 12.317C13.486 12.985 12.974 13.515 12.356 13.5L4.141 13.5C3.235 13.5 2.5 12.706 2.5 11.726L2.5 10.5M2.5 6.496L2.5 4.027C2.5 3.184 3.238 2.5 4.149 2.5L11.8 2.5C12.739 2.5 13.5 3.205 13.5 4.067L13.5 6.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5.638 6.289C4.763 6.808 4.02 7.563 3.5 8.5C4.53 10.356 6.437 11.5 8.501 11.5C10.564 11.5 12.47 10.356 13.5 8.5C12.47 6.644 10.564 5.501 8.501 5.5C7.438 5.5 6.576 6.394 6.576 7.497C6.576 8.6 7.438 9.494 8.5 9.494C9.563 9.494 10.425 8.6 10.425 7.497" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
- <path d="M8.582 6C7.783 5.999 7.001 6.806 7 7.613C6.999 8.421 7.801 9.229 8.601 9.228C9.399 9.228 10.199 8.42 10.199 7.613C10.198 7.291 9.807 7.056 9.612 6.801L9.702 7.136C9.701 7.577 9.5 7.783 9.063 7.783C8.626 7.783 8.425 7.578 8.425 7.136C8.424 6.694 8.625 6.488 9.063 6.488L9.584 6.343C9.33 6.142 8.904 6 8.582 6L8.582 6Z" class="ColorScheme-Text" fill="currentColor" stroke-linejoin="round"/>
+ <path d="M4.5 2.5H13.5L11.5 4.5H2.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M4.5 2.5H13.5L11.5 4.5H2.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 6.5H13.5L11.5 8.5H2.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M4.5 6.5H13.5L11.5 8.5H2.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 10.5H13.5L11.5 12.5H2.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M4.5 10.5H13.5L11.5 12.5H2.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

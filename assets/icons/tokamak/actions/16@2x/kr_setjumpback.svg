@@ -5,5 +5,5 @@
  <path d="M2.5 4L5 2.5L7.5 4L5 5.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
  <path d="M5 5.5L7.5 4V7L5 8.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
  <path d="M2.5 4L5 2.5L7.5 4L5 5.5ZM2.5 4V7L5 8.5L7.5 7V4M5 5.5V8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M10.5 6.5A3.5 3.5 0 0 1 10.5 13.5H6.5M7.914 12.086L6.5 13.5L7.914 14.914" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 7.5A2.5 2.5 0 0 1 10.5 12.5H6.5M7.914 11.086L6.5 12.5L7.914 13.914" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
