@@ -412,7 +412,7 @@ function tokamakSurfaces() {
     for (const items of groups.values()) {
       const g = items[0].parentElement;
       const ir = items.map(rel), gr = { t: Math.min(...ir.map(r => r.t)), b: Math.max(...ir.map(r => r.b)) };
-      const sel = { ons: items.filter(i => i.classList.contains("tk-sel-on")) };
+      const sel = { items, ons: items.filter(i => i.classList.contains("tk-sel-on")) };
       if (gr.b <= top + 2) Object.assign(sel, { side: "down", edge: top });
       else if (gr.t >= bot - 2) Object.assign(sel, { side: "up", edge: bot });
       else {
@@ -446,6 +446,8 @@ function tokamakSurfaces() {
       if (!filled(i - 1, j) && x0 > 0) line += `M${x0} ${y0}V${y1}`;
       if (!filled(i + 1, j) && x1 < W) line += `M${x1} ${y0}V${y1}`;
     }
+    // every item of a selector keeps where its notch would reach, so its hover takes the same shape (tokamakGlaze)
+    for (const sel of sels) for (const it of sel.items) it._tkNotch = sel.side ? { side: sel.side, edge: sel.edge, surf } : null;
     // ---- notches: the current item, cut from A, from its far end to the edge it reaches into
     let nfill = "", nline = "";
     const K = .5523, n2 = v => Math.round(v * 100) / 100;
@@ -647,6 +649,21 @@ function tokamakGlaze() {
     }
     return shape;
   };
+  // a selector's item: the shape its tab would have, 3px past it, from the edge it reaches into to its far end,
+  // rounded there (tokamakSurfaces' notches)
+  const notchShape = el => {
+    const n = el._tkNotch;
+    if (!n || !el.matches(".tk-sel")) return null;
+    const r = el.getBoundingClientRect(), s = n.surf.getBoundingClientRect(), O = 3, C = "8px";
+    if (n.side === "down" || n.side === "up") {
+      const A = s.top + n.edge, F = n.side === "down" ? Math.max(s.top, r.top - O) : Math.min(s.bottom, r.bottom + O);
+      const t = Math.min(A, F), b = Math.max(A, F);
+      return { dx: -O, dy: t - r.top, w: r.width + 2 * O, h: b - t, radius: n.side === "down" ? `${C} ${C} 0 0` : `0 0 ${C} ${C}` };
+    }
+    const A = s.left + n.edge, F = n.side === "right" ? Math.max(s.left, r.left - O) : Math.min(s.right, r.right + O);
+    const l = Math.min(A, F), rr = Math.max(A, F);
+    return { dx: l - r.left, dy: -O, w: rr - l, h: r.height + 2 * O, radius: n.side === "right" ? `${C} 0 0 ${C}` : `0 ${C} ${C} 0` };
+  };
   // a slider's knob: a halo around it, never a wash over it
   const knobShape = el => {
     if (!el.matches(".k-slider > .handle")) return null;
@@ -654,7 +671,7 @@ function tokamakGlaze() {
     return { dx: -H, dy: -H, w: r.width + 2 * H, h: r.height + 2 * H, radius: "50%", hole: { x: r.width / 2 + H, y: r.height / 2 + H, r: r.width / 2 } };
   };
   const shapeOf = el => {
-    const part = partShape(el) || knobShape(el);
+    const part = partShape(el) || knobShape(el) || notchShape(el);
     if (part) return part;
     html.classList.add("tk-measuring");
     const pseudo = ["::before", "::after"], had = el.classList.contains("hover");
