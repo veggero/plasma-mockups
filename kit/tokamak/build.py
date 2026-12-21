@@ -133,13 +133,28 @@ def main():
             lines.append(f"  --wm-{kebab(k)}: rgb({v});")
         m = MATERIALS[scheme]
         lines += [f"  --tk-hue: {round(m['hue'])};", f"  --tk-a: rgb({c(m['a'])});", f"  --tk-a-alt: rgb({c(m['a_alt'])});",
-                  f"  --tk-well: rgb({c(m['well'])});", f"  --tk-b-rgb: {' '.join(map(str, m['b']))};",
+                  f"  --tk-well: {well_glaze(c(m['a']), c(m['well']))};", f"  --tk-well-solid: rgb({c(m['well'])});",
+                  f"  --tk-b-rgb: {' '.join(map(str, m['b']))};",
                   # the accent fill's gradient is barely there: one point of lightness top to bottom
                   f"  --tk-accent-hi: hsl({round(m['hue'])} 77% {57.5 if scheme == 'light' else 60}%);",
                   f"  --tk-accent-lo: hsl({round(m['hue'])} 76% {56.5 if scheme == 'light' else 59}%);"]
         css.append(sel + " {\n" + "\n".join(lines) + "\n}")
     (HERE / "scheme.css").write_text("\n".join(css) + "\n")
     print("wrote", HERE / "scheme.css")
+
+
+# A-well as a tint rather than a colour: over A it lands exactly on the solid well, over B (the frost) it reads as a
+# recess in the glass instead of a pale patch. Chrome blends in 8 bits with its own rounding, so for the palettes in
+# use the ink was measured in Chrome (every ink over A at each alpha, read back); other palettes get the closest ink.
+MEASURED_GLAZE = {("246,248,251", "234,240,246"): ((102, 153, 191), 20), ("28,25,35", "21,20,27"): ((1, 8, 4), 64)}
+def well_glaze(a, well):
+    if (a, well) in MEASURED_GLAZE:
+        ink, k = MEASURED_GLAZE[(a, well)]
+    else:
+        A, W = [list(map(int, v.split(","))) for v in (a, well)]
+        k = 20 if sum(W) < sum(A) and sum(A) > 382 else 64
+        ink = [max(0, min(255, round(x - (x - w) * 255 / k))) for x, w in zip(A, W)]
+    return f"rgb({' '.join(map(str, ink))} / {k / 255:.4f})"
 
 
 if __name__ == "__main__":

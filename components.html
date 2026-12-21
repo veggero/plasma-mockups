@@ -16,12 +16,16 @@
     document.documentElement.dataset.theme = p.get("scheme") === "dark" ? "dark" : "light";
   })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1797854988">
-<script type="module" src="kit/plasma.js?v=1797854988"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1797855468">
+<script type="module" src="kit/plasma.js?v=1797855468"></script>
 <style>
   /* Tokamak: a demo that is a small surface (tab bars) has the window's B frame; kit.js paints its A body */
   html[data-style="tokamak"] .g-demo[data-tk-surface] { background: var(--tk-b); backdrop-filter: var(--tk-b-filter); position: relative; }
   html[data-style="tokamak"] .g-demo[data-tk-surface] > :is(.k-tabbar, .k-qtabbar) { width: 100% !important; box-sizing: border-box; padding: 8px 12px 0; }
+  /* Tokamak's panel cells are roomier: on a demo screen narrower than its applets, the tray hides its first
+     icon in the expander (as Plasma's tray does), so the panel keeps its insets */
+  html[data-style="tokamak"] .g-demo p-screen { container: tk-demo-screen / inline-size; }
+  @container tk-demo-screen (max-width: 620px) { html[data-style="tokamak"] .p-panel:is(.bottom, .top) .p-tray .item:first-child { display: none; } }
   /* Page chrome (same look as the mockups gallery). Kit variables (--bg, --fg, --hl…) are left to the kit. */
   :root { --g-bg: #eff0f1; --g-fg: #232629; --g-dim: #707d8a; --g-card: #fff; --g-line: #d1d3d5; --g-hl: #3daee9; color-scheme: light; }
   :root[data-theme="dark"] { --g-bg: #141618; --g-fg: #fcfcfc; --g-dim: #a1a9b1; --g-card: #202326; --g-line: #3a3e42; color-scheme: dark; }

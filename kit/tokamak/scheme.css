@@ -106,7 +106,8 @@
   --tk-hue: 213;
   --tk-a: rgb(246,248,251);
   --tk-a-alt: rgb(240,244,249);
-  --tk-well: rgb(234,240,246);
+  --tk-well: rgb(102 153 191 / 0.0784);
+  --tk-well-solid: rgb(234,240,246);
   --tk-b-rgb: 242 246 250;
   --tk-accent-hi: hsl(213 77% 57.5%);
   --tk-accent-lo: hsl(213 76% 56.5%);
@@ -218,7 +219,8 @@
   --tk-hue: 256;
   --tk-a: rgb(28,25,35);
   --tk-a-alt: rgb(31,28,39);
-  --tk-well: rgb(21,20,27);
+  --tk-well: rgb(1 8 4 / 0.2510);
+  --tk-well-solid: rgb(21,20,27);
   --tk-b-rgb: 33 28 45;
   --tk-accent-hi: hsl(256 77% 60%);
   --tk-accent-lo: hsl(256 76% 59%);

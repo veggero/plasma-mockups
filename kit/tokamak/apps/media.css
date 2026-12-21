@@ -48,9 +48,9 @@
    arrow is a small frost button */
 [data-style="tokamak"] .dsc .apphdr {
   margin: 16px 20px 0; padding: 18px 20px; border: 1px solid var(--tk-well-border); border-radius: var(--tk-r-card);
-  background: color-mix(in srgb, var(--tk-well), var(--dominant) 9%); box-shadow: var(--tk-well-shadow);
+  background: color-mix(in srgb, var(--tk-well-solid), var(--dominant) 9%); box-shadow: var(--tk-well-shadow);
 }
-[data-style="tokamak"][data-scheme="dark"] .dsc .apphdr { background: color-mix(in srgb, var(--tk-well), var(--dominant) 6%); }
+[data-style="tokamak"][data-scheme="dark"] .dsc .apphdr { background: color-mix(in srgb, var(--tk-well-solid), var(--dominant) 6%); }
 [data-style="tokamak"] .dsc .apphdr .col { display: flex; flex-direction: column; gap: 4px; }
 [data-style="tokamak"] .dsc .apphdr .appname { font-size: 20px; font-weight: 650; line-height: 26px; }
 [data-style="tokamak"] .dsc .apphdr .author { color: var(--tk-a-muted); }
@@ -264,7 +264,7 @@
 [data-style="tokamak"] .mkcal .labels span { font-size: 12px; font-weight: 600; color: var(--tk-a-muted); line-height: 32px; padding: 0 12px; }
 [data-style="tokamak"] .mkcal .grid { background: var(--tk-divider); padding-top: 1px; }
 [data-style="tokamak"] .mkcal .day { background: var(--tk-a); }
-[data-style="tokamak"] .mkcal .day.other { background: color-mix(in srgb, var(--tk-a), var(--tk-well) 70%); }
+[data-style="tokamak"] .mkcal .day.other { background: color-mix(in srgb, var(--tk-a), var(--tk-well-solid) 70%); }
 [data-style="tokamak"] .mkcal .day.today { background: color-mix(in srgb, var(--tk-a), var(--tk-accent) 9%); }
 [data-style="tokamak"] .mkcal .day.holiday { background: color-mix(in srgb, var(--tk-a), var(--window-foreground-negative) 9%); }
 [data-style="tokamak"] .mkcal .num { align-items: center; padding: 5px 6px 0; gap: 4px; }
@@ -324,7 +324,7 @@
    ============================================================================================================ */
 [data-style="tokamak"] .kdenlive {
   --kd-lane: var(--tk-a);
-  --kd-head: color-mix(in srgb, var(--tk-a), var(--tk-well) 60%);
+  --kd-head: color-mix(in srgb, var(--tk-a), var(--tk-well-solid) 60%);
   --kd-active: color-mix(in srgb, var(--tk-a), var(--tk-accent) 8%);
   --kd-trackline: var(--tk-divider);
 }

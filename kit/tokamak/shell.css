@@ -9,7 +9,8 @@
  * One grid for every popup: boxes that react or hold input (tool buttons, fields, list rows) sit 6px in from
  * the popup's edge (--tk-pop-in), and what reads as content (titles, section labels, row icons and text,
  * switches) starts 14px in (--tk-pop-text). Headings and footers are 30px rows with 6px of frost around them;
- * a cut tab in one hangs from the divider, ends 6px before the popup's edge, and the row's centre line is its centre.
+ * a cut tab in one hangs from the divider, ends 6px before the popup's edge, and its content sits in the middle of
+ * that shape (equal room on all sides): the row's centre line is the tab's centre.
  */
 
 /* ===== B: popups and every other volatile surface ============================================================ */
@@ -55,7 +56,6 @@
 [data-style="tokamak"] .p-panel:is(.left, .right) :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop)::before { inset: 1px 6px; }
 [data-style="tokamak"] .p-panel .p-tray .item::before { inset: 8px 0; border-radius: 8px; }
 [data-style="tokamak"] .p-panel:is(.left, .right) .p-tray .item::before { inset: 0 8px; }
-[data-style="tokamak"] .p-panel .p-clock::before { inset: 5px 0; }
 /* one rhythm along the panel: the end cells 6px from the panel's ends (as from its long edges), 6px between
    applets and between tasks, 2px between tray icons */
 [data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets { padding: 0 5px; }
@@ -75,11 +75,15 @@
 [data-style="tokamak"] .p-panel:is(.bottom, .top) .p-showdesktop { margin-left: 4px; }
 [data-style="tokamak"] .p-panel:is(.left, .right) .p-showdesktop { margin-top: 4px; }
 /* the cells hold their icons with room on every side: app icons 28px in the 34px cells, tray icons 22px in 30px
-   squares (the expander as wide as the rest), the clock's two lines centred with 10px either side */
+   squares (the expander as wide as the rest), the clock's two lines centred with 12px either side */
 [data-style="tokamak"] .p-panel :is(.p-kickoff, .p-task) > k-icon[size="32"] { transform: scale(.875); }
 [data-style="tokamak"] .p-panel:is(.bottom, .top) .p-tray .item.arrow { width: calc(var(--tray-icon) + 8px); }
 [data-style="tokamak"] .p-panel:is(.left, .right) .p-tray .item.arrow { height: calc(var(--tray-icon) + 8px); }
-[data-style="tokamak"] .p-panel:is(.bottom, .top) .p-clock { padding: 0 10px; }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) .p-clock { padding: 0 12px; }
+/* the two lines a size smaller than Breeze's, so they keep 6px of the cell above and below */
+[data-style="tokamak"] .p-panel:is(.bottom, .top) .p-clock:not(.oneline) .time { font-size: calc(var(--thickness) * .33); }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) .p-clock:not(.oneline) .date { font-size: calc(var(--thickness) * .24); margin-top: -2px; }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) .p-clock:not(.oneline) { padding-top: 1px; }
 /* the expanded applet is set: no edge line, the accent fill instead */
 [data-style="tokamak"] :is(.p-applet.expanded, .p-tray .item.expanded)::after { content: none; }
 [data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded { color: #fff; --fg: #fff; --icon-fg: #fff; }
@@ -227,16 +231,16 @@
 [data-style="tokamak"] .kickoff .body.searching .list { padding-left: var(--tk-pop-in); }
 [data-style="tokamak"] .kickoff .list .p-scrollbar { top: 6px; bottom: 6px; }
 /* footer: the Applications / Places selector on the frost, then the power actions, spread evenly. Every item
-   (tab or button) has 14px of padding either side and no margin, so the first box and the last box are both
-   12px in, the first and last contents both 26px in, and the gaps between boxes and between contents are all
-   equal. One centre line through every icon and label, in the middle of the footer's height; the current tab
-   hangs from the divider and ends 6px above the popup's bottom edge. */
+   (tab or button) has no margin, so the first box and the last box are both 12px in and the gaps between boxes
+   are all equal. Buttons have 14px of padding either side; a tab 12px | 15px, which evens out the room its icon
+   leaves (the glyph is 3px inside the icon box), so its icon and label sit in the middle of the tab's shape. The current tab hangs from the divider and ends 6px above the
+   popup's bottom edge; every icon and label is on that tab's centre line. */
 [data-style="tokamak"] .kickoff .footer { background: transparent; border-top: 0; padding: 0 12px; height: 44px; justify-content: space-between; align-items: flex-start; }
 [data-style="tokamak"] .kickoff .footer :is(.tabs, .power) { display: contents; }
-[data-style="tokamak"] .kickoff .footer .p-tab { padding: 0 14px; }
+[data-style="tokamak"] .kickoff .footer .p-tab { padding: 0 15px 0 12px; }
 [data-style="tokamak"] .kickoff .footer .p-tab > * { top: 0; }
-[data-style="tokamak"] .kickoff .footer .tk-sel { align-self: stretch; margin: 9px 0; }
-[data-style="tokamak"] .kickoff .footer .p-toolbutton { height: 30px; margin: 7px 0 0; padding: 0 14px; }
+[data-style="tokamak"] .kickoff .footer .tk-sel { align-self: stretch; margin: 3px 0 9px; }
+[data-style="tokamak"] .kickoff .footer .p-toolbutton { height: 30px; margin: 4px 0 0; padding: 0 14px; }
 
 /* ===== System tray: one heading (back, title or tabs, actions; a tool row under it), bodies on the same grid ==== */
 [data-style="tokamak"] .p-heading.tray { padding: var(--tk-pop-in); gap: var(--tk-pop-in); }
@@ -255,10 +259,10 @@
 [data-style="tokamak"] .tray-popup.page-network .row2 .p-textfield { margin-left: 2px; }
 [data-style="tokamak"] .tray-popup.page-notifications .p-heading .row2 { min-height: 30px; }
 /* the volume heading holds its Devices | Applications selector: the current tab hangs from the divider and ends
-   9px below the popup's top; the back and tool buttons sit on the heading's centre line */
-[data-style="tokamak"] .tray-popup.page-volume .p-heading.tray { padding: 7px var(--tk-pop-in); }   /* the buttons on the heading's centre line */
-[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs { gap: 4px; align-self: stretch; margin: 2px 4px -8px 0; padding-top: 0; }
-[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs .p-tab { padding: 0 12px 8px; }   /* labels on the buttons' centre line too */
+   6px below the popup's top; its label is in the middle of it, and the back and tool buttons on the same line */
+[data-style="tokamak"] .tray-popup.page-volume .p-heading.tray { padding: 10px var(--tk-pop-in) 4px; }
+[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs { gap: 4px; align-self: stretch; margin: -1px 4px -5px 0; padding-top: 0; }
+[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs .p-tab { padding: 0 12px 4px; }
 [data-style="tokamak"] .tray-popup .body { padding: var(--tk-pop-in); }
 [data-style="tokamak"] .tray-popup .dim { color: var(--tk-a-muted); opacity: 1; }
 
