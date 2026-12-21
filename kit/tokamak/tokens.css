@@ -52,7 +52,7 @@
   --tk-b: rgb(var(--tk-b-rgb) / .88);
   --tk-b-strong: rgb(var(--tk-b-rgb) / .94);
   --tk-b-border: rgb(255 255 255 / .11);
-  --tk-b-rim: rgb(255 255 255 / .14);
+  --tk-b-rim: transparent;   /* (a top light here would read as a 2px top border next to the 1px outline) */
   --tk-ink: 255 255 255;
   --tk-divider: rgb(255 255 255 / .16);
   --tk-subtle: rgb(255 255 255 / .06);
@@ -78,7 +78,7 @@
 [data-style="tokamak"], [data-style="tokamak"] [data-scheme] {
   --tk-accent: var(--selection-background-normal);
   --tk-accent-fill: linear-gradient(180deg, var(--tk-accent-hi), var(--tk-accent-lo));
-  --tk-accent-set: 0 2px 8px hsl(var(--tk-hue) 70% 45% / .16), inset 0 1px 0 rgb(255 255 255 / .22), inset 0 0 0 1px rgb(255 255 255 / .12);
+  --tk-accent-set: 0 2px 8px hsl(var(--tk-hue) 70% 45% / .16), inset 0 0 0 1px rgb(255 255 255 / .12);
   --tk-focus-ring: 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .72), 0 0 10px hsl(var(--tk-hue) 82% 55% / .18);
   /* D glaze: where the pointer is. Static pages show a hovered thing with the pointer a little up and left of its middle. */
   --mx: 38%; --my: 35%;

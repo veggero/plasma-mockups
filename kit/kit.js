@@ -475,9 +475,14 @@ function tokamakSurfaces() {
     }
     // the notches are a path of their own: a notch pointing up winds against the body's cells, and in one path
     // their 2px overlap would cancel out into a gap
-    const svg = (l, ...fs) => `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`
-      + `<path d="${l}" fill="none" style="stroke: var(--tk-divider)" stroke-width="2"/>`
-      + fs.filter(Boolean).map(f => `<path d="${f}" style="fill: var(--tk-a)"/>`).join("") + `</svg>`;
+    // the divider is A's own edge, 1px inside it (a 2px stroke clipped to A): a separator over the opaque A, not a
+    // translucent line over the frost, where it would take the wallpaper's colours like a shadow
+    const svg = (l, ...fs) => {
+      const id = `tk-a-${++uid}`, paths = fs.filter(Boolean).map(f => `<path d="${f}"/>`).join("");
+      return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><clipPath id="${id}">${paths}</clipPath>`
+        + `<g style="fill: var(--tk-a)">${paths}</g>`
+        + `<path d="${l}" fill="none" style="stroke: var(--tk-divider)" stroke-width="2" clip-path="url(#${id})"/></svg>`;
+    };
     const layer = document.createElement("div");
     layer.className = "tk-layer";
     // A surface whose header or footer is an opaque bar over its content (Plasma Studio's footer covers the last
@@ -608,7 +613,9 @@ function tokamakGlaze() {
     if (g) return g;
     g = document.createElement("div");
     const cs = getComputedStyle(el);
-    g.className = "tk-glaze" + (el.matches(SET) ? " set" : el.matches(ACCENT) ? "" : " neutral") + (framed(el) ? " norim" : "");
+    // no rim inside a card (it is the outline already) or where the stylesheet says so (--tk-glaze-rim: none)
+    const norim = framed(el) || cs.getPropertyValue("--tk-glaze-rim").trim() === "none";
+    g.className = "tk-glaze" + (el.matches(SET) ? " set" : el.matches(ACCENT) ? "" : " neutral") + (norim ? " norim" : "");
     g.shape = shapeOf(el);
     g.style.borderRadius = g.shape.radius;
     const o = g.shape.hole;
@@ -684,10 +691,13 @@ function tokamakGlaze() {
     if (!had) el.classList.remove("hover");
     html.classList.remove("tk-measuring");
     shape ??= { radius: getComputedStyle(el).borderRadius };
-    if (!(parseFloat(shape.radius) >= 1)) shape.radius = "var(--tk-r-item, 8px)";
+    // a thing that paints its hover in a box of its own keeps that box's corners (square in the panel); one
+    // without (the element itself, unrounded) gets an item's
+    if (!shape.w && !(parseFloat(shape.radius) >= 1)) shape.radius = "var(--tk-r-item, 8px)";
     return shape;
   };
   window.tkShapeOf = shapeOf;   // for the shape checks (tools)
+  window.tkItems = () => items;
 
   // inside something that already draws an outline close around it (a form card, a framed list), no second rim
   const framed = el => {
@@ -731,7 +741,9 @@ function tokamakGlaze() {
       const r = el.getBoundingClientRect();
       if (!r.width || !r.height || r.width * r.height > 250000) { if (lit.has(el)) unlight(el); continue; }
       const cx = Math.max(r.left, Math.min(x, r.right)), cy = Math.max(r.top, Math.min(y, r.bottom));
-      const d = el === hot ? 0 : Math.hypot(x - cx, y - cy);
+      // what holds the hovered thing (a row around its button) only glows as if the pointer were at its edge:
+      // two full hovers on top of each other read as one dark block
+      const d = el === hot ? 0 : hot && el.contains(hot) ? .001 : Math.hypot(x - cx, y - cy);
       // only what can be seen there: not under a menu, not scrolled out of its view
       const seen = el === hot || (d < R && el.contains(document.elementFromPoint(Math.max(r.left + 1, Math.min(cx, r.right - 1)), Math.max(r.top + 1, Math.min(cy, r.bottom - 1)))));
       if (d >= R || !seen) { if (lit.has(el)) unlight(el); continue; }
@@ -739,7 +751,7 @@ function tokamakGlaze() {
       const b = sh.w ? { l: r.left + sh.dx, t: r.top + sh.dy, w: sh.w, h: sh.h } : { l: r.left, t: r.top, w: r.width, h: r.height };
       Object.assign(g.style, { left: b.l - lr.left + "px", top: b.t - lr.top + "px", width: b.w + "px", height: b.h + "px" });
       // the thing under the pointer: its rim takes the place of its rest outline (two 1px lines never quite coincide)
-      el.classList.toggle("tk-hot", d === 0 && !g.classList.contains("norim"));
+      el.classList.toggle("tk-hot", d < .01 && !g.classList.contains("norim"));
       g.style.setProperty("--mx", (x - b.l).toFixed(1) + "px");
       g.style.setProperty("--my", (y - b.t).toFixed(1) + "px");
       g.style.setProperty("--prox-rim", d === 0 ? 1 : (p * .55).toFixed(3));

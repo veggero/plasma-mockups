@@ -48,14 +48,15 @@
 [data-style="tokamak"] .p-panel.editing .p-applet.edit-hover::after { content: none; }
 [data-style="tokamak"] .p-panel.editing .p-edit-config { margin-right: 0; }
 
-/* ---- Applet buttons: D. Each paints a rounded glaze cell 6px in from the panel's long edges -------------- */
+/* ---- Applet buttons: D without its rim (as in cards). Each paints a square cell across the panel's whole
+        thickness; hover, selection and press all in it ------------------------------------------------------- */
+[data-style="tokamak"] .p-panel { --tk-glaze-rim: none; }
 [data-style="tokamak"] .p-panel :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop) { position: relative; isolation: isolate; }
 [data-style="tokamak"] .p-panel :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop)::before {
-  content: ""; position: absolute; inset: 6px 1px; z-index: -1; border-radius: var(--tk-r); pointer-events: none;
+  content: ""; position: absolute; inset: 0 1px; z-index: -1; border-radius: 0; pointer-events: none;
 }
-[data-style="tokamak"] .p-panel:is(.left, .right) :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop)::before { inset: 1px 6px; }
-[data-style="tokamak"] .p-panel .p-tray .item::before { inset: 8px 0; border-radius: 8px; }
-[data-style="tokamak"] .p-panel:is(.left, .right) .p-tray .item::before { inset: 0 8px; }
+[data-style="tokamak"] .p-panel:is(.left, .right) :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop)::before { inset: 1px 0; }
+[data-style="tokamak"] .p-panel .p-tray .item::before { inset: 0; }
 /* one rhythm along the panel: the end cells 6px from the panel's ends (as from its long edges), 6px between
    applets and between tasks, 2px between tray icons */
 [data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets { padding: 0 5px; }
@@ -87,9 +88,9 @@
 /* the expanded applet is set: no edge line, the accent fill instead */
 [data-style="tokamak"] :is(.p-applet.expanded, .p-tray .item.expanded)::after { content: none; }
 [data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded { color: #fff; --fg: #fff; --icon-fg: #fff; }
-[data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded::before { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded::before { background: var(--tk-accent-fill); box-shadow: none; }
 [data-style="tokamak"] .p-tray .item.expanded > k-icon, [data-style="tokamak"] .p-task.hover > k-icon { filter: none; }
-[data-style="tokamak"] .p-tray.expanded .item.arrow::before { background: var(--tk-glaze-fill-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); }
+[data-style="tokamak"] .p-tray.expanded .item.arrow::before { background: var(--tk-glaze-fill-n); box-shadow: none; }
 [data-style="tokamak"] :is(.p-task, .p-kickoff, .p-tray .item, .p-clock, .p-showdesktop).hover::before { background: var(--tk-glaze-fill-n); box-shadow: none; }
 
 /* ---- Task manager: neutral glaze, a short accent dash on running windows; the active window is set ------- */
@@ -109,12 +110,10 @@
 [data-style="tokamak"] .p-task.active::after { content: none; }   /* the accent fill says it; no line under it */
 /* the active window is the selection: the accent fill, its label white */
 [data-style="tokamak"] .p-task.active { color: #fff; --fg: #fff; }
-[data-style="tokamak"] .p-task.active::before { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .p-task.active::before { background: var(--tk-accent-fill); box-shadow: none; }
 [data-style="tokamak"] .p-task.attention { --line: var(--window-foreground-neutral); }
-[data-style="tokamak"] .p-task.attention::before { background: color-mix(in srgb, var(--window-foreground-neutral) 16%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--window-foreground-neutral) 40%, transparent); }
-/* hover: the glaze with its rim, drawn as a ring on the same cell */
-[data-style="tokamak"] .p-task.hover::before { background: var(--tk-glaze-fill-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid), inset 0 1px 0 var(--tk-rim-hi); }
-[data-style="tokamak"] .p-task.active.hover::before { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%), var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .p-task.attention::before { background: color-mix(in srgb, var(--window-foreground-neutral) 16%, transparent); box-shadow: none; }
+[data-style="tokamak"] .p-task.active.hover::before { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%), var(--tk-accent-fill); box-shadow: none; }
 /* a group of windows: the dash splits in two */
 [data-style="tokamak"] .p-task.group::after { width: 16px; background: linear-gradient(90deg, var(--line) 0 42%, transparent 42% 58%, var(--line) 58%); }
 /* with labels: the dash sits under the icon */
