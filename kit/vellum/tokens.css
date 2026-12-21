@@ -1,0 +1,134 @@
+/* Vellum tokens: type, the paper/ink/highlighter materials, radii, shadows.
+ *
+ * The idea in one line: paper, ink and one highlighter.
+ *   paper        every surface. Surfaces are separated by tone (one step per layer), never by lines:
+ *                chrome (title bar, tool bar, side bar, panel) is the base sheet, content is a lighter
+ *                sheet laid on it, menus and popups one more step up with a shadow.
+ *   ink          text, icons and everything you act with: buttons, switches, sliders, progress, and the
+ *                keyboard focus ring. Ink is never colored.
+ *   highlighter  the one color, and it only ever means "this one": the selection, the current page,
+ *                the active task, today. Text on it stays ink.
+ */
+
+/* IBM Plex Sans + Plex Mono 2026 releases (github.com/IBM/plex, SIL OFL 1.1, assets/fonts/IBMPlex-LICENSE.txt) */
+@font-face { font-family: "IBM Plex Sans"; src: url(../../assets/fonts/IBMPlexSans-Light.woff2) format("woff2"); font-weight: 300; }
+@font-face { font-family: "IBM Plex Sans"; src: url(../../assets/fonts/IBMPlexSans-Regular.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: "IBM Plex Sans"; src: url(../../assets/fonts/IBMPlexSans-Italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "IBM Plex Sans"; src: url(../../assets/fonts/IBMPlexSans-Medium.woff2) format("woff2"); font-weight: 500; }
+@font-face { font-family: "IBM Plex Sans"; src: url(../../assets/fonts/IBMPlexSans-SemiBold.woff2) format("woff2"); font-weight: 600; }
+@font-face { font-family: "IBM Plex Sans"; src: url(../../assets/fonts/IBMPlexSans-Bold.woff2) format("woff2"); font-weight: 700; }
+@font-face { font-family: "IBM Plex Mono"; src: url(../../assets/fonts/IBMPlexMono-Regular.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: "IBM Plex Mono"; src: url(../../assets/fonts/IBMPlexMono-Italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "IBM Plex Mono"; src: url(../../assets/fonts/IBMPlexMono-Medium.woff2) format("woff2"); font-weight: 500; }
+@font-face { font-family: "IBM Plex Mono"; src: url(../../assets/fonts/IBMPlexMono-SemiBold.woff2) format("woff2"); font-weight: 600; }
+@font-face { font-family: "IBM Plex Mono"; src: url(../../assets/fonts/IBMPlexMono-Bold.woff2) format("woff2"); font-weight: 700; }
+
+:root[data-style="vellum"] {
+  /* Type: Plex Sans for everything, Plex Mono for code and terminals; one family, two widths of mind.
+     Scale: 12 small · 13 body · 15 title · 20 page · 28 display; weights 400 / 500 (labels) / 600 (titles). */
+  --font-family: "IBM Plex Sans", "Noto Sans", sans-serif;
+  --font-fixed: "IBM Plex Mono", "Hack", monospace;
+  --font-size: 10pt;                   /* 13px */
+  --font-size-small: 12px;
+  --line-height-small: 16px;
+  --v-title: 15px;
+  --v-page: 20px;
+  --v-display: 28px;
+
+  /* Geometry: one radius family, concentric where things nest */
+  --v-r-window: 12px;
+  --v-r-sheet: 8px;
+  --v-r-control: 6px;
+  --v-r-small: 4px;
+  --v-inset: 6px;                      /* chrome around a sheet */
+  --v-control-h: 30px;
+
+  --k-corner-radius: var(--v-r-control);
+  --breeze-frame-frame-radius: var(--v-r-control);
+  --button-radius: var(--v-r-control);
+  --button-height: var(--v-control-h);
+  --window-radius: var(--v-r-window);
+  --titlebar-height: 34px;
+  --deco-button-size: 24px;
+  --panel-thickness: 44px;
+  --panel-margin: 8px;
+  --popup-gap: 8px;
+  --plasma-radius: 12px;
+  --wallpaper: url(../../assets/wallpapers/vellum-light.svg);
+}
+[data-style="vellum"][data-scheme="dark"] { --wallpaper: url(../../assets/wallpapers/vellum-dark.svg); }
+
+/* ---- materials, light ---- */
+[data-style="vellum"], [data-style="vellum"] [data-scheme="light"] {
+  --v-paper: rgb(236 233 227);         /* chrome: Window / Header */
+  --v-paper-deep: rgb(226 222 214);    /* a step below paper: wells, tracks, fields on paper */
+  --v-sheet: rgb(251 250 247);         /* content: View */
+  --v-raised: rgb(255 255 255);        /* menus, popups' sheets, tooltips' opposite */
+  --v-ink: rgb(31 30 28);
+  --v-ink2: rgb(110 106 99);           /* secondary text, section labels */
+  --v-ink3: rgb(160 155 147);          /* disabled, placeholders */
+  --v-hl: rgb(255 214 74);             /* the highlighter */
+  --v-on-hl: rgb(31 30 28);
+  --v-hl-soft: rgb(31 30 28 / .1);     /* selection in a view without focus: the highlighter is put away, a pencil shade remains */
+  --v-hl-text: rgb(255 214 74 / .45);  /* text selection: translucent, the ink shows through */
+  --v-shade-1: rgb(31 30 28 / .055);   /* hover */
+  --v-shade-2: rgb(31 30 28 / .085);   /* buttons at rest */
+  --v-shade-3: rgb(31 30 28 / .14);    /* pressed / checked */
+  --v-track: rgb(31 30 28 / .13);      /* empty part of sliders, progress, switches */
+  --v-focus: rgb(31 30 28);
+  --v-shadow-pop: 0 1px 2px rgb(40 30 10 / .10), 0 10px 30px rgb(40 30 10 / .16);
+  --v-shadow-window: 0 0 0 1px rgb(40 30 10 / .10), 0 2px 6px rgb(40 30 10 / .08), 0 18px 48px rgb(40 30 10 / .20);
+  --v-shadow-window-inactive: 0 0 0 1px rgb(40 30 10 / .08), 0 10px 30px rgb(40 30 10 / .12);
+  --v-shadow-panel: 0 0 0 1px rgb(40 30 10 / .07), 0 6px 20px rgb(40 30 10 / .16);
+  --v-negative: rgb(194 54 43);
+  --v-positive: rgb(47 125 78);
+  --v-kraft: rgb(201 156 92);
+}
+/* ---- materials, dark: the same stack, paper going up from charcoal ---- */
+[data-style="vellum"][data-scheme="dark"], [data-style="vellum"] [data-scheme="dark"] {
+  --v-paper: rgb(29 28 26);
+  --v-paper-deep: rgb(22 21 20);
+  --v-sheet: rgb(39 38 36);
+  --v-raised: rgb(48 47 44);
+  --v-ink: rgb(236 232 225);
+  --v-ink2: rgb(163 158 149);
+  --v-ink3: rgb(112 108 101);
+  --v-hl: rgb(242 197 65);
+  --v-on-hl: rgb(29 28 26);
+  --v-hl-soft: rgb(236 232 225 / .11);
+  --v-hl-text: rgb(242 197 65 / .30);
+  --v-shade-1: rgb(236 232 225 / .06);
+  --v-shade-2: rgb(236 232 225 / .09);
+  --v-shade-3: rgb(236 232 225 / .15);
+  --v-track: rgb(236 232 225 / .16);
+  --v-focus: rgb(236 232 225);
+  --v-shadow-pop: 0 0 0 1px rgb(0 0 0 / .5), 0 12px 32px rgb(0 0 0 / .45);
+  --v-shadow-window: 0 0 0 1px rgb(0 0 0 / .55), 0 2px 6px rgb(0 0 0 / .3), 0 18px 48px rgb(0 0 0 / .5);
+  --v-shadow-window-inactive: 0 0 0 1px rgb(0 0 0 / .5), 0 10px 30px rgb(0 0 0 / .35);
+  --v-shadow-panel: 0 0 0 1px rgb(0 0 0 / .5), 0 6px 20px rgb(0 0 0 / .4);
+  --v-negative: rgb(240 120 107);
+  --v-positive: rgb(124 199 154);
+  --v-kraft: rgb(196 152 90);
+}
+
+/* Kit variables Breeze derives from its QStyle helpers, replaced by Vellum's materials. Declared in every
+   color-set scope like base.css does. Lines are reserved for things that are lines (menu separators, the
+   text caret); everything Breeze draws as a frame outline becomes a faint shade. */
+[data-style="vellum"], [data-style="vellum"] :is(.cs-window, .cs-view, .cs-button, .cs-header, .cs-tooltip, .cs-complementary, .cs-selection, [data-scheme], .k-formcard, .k-formheader) {
+  --outline: transparent;
+  --separator: color-mix(in srgb, var(--fg) 9%, transparent);
+  --k-separator: color-mix(in srgb, var(--fg) 9%, transparent);
+  --scrollbar-handle: color-mix(in srgb, var(--fg) 28%, transparent);
+  --widget-shadow: transparent;
+  --hl-fill: var(--v-hl);
+  --fg-disabled: var(--v-ink3);
+  --selection-background-inactive: var(--v-hl-soft);
+}
+[data-style="vellum"] { --k-separator-window: var(--v-shade-2); --k-separator-view: var(--v-shade-2); --k-separator-header: var(--v-shade-2); }
+
+/* Icon recoloring. The highlighter never draws glyphs: focus/highlight parts of monochrome icons are ink.
+   Breeze's accent-colored icons (the folders) are kraft, the color of a paper folder, so a folder stays
+   a folder on top of a highlighted row. */
+[data-style="vellum"] .k-icon :is(.ColorScheme-Highlight, .ColorScheme-ButtonFocus, .ColorScheme-ViewFocus) { color: var(--icon-fg, var(--fg)) !important; }
+[data-style="vellum"] .k-icon .ColorScheme-Accent { color: var(--v-kraft) !important; }
+[data-style="vellum"] .k-icon .ColorScheme-HighlightedText { color: var(--v-on-hl) !important; }

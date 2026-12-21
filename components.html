@@ -68,7 +68,7 @@
 <header>
   <h1>Plasma mockups</h1>
   <span class="g-tabs"><a href="./">Mockups</a><a href="components.html" aria-current="page">Components</a></span>
-  <span class="g-seg" role="group" aria-label="Design"><button type="button" data-style="">Breeze</button><button type="button" data-style="ocean">Ocean</button></span>
+  <span class="g-seg" role="group" aria-label="Design"><button type="button" data-style="">Breeze</button><button type="button" data-style="ocean">Ocean</button><button type="button" data-style="tokamak">Tokamak</button></span>
   <input id="q" type="search" placeholder="Search components">
   <label><input type="checkbox" id="dark"> Dark</label>
   <span id="count"></span>
@@ -500,7 +500,7 @@ const params = new URLSearchParams(location.search);
 const q = document.getElementById("q"), dark = document.getElementById("dark");
 q.value = params.get("q") || "";
 dark.checked = params.get("scheme") === "dark";
-const style = params.get("style") === "ocean" ? "ocean" : "";
+const style = ["ocean", "tokamak"].includes(params.get("style")) ? params.get("style") : "";
 document.querySelector('.g-tabs a[href="./"]').href = "./" + (style ? "?style=" + style : "");
 for (const b of document.querySelectorAll(".g-seg button")) {
   b.setAttribute("aria-pressed", b.dataset.style === style);

@@ -1,0 +1,259 @@
+/* Tokamak Plasma shell. Same layouts as Breeze, in the materials:
+ *   panel        A: calm and opaque, floating with a 13px radius and the frost's hairline
+ *   applets      D: tasks glaze neutral (launching is an action) with a short accent dash while running;
+ *                the applet whose popup is open is set (accent fill)
+ *   popups       B: Kickoff, tray, calendar, KRunner, notifications, OSDs, tooltips; their parts sit on
+ *                the frost, split by dividers, fields are wells
+ *   veil         C: windows that don't have focus, and the desktop under an open popup
+ */
+
+/* ===== B: popups and every other volatile surface ============================================================ */
+[data-style="tokamak"] .p-surface {
+  background: var(--tk-b);
+  backdrop-filter: var(--tk-b-filter);
+  border-radius: var(--tk-r-popup);
+  box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), var(--tk-shadow-popup);
+  color: var(--tk-a-fg);
+}
+[data-style="tokamak"] .p-popup { --fg: var(--tk-a-fg); --fg-inactive: var(--tk-a-muted); --p-line: var(--tk-divider); }
+
+/* ===== A: the panel ============================================================================================= */
+[data-style="tokamak"] .p-panel, [data-style="tokamak"] .p-panel.opaque {
+  --fg: var(--tk-a-fg); --fg-inactive: var(--tk-a-muted);
+  background: var(--tk-a); backdrop-filter: none; color: var(--tk-a-fg);
+  border-radius: 13px;
+  box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-panel);
+}
+/* an edge panel (or one a window touches) is part of the screen's edge: square, a hairline towards the desktop */
+[data-style="tokamak"] .p-panel:not(.floating), [data-style="tokamak"] .p-panel.defloated { border-radius: 0; }
+[data-style="tokamak"] .p-panel.bottom:is(:not(.floating), .defloated) { box-shadow: 0 -1px 0 var(--tk-b-border), 0 -4px 16px rgb(10 16 28 / .07); }
+[data-style="tokamak"] .p-panel.top:is(:not(.floating), .defloated) { box-shadow: 0 1px 0 var(--tk-b-border), 0 4px 16px rgb(10 16 28 / .07); }
+[data-style="tokamak"] .p-panel.left:not(.floating) { box-shadow: 1px 0 0 var(--tk-b-border), 4px 0 16px rgb(10 16 28 / .07); }
+[data-style="tokamak"] .p-panel.right:not(.floating) { box-shadow: -1px 0 0 var(--tk-b-border), -4px 0 16px rgb(10 16 28 / .07); }
+[data-style="tokamak"] .p-panel.editing { background: color-mix(in oklab, var(--tk-accent) 28%, var(--tk-a)); --edit-area: var(--tk-a); }
+[data-style="tokamak"] .p-panel.editing .p-edit-drop { border-radius: var(--tk-r); background: hsl(var(--tk-hue) 80% 56% / .22); box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 80% 52% / .55); }
+
+/* ---- Applet buttons: D. Each paints a rounded glaze cell 6px in from the panel's long edges -------------- */
+[data-style="tokamak"] .p-panel :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop) { position: relative; isolation: isolate; }
+[data-style="tokamak"] .p-panel :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop)::before {
+  content: ""; position: absolute; inset: 6px 1px; z-index: -1; border-radius: var(--tk-r); pointer-events: none;
+}
+[data-style="tokamak"] .p-panel:is(.left, .right) :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop)::before { inset: 1px 6px; }
+[data-style="tokamak"] .p-panel .p-tray .item::before { inset: 9px 0; border-radius: 7px; }
+[data-style="tokamak"] .p-panel:is(.left, .right) .p-tray .item::before { inset: 0 9px; }
+[data-style="tokamak"] .p-panel .p-clock::before { inset: 6px -2px 6px 2px; }
+/* the expanded applet is set: no edge line, the accent fill instead */
+[data-style="tokamak"] :is(.p-applet.expanded, .p-tray .item.expanded)::after { content: none; }
+[data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded { color: #fff; --fg: #fff; --icon-fg: #fff; }
+[data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded::before { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .p-tray .item.expanded > k-icon, [data-style="tokamak"] .p-task.hover > k-icon { filter: none; }
+[data-style="tokamak"] .p-tray.expanded .item.arrow::before { background: var(--tk-glaze-fill-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); }
+
+/* ---- Task manager: neutral glaze, a short accent dash on running windows, longer on the active one ------- */
+[data-style="tokamak"] .p-task { background: none; margin: 0 2px; }
+[data-style="tokamak"] .p-task::after {
+  content: ""; position: absolute; left: 50%; bottom: 3px; width: 0; height: 2.5px; border-radius: 99px;
+  transform: translateX(-50%); background: var(--line);
+}
+[data-style="tokamak"] .p-panel.top .p-task::after { bottom: auto; top: 3px; }
+[data-style="tokamak"] .p-panel.left .p-task::after { left: auto; right: 3px; bottom: auto; top: 50%; width: 2.5px; height: 0; transform: translateY(-50%); }
+[data-style="tokamak"] .p-panel.right .p-task::after { left: 3px; bottom: auto; top: 50%; width: 2.5px; height: 0; transform: translateY(-50%); }
+[data-style="tokamak"] .p-task.running, [data-style="tokamak"] .p-task.minimized, [data-style="tokamak"] .p-task.active, [data-style="tokamak"] .p-task.attention { --fill: transparent; }
+[data-style="tokamak"] .p-task:is(.running, .active, .attention, .minimized)::after { width: 12px; }
+[data-style="tokamak"] .p-panel:is(.left, .right) .p-task:is(.running, .active, .attention, .minimized)::after { width: 2.5px; height: 12px; }
+[data-style="tokamak"] .p-task.running { --line: hsl(var(--tk-hue) 80% 56%); }
+[data-style="tokamak"] .p-task.minimized { --line: rgb(var(--tk-ink) / .3); }
+[data-style="tokamak"] .p-task.active { --line: hsl(var(--tk-hue) 80% 56%); }
+[data-style="tokamak"] .p-task.active::after { width: 20px; }
+[data-style="tokamak"] .p-panel:is(.left, .right) .p-task.active::after { height: 20px; }
+[data-style="tokamak"] .p-task.active::before { background: hsl(var(--tk-hue) 80% 56% / .10); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .16); }
+[data-style="tokamak"] .p-task.attention { --line: var(--window-foreground-neutral); }
+[data-style="tokamak"] .p-task.attention::before { background: color-mix(in srgb, var(--window-foreground-neutral) 16%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--window-foreground-neutral) 40%, transparent); }
+[data-style="tokamak"] :is(.p-task, .p-kickoff, .p-tray .item, .p-clock, .p-showdesktop).hover::before,
+[data-style="tokamak"] .p-task.hover::before { background: var(--tk-glaze-fill-n); box-shadow: none; }
+[data-style="tokamak"] .p-task.hover::before {
+  /* the rim, drawn as a ring on the same cell */
+  background: var(--tk-glaze-fill-n);
+  box-shadow: inset 0 0 0 1px var(--tk-rim-mid), inset 0 1px 0 var(--tk-rim-hi);
+}
+[data-style="tokamak"] .p-task.active.hover::before { background: var(--tk-glaze-fill), hsl(var(--tk-hue) 80% 56% / .10); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .32); }
+/* a group of windows: the dash splits in two */
+[data-style="tokamak"] .p-task.group::after { width: 16px; background: linear-gradient(90deg, var(--line) 0 42%, transparent 42% 58%, var(--line) 58%); }
+[data-style="tokamak"] .p-task.labeled { margin: 0 2px; }
+[data-style="tokamak"] .p-task.labeled::after { left: 14px; transform: none; }
+
+/* ---- Pager ---------------------------------------------------------------------------------------------- */
+[data-style="tokamak"] .p-pager .desk { border-radius: 4px; border-color: rgb(var(--tk-ink) / .16); background: var(--tk-well); }
+[data-style="tokamak"] .p-pager .desk.current { background: hsl(var(--tk-hue) 80% 56% / .18); border-color: hsl(var(--tk-hue) 80% 52% / .6); }
+[data-style="tokamak"] .p-pager .desk .win { border-radius: 1.5px; border-color: rgb(var(--tk-ink) / .3); background: var(--tk-a); }
+
+/* ---- Clock: tabular figures, the time a touch heavier ---------------------------------------------------- */
+[data-style="tokamak"] .p-clock { font-variant-numeric: tabular-nums; }
+[data-style="tokamak"] .p-clock .time { font-weight: 600; }
+[data-style="tokamak"] .p-clock .date { color: var(--tk-a-muted); }
+[data-style="tokamak"] .p-clock.expanded .date { color: rgb(255 255 255 / .82); }
+
+/* ===== Popup parts ============================================================================================== */
+/* headings and footers are the same frost, split from the content by a divider */
+[data-style="tokamak"] .p-heading { background: transparent; border-bottom-color: var(--tk-divider); }
+[data-style="tokamak"] .p-heading.footer { border-top-color: var(--tk-divider); }
+[data-style="tokamak"] .p-heading .title { font-weight: 600; letter-spacing: -.01em; }
+
+/* tool buttons: neutral glaze; checked ones set */
+[data-style="tokamak"] .p-toolbutton { border: 0; border-radius: var(--tk-r); position: relative; }
+[data-style="tokamak"] .p-toolbutton.hover { background: var(--tk-glaze-fill-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid), inset 0 1px 0 var(--tk-rim-lo); }
+[data-style="tokamak"] .p-toolbutton.checked { background: hsl(var(--tk-hue) 80% 56% / .14); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .28); }
+
+/* list items: actions glaze neutral, a selection is set */
+[data-style="tokamak"] :is(.p-listitem, .kickoff .cell, .krunner .kr-row, .widget-explorer .w)::before { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] :is(.p-listitem.hover, .kickoff .cell.hover)::before {
+  background: var(--tk-glaze-fill-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid), inset 0 1px 0 var(--tk-rim-lo);
+}
+[data-style="tokamak"] :is(.p-listitem.hover, .kickoff .cell.hover)::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: var(--tk-r-item); padding: 1px; pointer-events: none;
+  background: var(--tk-glaze-rim-n); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+[data-style="tokamak"] :is(.p-listitem.selected, .krunner .kr-row.selected, .widget-explorer .w.selected) { color: #fff; --fg: #fff; --icon-fg: #fff; }
+[data-style="tokamak"] :is(.p-listitem.selected, .krunner .kr-row.selected, .widget-explorer .w.selected)::before {
+  background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set);
+}
+[data-style="tokamak"] :is(.p-listitem.selected .sub, .krunner .kr-row.selected :is(.sub, .cat), .widget-explorer .w.selected .desc) { color: rgb(255 255 255 / .8); opacity: 1; }
+/* the current item of a view without focus (Kickoff's category while the pointer is in the grid): a quiet accent tint */
+[data-style="tokamak"] :is(.p-listitem, .kickoff .cell).hover.inactive::before { background: hsl(var(--tk-hue) 80% 56% / .13); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .18); opacity: 1; }
+[data-style="tokamak"] :is(.p-listitem, .kickoff .cell).hover.inactive::after { content: none; }
+[data-style="tokamak"] .p-listitem .sub { color: var(--tk-a-muted); opacity: 1; }
+
+/* section headers: small, spaced capitals, no rule */
+[data-style="tokamak"] .p-section-header .label { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); opacity: 1; }
+[data-style="tokamak"] .p-section-header .line { background: var(--tk-divider); }
+
+/* fields are wells */
+[data-style="tokamak"] .p-textfield {
+  background: var(--tk-well); color: var(--tk-a-fg); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow);
+  border-radius: var(--tk-r);
+}
+[data-style="tokamak"] .p-textfield .placeholder { color: var(--tk-a-muted); }
+[data-style="tokamak"] .p-textfield.focus { border-color: hsl(var(--tk-hue) 80% 55% / .65); box-shadow: 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .35), var(--tk-well-shadow); }
+
+/* scroll bars: a thin ink handle, no gutter line */
+[data-style="tokamak"] .p-scrollbar { border-left: 0; }
+[data-style="tokamak"] .p-scrollbar .handle { left: 7px; width: 4px; border: 0; border-radius: 2px; background: rgb(var(--tk-ink) / .24); }
+
+/* tabs: a segmented well, the current tab set */
+[data-style="tokamak"] .p-tab { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .p-tab.active::before { content: none; }
+[data-style="tokamak"] .p-tab.active { background: var(--tk-a); box-shadow: 0 0 0 1px var(--tk-well-border), 0 1px 3px rgb(10 16 28 / .08); font-weight: 600; }
+
+/* switches and progress bars, as in windows */
+[data-style="tokamak"] .p-switch { width: 40px; }
+[data-style="tokamak"] .p-switch .track { top: 2px; height: 20px; border-radius: 10px; background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border); }
+[data-style="tokamak"] .p-switch.on .track { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .p-switch .knob { left: 3px; top: 5px; width: 14px; height: 14px; border: 0; background: #fff; box-shadow: var(--tk-knob-shadow); }
+[data-style="tokamak"] .p-switch.on .knob { left: auto; right: 3px; }
+[data-style="tokamak"] .p-progress { height: 6px; border-radius: 3px; background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
+[data-style="tokamak"] .p-progress .fill { border-radius: 3px; background: var(--tk-accent-fill); box-shadow: inset 0 1px 0 rgb(255 255 255 / .22); }
+
+/* ===== Kickoff: all frost; the search a well, categories select (accent), apps launch (neutral) ============= */
+[data-style="tokamak"] .kickoff .p-heading { border-bottom: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .kickoff .user .name { font-weight: 600; }
+[data-style="tokamak"] .kickoff .sidebar { border-right-color: var(--tk-divider); padding: 6px; }
+[data-style="tokamak"] .kickoff .sidebar .p-listitem { margin-bottom: 2px; }
+[data-style="tokamak"] .kickoff .sidebar .sep { background: var(--tk-divider); }
+[data-style="tokamak"] .kickoff .grid { padding: 6px; gap: 0; }
+[data-style="tokamak"] .kickoff .cell { margin: 2px; }
+[data-style="tokamak"] .kickoff .cell .label { width: 89px; }
+[data-style="tokamak"] .kickoff .footer { background: transparent; border-top-color: var(--tk-divider); }
+[data-style="tokamak"] .kickoff .footer .tabs { margin: 8px 0; padding: 3px; column-gap: 3px; border-radius: var(--tk-r); background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
+[data-style="tokamak"] .kickoff .footer .p-tab { padding: 0 12px; }
+[data-style="tokamak"] .kickoff .footer .p-tab > * { top: 0; }
+
+/* ===== System tray ============================================================================================ */
+[data-style="tokamak"] .p-heading.tray { border-bottom-color: var(--tk-divider); }
+[data-style="tokamak"] .tray-popup .items .p-listitem { margin: 1px; }
+[data-style="tokamak"] .tray-popup .network .conn { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs { padding: 3px; margin: 2px 0; border-radius: var(--tk-r); background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
+[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs .p-tab { padding: 0 12px; }
+[data-style="tokamak"] .tray-popup .battery .dim, [data-style="tokamak"] .tray-popup .network .conn .sub { color: var(--tk-a-muted); opacity: 1; }
+[data-style="tokamak"] .tray-popup .notifications .placeholder { color: var(--tk-a-muted); }
+
+/* ===== Calendar: today is set ================================================================================== */
+[data-style="tokamak"] .calendar-popup .cal .tabs { padding: 3px; margin: 4px 0; gap: 3px; border-radius: var(--tk-r); background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
+[data-style="tokamak"] .calendar-popup .days .dow { font-size: 11px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); opacity: 1; }
+[data-style="tokamak"] .calendar-popup .days .d { font-variant-numeric: tabular-nums; }
+[data-style="tokamak"] .calendar-popup .days .d.other { opacity: .32; }
+[data-style="tokamak"] .calendar-popup .days .d.today { color: #fff; font-weight: 600; }
+[data-style="tokamak"] .calendar-popup .days .d.today::before { inset: 4px 14px; border-radius: 12px; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+
+/* ===== Notifications ========================================================================================== */
+[data-style="tokamak"] .notification { padding-bottom: 2px; }
+[data-style="tokamak"] .notification .head { background: transparent; border-bottom: 0; height: 34px; padding: 0 6px 0 10px; }
+[data-style="tokamak"] .notification .head .app { color: var(--tk-a-muted); opacity: 1; font-size: 12px; font-weight: 600; }
+[data-style="tokamak"] .notification .head .timeout { left: 12px; right: 12px; width: auto !important; max-width: calc(100% - 24px); bottom: 0; height: 2px; border-radius: 1px; background: linear-gradient(90deg, hsl(var(--tk-hue) 80% 56%) var(--t, 60%), rgb(var(--tk-ink) / .08) var(--t, 60%)); }
+[data-style="tokamak"] .notification .content { padding: 8px 12px 10px; }
+[data-style="tokamak"] .notification .summary { font-weight: 650; }
+[data-style="tokamak"] .notification .body { color: var(--tk-a-muted); }
+[data-style="tokamak"] .notification .actions { padding: 0 12px 10px; }
+
+/* ===== OSD: a frost pill ======================================================================================= */
+[data-style="tokamak"] .osd { border-radius: 99px; height: 44px; padding: 0 6px 0 14px; width: 292px; left: calc(50% - 146px); }
+[data-style="tokamak"] .osd .p-progress { height: 6px; }
+[data-style="tokamak"] .osd .value { font-variant-numeric: tabular-nums; font-weight: 600; }
+
+/* ===== KRunner: a frost sheet hanging from the top edge ======================================================= */
+[data-style="tokamak"] .krunner { top: 10px; border-radius: var(--tk-r-popup); }
+[data-style="tokamak"] .krunner .bar { padding: 8px; }
+[data-style="tokamak"] .krunner .p-textfield { height: 32px; }
+[data-style="tokamak"] .krunner .results { padding: 0 8px 8px; }
+[data-style="tokamak"] .krunner .kr-row.section::after { background: var(--tk-divider); opacity: 1; }
+[data-style="tokamak"] .krunner .kr-row .cat { color: var(--tk-a-muted); opacity: 1; }
+[data-style="tokamak"] .krunner .kr-row .sub { color: var(--tk-a-muted); opacity: 1; }
+
+/* ===== Task tooltip ============================================================================================ */
+[data-style="tokamak"] .task-tooltip .sub { color: var(--tk-a-muted); opacity: 1; }
+[data-style="tokamak"] .task-tooltip .preview k-embed { filter: drop-shadow(0 3px 8px rgb(10 16 28 / .25)); }
+
+/* ===== Desktop menus are B like every menu (controls.css) ===================================================== */
+
+/* ===== Edit mode, widget explorer, panel settings ============================================================== */
+[data-style="tokamak"] .editmode-card { border-radius: var(--tk-r-popup); }
+[data-style="tokamak"] .widget-explorer .w { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .widget-explorer .w .desc { color: var(--tk-a-muted); }
+[data-style="tokamak"] .panel-settings .pic { border-radius: var(--tk-r-card); }
+
+/* ===== Overview: the wallpaper under C and frost, desktops as A cards ======================================== */
+[data-style="tokamak"] .overview::after { background: rgb(var(--tk-b-rgb)); opacity: .62; }
+[data-style="tokamak"] .overview .desktop .thumb { border-radius: var(--tk-r-card); box-shadow: 0 0 0 1px var(--tk-b-border), 0 4px 14px rgb(10 16 28 / .14); }
+[data-style="tokamak"] .overview .desktop.current .thumb { box-shadow: 0 0 0 2px hsl(var(--tk-hue) 80% 56%), 0 0 0 5px hsl(var(--tk-hue) 80% 56% / .22), 0 4px 14px rgb(10 16 28 / .14); }
+[data-style="tokamak"] .overview .add-desktop { border-radius: var(--tk-r-card); background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border); }
+[data-style="tokamak"] .overview .area { border-radius: var(--tk-r-window); }
+[data-style="tokamak"] .overview .caption span { background: var(--tk-b); backdrop-filter: var(--tk-b-filter); border-radius: 99px; padding: 1px 10px; box-shadow: 0 0 0 1px var(--tk-b-border); }
+
+/* ===== Lock and logout: frost over the blurred wallpaper ======================================================= */
+[data-style="tokamak"] .lock .clock .t { font-weight: 300; letter-spacing: -4px; }
+[data-style="tokamak"] .lock .clock .d { font-weight: 500; opacity: .9; }
+[data-style="tokamak"] .lock .pw { gap: 8px; }
+[data-style="tokamak"] .lock .pw .p-textfield {
+  height: 38px; width: 260px; border-radius: 12px; padding: 0 10px 0 14px;
+  background: rgb(255 255 255 / .16); border: 1px solid rgb(255 255 255 / .26); box-shadow: inset 0 1px 0 rgb(255 255 255 / .2);
+  backdrop-filter: blur(24px) saturate(180%); color: #fff; --icon-fg: #fff;
+}
+[data-style="tokamak"] .lock .pw .p-textfield.focus { border-color: rgb(255 255 255 / .6); box-shadow: inset 0 1px 0 rgb(255 255 255 / .2), 0 0 0 3px hsl(var(--tk-hue) 82% 60% / .45); }
+[data-style="tokamak"] .lock .pw .placeholder { color: rgb(255 255 255 / .72); }
+[data-style="tokamak"] .lock .pw .caret { background: #fff; }
+[data-style="tokamak"] .lock .pw .go { width: 38px; height: 38px; border-radius: 12px; border: 0; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); --icon-fg: #fff; }
+[data-style="tokamak"] :is(.lock, .logout) .face::before { background: rgb(255 255 255 / .14); backdrop-filter: blur(20px); }
+[data-style="tokamak"] :is(.lock, .logout) .face::after { border-width: 2px; border-color: rgb(255 255 255 / .8); }
+[data-style="tokamak"] .logout { background: rgb(8 12 22 / .62); backdrop-filter: blur(40px) saturate(160%); }
+[data-style="tokamak"] .logout .action .circle { background: rgb(255 255 255 / .08); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .14); }
+[data-style="tokamak"] .logout .action.focus .circle { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+
+/* ===== C: the focus veil ======================================================================================= */
+/* windows without focus sit under the veil */
+[data-style="tokamak"] .p-screen > k-embed[active="false"],
+[data-style="tokamak"] .k-stage > k-embed[active="false"] { filter: var(--tk-c-filter); }
+/* an open popup or menu veils the desktop and its windows; the panel, which opened it, stays sharp */
+[data-style="tokamak"] .p-screen:has(> .p-popup:not(.notification, .osd), > .k-menu)::after {
+  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  backdrop-filter: var(--tk-c-filter); background: rgb(15 18 24 / .03);
+}
+[data-style="tokamak"] .p-screen:has(> .p-popup:not(.notification, .osd), > .k-menu) > :is(.p-panel, .p-popup, .k-menu) { z-index: 1; }

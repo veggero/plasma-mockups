@@ -9,6 +9,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/ark/archive.webp",
    "dark": "thumbs-ocean/apps/ark/archive-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/ark/archive.webp",
+   "dark": "thumbs-tokamak/apps/ark/archive-dark.webp"
   }
  },
  {
@@ -21,6 +25,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/ark/extract.webp",
    "dark": "thumbs-ocean/apps/ark/extract-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/ark/extract.webp",
+   "dark": "thumbs-tokamak/apps/ark/extract-dark.webp"
   }
  },
  {
@@ -33,6 +41,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/discover/app-page.webp",
    "dark": "thumbs-ocean/apps/discover/app-page-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/discover/app-page.webp",
+   "dark": "thumbs-tokamak/apps/discover/app-page-dark.webp"
   }
  },
  {
@@ -45,6 +57,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/discover/home.webp",
    "dark": "thumbs-ocean/apps/discover/home-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/discover/home.webp",
+   "dark": "thumbs-tokamak/apps/discover/home-dark.webp"
   }
  },
  {
@@ -57,6 +73,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/dolphin/details.webp",
    "dark": "thumbs-ocean/apps/dolphin/details-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/dolphin/details.webp",
+   "dark": "thumbs-tokamak/apps/dolphin/details-dark.webp"
   }
  },
  {
@@ -69,6 +89,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/dolphin/files.webp",
    "dark": "thumbs-ocean/apps/dolphin/files-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/dolphin/files.webp",
+   "dark": "thumbs-tokamak/apps/dolphin/files-dark.webp"
   }
  },
  {
@@ -81,6 +105,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/dolphin/icons.webp",
    "dark": "thumbs-ocean/apps/dolphin/icons-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/dolphin/icons.webp",
+   "dark": "thumbs-tokamak/apps/dolphin/icons-dark.webp"
   }
  },
  {
@@ -93,6 +121,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/drkonqi/crash.webp",
    "dark": "thumbs-ocean/apps/drkonqi/crash-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/drkonqi/crash.webp",
+   "dark": "thumbs-tokamak/apps/drkonqi/crash-dark.webp"
   }
  },
  {
@@ -105,6 +137,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/elisa/albums.webp",
    "dark": "thumbs-ocean/apps/elisa/albums-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/elisa/albums.webp",
+   "dark": "thumbs-tokamak/apps/elisa/albums-dark.webp"
   }
  },
  {
@@ -117,6 +153,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/elisa/now-playing.webp",
    "dark": "thumbs-ocean/apps/elisa/now-playing-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/elisa/now-playing.webp",
+   "dark": "thumbs-tokamak/apps/elisa/now-playing-dark.webp"
   }
  },
  {
@@ -129,6 +169,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/filelight/map.webp",
    "dark": "thumbs-ocean/apps/filelight/map-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/filelight/map.webp",
+   "dark": "thumbs-tokamak/apps/filelight/map-dark.webp"
   }
  },
  {
@@ -141,6 +185,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/filelight/start.webp",
    "dark": "thumbs-ocean/apps/filelight/start-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/filelight/start.webp",
+   "dark": "thumbs-tokamak/apps/filelight/start-dark.webp"
   }
  },
  {
@@ -153,6 +201,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/gwenview/browse.webp",
    "dark": "thumbs-ocean/apps/gwenview/browse-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/gwenview/browse.webp",
+   "dark": "thumbs-tokamak/apps/gwenview/browse-dark.webp"
   }
  },
  {
@@ -165,6 +217,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/gwenview/view.webp",
    "dark": "thumbs-ocean/apps/gwenview/view-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/gwenview/view.webp",
+   "dark": "thumbs-tokamak/apps/gwenview/view-dark.webp"
   }
  },
  {
@@ -177,6 +233,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/kate/editor.webp",
    "dark": "thumbs-ocean/apps/kate/editor-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/kate/editor.webp",
+   "dark": "thumbs-tokamak/apps/kate/editor-dark.webp"
   }
  },
  {
@@ -189,6 +249,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/kate/terminal.webp",
    "dark": "thumbs-ocean/apps/kate/terminal-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/kate/terminal.webp",
+   "dark": "thumbs-tokamak/apps/kate/terminal-dark.webp"
   }
  },
  {
@@ -201,6 +265,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/kcalc/main.webp",
    "dark": "thumbs-ocean/apps/kcalc/main-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/kcalc/main.webp",
+   "dark": "thumbs-tokamak/apps/kcalc/main-dark.webp"
   }
  },
  {
@@ -213,6 +281,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/kdeconnect/device.webp",
    "dark": "thumbs-ocean/apps/kdeconnect/device-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/kdeconnect/device.webp",
+   "dark": "thumbs-tokamak/apps/kdeconnect/device-dark.webp"
   }
  },
  {
@@ -225,6 +297,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/kdeconnect/devices.webp",
    "dark": "thumbs-ocean/apps/kdeconnect/devices-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/kdeconnect/devices.webp",
+   "dark": "thumbs-tokamak/apps/kdeconnect/devices-dark.webp"
   }
  },
  {
@@ -237,6 +313,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/kdenlive/editing.webp",
    "dark": "thumbs-ocean/apps/kdenlive/editing-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/kdenlive/editing.webp",
+   "dark": "thumbs-tokamak/apps/kdenlive/editing-dark.webp"
   }
  },
  {
@@ -249,6 +329,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/kinfocenter/about.webp",
    "dark": "thumbs-ocean/apps/kinfocenter/about-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/kinfocenter/about.webp",
+   "dark": "thumbs-tokamak/apps/kinfocenter/about-dark.webp"
   }
  },
  {
@@ -261,6 +345,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/kinfocenter/energy.webp",
    "dark": "thumbs-ocean/apps/kinfocenter/energy-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/kinfocenter/energy.webp",
+   "dark": "thumbs-tokamak/apps/kinfocenter/energy-dark.webp"
   }
  },
  {
@@ -273,6 +361,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/kmenuedit/main.webp",
    "dark": "thumbs-ocean/apps/kmenuedit/main-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/kmenuedit/main.webp",
+   "dark": "thumbs-tokamak/apps/kmenuedit/main-dark.webp"
   }
  },
  {
@@ -285,6 +377,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/konsole/ls.webp",
    "dark": "thumbs-ocean/apps/konsole/ls-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/konsole/ls.webp",
+   "dark": "thumbs-tokamak/apps/konsole/ls-dark.webp"
   }
  },
  {
@@ -297,6 +393,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/konsole/split.webp",
    "dark": "thumbs-ocean/apps/konsole/split-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/konsole/split.webp",
+   "dark": "thumbs-tokamak/apps/konsole/split-dark.webp"
   }
  },
  {
@@ -309,6 +409,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/ktorrent/main.webp",
    "dark": "thumbs-ocean/apps/ktorrent/main-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/ktorrent/main.webp",
+   "dark": "thumbs-tokamak/apps/ktorrent/main-dark.webp"
   }
  },
  {
@@ -321,6 +425,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/merkuro/contacts.webp",
    "dark": "thumbs-ocean/apps/merkuro/contacts-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/merkuro/contacts.webp",
+   "dark": "thumbs-tokamak/apps/merkuro/contacts-dark.webp"
   }
  },
  {
@@ -333,6 +441,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/merkuro/month.webp",
    "dark": "thumbs-ocean/apps/merkuro/month-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/merkuro/month.webp",
+   "dark": "thumbs-tokamak/apps/merkuro/month-dark.webp"
   }
  },
  {
@@ -345,6 +457,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/okular/contents.webp",
    "dark": "thumbs-ocean/apps/okular/contents-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/okular/contents.webp",
+   "dark": "thumbs-tokamak/apps/okular/contents-dark.webp"
   }
  },
  {
@@ -357,6 +473,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/okular/thumbnails.webp",
    "dark": "thumbs-ocean/apps/okular/thumbnails-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/okular/thumbnails.webp",
+   "dark": "thumbs-tokamak/apps/okular/thumbnails-dark.webp"
   }
  },
  {
@@ -369,6 +489,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/partitionmanager/main.webp",
    "dark": "thumbs-ocean/apps/partitionmanager/main-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/partitionmanager/main.webp",
+   "dark": "thumbs-tokamak/apps/partitionmanager/main-dark.webp"
   }
  },
  {
@@ -381,6 +505,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/plasma-sdk/iconexplorer.webp",
    "dark": "thumbs-ocean/apps/plasma-sdk/iconexplorer-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/plasma-sdk/iconexplorer.webp",
+   "dark": "thumbs-tokamak/apps/plasma-sdk/iconexplorer-dark.webp"
   }
  },
  {
@@ -393,6 +521,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/plasma-sdk/plasmoidviewer.webp",
    "dark": "thumbs-ocean/apps/plasma-sdk/plasmoidviewer-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/plasma-sdk/plasmoidviewer.webp",
+   "dark": "thumbs-tokamak/apps/plasma-sdk/plasmoidviewer-dark.webp"
   }
  },
  {
@@ -405,6 +537,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/plasma-studio/editor.webp",
    "dark": "thumbs-ocean/apps/plasma-studio/editor-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/plasma-studio/editor.webp",
+   "dark": "thumbs-tokamak/apps/plasma-studio/editor-dark.webp"
   }
  },
  {
@@ -417,6 +553,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/plasma-studio/welcome.webp",
    "dark": "thumbs-ocean/apps/plasma-studio/welcome-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/plasma-studio/welcome.webp",
+   "dark": "thumbs-tokamak/apps/plasma-studio/welcome-dark.webp"
   }
  },
  {
@@ -429,6 +569,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/print-manager/queue.webp",
    "dark": "thumbs-ocean/apps/print-manager/queue-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/print-manager/queue.webp",
+   "dark": "thumbs-tokamak/apps/print-manager/queue-dark.webp"
   }
  },
  {
@@ -441,6 +585,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/spectacle/editor.webp",
    "dark": "thumbs-ocean/apps/spectacle/editor-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/spectacle/editor.webp",
+   "dark": "thumbs-tokamak/apps/spectacle/editor-dark.webp"
   }
  },
  {
@@ -453,6 +601,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/spectacle/main.webp",
    "dark": "thumbs-ocean/apps/spectacle/main-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/spectacle/main.webp",
+   "dark": "thumbs-tokamak/apps/spectacle/main-dark.webp"
   }
  },
  {
@@ -465,6 +617,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/systemmonitor/overview.webp",
    "dark": "thumbs-ocean/apps/systemmonitor/overview-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/systemmonitor/overview.webp",
+   "dark": "thumbs-tokamak/apps/systemmonitor/overview-dark.webp"
   }
  },
  {
@@ -477,6 +633,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/systemmonitor/processes.webp",
    "dark": "thumbs-ocean/apps/systemmonitor/processes-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/systemmonitor/processes.webp",
+   "dark": "thumbs-tokamak/apps/systemmonitor/processes-dark.webp"
   }
  },
  {
@@ -489,6 +649,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/systemsettings/colors.webp",
    "dark": "thumbs-ocean/apps/systemsettings/colors-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/systemsettings/colors.webp",
+   "dark": "thumbs-tokamak/apps/systemsettings/colors-dark.webp"
   }
  },
  {
@@ -501,6 +665,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/systemsettings/display.webp",
    "dark": "thumbs-ocean/apps/systemsettings/display-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/systemsettings/display.webp",
+   "dark": "thumbs-tokamak/apps/systemsettings/display-dark.webp"
   }
  },
  {
@@ -513,6 +681,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/systemsettings/home.webp",
    "dark": "thumbs-ocean/apps/systemsettings/home-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/systemsettings/home.webp",
+   "dark": "thumbs-tokamak/apps/systemsettings/home-dark.webp"
   }
  },
  {
@@ -525,6 +697,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/welcome/powerful.webp",
    "dark": "thumbs-ocean/apps/welcome/powerful-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/welcome/powerful.webp",
+   "dark": "thumbs-tokamak/apps/welcome/powerful-dark.webp"
   }
  },
  {
@@ -537,6 +713,10 @@
   "ocean": {
    "light": "thumbs-ocean/apps/welcome/welcome.webp",
    "dark": "thumbs-ocean/apps/welcome/welcome-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/welcome/welcome.webp",
+   "dark": "thumbs-tokamak/apps/welcome/welcome-dark.webp"
   }
  },
  {
@@ -549,6 +729,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/calendar.webp",
    "dark": "thumbs-ocean/plasma/calendar-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/calendar.webp",
+   "dark": "thumbs-tokamak/plasma/calendar-dark.webp"
   }
  },
  {
@@ -561,6 +745,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/desktop-context-menu.webp",
    "dark": "thumbs-ocean/plasma/desktop-context-menu-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/desktop-context-menu.webp",
+   "dark": "thumbs-tokamak/plasma/desktop-context-menu-dark.webp"
   }
  },
  {
@@ -573,6 +761,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/desktop-windows.webp",
    "dark": "thumbs-ocean/plasma/desktop-windows-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/desktop-windows.webp",
+   "dark": "thumbs-tokamak/plasma/desktop-windows-dark.webp"
   }
  },
  {
@@ -585,6 +777,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/desktop.webp",
    "dark": "thumbs-ocean/plasma/desktop-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/desktop.webp",
+   "dark": "thumbs-tokamak/plasma/desktop-dark.webp"
   }
  },
  {
@@ -597,6 +793,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/edit-mode.webp",
    "dark": "thumbs-ocean/plasma/edit-mode-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/edit-mode.webp",
+   "dark": "thumbs-tokamak/plasma/edit-mode-dark.webp"
   }
  },
  {
@@ -609,6 +809,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/kickoff-all.webp",
    "dark": "thumbs-ocean/plasma/kickoff-all-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/kickoff-all.webp",
+   "dark": "thumbs-tokamak/plasma/kickoff-all-dark.webp"
   }
  },
  {
@@ -621,6 +825,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/kickoff-places.webp",
    "dark": "thumbs-ocean/plasma/kickoff-places-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/kickoff-places.webp",
+   "dark": "thumbs-tokamak/plasma/kickoff-places-dark.webp"
   }
  },
  {
@@ -633,6 +841,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/kickoff-search.webp",
    "dark": "thumbs-ocean/plasma/kickoff-search-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/kickoff-search.webp",
+   "dark": "thumbs-tokamak/plasma/kickoff-search-dark.webp"
   }
  },
  {
@@ -645,6 +857,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/kickoff.webp",
    "dark": "thumbs-ocean/plasma/kickoff-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/kickoff.webp",
+   "dark": "thumbs-tokamak/plasma/kickoff-dark.webp"
   }
  },
  {
@@ -657,6 +873,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/krunner-results.webp",
    "dark": "thumbs-ocean/plasma/krunner-results-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/krunner-results.webp",
+   "dark": "thumbs-tokamak/plasma/krunner-results-dark.webp"
   }
  },
  {
@@ -669,6 +889,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/krunner.webp",
    "dark": "thumbs-ocean/plasma/krunner-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/krunner.webp",
+   "dark": "thumbs-tokamak/plasma/krunner-dark.webp"
   }
  },
  {
@@ -681,6 +905,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/lockscreen.webp",
    "dark": "thumbs-ocean/plasma/lockscreen-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/lockscreen.webp",
+   "dark": "thumbs-tokamak/plasma/lockscreen-dark.webp"
   }
  },
  {
@@ -693,6 +921,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/logout.webp",
    "dark": "thumbs-ocean/plasma/logout-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/logout.webp",
+   "dark": "thumbs-tokamak/plasma/logout-dark.webp"
   }
  },
  {
@@ -705,6 +937,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/notification.webp",
    "dark": "thumbs-ocean/plasma/notification-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/notification.webp",
+   "dark": "thumbs-tokamak/plasma/notification-dark.webp"
   }
  },
  {
@@ -717,6 +953,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/osd.webp",
    "dark": "thumbs-ocean/plasma/osd-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/osd.webp",
+   "dark": "thumbs-tokamak/plasma/osd-dark.webp"
   }
  },
  {
@@ -729,6 +969,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/overview.webp",
    "dark": "thumbs-ocean/plasma/overview-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/overview.webp",
+   "dark": "thumbs-tokamak/plasma/overview-dark.webp"
   }
  },
  {
@@ -741,6 +985,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/panel-fit.webp",
    "dark": "thumbs-ocean/plasma/panel-fit-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/panel-fit.webp",
+   "dark": "thumbs-tokamak/plasma/panel-fit-dark.webp"
   }
  },
  {
@@ -753,6 +1001,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/panel-labels.webp",
    "dark": "thumbs-ocean/plasma/panel-labels-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/panel-labels.webp",
+   "dark": "thumbs-tokamak/plasma/panel-labels-dark.webp"
   }
  },
  {
@@ -765,6 +1017,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/panel-left.webp",
    "dark": "thumbs-ocean/plasma/panel-left-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/panel-left.webp",
+   "dark": "thumbs-tokamak/plasma/panel-left-dark.webp"
   }
  },
  {
@@ -777,6 +1033,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/panel-not-floating.webp",
    "dark": "thumbs-ocean/plasma/panel-not-floating-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/panel-not-floating.webp",
+   "dark": "thumbs-tokamak/plasma/panel-not-floating-dark.webp"
   }
  },
  {
@@ -789,6 +1049,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/panel-top.webp",
    "dark": "thumbs-ocean/plasma/panel-top-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/panel-top.webp",
+   "dark": "thumbs-tokamak/plasma/panel-top-dark.webp"
   }
  },
  {
@@ -801,6 +1065,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/task-tooltip.webp",
    "dark": "thumbs-ocean/plasma/task-tooltip-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/task-tooltip.webp",
+   "dark": "thumbs-tokamak/plasma/task-tooltip-dark.webp"
   }
  },
  {
@@ -813,6 +1081,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/tray-battery.webp",
    "dark": "thumbs-ocean/plasma/tray-battery-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/tray-battery.webp",
+   "dark": "thumbs-tokamak/plasma/tray-battery-dark.webp"
   }
  },
  {
@@ -825,6 +1097,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/tray-clipboard.webp",
    "dark": "thumbs-ocean/plasma/tray-clipboard-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/tray-clipboard.webp",
+   "dark": "thumbs-tokamak/plasma/tray-clipboard-dark.webp"
   }
  },
  {
@@ -837,6 +1113,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/tray-network.webp",
    "dark": "thumbs-ocean/plasma/tray-network-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/tray-network.webp",
+   "dark": "thumbs-tokamak/plasma/tray-network-dark.webp"
   }
  },
  {
@@ -849,6 +1129,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/tray-notifications.webp",
    "dark": "thumbs-ocean/plasma/tray-notifications-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/tray-notifications.webp",
+   "dark": "thumbs-tokamak/plasma/tray-notifications-dark.webp"
   }
  },
  {
@@ -861,6 +1145,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/tray-volume.webp",
    "dark": "thumbs-ocean/plasma/tray-volume-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/tray-volume.webp",
+   "dark": "thumbs-tokamak/plasma/tray-volume-dark.webp"
   }
  },
  {
@@ -873,6 +1161,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/tray.webp",
    "dark": "thumbs-ocean/plasma/tray-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/tray.webp",
+   "dark": "thumbs-tokamak/plasma/tray-dark.webp"
   }
  },
  {
@@ -885,6 +1177,10 @@
   "ocean": {
    "light": "thumbs-ocean/plasma/widget-explorer.webp",
    "dark": "thumbs-ocean/plasma/widget-explorer-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/plasma/widget-explorer.webp",
+   "dark": "thumbs-tokamak/plasma/widget-explorer-dark.webp"
   }
  }
 ]

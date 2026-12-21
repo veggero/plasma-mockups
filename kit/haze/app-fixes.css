@@ -1,0 +1,66 @@
+/* Haze: app pages. Each app keeps Breeze's areas; this file says which of them is
+ *   header   (title bar, menu bar, tool bars, page headers)     translucent Header tint
+ *   side     (places, side bars, tool views, footers)            translucent Window tint
+ *   content  (the view, the page, the document)                  opaque
+ * where an app page paints its areas itself. */
+
+/* ---- Dolphin -------------------------------------------------------------------------------------------- */
+[data-style="haze"] .dolphin .body { border-top-color: var(--hz-line); }
+[data-style="haze"] .dolphin .places .k-item { border-radius: var(--hz-r-item); margin: 0 5px; padding-left: 5px; }
+[data-style="haze"] .dolphin .places .k-item.selected { background-color: var(--hz-select); }
+[data-style="haze"] .dolphin .places .k-item.hover { background-color: var(--hz-hover); }
+[data-style="haze"] .dolphin .view .k-item.selected { background: var(--hz-select); }
+[data-style="haze"] .dolphin .view .k-item.selected.hover { background: var(--hz-select-strong); }
+[data-style="haze"] .dolphin .urlnav { border-color: var(--hz-line-strong); border-radius: var(--hz-r); background: var(--view-background-normal); }
+[data-style="haze"] .dolphin .status { background: var(--window-background-normal); border-radius: 0 var(--hz-r) 0 0; box-shadow: 0 0 0 1px var(--hz-line); }
+[data-style="haze"] .dolphin .info { background: transparent; border-left-color: var(--hz-line); }
+[data-style="haze"] .dolphin .details .k-header { background: var(--view-background-normal); --bg: var(--view-background-normal); }
+[data-style="haze"] .dolphin .details .r:nth-child(even) { background: color-mix(in srgb, var(--view-background-alternate) 70%, transparent); }
+
+/* ---- System Settings: the page list is side glass, the page itself is opaque --------------------------------- */
+[data-style="haze"] .ss .ss-page { background: transparent; }
+[data-style="haze"] .ss .kcm-button { border-color: var(--hz-line-strong); }
+[data-style="haze"] .lnf .box { border-radius: 8px; box-shadow: 0 0 0 1px var(--hz-line), 0 2px 8px rgb(0 0 0 / .14); }
+
+/* ---- Discover ---------------------------------------------------------------------------------------------- */
+[data-style="haze"] :is(.dsc .drawer > .hdr, .dsc .main > .hdr) { border-bottom-color: var(--hz-zone-line); }
+[data-style="haze"] .dsc .main > .hdr::before { background: var(--hz-line); }
+[data-style="haze"] .dsc .k-card.app { border-radius: 8px; }
+
+/* ---- Kate ---------------------------------------------------------------------------------------------------- */
+[data-style="haze"] .kate .tools { border-bottom: 0; }
+[data-style="haze"] .kate .panel .ptools { border-bottom-color: var(--hz-line); }
+[data-style="haze"] .kate .panel .filter { border-top-color: var(--hz-line); }
+[data-style="haze"] .kate .tree .row.sel > .k-item-sel { background: var(--hz-select); border-radius: var(--hz-r-item); }
+[data-style="haze"] .kate .tree .row.sel .name { color: inherit; }
+[data-style="haze"] .kate .term::before { background: var(--hz-line); }
+[data-style="haze"] .kate .urlbar { color: var(--fg-inactive); }
+/* the editor and terminal: Breeze's syntax colors on the Haze view background */
+[data-style="haze"][data-scheme="dark"] .kte, [data-style="haze"] [data-scheme="dark"] .kte { --kte-bg: var(--view-background-normal); --kte-icon-border: var(--view-background-normal); --kte-current-line: rgb(255 255 255 / .04); --kte-separator: var(--hz-line); }
+[data-style="haze"][data-scheme="light"] .kte, [data-style="haze"] [data-scheme="light"] .kte { --kte-icon-border: var(--view-background-alternate); --kte-separator: var(--hz-line); }
+[data-style="haze"] .kte > .minimap > .slider { border-radius: 4px; }
+[data-style="haze"][data-scheme="dark"] .kate, [data-style="haze"] [data-scheme="dark"] .kate { --term-bg: rgb(19 21 24); }
+
+/* ---- Konsole -------------------------------------------------------------------------------------------------- */
+[data-style="haze"] .konsole .k-toolbar { border-bottom-color: var(--hz-line); }
+[data-style="haze"] .konsole .split > .pane + .pane { border-left-color: var(--hz-line); }
+
+/* ---- Elisa: the blurred cover stays; the view list and footers are side glass ---------------------------------- */
+[data-style="haze"] .elisa .k-window-body { background: transparent; }
+[data-style="haze"] .elisa .views .k-delegate.selected { background: var(--hz-select); color: inherit; --icon-fg: currentColor; }
+[data-style="haze"] .elisa .albumhead { background: var(--view-background-alternate); color: var(--view-foreground-normal); }
+[data-style="haze"] .elisa .playlist .navbar { border-left: 0; }
+[data-style="haze"] .elisa .entry.playing { background: var(--hz-select); }
+
+/* ---- Ark ------------------------------------------------------------------------------------------------------ */
+[data-style="haze"] .ark .k-toolbar { border-bottom-color: var(--hz-line); }
+[data-style="haze"] .ark .row:nth-child(even) { background: var(--view-background-alternate); }
+[data-style="haze"] .ark-extract .places .k-item { border-radius: var(--hz-r-item); margin: 0 4px; }
+[data-style="haze"] .ark-extract .places .k-item.selected { background: var(--hz-select); }
+[data-style="haze"] .ark-extract .files { border-color: var(--hz-line); }
+[data-style="haze"] .ark-extract .urlnav { border-color: var(--hz-line-strong); border-radius: var(--hz-r); background: var(--view-background-normal); }
+[data-style="haze"] .ark-extract .k-groupbox { background: color-mix(in srgb, var(--view-background-normal) 45%, transparent); border-color: var(--hz-line); border-radius: 8px; }
+
+/* ---- Item states the apps paint themselves: the zones.css ones ------------------------------------------------- */
+[data-style="haze"] .dsc .act { border-radius: var(--hz-r-item); }
+[data-style="haze"] .dsc .act.selected { background: var(--hz-select); color: inherit; --icon-fg: currentColor; }

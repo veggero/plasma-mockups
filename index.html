@@ -29,6 +29,8 @@
   .seg button[aria-pressed="true"] { background: var(--hl); color: #fff; }
   :root.ocean { --hl: #2058c3; }
   @media (prefers-color-scheme: dark) { :root.ocean:not([data-theme="light"]) { --hl: #5e8cfa; } }
+  :root.tokamak { --hl: #3786e6; }
+  @media (prefers-color-scheme: dark) { :root.tokamak:not([data-theme="light"]) { --hl: #8b6cf2; } }
   .intro a { color: var(--hl); }
   nav { display: flex; flex-wrap: wrap; gap: 4px; padding: 12px 20px 0; }
   nav button { font: inherit; font-size: 13px; color: inherit; background: none; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); cursor: pointer; transition: border-color .12s, background .12s; }
@@ -48,7 +50,7 @@
 <header>
   <h1>Plasma mockups</h1>
   <span class="tabs"><a href="./" aria-current="page">Mockups</a><a href="components.html">Components</a></span>
-  <span class="seg" role="group" aria-label="Design"><button type="button" data-style="">Breeze</button><button type="button" data-style="ocean">Ocean</button></span>
+  <span class="seg" role="group" aria-label="Design"><button type="button" data-style="">Breeze</button><button type="button" data-style="ocean">Ocean</button><button type="button" data-style="tokamak">Tokamak</button></span>
   <input id="q" type="search" placeholder="Search mockups" autofocus>
   <label><input type="checkbox" id="dark"> Dark</label>
   <span id="count"></span>
@@ -64,22 +66,24 @@ let items = [], group = "", style = "";
 const INTRO = {
   "": "HTML mockups of KDE Plasma and its apps, built from the real design values of current master.",
   ocean: `The same mockups in <a href="https://invent.kde.org/teams/vdg/issues/-/wikis/Ocean-Design-Concepts-and-Foundations">Ocean</a>, KDE's upcoming design by the VDG (Andy Betts), work in progress: built from the Ocean color schemes, Plasma Style, window decoration and icons, Union's Ocean style and Inter.`,
+  tokamak: "The same mockups in Tokamak, a design study of Breeze in four materials: solid pastel content tinted by the wallpaper, vibrant frosted glass for headers and popups, a focus veil over what is behind, and a glaze that only appears under the pointer.",
 };
+const STYLES = ["ocean", "tokamak"];
 const NAMES = { plasma: "Plasma", drkonqi: "DrKonqi", kcalc: "KCalc", kdeconnect: "KDE Connect", kinfocenter: "KInfoCenter", kmenuedit: "KMenuEdit", ktorrent: "KTorrent", partitionmanager: "Partition Manager", "plasma-sdk": "Plasma SDK", "plasma-studio": "Plasma Studio", "print-manager": "Print Manager", systemmonitor: "System Monitor", systemsettings: "System Settings" };
 const label = g => NAMES[g] || g[0].toUpperCase() + g.slice(1);
 
 function render() {
   const dark = $("#dark").checked;
   const words = $("#q").value.toLowerCase().split(/\s+/).filter(Boolean);
-  const pool = style ? items.filter(it => it.ocean) : items;
+  const pool = style ? items.filter(it => it[style]) : items;
   const shown = pool.filter(it => (!group || it.group === group) && words.every(w => it.hay.includes(w)));
-  document.documentElement.classList.toggle("ocean", style === "ocean");
+  for (const st of STYLES) document.documentElement.classList.toggle(st, style === st);
   $("#intro").innerHTML = INTRO[style];
   $('.tabs a[href^="components.html"]').href = "components.html" + (style ? "?style=" + style : "");
   for (const b of document.querySelectorAll(".seg button")) b.setAttribute("aria-pressed", b.dataset.style === style);
   $("#count").textContent = `${shown.length} of ${pool.length}`;
   $("#grid").innerHTML = shown.map(it => {
-    const s = style ? it.ocean : it;
+    const s = style ? it[style] : it;
     const img = (dark ? s.dark : s.light) || s.light || s.dark;
     const q = [style && "style=" + style, dark && "scheme=dark"].filter(Boolean).join("&");
     return `<a class="card" href="${it.page}${q ? "?" + q : ""}">
@@ -102,7 +106,7 @@ fetch("items.json").then(r => r.json()).then(data => {
   const p = new URLSearchParams(location.search);
   $("#q").value = p.get("q") || "";
   group = p.get("in") || "";
-  style = p.get("style") === "ocean" ? "ocean" : "";
+  style = STYLES.includes(p.get("style")) ? p.get("style") : "";
   render();
 });
 for (const b of document.querySelectorAll(".seg button")) b.onclick = () => { style = b.dataset.style; render(); };

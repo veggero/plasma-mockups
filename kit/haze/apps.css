@@ -1,0 +1,93 @@
+/* Haze app controls (QtWidgets and QQC2 alike) and the window decoration.
+ * Selectors start with [data-style="haze"] so they outrank the Breeze kit rules. Breeze's shapes and
+ * metrics stay; outlines become soft, hover and selection become fills instead of blue frames. */
+
+/* ---- Window: translucent chrome with blur-behind, the title bar part of the header --------------------- */
+/* the window's glass and zones are in zones.css (shared with Plasma popups) */
+/* inside an embedded page the blur is done by the embedding page (kit.js .k-embed-backdrop) */
+html.embedded[data-style="haze"] .k-window { backdrop-filter: none; }
+[data-style="haze"] .k-embed-backdrop { backdrop-filter: var(--hz-blur); }
+[data-style="haze"] .k-window.inactive { box-shadow: var(--hz-window-shadow-inactive); }
+[data-style="haze"] .k-window.maximized, [data-style="haze"] .k-window.tiled { border-radius: 0; }
+[data-style="haze"] .k-window.maximized { box-shadow: none; }
+[data-style="haze"] .k-titlebar { padding: 0 5px 0 8px; }
+[data-style="haze"] .k-window.inactive .k-titlebar { background: var(--hz-header-tint-inactive); color: var(--header-foreground-inactive); }
+[data-style="haze"] .k-titlebar-caption { font-weight: 500; }
+[data-style="haze"] .k-titlebar-right { gap: 6px; }
+[data-style="haze"] .k-deco-button:not(.appicon) { width: 22px; height: 22px; border-radius: 50%; }
+[data-style="haze"] .k-deco-button:not(.appicon) svg { width: 16px; height: 16px; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; background: none; border-radius: 0; }
+[data-style="haze"] .k-deco-button.close { background: var(--hz-shade); }
+[data-style="haze"] .k-deco-button.hover { background: color-mix(in srgb, currentColor 14%, transparent); }
+[data-style="haze"] .k-deco-button.hover svg { background: none; }
+[data-style="haze"] .k-deco-button.hover svg path { stroke: currentColor; }
+[data-style="haze"] .k-deco-button.close.hover { background: var(--window-foreground-negative); color: #fff; }
+[data-style="haze"] .k-window.inactive .k-deco-button { opacity: .6; }
+
+/* ---- Buttons ----------------------------------------------------------------------------------------------- */
+[data-style="haze"] .k-button { border-color: var(--hz-line-strong); box-shadow: 0 1px 1px rgb(0 0 0 / .04); }
+[data-style="haze"] .k-button.hover { border-color: color-mix(in srgb, var(--hl) 70%, transparent); background: color-mix(in srgb, var(--button-background-normal), var(--hl) 6%); }
+[data-style="haze"] .k-button.focus { border-color: var(--hl); box-shadow: 0 0 0 1px var(--hl); }
+[data-style="haze"] .k-button.down { background: color-mix(in srgb, var(--button-background-normal), var(--hl) 20%); }
+[data-style="haze"] .k-button.checked { background: var(--hz-select); border-color: transparent; }
+[data-style="haze"] .k-button.default { background: var(--hl); border-color: transparent; color: var(--hl-fg); --icon-fg: var(--hl-fg); font-weight: 500; }
+[data-style="haze"] .k-button.default.hover { background: color-mix(in srgb, var(--hl), white 10%); }
+[data-style="haze"] :is(.k-button.disabled, .k-button[disabled]) { --bg: transparent; background: var(--hz-shade); border-color: transparent; box-shadow: none; }
+
+/* ---- Tool buttons, tool bars, menu bar: hover is a soft fill, checked a tinted one --------------------------- */
+[data-style="haze"] .k-toolbutton { border: 0; }
+[data-style="haze"] .k-toolbutton.hover { background: var(--hz-shade); box-shadow: none; }
+[data-style="haze"] .k-toolbutton.checked { background: var(--hz-select); box-shadow: none; }
+[data-style="haze"] .k-toolbutton.down { background: var(--hz-select-strong); box-shadow: none; }
+[data-style="haze"] .k-menubar > span.hover { background: var(--hz-shade); box-shadow: none; border-radius: var(--hz-r-item); }
+
+/* ---- Text fields and combo boxes ------------------------------------------------------------------------------ */
+[data-style="haze"] .k-textfield { border-color: var(--hz-line-strong); }
+[data-style="haze"] .k-textfield.focus { border-color: var(--hl); box-shadow: 0 0 0 1px var(--hl), 0 0 0 4px color-mix(in srgb, var(--hl) 18%, transparent); }
+[data-style="haze"] .k-combobox { border-color: var(--hz-line-strong); box-shadow: 0 1px 1px rgb(0 0 0 / .04); }
+[data-style="haze"] .k-spinbox { border-color: var(--hz-line-strong); }
+
+/* ---- Check box, radio, switch: filled with the accent when on ----------------------------------------------- */
+[data-style="haze"] :is(.k-check, .k-radio)::before { border-color: color-mix(in srgb, var(--fg) 34%, transparent); border-radius: 4px; }
+[data-style="haze"] .k-radio::before { border-radius: 50%; }
+[data-style="haze"] :is(.k-check.on, .k-check.partial, .k-radio.on)::before { background: var(--hl); border-color: var(--hl); }
+[data-style="haze"] :is(.k-check.on, .k-check.partial, .k-radio.on)::after { background: var(--hl-fg); }
+[data-style="haze"] .k-check.on::after { mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.2 8.2 6.8 10.8 11.8 5.6' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat; }
+[data-style="haze"] .k-radio.on::after { mask: radial-gradient(circle, black 0 2.8px, transparent 3.3px); }
+[data-style="haze"] .k-switch::before { border-color: transparent; background: linear-gradient(var(--hl), var(--hl)) 0 0 / var(--sw-fill) 100% no-repeat border-box, color-mix(in srgb, var(--fg) 22%, transparent); }
+[data-style="haze"] .k-switch.on::before { border-color: var(--hl); }
+[data-style="haze"] .k-switch::after { border: 0; background: #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / .12), 0 1px 3px rgb(0 0 0 / .2); transform: translateY(-50%) scale(.86); }
+
+/* ---- Slider and progress: accent fill, round white handle ---------------------------------------------------- */
+[data-style="haze"] .k-slider::before, [data-style="haze"] k-window .k-slider::before { background: color-mix(in srgb, var(--fg) 18%, transparent); box-shadow: none; }
+[data-style="haze"] .k-slider::after, [data-style="haze"] k-window .k-slider::after { background: var(--hl); box-shadow: none; }
+[data-style="haze"] .k-slider > .handle { background: #fff; border-color: transparent; box-shadow: 0 0 0 1px rgb(0 0 0 / .14), 0 1px 3px rgb(0 0 0 / .22); }
+[data-style="haze"] .k-progress { border: 0; background: color-mix(in srgb, var(--fg) 14%, transparent); }
+[data-style="haze"] .k-progress::after { inset: 0 auto 0 0; border: 0; background: var(--hl); width: max(var(--breeze-progress-bar-thickness), var(--value)); }
+
+/* ---- Scroll bars: a thin rounded thumb, no groove frame ----------------------------------------------------- */
+[data-style="haze"] .k-scrollbar.shown { border-left: 0; }
+[data-style="haze"] .k-scrollbar.shown > .handle { border: 0; width: 6px; left: calc(50% - 3px); background: color-mix(in srgb, var(--fg) 30%, transparent); }
+
+/* ---- Menus and tooltips: blurred popups ---------------------------------------------------------------------- */
+[data-style="haze"] .k-menu {
+  --bg: transparent;
+  background: var(--hz-glass); backdrop-filter: var(--hz-blur);
+  border-radius: var(--hz-r-popup); box-shadow: var(--hz-glass-edge), var(--hz-popup-shadow);
+  padding: 5px 0;
+}
+[data-style="haze"] .k-menuitem { margin: 0 5px; }
+[data-style="haze"] .k-menu-separator { margin: 5px 10px; }
+[data-style="haze"] .k-tooltip { border-radius: var(--hz-r); background: var(--hz-popup-tint); backdrop-filter: var(--hz-blur); box-shadow: var(--hz-glass-edge), var(--hz-popup-shadow); }
+
+/* item states (hover, selected) are in zones.css */
+
+/* ---- Tabs: the current document tab is the top of the view under it; static tabs get an accent line ---------- */
+[data-style="haze"] .k-tabbar.document::after { background: var(--hz-line); }
+[data-style="haze"] .k-tabbar.document > .k-tab { background: transparent; border-radius: var(--hz-r) var(--hz-r) 0 0; }
+[data-style="haze"] .k-tabbar.document > .k-tab + .k-tab::before { display: none; }
+[data-style="haze"] .k-tabbar.document > .k-tab.active { background: var(--view-background-normal); border-color: var(--hz-line-strong); }
+[data-style="haze"] .k-tabbar.document > .k-tab.active::after { left: 8px; right: 8px; top: -1px; height: 2px; border-radius: 0 0 2px 2px; }
+
+/* ---- Frames, headers, cards ----------------------------------------------------------------------------------- */
+[data-style="haze"] .k-header { --header-line: var(--hz-line); }
+[data-style="haze"] .k-card { border-radius: 8px; box-shadow: 0 0 0 1px var(--hz-line), 0 1px 3px rgb(0 0 0 / .05); }

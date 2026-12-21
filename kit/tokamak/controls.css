@@ -1,0 +1,198 @@
+/* Tokamak controls. Breeze's shapes and metrics, in the materials:
+ *   D (glaze)   buttons, tool buttons, items, delegates, menu items, tabs: invisible at rest (push buttons
+ *               keep a faint rest fill so they stay findable), a rim and a bloom where the pointer is,
+ *               the accent fill once set. Accent for what toggles or selects, neutral ink for actions.
+ *   A-well      text fields, combo boxes, spin boxes, tracks, grouped cards: a step deeper than A.
+ *   B           menus and tooltips.
+ * Selectors start with [data-style="tokamak"] so they outrank the Breeze kit. */
+
+/* ===== D: the glaze ========================================================================================= */
+/* The rim is a ::before ring (1px, masked to the edge); the bloom is the background. Static pages draw the
+   pointer at --mx/--my (tokens.css). */
+[data-style="tokamak"] :is(.k-item, .k-delegate, .k-button, .k-menuitem, .k-formdelegate, .k-deco-button, .k-navtab) { position: relative; }
+[data-style="tokamak"] :is(.k-item, .k-delegate, .k-button, .k-menuitem, .k-formdelegate).hover::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: var(--tk-glaze-rim);
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+
+/* ---- Selectable things: items and delegates (accent) ---------------------------------------------------- */
+[data-style="tokamak"] :is(.k-item, .k-delegate) { border-radius: var(--tk-r-item); box-shadow: none; }
+[data-style="tokamak"] :is(.k-item, .k-delegate).hover { background: var(--tk-glaze-fill); box-shadow: none; }
+[data-style="tokamak"] :is(.k-item, .k-delegate).selected,
+[data-style="tokamak"] :is(.k-item, .k-delegate).selected.solid {
+  background: var(--tk-accent-fill); color: #fff; --icon-fg: #fff; --fg: #fff; --fg-inactive: rgb(255 255 255 / .78);
+  box-shadow: var(--tk-accent-set);
+}
+[data-style="tokamak"] :is(.k-item, .k-delegate).selected .sub,
+[data-style="tokamak"] :is(.k-item, .k-delegate).selected .k-titlesubtitle > .subtitle { color: rgb(255 255 255 / .78); opacity: 1; }
+[data-style="tokamak"] :is(.k-item, .k-delegate).selected.hover::before { background: var(--tk-glaze-rim-set); }
+[data-style="tokamak"] :is(.k-item, .k-delegate).selected.hover { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%), var(--tk-accent-fill); }
+/* the current item without the selection (keyboard focus): a quiet accent ring */
+[data-style="tokamak"] .k-item.current:not(.selected) { box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55); background: hsl(var(--tk-hue) 82% 58% / .06); }
+
+/* ---- Form delegates (Kirigami Addons): actions, neutral glaze ------------------------------------------------ */
+[data-style="tokamak"] .k-formdelegate.hover { background: var(--tk-glaze-fill-n); }
+[data-style="tokamak"] .k-formdelegate.hover::before { background: var(--tk-glaze-rim-n); }
+
+/* ---- Push buttons: a faint rest (they must stay findable), neutral glaze, the default one set in accent ---- */
+[data-style="tokamak"] .k-button {
+  --bg: transparent; --fg: var(--tk-a-fg);
+  background: var(--tk-rest); border: 0; box-shadow: inset 0 0 0 1px var(--tk-rest-border);
+  border-radius: var(--tk-r); color: var(--tk-a-fg); font-weight: 500;
+}
+[data-style="tokamak"] .k-button.hover { background: var(--tk-glaze-fill-n), var(--tk-rest); box-shadow: none; }
+[data-style="tokamak"] .k-button.hover::before { background: var(--tk-glaze-rim-n); }
+[data-style="tokamak"] .k-button.focus { box-shadow: var(--tk-focus-ring); }
+[data-style="tokamak"] .k-button.down { background: var(--tk-glaze-press-n), var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); transform: scale(.99); }
+[data-style="tokamak"] .k-button.checked { background: var(--tk-accent-fill); color: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .k-button.default { background: var(--tk-accent-fill); color: #fff; --fg: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .k-button.default.hover { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .16), rgb(255 255 255 / 0) 70%), var(--tk-accent-fill); }
+[data-style="tokamak"] .k-button.default.hover::before { background: var(--tk-glaze-rim-set); }
+[data-style="tokamak"] :is(.k-button.disabled, .k-button[disabled]) { background: var(--tk-subtle); color: var(--fg-disabled); box-shadow: none; --icon-fg: var(--fg-disabled); }
+
+/* ---- Tool buttons: invisible at rest, neutral glaze; checked ones are set (accent) ------------------------ */
+[data-style="tokamak"] .k-toolbutton { border: 0; border-radius: var(--tk-r); }
+[data-style="tokamak"] .k-toolbutton.hover { background: var(--tk-glaze-fill-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); }
+[data-style="tokamak"] .k-toolbutton.down { background: var(--tk-glaze-press-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); }
+[data-style="tokamak"] .k-toolbutton.checked { background: hsl(var(--tk-hue) 80% 56% / .14); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .28); color: inherit; }
+[data-style="tokamak"] .k-menubar > span { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .k-menubar > span.hover { background: var(--tk-glaze-fill-n); box-shadow: inset 0 0 0 1px var(--tk-rim-mid); border-radius: var(--tk-r-item); }
+
+/* ===== A-well: fields, combo boxes, spin boxes ============================================================== */
+[data-style="tokamak"] :is(.k-textfield, .k-spinbox, .k-combobox) {
+  background: var(--tk-well); color: var(--tk-a-fg);
+  border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow);
+  border-radius: var(--tk-r);
+}
+[data-style="tokamak"] .k-textfield .placeholder { color: var(--tk-a-muted); }
+[data-style="tokamak"] :is(.k-textfield, .k-spinbox, .k-combobox).focus { border-color: hsl(var(--tk-hue) 80% 55% / .65); box-shadow: 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .35), var(--tk-well-shadow); }
+[data-style="tokamak"] .k-combobox.hover { box-shadow: inset 0 0 0 1px var(--tk-rim-mid), var(--tk-well-shadow); }
+
+/* ===== Checks, radios, switches: off = D at rest, on = set ================================================== */
+[data-style="tokamak"] :is(.k-check, .k-radio)::before { background: var(--tk-rest); border: 0; box-shadow: inset 0 0 0 1px var(--tk-rest-border); border-radius: 5px; }
+[data-style="tokamak"] .k-radio::before { border-radius: 50%; }
+[data-style="tokamak"] :is(.k-check.on, .k-check.partial, .k-radio.on)::before { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] :is(.k-check.on, .k-check.partial, .k-radio.on)::after { background: #fff; }
+[data-style="tokamak"] .k-check.on::after { mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.3 8.3 6.9 10.8 11.8 5.6' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat; }
+[data-style="tokamak"] .k-radio.on::after { mask: radial-gradient(circle, black 0 2.6px, transparent 3.1px); }
+
+/* switch: the track is the toggle (44x24 at Breeze's 36x18 grid: 2 x 1 gridUnits), a white knob */
+[data-style="tokamak"] .k-switch::before {
+  border: 0; height: var(--sw-h); margin: 0; width: calc(var(--sw-h) * 2);
+  background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border);
+}
+[data-style="tokamak"] .k-switch.on::before { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .k-switch::after {
+  border: 0; background: #fff; box-shadow: var(--tk-knob-shadow);
+  width: calc(var(--sw-h) - 6px); height: calc(var(--sw-h) - 6px); left: 3px;
+}
+[data-style="tokamak"] .k-switch.on::after { left: calc(var(--sw-h) + 3px); }
+
+/* ===== Sliders and progress: a well track, accent fill, an accent knob ringed in white ======================= */
+[data-style="tokamak"] .k-slider::before, [data-style="tokamak"] k-window .k-slider::before {
+  background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow);
+}
+[data-style="tokamak"] .k-slider::after, [data-style="tokamak"] k-window .k-slider::after { background: var(--tk-accent-fill); box-shadow: none; }
+[data-style="tokamak"] .k-slider > .handle {
+  background: var(--tk-accent-lo); border: 2.5px solid #fff; box-shadow: var(--tk-knob-shadow);
+  width: 16px; height: 16px; margin: 2px;
+}
+[data-style="tokamak"] .k-slider > .tickmarks > i { background: var(--tk-divider); }
+[data-style="tokamak"] .k-slider > .tickmarks > i.on { background: hsl(var(--tk-hue) 78% 56% / .7); }
+[data-style="tokamak"] .k-progress { border: 0; background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
+[data-style="tokamak"] .k-progress::after { inset: 0 auto 0 0; border: 0; background: var(--tk-accent-fill); width: max(var(--breeze-progress-bar-thickness), var(--value)); }
+
+/* ===== Scroll bars: a thin ink thumb ======================================================================== */
+[data-style="tokamak"] .k-scrollbar.shown { border-left: 0; }
+[data-style="tokamak"] .k-scrollbar.shown > .handle { border: 0; width: 6px; left: calc(50% - 3px); background: rgb(var(--tk-ink) / .22); }
+[data-style="tokamak"] .k-scrollbar > .handle { background: rgb(var(--tk-ink) / .26); }
+
+/* ===== Frames, group boxes, cards: grouped cards (A-well) =================================================== */
+[data-style="tokamak"] :is(.k-frame, .k-groupbox) { background: var(--tk-well); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow); border-radius: var(--tk-r-card); }
+[data-style="tokamak"] .k-groupbox > .title { font-weight: 600; }
+[data-style="tokamak"] .k-card { background: var(--tk-well); color: var(--tk-a-fg); border-radius: var(--tk-r-card); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
+[data-style="tokamak"] .k-formcardpage { background: transparent; }
+[data-style="tokamak"] .k-formcard { --bg: var(--tk-well); background: var(--tk-well); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow); border-radius: var(--tk-r-card); }
+[data-style="tokamak"] .k-formheader { --bg: transparent; color: var(--tk-a-muted); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+[data-style="tokamak"] .k-formseparator { background: var(--tk-divider); opacity: 1; }
+[data-style="tokamak"] .k-inline-message { border: 0; border-radius: var(--tk-r-card); background: color-mix(in srgb, var(--tone) 12%, var(--tk-a)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tone) 30%, transparent); }
+[data-style="tokamak"] .k-chip { border: 0; background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border); border-radius: 999px; }
+[data-style="tokamak"] .k-badge { border: 0; background: hsl(var(--tk-hue) 80% 56% / .14); color: var(--tk-a-fg); }
+
+/* ---- Section headers: small caps labels, like the places of a file manager ------------------------------- */
+[data-style="tokamak"] .k-section-header > .label { opacity: 1; color: var(--tk-a-muted); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+[data-style="tokamak"] .k-section-header::after { background: var(--tk-divider); }
+[data-style="tokamak"] .k-sidebar .section { color: var(--tk-a-muted); font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+
+/* ---- Table headers: on A, muted, no button face --------------------------------------------------------- */
+[data-style="tokamak"] .k-header { --header-line: var(--tk-divider); background: transparent; color: var(--tk-a-muted); font-weight: 500; }
+[data-style="tokamak"] .k-header > span { border-right-color: transparent; }
+[data-style="tokamak"] .k-header > span + span { box-shadow: -1px 0 0 0 var(--tk-divider); }
+
+/* ===== Tabs ================================================================================================= */
+/* Document tabs: the current tab is cut from A and eats up into the header, concave fillets at its feet;
+   the others are quiet labels on the glass. */
+[data-style="tokamak"] .k-tabbar.document { --tk-fillet: 10px; }
+[data-style="tokamak"] .k-tabbar.document::after { display: none; }
+[data-style="tokamak"] .k-tabbar.document > .k-tab { background: transparent; color: var(--tk-a-muted); border-radius: var(--tk-r-item); margin: 0 0 4px; height: calc(100% - 6px); }
+[data-style="tokamak"] .k-tabbar.document > .k-tab.active {
+  background: var(--tk-a); color: var(--tk-a-fg); border: 0; font-weight: 600;
+  border-radius: var(--tk-fillet) var(--tk-fillet) 0 0; margin: 0 var(--tk-fillet); height: 100%;
+  padding: 0 var(--breeze-tab-bar-tab-margin-width);
+  box-shadow: 0 -2px 8px rgb(10 16 28 / .04);
+}
+[data-style="tokamak"] .k-tabbar.document > .k-tab.active:first-child { margin-left: var(--tk-fillet); }
+[data-style="tokamak"] .k-tabbar.document > .k-tab.active::before,
+[data-style="tokamak"] .k-tabbar.document > .k-tab.active::after {
+  content: ""; display: block; position: absolute; top: auto; bottom: 0; width: var(--tk-fillet); height: var(--tk-fillet);
+  border-radius: 0; z-index: 0;
+}
+[data-style="tokamak"] .k-tabbar.document > .k-tab.active::before { left: calc(-1 * var(--tk-fillet)); right: auto; background: radial-gradient(circle at 0 0, transparent calc(var(--tk-fillet) - .5px), var(--tk-a) var(--tk-fillet)); }
+[data-style="tokamak"] .k-tabbar.document > .k-tab.active::after { right: calc(-1 * var(--tk-fillet)); left: auto; background: radial-gradient(circle at 100% 0, transparent calc(var(--tk-fillet) - .5px), var(--tk-a) var(--tk-fillet)); }
+[data-style="tokamak"] .k-tabbar.document > .k-tab.hover { background: var(--tk-glaze-fill-n); }
+[data-style="tokamak"] .k-tab-close { background: currentColor; opacity: .55; }
+
+/* Static tabs and QQC2 tab bars: segmented, the current one set */
+[data-style="tokamak"] .k-tabbar.static { --tab-base: transparent; height: auto; padding: 3px; gap: 2px; background: var(--tk-well); border-radius: var(--tk-r); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
+[data-style="tokamak"] .k-tabbar.static::after { display: none; }
+[data-style="tokamak"] .k-tabbar.static > .k-tab { margin: 0; height: 26px; border-radius: calc(var(--tk-r) - 3px); background: transparent; }
+[data-style="tokamak"] .k-tabbar.static > .k-tab + .k-tab::before { display: none; }
+[data-style="tokamak"] .k-tabbar.static > .k-tab.active,
+[data-style="tokamak"] .k-tabbar.static > .k-tab.active:is(:first-child, :last-child) { background: var(--tk-accent-fill); color: #fff; box-shadow: var(--tk-accent-set); --icon-fg: #fff; }
+[data-style="tokamak"] .k-tab.active::after { background: transparent; }
+[data-style="tokamak"] .k-qtabbar { border-bottom-color: var(--tk-divider); }
+[data-style="tokamak"] .k-qtab.active::after { left: 30%; right: 30%; height: 3px; border-radius: 3px 3px 0 0; background: var(--tk-accent-fill); }
+
+/* Navigation tab bars: the checked one set */
+[data-style="tokamak"] .k-navtabbar { border-color: transparent; }
+[data-style="tokamak"] .k-navtab::before { border: 0; border-radius: var(--tk-r); }
+[data-style="tokamak"] .k-navtab.checked::before { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .k-navtab.checked { color: #fff; --icon-fg: #fff; }
+[data-style="tokamak"] .k-navtab.hover::before { background: var(--tk-glaze-fill); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 56% / .3); }
+
+/* ===== Menus and tooltips: B ================================================================================ */
+[data-style="tokamak"] .k-menu {
+  --bg: transparent; --fg: var(--tk-a-fg);
+  background: var(--tk-b); backdrop-filter: var(--tk-b-filter);
+  border-radius: var(--tk-r-card); padding: 6px 0;
+  box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), var(--tk-shadow-popup);
+}
+[data-style="tokamak"] .k-menuitem { margin: 0 6px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .k-menuitem.hover { background: var(--tk-glaze-fill-n); box-shadow: none; }
+[data-style="tokamak"] .k-menuitem.hover::before { background: var(--tk-glaze-rim-n); }
+[data-style="tokamak"] .k-menuitem .shortcut { color: var(--tk-a-muted); font-family: var(--font-family); font-size: 11.5px; }
+[data-style="tokamak"] .k-menu-separator { margin: 5px 14px; background: var(--tk-divider); }
+[data-style="tokamak"] .k-menu-section { color: var(--tk-a-muted); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; }
+[data-style="tokamak"] .k-tooltip {
+  --bg: transparent; --fg: var(--tk-a-fg);
+  background: var(--tk-b); backdrop-filter: var(--tk-b-filter); color: var(--tk-a-fg);
+  border-radius: var(--tk-r); padding: 6px 10px;
+  box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), var(--tk-shadow-popup);
+}
+
+/* ===== Separators and dock titles =========================================================================== */
+[data-style="tokamak"] .k-separator { background: var(--tk-divider); }
+[data-style="tokamak"] .k-docktitle { border-bottom-color: var(--tk-divider); color: var(--tk-a-muted); font-weight: 600; }
+[data-style="tokamak"] .k-urlbutton { color: var(--fg-link); }
+[data-style="tokamak"] .k-pageindicator > i.current { background: var(--tk-accent-lo); opacity: 1; }

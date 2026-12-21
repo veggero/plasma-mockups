@@ -4,6 +4,8 @@
 //   <k-window title="Dolphin" icon="system-file-manager" x="40" y="40" w="900" h="560">…</k-window>
 //
 // Page URL options: ?scheme=dark  ?w=1920&h=1080  (desktop size)  ?style=ocean (Ocean layer, kit/ocean/)
+//                   ?style=vellum (Vellum layer, kit/vellum/)  ?style=haze (Haze layer, kit/haze/)
+//                   ?style=blueocean (Blue Ocean layer, kit/blueocean/)  ?style=tokamak (Tokamak layer, kit/tokamak/)
 
 const KIT_ROOT = new URL("..", import.meta.url);           // plasma-mockups/
 const ICON_ROOT = new URL("assets/icons/breeze/", KIT_ROOT);
@@ -21,11 +23,20 @@ if (!html.dataset.scheme) html.dataset.scheme = "light";
 // ?style=ocean: KDE's Ocean design (kit/ocean/ocean.css on top of the Breeze kit, Ocean icons first).
 // The layer is loaded before anything else runs, so elements that read CSS values see Ocean's.
 const OCEAN = params.get("style") === "ocean";
-if (OCEAN) {
-  html.dataset.style = "ocean";
+// ?style=vellum: the Vellum design (kit/vellum/vellum.css on top of the Breeze kit, Breeze icons).
+const VELLUM = params.get("style") === "vellum";
+// ?style=haze: the Haze design (kit/haze/haze.css: Breeze refined, with blur-behind translucency).
+const HAZE = params.get("style") === "haze";
+// ?style=blueocean: the 2020 VDG "Blue Ocean" Breeze proposal (kit/blueocean/blueocean.css, Breeze icons).
+const BLUEOCEAN = params.get("style") === "blueocean";
+// ?style=tokamak: the Tokamak design (kit/tokamak/tokamak.css: Breeze in four materials, pastel, frosted glass, veil, glaze).
+const TOKAMAK = params.get("style") === "tokamak";
+const LAYER = OCEAN ? "ocean" : VELLUM ? "vellum" : HAZE ? "haze" : BLUEOCEAN ? "blueocean" : TOKAMAK ? "tokamak" : null;
+if (LAYER) {
+  html.dataset.style = LAYER;
   await new Promise(resolve => {
     const link = document.createElement("link");
-    link.rel = "stylesheet"; link.href = new URL("kit/ocean/ocean.css", KIT_ROOT).href;
+    link.rel = "stylesheet"; link.href = new URL(`kit/${LAYER}/${LAYER}.css`, KIT_ROOT).href;
     link.onload = link.onerror = resolve;
     document.head.append(link);
   });
@@ -260,7 +271,7 @@ class KEmbed extends HTMLElement {
     const url = new URL(a("src"), location.href);
     url.searchParams.set("embed", "1");
     url.searchParams.set("scheme", html.dataset.scheme);
-    if (OCEAN) url.searchParams.set("style", "ocean");
+    if (LAYER) url.searchParams.set("style", LAYER);
     if (a("active") === "false") url.searchParams.set("inactive", "1");
     if (a("w") && a("h")) url.searchParams.set("win", `${a("w")}x${a("h")}`);
     if (this.hasAttribute("tiled")) url.searchParams.set("tiled", "1");
@@ -284,6 +295,19 @@ class KEmbed extends HTMLElement {
         this.style.width = w * scale + "px"; this.style.height = h * scale + "px";
         for (let i = 0; i < 100 && !frame.contentWindow.kitReady; i++) await new Promise(r => setTimeout(r, 20));
         await frame.contentWindow.kitReady;
+        // Haze: KWin's blur-behind. A page in an iframe can't blur what lies behind the iframe, so the
+        // embedding page puts a blurring layer under the embedded window, shaped like it; the window's
+        // translucent areas then show the wallpaper and the windows under it, blurred.
+        const win = (HAZE || TOKAMAK) && doc.querySelector(".k-window");
+        if (win) {
+          const r = win.getBoundingClientRect(), at = v => off + (v - off) * scale;
+          const back = document.createElement("div");
+          back.className = "k-embed-backdrop";
+          Object.assign(back.style, { position: "absolute", left: at(r.left) + "px", top: at(r.top) + "px",
+            width: r.width * scale + "px", height: r.height * scale + "px",
+            borderRadius: parseFloat(frame.contentWindow.getComputedStyle(win).borderTopLeftRadius) * scale + "px" });
+          this.insertBefore(back, frame);
+        }
         resolve();
       }, { once: true });
     }));
@@ -314,14 +338,77 @@ function oceanLayout() {
   }
 }
 
+// ---- Tokamak: where each window's header and footer end ------------------------------------------
+// A Tokamak window is B (frosted glass) at the top and bottom and A (solid pastel) in between. The frame
+// paints both (kit/tokamak/frame.css) from --tk-head and --tk-foot, measured here: the header runs from the
+// title bar down through every header-like bar that starts where the previous one ends (menu bar, tool
+// bars, Kirigami page headers side by side, a document tab bar), as long as together they span the
+// window; the footer is the same from the bottom (status bars, footers, button rows).
+const TK_HEAD = ".cs-header, .k-toolbar, .k-menubar, .k-pageheader, .k-navtabbar, .k-tabbar.document, .elisa .headerbar, [data-tk-head]";
+const TK_FOOT = ".k-statusbar, .footer, .bottom, .ss-footer, [data-tk-foot]";
+function tokamakZones() {
+  for (const win of document.querySelectorAll(".k-window")) {
+    const wr = win.getBoundingClientRect();
+    if (!wr.width) continue;
+    const rects = sel => [...win.querySelectorAll(sel)].filter(el => el.closest(".k-window") === win && !el.closest(".k-menu, [data-tk-skip]"))
+      .map(el => el.getBoundingClientRect()).filter(r => r.width > 0 && r.height > 0);
+    const covers = band => {
+      const xs = band.map(r => [Math.max(r.left, wr.left), Math.min(r.right, wr.right)]).sort((a, b) => a[0] - b[0]);
+      let total = 0, end = -Infinity;
+      for (const [l, r] of xs) { if (r <= end) continue; total += r - Math.max(l, end); end = r; }
+      return total >= wr.width * 0.9;
+    };
+    const tb = win.querySelector(":scope > .k-titlebar");
+    let head = tb ? tb.getBoundingClientRect().bottom - wr.top : 0;
+    const heads = rects(TK_HEAD);
+    for (let grew = true; grew;) {
+      grew = false;
+      const band = heads.filter(r => r.top - wr.top <= head + 1.5 && r.bottom - wr.top > head + .5);
+      if (band.length && covers(band)) {
+        const next = Math.max(...band.map(r => r.bottom - wr.top));
+        if (next > head + .5) { head = next; grew = true; }
+      }
+    }
+    let foot = 0;
+    const foots = rects(TK_FOOT);
+    for (let grew = true; grew;) {
+      grew = false;
+      const band = foots.filter(r => wr.bottom - r.bottom <= foot + 1.5 && wr.bottom - r.top > foot + .5);
+      if (band.length && covers(band)) {
+        const next = Math.max(...band.map(r => wr.bottom - r.top));
+        if (next > foot + .5) { foot = next; grew = true; }
+      }
+    }
+    // Containers that paint their own opaque background across a zone edge (a side bar running up into the
+    // header, an app's root) would hide the frame's B: their paint stops at the edges.
+    const bodyTop = head, bodyBottom = wr.height - foot;
+    for (const el of win.querySelectorAll("*")) {
+      if (el.closest(".k-window") !== win || el.closest(".k-titlebar, .k-menu, [data-tk-skip]")) continue;
+      const r = el.getBoundingClientRect();
+      if (r.width < 60 || r.height < 4) continue;
+      const top = r.top - wr.top, bottom = r.bottom - wr.top;
+      const cutTop = top < bodyTop - 1 && bottom > bodyTop + 2, cutBottom = foot && top < bodyBottom - 2 && bottom > bodyBottom + 1;
+      if (!cutTop && !cutBottom) continue;
+      const cs = getComputedStyle(el), m = cs.backgroundColor.match(/[\d.]+/g);
+      if (!m || (m.length > 3 && +m[3] < .5) || cs.backgroundImage !== "none") continue;
+      const a = cutTop ? bodyTop - top : 0, b = cutBottom ? bodyBottom - top : r.height;
+      el.style.setProperty("background", `linear-gradient(to bottom, transparent ${a}px, ${cs.backgroundColor} ${a}px ${b}px, transparent ${b}px)`, "important");
+    }
+    win.style.setProperty("--tk-head", head + "px");
+    win.style.setProperty("--tk-foot", foot + "px");
+    win.style.setProperty("--tk-foot-line", foot ? "1px" : "0px");
+  }
+}
+
 // ---- readiness for the renderer -------------------------------------------------------------
 async function settle() {
   await document.fonts.ready;
   for (let i = 0; i < 50 && pending.size; i++) await Promise.allSettled([...pending]);
-  if (OCEAN) {
+  if (OCEAN || VELLUM || HAZE || BLUEOCEAN || TOKAMAK) {
     oceanLayout();
     for (let i = 0; i < 50 && pending.size; i++) await Promise.allSettled([...pending]);
   }
+  if (TOKAMAK) tokamakZones();
   await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
 }
 window.kitReady = new Promise(resolve => {

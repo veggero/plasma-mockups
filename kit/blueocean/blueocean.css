@@ -1,0 +1,16 @@
+/* Blue Ocean layer: the 2020 VDG Breeze style proposal "Blue Ocean" (Manuel Jesús de la Fuente, Phabricator
+ * T13451 "Combine the best aspects from the various Breeze style proposals"), with the Plasma popups of the
+ * same family (T10470 tray popups, calendar). Loaded by kit.js for ?style=blueocean, which also sets
+ * html[data-style="blueocean"]. Every rule is scoped to it, so Breeze, Ocean, Vellum and Haze are untouched.
+ *
+ *   scheme.css     BlueOceanLight/Dark.colors as the kit's color variables + the sheet's extra tones (build.py)
+ *   tokens.css     IBM Plex Sans, radii, control sizes, lines
+ *   apps.css       window decoration and controls (QtWidgets and Kirigami alike)
+ *   shell.css      Plasma: panel, popups, Kickoff, KRunner, notifications, lock and logout screens
+ *   app-fixes.css  app pages whose own CSS draws Breeze details
+ */
+@import url(scheme.css);
+@import url(tokens.css);
+@import url(apps.css);
+@import url(shell.css);
+@import url(app-fixes.css);

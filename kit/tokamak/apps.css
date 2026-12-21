@@ -1,0 +1,20 @@
+/* Tokamak app pages: where an app paints its areas itself.
+ * The frame (frame.css, kit.js tokamakZones) finds each window's header and footer; the rules here only
+ * move an app's own parts onto the right material. */
+
+/* ---- Places panels (Dolphin, the file dialog): section labels like every other side bar ---------------------- */
+[data-style="tokamak"] :is(.dolphin, .ark-extract) .places .section {
+  font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted);
+}
+
+/* ---- Dolphin: the status bar floats over the view as a small frost pill --------------------------------------- */
+[data-style="tokamak"] .dolphin .status {
+  left: 8px; bottom: 8px; height: 26px; padding: 0 10px; border: 0; border-radius: 99px;
+  background: var(--tk-b); backdrop-filter: var(--tk-b-filter);
+  box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), 0 3px 10px rgb(10 16 28 / .10);
+  color: var(--tk-a-muted); font-size: 12px;
+}
+[data-style="tokamak"] .dolphin .status .k-progress { height: 4px; }
+
+/* ---- Elisa: the header bar is part of the window's header; idle, it is plain frost ----------------------------- */
+[data-style="tokamak"] .elisa .headerbar.idle { background: transparent; }

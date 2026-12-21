@@ -1,0 +1,74 @@
+/* Haze zones: one area language for app windows and Plasma popups alike.
+ *
+ * Every window and every popup is made of the same zones, painted by the same tokens:
+ *   glass     the surface itself: the Window color, translucent, blur-behind     (window frame, popup frame)
+ *   header    the Header color laid over the glass, a line under it               (title bar + tool bars, PlasmoidHeading)
+ *   side      bare glass, a line on its inner edge                               (places, page lists, Kickoff categories)
+ *   content   opaque View color                                                  (views, pages, popup bodies, app grid)
+ *   footer    bare glass, a line over it                                         (status/footer bars, popup footers)
+ * and the same item states everywhere: hover = --hz-hover, current/selected = --hz-select, 5px corners.
+ * Panel and menus are glass without zones. */
+
+/* ---- Zone tokens (set per color scheme, so nested schemes get their own) ------------------------------------ */
+[data-style="haze"], [data-style="haze"] [data-scheme] {
+  --hz-glass: var(--hz-window-tint);
+  --hz-zone-header: var(--hz-header-tint);
+  --hz-zone-side: transparent;
+  --hz-zone-content: var(--view-background-normal);
+  --hz-zone-footer: transparent;
+  --hz-zone-line: var(--hz-line);
+}
+
+/* ---- Glass: windows and popups are the same surface --------------------------------------------------------- */
+[data-style="haze"] :is(.k-window, .p-popup.p-surface) {
+  background: var(--hz-glass);
+  backdrop-filter: var(--hz-blur);
+  border-radius: var(--hz-r-window);
+  box-shadow: var(--hz-window-shadow);
+}
+[data-style="haze"] .krunner.p-surface { border-top-left-radius: 0; border-top-right-radius: 0; }
+
+/* ---- Header ------------------------------------------------------------------------------------------------- */
+[data-style="haze"] :is(.k-titlebar, .p-heading:not(.footer), .notification .head, .krunner .bar, .kate .hdr, .elisa .navbar) {
+  background: var(--hz-zone-header);
+}
+[data-style="haze"] .cs-header { --bg: var(--hz-zone-header); }
+[data-style="haze"] :is(.p-heading:not(.footer), .notification .head, .krunner .bar, .kate .hdr) { border-bottom: 1px solid var(--hz-zone-line); }
+
+/* ---- Side --------------------------------------------------------------------------------------------------- */
+[data-style="haze"] :is(.dolphin .places, .ss .ss-side, .dsc .drawer, .kate .tree, .kate .panel .filter, .elisa .views, .kickoff .sidebar) {
+  background: var(--hz-zone-side); --bg: var(--hz-zone-side);
+}
+[data-style="haze"] :is(.dolphin .places, .kate .lsb, .kate .panel, .kickoff .sidebar) { border-right: 1px solid var(--hz-zone-line); }
+[data-style="haze"] :is(.dsc .main, .ark-extract .ops, .ark-extract .arkpanel) { border-left-color: var(--hz-zone-line); }
+[data-style="haze"] .elisa .split { background: var(--hz-zone-line); }
+
+/* ---- Content ------------------------------------------------------------------------------------------------ */
+[data-style="haze"] :is(.dolphin .view, .ss .ss-content, .dsc .page, .elisa .context, .elisa .playlist .list, .elisa .grid, .ark .rows,
+  .p-popup > .body, .calendar-popup .days, .notification > :not(.head), .krunner .results, .kickoff .grid, .kickoff .list) {
+  background: var(--hz-zone-content);
+}
+[data-style="haze"] :is(.tray-popup > .body, .calendar-popup .days, .kickoff .body) { flex: 1; }
+[data-style="haze"] .kickoff .body { padding-top: 0; }
+
+/* ---- Footer ------------------------------------------------------------------------------------------------- */
+[data-style="haze"] :is(.p-heading.footer, .kickoff .footer, .ss .ss-footer, .elisa .barfooter, .kate .bottom) {
+  background: var(--hz-zone-footer);
+  border-top: 1px solid var(--hz-zone-line);
+}
+
+/* ---- Item states: the same in every zone, window or popup --------------------------------------------------- */
+[data-style="haze"] :is(.k-item, .k-delegate, .p-listitem::before, .kickoff .cell::before, .krunner .kr-row::before, .k-menuitem) { border-radius: var(--hz-r-item); }
+[data-style="haze"] :is(.k-item.hover, .k-delegate.hover) { background: var(--hz-hover); box-shadow: none; }
+[data-style="haze"] :is(.p-listitem.hover, .kickoff .cell.hover)::before { background: var(--hz-hover); box-shadow: none; opacity: 1; }
+[data-style="haze"] :is(.k-item.selected, .k-item.selected.solid, .k-delegate.selected, .k-delegate.selected.solid, .k-menuitem.hover) {
+  background: var(--hz-select); color: inherit; --icon-fg: currentColor; box-shadow: none;
+}
+[data-style="haze"] :is(.k-item.selected, .k-delegate.selected).hover { background: var(--hz-select-strong); }
+[data-style="haze"] .k-delegate.selected.solid .sub { opacity: .75; }
+[data-style="haze"] :is(.p-listitem.selected, .p-listitem.hover:not(.inactive), .kickoff .cell.hover:not(.inactive), .krunner .kr-row.selected)::before {
+  background: var(--hz-select); box-shadow: none; opacity: 1;
+}
+/* "current but not focused" (PlasmaExtras.Highlight active: false): the hover fill */
+[data-style="haze"] :is(.p-listitem.inactive, .kickoff .cell.inactive)::before { background: var(--hz-hover); }
+[data-style="haze"] .calendar-popup .days .d.today::before { background: var(--hz-select); box-shadow: none; border: 0; border-radius: var(--hz-r); }

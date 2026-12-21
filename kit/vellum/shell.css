@@ -1,0 +1,211 @@
+/* Vellum Plasma shell. The panel and every popup are sheets of chrome paper, opaque (no glass), lifted off
+ * the wallpaper by a shadow; what a popup is about sits on a lighter sheet inside it. Selection, the current
+ * page and the open applet are highlighted; everything else is ink. */
+
+[data-style="vellum"] {
+  --task-icon: 32px;
+  --tray-icon: 20px;
+}
+
+/* ---- Surfaces ------------------------------------------------------------------------------------------------ */
+[data-style="vellum"] .p-surface {
+  background: var(--v-paper); color: var(--v-ink); backdrop-filter: none;
+  border-radius: var(--plasma-radius); box-shadow: var(--v-shadow-pop);
+}
+[data-style="vellum"] .p-popup, [data-style="vellum"] .p-heading { --p-line: var(--v-shade-2); }
+/* the sheet inside a popup */
+[data-style="vellum"] .v-sheet-in { background: var(--v-sheet); border-radius: var(--v-r-sheet); }
+
+/* ---- Panel ----------------------------------------------------------------------------------------------------- */
+[data-style="vellum"] .p-panel, [data-style="vellum"] .p-panel.opaque { background: var(--v-paper); box-shadow: var(--v-shadow-panel); backdrop-filter: none; }
+[data-style="vellum"] .p-panel:not(.floating) { border-radius: 0; box-shadow: 0 -1px 0 var(--v-shade-1), 0 -4px 16px rgb(0 0 0 / .06); }
+[data-style="vellum"] .p-panel > .applets { padding: 0 6px; gap: 2px; }
+[data-style="vellum"] .p-panel .p-applet { color: var(--v-ink); --icon-fg: var(--v-ink); }
+/* expanded applet: pressed in, like a key held down (the highlighter is for what's inside the popup) */
+[data-style="vellum"] :is(.p-applet.expanded, .p-tray .item.expanded)::after { content: none; }
+[data-style="vellum"] .p-panel .p-applet.expanded:not(.p-tray), [data-style="vellum"] .p-tray .item.expanded { isolation: isolate; }
+[data-style="vellum"] .p-panel .p-applet.expanded:not(.p-tray)::before, [data-style="vellum"] .p-tray .item.expanded::before {
+  content: ""; position: absolute; inset: 6px 1px; border-radius: var(--v-r-control); background: var(--v-shade-3); z-index: -1;
+}
+[data-style="vellum"] .p-tray .item.expanded > k-icon { filter: none; }
+[data-style="vellum"] .p-kickoff { width: 40px; margin-right: 4px; }
+[data-style="vellum"] .p-kickoff k-icon { width: 24px !important; height: 24px !important; }
+[data-style="vellum"] .p-kickoff k-icon svg { width: 24px; height: 24px; }
+
+/* Tasks: nothing behind an idle launcher; a short ink rule under a running one; the active window's task is
+   highlighted. Hover is a pencil shade. */
+[data-style="vellum"] .p-tasks { margin-left: 0; gap: 2px; }
+[data-style="vellum"] .p-task { width: 44px; margin: 0; background: none; isolation: isolate; }
+[data-style="vellum"] .p-task::after { content: ""; position: absolute; left: 50%; bottom: 3px; width: 0; height: 3px; border-radius: 2px; transform: translateX(-50%); background: var(--v-ink); }
+[data-style="vellum"] .p-task::before { content: ""; position: absolute; inset: 4px 2px; border-radius: var(--v-r-sheet); z-index: -1; }
+[data-style="vellum"] .p-task.group::before { border: 0; width: auto; height: auto; right: 2px; top: 4px; }
+[data-style="vellum"] :is(.p-task.running, .p-task.minimized, .p-task.active)::after { width: 6px; }
+[data-style="vellum"] .p-task.minimized::after { background: var(--v-ink3); }
+[data-style="vellum"] .p-task.active::after { width: 14px; }
+[data-style="vellum"] .p-task.active::before { background: var(--v-hl); }
+[data-style="vellum"] .p-task.active::after { background: var(--v-on-hl); bottom: 7px; height: 2px; width: 12px; opacity: 0; }
+[data-style="vellum"] .p-task.hover::before { background: var(--v-shade-2); }
+[data-style="vellum"] .p-task.hover > k-icon { filter: none; }
+[data-style="vellum"] .p-task.attention::before { background: color-mix(in srgb, var(--fg-neutral) 25%, transparent); }
+[data-style="vellum"] .p-panel.labels .p-task.labeled { width: 220px; padding: 0 10px; }
+
+/* Tray, clock, show desktop */
+[data-style="vellum"] .p-tray { padding: 0 4px; gap: 1px; }
+[data-style="vellum"] .p-tray .item { width: 28px; position: relative; }
+[data-style="vellum"] .p-tray .item k-icon { width: 20px !important; height: 20px !important; }
+[data-style="vellum"] .p-tray .item k-icon svg { width: 20px; height: 20px; }
+[data-style="vellum"] .p-tray .arrow { width: 22px; --icon-fg: var(--v-ink2); }
+[data-style="vellum"] .p-tray .arrow k-icon { width: 16px !important; height: 16px !important; }
+[data-style="vellum"] .p-tray .arrow k-icon svg { width: 16px; height: 16px; }
+[data-style="vellum"] .p-clock { padding: 0 10px 0 8px; align-items: flex-end; gap: 1px; }
+[data-style="vellum"] .p-clock .time { font-size: 13px; font-weight: 500; font-feature-settings: "tnum"; }
+[data-style="vellum"] .p-clock .date { font-size: 11px; color: var(--v-ink2); font-feature-settings: "tnum"; margin: 0; }
+[data-style="vellum"] .p-showdesktop { width: 32px; }
+[data-style="vellum"] .p-showdesktop k-icon { width: 18px !important; height: 18px !important; opacity: .8; }
+[data-style="vellum"] .p-showdesktop k-icon svg { width: 18px; height: 18px; }
+[data-style="vellum"] .p-pager .desk { border: 0; border-radius: 3px; background: var(--v-shade-2); }
+[data-style="vellum"] .p-pager .desk.current { background: var(--v-hl); }
+
+/* ---- Popup furniture ------------------------------------------------------------------------------------------ */
+[data-style="vellum"] .p-heading { background: transparent; border: 0; min-height: 44px; }
+[data-style="vellum"] .p-heading.footer { border: 0; }
+[data-style="vellum"] .p-heading .title { font-size: var(--v-title); font-weight: 600; letter-spacing: -.005em; }
+[data-style="vellum"] .p-toolbutton { border: 0; border-radius: var(--v-r-control); height: 30px; min-width: 30px; color: var(--v-ink); --icon-fg: var(--v-ink); }
+[data-style="vellum"] .p-toolbutton:not(.icon-only) { padding: 0 8px 0 6px; gap: 6px; }
+[data-style="vellum"] .p-toolbutton.hover { background: var(--v-shade-1); }
+[data-style="vellum"] .p-toolbutton.checked { background: var(--v-shade-3); border: 0; }
+[data-style="vellum"] .p-toolbutton.disabled { opacity: .45; }
+[data-style="vellum"] .p-listitem.hover::before, [data-style="vellum"] .kickoff .cell.hover::before {
+  border-radius: var(--v-r-control); background: var(--v-hl); box-shadow: none;
+}
+[data-style="vellum"] :is(.p-listitem.hover, .kickoff .cell.hover):not(.inactive) { color: var(--v-on-hl); --icon-fg: var(--v-on-hl); }
+[data-style="vellum"] :is(.p-listitem.inactive, .kickoff .cell.inactive)::before { opacity: 1; background: var(--v-hl-soft); }
+[data-style="vellum"] .p-listitem.selected::before { border-radius: var(--v-r-control); background: var(--v-hl); box-shadow: none; }
+[data-style="vellum"] .p-listitem .sub { color: var(--v-ink2); opacity: 1; }
+[data-style="vellum"] .p-listitem.hover:not(.inactive) .sub { color: var(--v-on-hl); opacity: .7; }
+[data-style="vellum"] .p-section-header .label { font-size: 12px; font-weight: 600; opacity: 1; color: var(--v-ink2); }
+[data-style="vellum"] .p-section-header .line { display: none; }
+[data-style="vellum"] .p-scrollbar { border-left: 0; width: 12px; }
+[data-style="vellum"] .p-scrollbar .handle { left: 4px; width: 4px; border: 0; border-radius: 2px; background: color-mix(in srgb, var(--v-ink) 24%, transparent); }
+[data-style="vellum"] .p-textfield { height: 32px; border: 0; border-radius: var(--v-r-sheet); padding: 0 10px; gap: 8px; background: var(--v-raised); color: var(--v-ink); --icon-fg: var(--v-ink2); box-shadow: inset 0 0 0 1px var(--v-shade-1); }
+[data-style="vellum"] .p-textfield.focus { box-shadow: inset 0 0 0 1.5px var(--v-focus); }
+[data-style="vellum"] .p-textfield .placeholder { color: var(--v-ink3); }
+/* tabs: the current one is highlighted, like a word marked on a page */
+[data-style="vellum"] .p-tab { color: var(--v-ink2); --icon-fg: var(--v-ink2); isolation: isolate; }
+[data-style="vellum"] .p-tab.active { color: var(--v-on-hl); --icon-fg: var(--v-on-hl); font-weight: 500; }
+[data-style="vellum"] .p-tab.active::before, [data-style="vellum"] .p-tab.active.below::before { top: 7px; bottom: 7px; left: 0; right: 0; height: auto; border-radius: var(--v-r-control); background: var(--v-hl); z-index: -1; }
+/* switch, progress, slider */
+[data-style="vellum"] .p-switch { width: 32px; height: 18px; }
+[data-style="vellum"] .p-switch .track { top: 0; height: 18px; border-radius: 9px; background: var(--v-track); box-shadow: none; }
+[data-style="vellum"] .p-switch.on .track { background: var(--v-ink); box-shadow: none; }
+[data-style="vellum"] .p-switch .knob { left: 2px; top: 2px; width: 14px; height: 14px; background: var(--v-raised); box-shadow: 0 1px 2px rgb(0 0 0 / .2); }
+[data-style="vellum"] .p-switch.on .knob { left: auto; right: 2px; background: var(--v-paper); }
+[data-style="vellum"] .p-progress { height: 4px; border-radius: 2px; background: var(--v-track); box-shadow: none; }
+[data-style="vellum"] .p-progress .fill { border-radius: 2px; background: var(--v-ink); box-shadow: none; }
+
+/* ---- Kickoff: categories on the chrome, apps on a sheet ---------------------------------------------------------- */
+[data-style="vellum"] .kickoff { width: 660px; height: 530px; }
+[data-style="vellum"] .kickoff .p-heading { padding: 8px 8px 8px 12px; gap: 8px; min-height: 0; }
+[data-style="vellum"] .kickoff .user { width: 216px; gap: 10px; padding-left: 0; }
+[data-style="vellum"] .kickoff .user .k-avatar { --size: 28px !important; background: var(--v-kraft); color: rgb(31 30 28); font-weight: 600; font-size: 12px; }
+[data-style="vellum"] .kickoff .user .name { font-size: 14px; font-weight: 600; top: 0; }
+[data-style="vellum"] .kickoff .p-textfield { height: 32px; }
+[data-style="vellum"] .kickoff .body { padding: 0 6px 0 6px; gap: 6px; }
+[data-style="vellum"] .kickoff .sidebar { width: 222px; padding: 2px 0 0; border-right: 0; }
+[data-style="vellum"] .kickoff .sidebar .p-listitem { height: 30px; margin-bottom: 2px; padding: 0 8px; gap: 10px; }
+[data-style="vellum"] .kickoff .sidebar .p-listitem k-icon { width: 18px !important; height: 18px !important; }
+[data-style="vellum"] .kickoff .sidebar .p-listitem k-icon svg { width: 18px; height: 18px; }
+[data-style="vellum"] .kickoff .sidebar .sep { background: none; height: 8px; margin: 0; }
+[data-style="vellum"] .kickoff .sidebar .newdot { border: 0; width: 6px; height: 6px; background: var(--v-ink); }
+[data-style="vellum"] .kickoff :is(.grid, .list) { background: var(--v-sheet); border-radius: var(--v-r-sheet); }
+[data-style="vellum"] .kickoff .grid { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 104px; padding: 8px; gap: 2px; }
+[data-style="vellum"] .kickoff .cell { padding: 10px 3px 0; gap: 6px; line-height: 17px; }
+[data-style="vellum"] .kickoff .cell .label { width: 92px; font-size: 12.5px; }
+[data-style="vellum"] .kickoff .footer { height: 46px; background: transparent; border: 0; padding: 0 8px 0 6px; }
+[data-style="vellum"] .kickoff .footer .tabs { column-gap: 2px; margin-top: 0; }
+[data-style="vellum"] .kickoff .footer .p-tab { padding: 0 12px 0 10px; gap: 8px; }
+[data-style="vellum"] .kickoff .footer .p-tab k-icon { width: 18px !important; height: 18px !important; }
+[data-style="vellum"] .kickoff .footer .p-tab k-icon svg { width: 18px; height: 18px; }
+[data-style="vellum"] .kickoff .footer .p-tab > *, [data-style="vellum"] .kickoff .footer .power { top: 0; }
+[data-style="vellum"] .kickoff .footer .power .p-toolbutton k-icon { width: 18px !important; height: 18px !important; }
+[data-style="vellum"] .kickoff .footer .power .p-toolbutton k-icon svg { width: 18px; height: 18px; }
+
+/* ---- System tray popup -------------------------------------------------------------------------------------------- */
+[data-style="vellum"] .tray-popup { width: 400px; height: auto; }
+[data-style="vellum"] .p-heading.tray { padding: 6px 6px 6px 8px; gap: 6px; }
+[data-style="vellum"] .p-heading.tray .row1 .title { padding-left: 6px; top: 0; }
+[data-style="vellum"] .tray-popup .body { margin: 0 6px 6px; background: var(--v-sheet); border-radius: var(--v-r-sheet); flex: none; }
+[data-style="vellum"] .tray-popup.page-volume .p-heading .tabs { margin: -6px 0; gap: 2px; }
+[data-style="vellum"] .tray-popup.page-volume .p-heading .tabs .p-tab { flex: none; padding: 0 12px; }
+[data-style="vellum"] .tray-popup .volume { padding: 4px 12px 10px 10px; }
+[data-style="vellum"] .tray-popup .volume .p-section-header { height: 30px; padding: 8px 0 0 2px; }
+[data-style="vellum"] .tray-popup .volume .vitem { gap: 12px; padding: 6px 0; align-items: center; }
+[data-style="vellum"] .tray-popup .volume .vitem > k-icon { align-self: flex-start; margin-top: 2px; }
+[data-style="vellum"] .tray-popup .volume .vitem .row { min-height: 26px; gap: 8px; }
+[data-style="vellum"] .tray-popup .volume .vitem .k-radio { margin: 0 2px 0 0; }
+[data-style="vellum"] .tray-popup .volume .vitem .name { font-weight: 500; }
+[data-style="vellum"] .tray-popup .volume .vitem .pct { width: 36px; font-feature-settings: "tnum"; color: var(--v-ink2); }
+[data-style="vellum"] .tray-popup .volume .vitem .p-toolbutton { height: 26px; min-width: 26px; margin-left: -4px; }
+[data-style="vellum"] .tray-popup .volume .vitem .p-toolbutton k-icon { width: 18px !important; height: 18px !important; }
+[data-style="vellum"] .tray-popup .volume .vitem .p-toolbutton k-icon svg { width: 18px; height: 18px; }
+[data-style="vellum"] .tray-popup.page-volume .p-heading.footer { padding: 6px 14px 12px; gap: 10px; }
+
+/* ---- KRunner: one sheet at the top of the screen ------------------------------------------------------------------- */
+[data-style="vellum"] .krunner { width: 600px; left: calc(50% - 300px); top: 14px; border-radius: var(--plasma-radius); }
+[data-style="vellum"] .krunner .bar { padding: 8px; gap: 6px; }
+[data-style="vellum"] .krunner .p-textfield { width: auto; flex: 1; height: 36px; font-size: 15px; padding: 0 10px 0 12px; }
+[data-style="vellum"] .krunner .results { margin: 0 6px 6px; padding: 4px; background: var(--v-sheet); border-radius: var(--v-r-sheet); }
+[data-style="vellum"] .krunner .kr-row { height: 32px; }
+[data-style="vellum"] .krunner .kr-row.selected::before { background: var(--v-hl); box-shadow: none; border-radius: var(--v-r-control); }
+[data-style="vellum"] .krunner .kr-row.selected { color: var(--v-on-hl); }
+[data-style="vellum"] .krunner .kr-row.section::after { background: var(--v-shade-2); opacity: 1; left: 190px; }
+[data-style="vellum"] .krunner .kr-row .cat { width: 160px; color: var(--v-ink2); opacity: 1; font-size: 12px; }
+[data-style="vellum"] .krunner .kr-row.selected .cat { color: var(--v-on-hl); opacity: .7; }
+[data-style="vellum"] .krunner .kr-row .sub { opacity: .7; }
+
+/* ---- Notifications -------------------------------------------------------------------------------------------------- */
+[data-style="vellum"] .notification { width: 340px; }
+[data-style="vellum"] .notification .head { background: transparent; border: 0; height: 34px; padding: 0 6px 0 12px; color: var(--v-ink2); font-size: 12px; }
+[data-style="vellum"] .notification .head .timeout { left: 12px; bottom: 0; height: 2px; border-radius: 1px; background: var(--v-ink); max-width: calc(100% - 24px); }
+[data-style="vellum"] .notification .content { margin: 0 6px 6px; padding: 10px 12px; border-radius: var(--v-r-sheet); background: var(--v-sheet); }
+[data-style="vellum"] .notification .summary { font-size: 14px; font-weight: 600; }
+[data-style="vellum"] .notification .body { color: var(--v-ink2); }
+
+/* ---- OSD, calendar ---------------------------------------------------------------------------------------------------- */
+[data-style="vellum"] .osd .p-progress, [data-style="vellum"] .osd .p-progress .fill { height: 4px; border-radius: 2px; box-shadow: none; }
+[data-style="vellum"] .osd .p-progress .fill { background: var(--v-ink); }
+[data-style="vellum"] .calendar-popup .days .d.today::before { background: var(--v-hl); box-shadow: none; border-radius: var(--v-r-sheet); }
+[data-style="vellum"] .calendar-popup .days .d.today { color: var(--v-on-hl); font-weight: 600; }
+[data-style="vellum"] .calendar-popup .days .dow { font-size: 12px; font-weight: 600; color: var(--v-ink2); opacity: 1; }
+
+/* ---- Task tooltip: an inverted card, like every tool tip ---------------------------------------------------------- */
+[data-style="vellum"] .task-tooltip { --bg: var(--tooltip-background-normal); --fg: var(--tooltip-foreground-normal); --icon-fg: var(--tooltip-foreground-normal); background: var(--tooltip-background-normal); color: var(--tooltip-foreground-normal); }
+
+/* ---- Lock screen ---------------------------------------------------------------------------------------------------------
+   The wallpaper stays sharp; a shade of ink comes in from the left, and the screen reads like a page:
+   time, date, who, password, set flush left. */
+[data-style="vellum"] .lock { text-align: left; color: var(--v-ink); --fg: var(--v-ink); --icon-fg: var(--v-ink); }
+[data-style="vellum"] .lock .blur { backdrop-filter: none; background: linear-gradient(90deg, color-mix(in srgb, var(--v-paper) 92%, transparent) 0 30%, color-mix(in srgb, var(--v-paper) 55%, transparent) 52%, transparent 75%); }
+[data-style="vellum"] .lock > :is(.clock, .user, .pw, .actions) { left: 112px; right: auto; }
+[data-style="vellum"] .lock .clock { top: 178px; }
+[data-style="vellum"] .lock .clock .t { font-size: 132px; line-height: 120px; font-weight: 300; letter-spacing: -.035em; word-spacing: 0; font-feature-settings: "tnum"; }
+[data-style="vellum"] .lock .clock .d { font-size: 22px; line-height: 28px; margin-top: 18px; color: var(--v-ink2); font-weight: 400; }
+[data-style="vellum"] .lock .user { top: 432px; flex-direction: row; gap: 14px; }
+[data-style="vellum"] .lock .face { width: 44px; height: 44px; border-radius: 50%; background: var(--v-hl); overflow: hidden; display: flex; align-items: center; justify-content: center; }
+[data-style="vellum"] .lock .face::before, [data-style="vellum"] .lock .face::after { content: none; }
+[data-style="vellum"] .lock .face k-icon { width: 30px !important; height: 30px !important; clip-path: none; --icon-fg: var(--v-on-hl); color: var(--v-on-hl); }
+[data-style="vellum"] .lock .face k-icon svg { width: 30px; height: 30px; }
+[data-style="vellum"] .lock .user .name { font-size: 17px; line-height: 22px; margin: 0; font-weight: 500; }
+[data-style="vellum"] .lock .pw { top: 496px; justify-content: flex-start; gap: 8px; padding: 0; }
+[data-style="vellum"] .lock .pw .p-textfield { width: 300px; height: 40px; font-size: 14px; padding: 0 12px 0 14px; color: var(--v-ink); --icon-fg: var(--v-ink2); background: var(--v-raised); }
+[data-style="vellum"] .lock .pw .caret { width: 1.5px; height: 18px; background: var(--v-ink); margin-right: -8px; }
+[data-style="vellum"] .lock .pw .go { width: 40px; height: 40px; border: 0; border-radius: var(--v-r-sheet); background: var(--v-ink); --icon-fg: var(--v-paper); }
+[data-style="vellum"] .lock .actions { top: 566px; justify-content: flex-start; }
+[data-style="vellum"] .lock .action { flex-direction: row; gap: 8px; opacity: 1; font-size: 13px; height: 30px; padding: 0 10px 0 8px; margin-left: -8px; border-radius: var(--v-r-control); color: var(--v-ink2); --icon-fg: var(--v-ink2); }
+[data-style="vellum"] .lock .action k-icon { width: 18px !important; height: 18px !important; }
+[data-style="vellum"] .lock .action k-icon svg { width: 18px; height: 18px; }
+[data-style="vellum"] .lock .corner { bottom: 16px; height: 30px; font-size: 12px; color: var(--v-ink2); --icon-fg: var(--v-ink2); }
+[data-style="vellum"] .lock .corner.left { left: 104px; gap: 8px; }
+[data-style="vellum"] .lock .corner.right { right: 24px; gap: 6px; font-feature-settings: "tnum"; }
+[data-style="vellum"] .lock .corner k-icon { width: 18px !important; height: 18px !important; }
+[data-style="vellum"] .lock .corner k-icon svg { width: 18px; height: 18px; }

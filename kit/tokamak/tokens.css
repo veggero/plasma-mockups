@@ -1,0 +1,101 @@
+/* Tokamak tokens: the four materials and the geometry that goes with them. */
+:root[data-style="tokamak"] {
+  /* radii: windows and popups 14, menus and grouped cards 12, fields and buttons 9, items 8 */
+  --tk-r-window: 14px;
+  --tk-r-popup: 14px;
+  --tk-r-card: 12px;
+  --tk-r: 9px;
+  --tk-r-item: 8px;
+  --k-corner-radius: var(--tk-r);
+  --breeze-frame-frame-radius: var(--tk-r);
+  --button-radius: var(--tk-r);
+  --window-radius: var(--tk-r-window);
+  --plasma-radius: var(--tk-r-popup);
+  --titlebar-height: 34px;
+  --panel-margin: 8px;
+
+  /* B: vibrant frosted glass */
+  --tk-b-filter: blur(27px) saturate(215%) contrast(128%) brightness(96%);
+  /* C: focus veil */
+  --tk-c-filter: blur(1.5px) saturate(88%);
+  --tk-ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+/* ---- per scheme (also on nested [data-scheme] islands) ---------------------------------------------------- */
+[data-style="tokamak"], [data-style="tokamak"] [data-scheme="light"] {
+  --tk-b: rgb(var(--tk-b-rgb) / .88);
+  --tk-b-strong: rgb(var(--tk-b-rgb) / .94);
+  --tk-b-border: rgb(15 25 42 / .09);
+  --tk-b-rim: rgb(255 255 255 / .42);
+  --tk-ink: 15 25 42;                       /* the neutral ink lines, rests and glazes are made of */
+  --tk-divider: rgb(15 25 42 / .08);
+  --tk-subtle: rgb(15 25 42 / .04);
+  --tk-well-border: rgb(15 25 42 / .06);
+  --tk-well-shadow: inset 0 1px 2px rgb(15 25 42 / .035);
+  --tk-rest: rgb(15 25 42 / .035);          /* D at rest on things that must stay findable (push buttons, toggles off) */
+  --tk-rest-border: rgb(15 25 42 / .085);
+  --tk-rim-hi: rgb(15 25 42 / .28);  --tk-rim-mid: rgb(15 25 42 / .12);  --tk-rim-lo: rgb(15 25 42 / .03);
+  --tk-fill-hi: rgb(15 25 42 / .075); --tk-fill-lo: rgb(15 25 42 / .025);
+  --tk-press-hi: rgb(15 25 42 / .13); --tk-press-lo: rgb(15 25 42 / .05);
+  --tk-a-fg: rgb(27 34 48);
+  --tk-a-muted: rgb(90 102 125);
+  --tk-shadow-window: 0 18px 46px rgb(10 16 28 / .22), 0 3px 10px rgb(10 16 28 / .09);
+  --tk-shadow-window-inactive: 0 12px 34px rgb(10 16 28 / .14), 0 2px 8px rgb(10 16 28 / .06);
+  --tk-shadow-popup: 0 14px 36px rgb(10 16 28 / .18), 0 3px 8px rgb(10 16 28 / .08);
+  --tk-shadow-panel: 0 6px 22px rgb(10 16 28 / .14);
+  --tk-knob-shadow: 0 1.5px 4px rgb(10 16 28 / .22);
+}
+[data-style="tokamak"][data-scheme="dark"], [data-style="tokamak"] [data-scheme="dark"] {
+  --tk-b: rgb(var(--tk-b-rgb) / .88);
+  --tk-b-strong: rgb(var(--tk-b-rgb) / .94);
+  --tk-b-border: rgb(255 255 255 / .11);
+  --tk-b-rim: rgb(255 255 255 / .14);
+  --tk-ink: 255 255 255;
+  --tk-divider: rgb(255 255 255 / .09);
+  --tk-subtle: rgb(255 255 255 / .06);
+  --tk-well-border: rgb(255 255 255 / .065);
+  --tk-well-shadow: inset 0 1px 2px rgb(0 0 0 / .24);
+  --tk-rest: rgb(255 255 255 / .07);
+  --tk-rest-border: rgb(255 255 255 / .12);
+  --tk-rim-hi: rgb(255 255 255 / .34); --tk-rim-mid: rgb(255 255 255 / .15); --tk-rim-lo: rgb(255 255 255 / .04);
+  --tk-fill-hi: rgb(255 255 255 / .10); --tk-fill-lo: rgb(255 255 255 / .035);
+  --tk-press-hi: rgb(255 255 255 / .16); --tk-press-lo: rgb(255 255 255 / .06);
+  --tk-a-fg: rgb(239 243 250);
+  --tk-a-muted: rgb(158 169 190);
+  --tk-shadow-window: 0 18px 46px rgb(0 0 0 / .5), 0 3px 10px rgb(0 0 0 / .3);
+  --tk-shadow-window-inactive: 0 12px 34px rgb(0 0 0 / .38), 0 2px 8px rgb(0 0 0 / .2);
+  --tk-shadow-popup: 0 14px 36px rgb(0 0 0 / .42), 0 3px 8px rgb(0 0 0 / .22);
+  --tk-shadow-panel: 0 6px 22px rgb(0 0 0 / .4);
+  --tk-knob-shadow: 0 1.5px 4px rgb(0 0 0 / .45);
+}
+
+/* ---- the accent, as D paints it when set ------------------------------------------------------------------- */
+[data-style="tokamak"], [data-style="tokamak"] [data-scheme] {
+  --tk-accent: var(--selection-background-normal);
+  --tk-accent-fill: linear-gradient(180deg, var(--tk-accent-hi), var(--tk-accent-lo));
+  --tk-accent-set: 0 2px 8px hsl(var(--tk-hue) 70% 45% / .16), inset 0 1px 0 rgb(255 255 255 / .22), inset 0 0 0 1px rgb(255 255 255 / .12);
+  --tk-focus-ring: 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .72), 0 0 10px hsl(var(--tk-hue) 82% 55% / .18);
+  /* D glaze: where the pointer is. Static pages show a hovered thing with the pointer a little up and left of its middle. */
+  --mx: 38%; --my: 35%;
+  --tk-glaze-rim: radial-gradient(170px circle at var(--mx) var(--my), hsl(var(--tk-hue) 80% 56% / .56), hsl(var(--tk-hue) 75% 62% / .24) 50%, hsl(var(--tk-hue) 70% 66% / .06));
+  --tk-glaze-fill: radial-gradient(240px circle at var(--mx) var(--my), hsl(var(--tk-hue) 82% 58% / .14), hsl(var(--tk-hue) 78% 62% / .04) 75%);
+  --tk-glaze-rim-n: radial-gradient(170px circle at var(--mx) var(--my), var(--tk-rim-hi), var(--tk-rim-mid) 50%, var(--tk-rim-lo));
+  --tk-glaze-fill-n: radial-gradient(240px circle at var(--mx) var(--my), var(--tk-fill-hi), var(--tk-fill-lo) 75%);
+  --tk-glaze-press-n: radial-gradient(180px circle at var(--mx) var(--my), var(--tk-press-hi), var(--tk-press-lo) 78%);
+  --tk-glaze-rim-set: radial-gradient(150px circle at var(--mx) var(--my), rgb(255 255 255 / .42), rgb(255 255 255 / .12) 50%, rgb(255 255 255 / 0));
+}
+
+/* Lines and outlines are soft ink in Tokamak; the Window color set paints A. */
+html[data-style="tokamak"] :is(.cs-window, .cs-view, .cs-button, .cs-header, .cs-tooltip, .cs-complementary, .cs-selection, [data-scheme], .k-formcard, .k-formheader),
+html[data-style="tokamak"], html[data-style="tokamak"] [data-scheme] {
+  --outline: var(--tk-rest-border);
+  --separator: var(--tk-divider);
+  --k-separator: var(--tk-divider);
+  --k-separator-window: var(--tk-divider);
+  --k-separator-view: var(--tk-divider);
+  --k-separator-header: var(--tk-divider);
+  --widget-shadow: transparent;
+  --hl-fill: hsl(var(--tk-hue) 80% 56% / .14);
+  --scrollbar-handle: rgb(var(--tk-ink) / .26);
+  --plasma-surface: var(--tk-b);
+}
