@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M2.5 4.857L2.5 3.286C2.5 2.762 2.762 2.5 3.286 2.5L4.857 2.5M11.5 2.5L13.071 2.5C13.595 2.5 13.857 2.762 13.857 3.286L13.857 4.857M13.857 11.5L13.857 13.071C13.857 13.595 13.595 13.857 13.071 13.857L11.5 13.857M4.857 13.857L3.286 13.857C2.762 13.857 2.5 13.595 2.5 13.071L2.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M3.5 3.5L5.857 3.5L5.857 5.857L3.5 5.857L3.5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.2"/>
+ <path d="M6.5 3.5L8.857 3.5L8.857 5.857L6.5 5.857L6.5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.2"/>
+ <path d="M9.5 3.5L11.857 3.5L11.857 5.857L9.5 5.857L9.5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.48"/>
+ <path d="M3.5 6.5L5.857 6.5L5.857 8.857L3.5 8.857L3.5 6.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.2"/>
+ <path d="M7 7L9.357 7L9.357 9.357L7 9.357L7 7Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.7"/>
+ <path d="M10 7L12.357 7L12.357 9.357L10 9.357L10 7Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.7"/>
+ <path d="M3.5 9.5L5.857 9.5L5.857 11.857L3.5 11.857L3.5 9.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.48"/>
+ <path d="M6.5 9.5L8.857 9.5L8.857 11.857L6.5 11.857L6.5 9.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.48"/>
+ <path d="M9.5 9.5L11.857 9.5L11.857 11.857L9.5 11.857L9.5 9.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.2"/>
+</svg>

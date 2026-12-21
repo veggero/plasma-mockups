@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <linearGradient id="edge-fade" class="ColorScheme-Text" gradientUnits="userSpaceOnUse" x1="1" x2="15" y1="0" y2="0">
+   <stop offset="0" stop-color="currentColor" stop-opacity="0.35"/>
+   <stop offset=".30" stop-color="currentColor" stop-opacity="1"/>
+   <stop offset=".70" stop-color="currentColor" stop-opacity="1"/>
+   <stop offset="1" stop-color="currentColor" stop-opacity="0.35"/>
+  </linearGradient>
+ </defs>
+ <path d="M2.5 8.5L2.5 11.433M2.5 7.463L2.5 7.537M4.5 8.5L4.5 11.433M4.5 9.6C4.5 8.992 4.992 8.5 5.6 8.5C6.208 8.5 6.5 8.992 6.5 9.6L6.5 11.433M10.5 8.5L10.5 11.433M10.5 7.463L10.5 7.537M12.5 7.5L12.5 10.409C12.5 11.012 12.836 11.5 13.25 11.5L13.5 11.5M11.5 8.5L13.7 8.5" class="ColorScheme-Text" fill="none" stroke="url(#edge-fade)" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M6.527 3.5L5.573 4.453L5.573 4.747L6.527 5.7M9.5 3.5L10.453 4.453L10.453 4.747L9.5 5.7" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.5 6.5L7.5 12.5M9.5 6.5L9.5 12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+</svg>

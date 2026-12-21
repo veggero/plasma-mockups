@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+ </defs>
+ <path d="M11.5 6.5L11.5 4.5C11.5 3.395 10.661 2.5 9.625 2.5L3.25 2.5C2.836 2.5 2.5 2.858 2.5 3.3C2.5 3.742 2.836 4.5 3.25 4.5L10 4.5M2.5 6.5L2.5 12.5L5.5 12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M13.007 8.198C13.483 8.992 13.638 9.964 13.386 10.904C12.985 12.393 11.659 13.441 10.124 13.5C8.623 13.389 7.562 12.805 6.941 11.749C6.145 10.375 6.374 8.639 7.5 7.517C8.242 6.778 9.251 6.427 10.247 6.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M11.672 8.5L8.5 11.672" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M11.569 11.569L8.5 8.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M13.042 8.217C13.865 9.611 13.63 11.388 12.472 12.519C11.314 13.651 9.533 13.846 8.158 12.99C6.783 12.135 6.17 10.451 6.674 8.912C7.178 7.373 8.668 6.377 10.282 6.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.7"/>
+</svg>

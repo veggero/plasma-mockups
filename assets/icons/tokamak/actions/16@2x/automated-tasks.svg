@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M7.857 11.5L7.857 12.482Q7.857 13.071 7.268 13.071L5.5 13.071M9.5 11.5L9.5 12.482Q9.5 13.071 10.089 13.071L11.857 13.071" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+ <path d="M8.5 5.482L8.5 4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M8.482 4.462C8.047 4.462 7.664 4.177 7.54 3.761C7.416 3.344 7.581 2.896 7.944 2.658C8.308 2.42 8.785 2.45 9.116 2.731C9.448 3.011 9.556 3.476 9.381 3.874" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+ <path d="M4.5 8.5L4.5 6.625Q4.5 5.5 5.7 5.5L11.3 5.5Q12.5 5.5 12.5 6.625L12.5 10.375Q12.5 11.5 11.3 11.5L5.3 11.5Q4.5 11.5 4.5 10.75L4.5 10" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 8.5L4.5 6.625Q4.5 5.5 5.7 5.5L11.3 5.5Q12.5 5.5 12.5 6.625L12.5 10.375Q12.5 11.5 11.3 11.5L5.3 11.5Q4.5 11.5 4.5 10.75L4.5 10" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M2.5 7.5L2.5 9.071M13.5 7.5L13.5 9.071" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M6.5 10.5L10.429 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M6.333 7.5L9.667 7.5C10.127 7.5 10.5 7.948 10.5 8.5C10.5 9.052 10.127 9.5 9.667 9.5L6.333 9.5C5.873 9.5 5.5 9.052 5.5 8.5C5.5 7.948 5.873 7.5 6.333 7.5Z" class="ColorScheme-Highlight" fill="currentColor" stroke="currentColor" stroke-linejoin="round" fill-opacity="0.1"/>
+</svg>

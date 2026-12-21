@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; } .ColorScheme-NeutralText { color:#f67400; }</style>
+ </defs>
+ <path d="M3.5 8.833L3.5 17.5L14 17.5C15.933 17.5 17.5 15.948 17.5 14.033L17.5 6.667C17.5 5.47 16.521 4.5 15.312 4.5L4.812 4.5C4.088 4.5 3.5 5.082 3.5 5.8C3.5 6.518 4.088 7.5 4.812 7.5L15.75 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 16.5L10.944 14.278L16.722 8.5L18.5 10.278L12.722 16.056L10.5 16.5Z" class="ColorScheme-NeutralText" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".3"/>
+ <path d="M10.5 16.5L10.944 14.278L16.722 8.5L18.5 10.278L12.722 16.056L10.5 16.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

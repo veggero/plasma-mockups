@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M17.5 4.5L17.5 7.5L3.5 7.5L3.5 4.5L5.6 4.5L6.3 5.5L8.4 5.5L9.1 4.5L11.9 4.5L12.6 5.5L14.7 5.5L15.4 4.5L17.5 4.5Z" class="ColorScheme-Highlight" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" paint-order="stroke fill markers" opacity="0.1"/>
+ <path d="M3.5 8.5L3.5 14.942C3.5 15.802 4.395 16.5 5.5 16.5M17.565 16.5C18.114 16.273 18.5 15.734 18.5 15.104L18.5 6.225C18.5 5.272 17.726 4.5 16.771 4.5L16.186 4.5C15.887 4.5 15.5 4.742 15.5 5.041L15.5 5.385L15.101 5.5L13.329 5.5C13.029 5.5 12.5 5.684 12.5 5.385L12.5 5.041L12.243 4.5L9.758 4.5L9.5 5.041L9.5 5.385C9.5 5.684 8.972 5.5 8.672 5.5L6.9 5.5L6.5 5.385L6.5 5.041C6.5 4.742 6.114 4.5 5.815 4.5L4.857 4.5C4.107 4.5 3.5 5.106 3.5 5.853L3.5 6.766C3.5 7.484 4.08 8.5 4.8 8.5L17.201 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.5 3.5L8.929 3.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M13.5 3.5L14.929 3.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M6.5 11.5L6.5 15.885C6.502 16.777 8.74 17.5 11.5 17.5C14.26 17.5 16.498 16.777 16.5 15.885L16.5 11.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M13.662 9.513C15.796 9.83 16.936 10.566 16.404 11.284C15.871 12.001 13.809 12.507 11.444 12.5C9.08 12.493 7.05 11.975 6.563 11.254C6.075 10.533 7.262 9.804 9.416 9.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M16.5 14.5C16.5 14.706 16.262 14.41 15.83 14.582C15.399 14.755 14.773 15.397 14 15.5C13.226 15.603 12.363 15.16 11.5 15.16C10.637 15.16 9.774 15.603 9 15.5C8.227 15.397 7.602 14.755 7.17 14.582C6.738 14.41 6.5 14.706 6.5 14.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.643"/>
+ <path d="M10.5 11.357L10.5 8.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M12.5 11.357L12.5 8.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <radialGradient id="light" gradientUnits="userSpaceOnUse" cx="2.5" cy="2.5" r="17" gradientTransform="matrix(1.2062763,0,0,1.2062763,-0.51569075,-0.51569075)" fx="2.5" fy="2.5">
+   <stop class="ColorScheme-Text" offset="0.3" stop-color="currentColor" stop-opacity=".0"/>
+   <stop class="ColorScheme-Text" offset=".5" stop-color="currentColor" stop-opacity=".10"/>
+   <stop class="ColorScheme-Text" offset=".75" stop-color="currentColor" stop-opacity=".20"/>
+   <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity=".40"/>
+  </radialGradient>
+ </defs>
+ <path d="M4 3L19 3L19 18L4 18L4 3Z" class="ColorScheme-Text" fill="url(#light)" stroke="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M13.206 3.5L4.824 3.5C4.093 3.5 3.5 4.093 3.5 4.824L3.5 17.176C3.5 17.907 4.093 18.5 4.824 18.5L17.176 18.5C17.907 18.5 18.5 17.907 18.5 17.176L18.5 8.794" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M15.435 3.717C15.435 3.957 14.957 4.435 14.717 4.435C14.477 4.435 14 3.957 14 3.717C14 3.477 14.477 3 14.717 3C14.957 3 15.435 3.477 15.435 3.717Z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+ <path d="M17.37 2.935C17.37 3.175 17.175 3.37 16.935 3.37C16.695 3.37 16.5 3.175 16.5 2.935C16.5 2.695 16.695 2.5 16.935 2.5C17.175 2.5 17.37 2.695 17.37 2.935Z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+ <path d="M19.37 3.935C19.37 4.175 19.175 4.37 18.935 4.37C18.695 4.37 18.5 4.175 18.5 3.935C18.5 3.695 18.695 3.5 18.935 3.5C19.175 3.5 19.37 3.695 19.37 3.935Z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+ <path d="M19.435 5.717C19.435 5.957 18.957 6.435 18.717 6.435C18.477 6.435 18 5.957 18 5.717C18 5.477 18.477 5 18.717 5C18.957 5 19.435 5.477 19.435 5.717Z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M19.435 7.717C19.435 7.957 18.957 8.435 18.717 8.435C18.477 8.435 18 7.957 18 7.717C18 7.477 18.477 7 18.717 7C18.957 7 19.435 7.477 19.435 7.717Z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+ <path d="M4.5 9.5C7.814 9.5 10.5 6.814 10.5 3.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.5 9.5L12.978 12.978M6.5 10.5L7.37 14.413M11.5 6.5L15.413 7.37" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

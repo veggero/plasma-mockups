@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
- </defs>
- <g transform="scale(.5) translate(3.2 3.2) scale(.8)" stroke-width="2.5">
-  <path class="ColorScheme-NegativeText" d="m4 28 22-22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="ColorScheme-Text" d="m13.539 27.738c.46873.79036 1.3303 1.3202 2.3156 1.3202 1.4735-.01239 2.6578-1.2174 2.6455-2.6913v-.86705h7.8422c.49116 0 .88933-.39829.88933-.8896 0-.49132-.43499-.92733-.79157-1.2488-1.744-1.5726-3.235-6.7132-3.8663-12.542-.043016-.39716-.11314-.78399-.2095-1.156m-.90119-2.0416c-.87355-1.2896-2.2187-2.1218-3.9629-2.1218v-1c0-.82843-.67157-1.5-1.5-1.5-.82636.00207-1.4946.67364-1.4925 1.5v1c-2.9471 0-4.7472 2.3721-5.0036 5.3229-.40162 4.6197-1.2131 8.8412-2.5518 11.149m-.67075 3.5278h9.5186" fill="none" opacity=".65" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- </g>
+<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
+            color:#232629;
+        }
+        .ColorScheme-NegativeText {
+            color:#da4453;
+        }</style>
+    <circle cx="9.148" cy="2.5" r="0"/>
+    <path class="ColorScheme-NegativeText" d="M 2,2.7071118 2.7071065,2 14,13.266998 13.292891,14 Z" fill="currentColor"/>
+    <path d="m8 2a1 1 0 0 0-1 1 1 1 0 0 0 0.0136719 0.1699219 3 3 0 0 0-1.2734375 0.8632812l0.7070312 0.7070313a2 2 0 0 1 1.5527344-0.7402344 2 2 0 0 1 2 2c0 1.5854753 0.542693 2.6545091 1.371094 3.6640625l1.335937 1.3359375h0.292969v-1c-1.335506-1.335506-2-2.132154-2-4a3 3 0 0 0-2.015625-2.8300781 1 1 0 0 0 0.015625-0.1699219 1 1 0 0 0-1-1zm-3.0351562 4.671875c-0.149308 1.4098615-0.8014687 2.1647502-1.9648438 3.328125v1h6.2929688l-1-1h-2.2929688-1.6386719c0.673578-0.755548 1.182577-1.5239094 1.4433594-2.4882812l-0.8398437-0.8398438zm1.6230468 5.328125a1.5 1.5 0 0 0-0.0878906 0.5 1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-0.0878906-0.5h-2.8242188z" class="ColorScheme-Text" fill="currentColor"/>
 </svg>

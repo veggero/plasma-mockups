@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M3.5 2.5L11.962 2.5C12.811 2.5 13.5 3.157 13.5 3.967L13.5 12.767C13.5 13.172 13.156 13.5 12.731 13.5L3.5 13.5L3.5 2.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".05"/>
+ <path d="M3.5 11.3L3.5 2.5L11.962 2.5C12.811 2.5 13.5 3.157 13.5 3.967L13.5 12.767C13.5 13.172 13.156 13.5 12.731 13.5L3.5 13.5L3.5 12.767" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.5 3.5L8.5 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M8.303 9C6.47 8.56 6.467 11.355 5 12.235C7.2 12.235 9.036 10.467 8.303 9Z" class="ColorScheme-Highlight" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".5"/>
+ <path d="M8.8 8.5C6.967 8.06 6.967 10.847 5.5 11.727C7.7 11.727 9.533 9.967 8.8 8.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

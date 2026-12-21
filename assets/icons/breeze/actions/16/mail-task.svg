@@ -1,17 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g transform="matrix(.81434 0 0 .81679 -.95591 .51845)" style="stroke-width:1.2261">
-  <g class="ColorScheme-Text" transform="matrix(1.3529,0,0,1.3529,-1.8824,-1.8824)" style="stroke-width:.90626">
-   <g style="stroke-width:.90626">
-    <path class="ColorScheme-Text" d="m3.6239 5.8567.0001366 7.9835c5.52e-5.61233.49647 1.1087 1.1088 1.1087h9.5788c.61232 0 1.1087-.49638 1.1087-1.1087l-.000577-10.621c-5.5e-5-1.0209-.82711-1.8488-1.848-1.8498l-9.9513-.012653v2.7326h9.59" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.90626" stroke="currentColor"/>
-   </g>
-  </g>
- </g>
- <g transform="matrix(.81434 0 0 .81679 -.95591 1.8944)" style="stroke-width:1.2261">
-  <path class="ColorScheme-Text" d="m18.562-1.332-15.041.18257v17.66l.050871.04442h14.856l.05087-.04442z" style="opacity:.05;stroke-width:1.2261"/>
- </g>
- <path d="m9.0233 7.0506 1.3684 1.376 2.0526-2.064" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
- <path d="m9.0233 11.307 1.3684 1.376 2.0526-2.064" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 2 2 L 2 5 L 5 5 L 5 2 L 2 2 z M 6 2 L 6 3 L 14 3 L 14 2 L 6 2 z M 6 4 L 6 5 L 10 5 L 10 4 L 6 4 z M 2 7 L 2 10 L 5 10 L 5 7 L 2 7 z M 6 7 L 6 8 L 13 8 L 13 7 L 6 7 z M 6 9 L 6 10 L 8 10 L 8 9 L 6 9 z M 13.335938 9 L 10.1875 12.609375 L 8.6621094 11.056641 L 8 11.732422 L 10.226562 14 L 14 9.6777344 L 13.335938 9 z "
+     class="ColorScheme-Text"
+     />
 </svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="M3.3 2.5L5.3 2.5C5.963 2.5 6.5 3.06 6.5 3.75L6.5 6.667C6.5 7.127 6.142 7.5 5.7 7.5L3.3 7.5C2.858 7.5 2.5 7.127 2.5 6.667L2.5 3.333C2.5 2.873 2.858 2.5 3.3 2.5Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M9.3 2.5L11.3 2.5C11.963 2.5 12.5 3.06 12.5 3.75L12.5 6.667C12.5 7.127 12.142 7.5 11.7 7.5L9.3 7.5C8.858 7.5 8.5 7.127 8.5 6.667L8.5 3.333C8.5 2.873 8.858 2.5 9.3 2.5Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M3.3 8.5L5.3 8.5C5.963 8.5 6.5 9.06 6.5 9.75L6.5 12.667C6.5 13.127 6.142 13.5 5.7 13.5L3.3 13.5C2.858 13.5 2.5 13.127 2.5 12.667L2.5 9.333C2.5 8.873 2.858 8.5 3.3 8.5Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M9.3 8.5L11.3 8.5C11.963 8.5 12.5 9.06 12.5 9.75L12.5 12.667C12.5 13.127 12.142 13.5 11.7 13.5L9.3 13.5C8.858 13.5 8.5 13.127 8.5 12.667L8.5 9.333C8.5 8.873 8.858 8.5 9.3 8.5Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M3.5 4.5L4.286 4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+ <path d="M10.5 4.5L11.286 4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+ <path d="M3.5 11.5L4.286 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+ <path d="M10.5 11.5L11.286 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+</svg>

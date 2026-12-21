@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
+ </defs>
+ <path d="M11.147 16.5L5.412 16.5C4.356 16.5 3.5 15.644 3.5 14.588L3.5 5.412C3.5 4.356 4.356 3.5 5.412 3.5L14.588 3.5C15.644 3.5 16.5 4.356 16.5 5.412L16.5 11.5L11.5 11.5L11.5 16.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".05"/>
+ <path d="M11.147 16.5L5.412 16.5C4.356 16.5 3.5 15.644 3.5 14.588L3.5 5.412C3.5 4.356 4.356 3.5 5.412 3.5L14.588 3.5C15.644 3.5 16.5 4.356 16.5 5.412L16.5 11.147" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M6.5 13.9L6.5 7.5L13.5 7.5L13.5 13.5L11.5 13.5L11.5 15.5L8.5 15.5L8.5 13.5L6.5 13.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M8.5 8.5L8.5 10.079M9.5 8.5L9.5 10.079M11.5 8.5L11.5 10.079" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M12.5 15.5C12.5 13.843 13.843 12.5 15.5 12.5C17.157 12.5 18.5 13.843 18.5 15.5C18.5 17.157 17.157 18.5 15.5 18.5C13.843 18.5 12.5 17.157 12.5 15.5Z" class="ColorScheme-NeutralText" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".25"/>
+ <path d="M12.5 15.5C12.5 13.843 13.843 12.5 15.5 12.5C17.157 12.5 18.5 13.843 18.5 15.5C18.5 17.157 17.157 18.5 15.5 18.5C13.843 18.5 12.5 17.157 12.5 15.5Z" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M15.5 13.5L15.5 15.489" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M15 16.737C15 16.475 15.475 16 15.737 16C15.998 16 16.474 16.475 16.474 16.737C16.474 16.998 15.998 17.474 15.737 17.474C15.475 17.474 15 16.998 15 16.737Z" class="ColorScheme-NeutralText" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

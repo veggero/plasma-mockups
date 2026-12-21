@@ -1,8 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" class="ColorScheme-Text" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
- </defs>
- <path style="opacity:0.3;fill:none;stroke-width:1.26728;stroke-linecap:round;stroke-linejoin:round" class="ColorScheme-Text" d="m 10.78734,8.8121319 c -0.472016,-1.7615866 0.366074,-3.6112891 2.001726,-4.4179037 1.635653,-0.8066144 3.613316,-0.3454878 4.723532,1.1013733 1.110216,1.4468613 1.043773,3.4764865 -0.158695,4.8476385 -1.013698,1.155901 -2.596731,1.572446 -4.030493,1.119333 -0.449418,-0.14203 -1.062647,-0.08492 -1.391429,0.254008 -3.6751232,3.788539 -4.7894266,8.505792 -5.1272968,12.672165 -0.087379,1.077501 0.6034443,2.354743 1.5964207,2.781939 2.9309301,0.808683 5.7617211,1.011037 8.6121531,0.673982 m 4.618715,-7.343198 C 21.133088,17.666106 20.24904,15.130827 18.53896,13.151554" transform="matrix(0.78673005,0,0,0.79145615,-0.38724835,-1.6613041)" stroke="currentColor"/>
- <path style="fill-opacity:1;stroke-linecap:round;stroke-linejoin:bevel;stroke-opacity:1" d="m 19.5,14.5 -5,5" fill="currentColor" class="ColorScheme-NegativeText" stroke="currentColor"/>
- <path style="fill-opacity:1;stroke-linecap:round;stroke-linejoin:bevel;stroke-opacity:1" d="m 14.5,14.5 5,5" fill="currentColor" class="ColorScheme-NegativeText" stroke="currentColor"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path 
+     style="fill:currentColor;fill-opacity:0.5;stroke:none" 
+     d="M 11 3 A 3.9999902 4.0000296 0 0 0 7 7 A 3.9999902 4.0000296 0 0 0 11 11 A 3.9999902 4.0000296 0 0 0 15 7 A 3.9999902 4.0000296 0 0 0 11 3 z M 11 4 A 3 3.0000296 0 0 1 14 7 A 3 3.0000296 0 0 1 11 10 A 3 3.0000296 0 0 1 8 7 A 3 3.0000296 0 0 1 11 4 z M 11 12 A 7.9999504 8.0000296 0 0 0 3.0722656 19 L 4.0800781 19 A 6.9999604 7.0000296 0 0 1 11 13 A 6.9999604 7.0000296 0 0 1 12 13.080078 L 12 12.070312 A 7.9999504 8.0000296 0 0 0 11 12 z M 15.5 12 C 13.567003 12 12 13.567003 12 15.5 C 12 17.432997 13.567003 19 15.5 19 C 17.432997 19 19 17.432997 19 15.5 C 19 13.567003 17.432997 12 15.5 12 z M 13 15 L 18 15 L 18 16 L 13 16 L 13 15 z "
+     class="ColorScheme-Text"
+     />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:none"
+       d="M 13 15 L 13 16 L 18 16 L 18 15 L 13 15 z " />
 </svg>

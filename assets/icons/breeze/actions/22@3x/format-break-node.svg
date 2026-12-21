@@ -1,16 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <g stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-  <g class="ColorScheme-Text" opacity=".4">
-   <path d="M1.5 5.5H9.5M13.5 5.5H21.5M1.5 17.5H5.5M17.5 17.5H21.5" fill="none" stroke="currentColor" class="ColorScheme-Text"/>
-   <rect x="9.5" y="3.5" width="4" height="4" rx=".6" fill="currentColor" fill-opacity=".1" stroke="currentColor" class="ColorScheme-Text"/>
-   <path d="M10 10.5l1.5 1.5 1.5-1.5" fill="none" stroke="currentColor" class="ColorScheme-Text"/>
-  </g>
-  <g class="ColorScheme-Highlight">
-   <rect x="5.5" y="15.5" width="4" height="4" rx=".6" fill="currentColor" fill-opacity=".1" stroke="currentColor" class="ColorScheme-Highlight"/>
-   <rect x="13.5" y="15.5" width="4" height="4" rx=".6" fill="currentColor" fill-opacity=".1" stroke="currentColor" class="ColorScheme-Highlight"/>
-  </g>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      .ColorScheme-Accent {
+        color:#3daee9;
+      }
+      </style>
+  </defs>
+ <path 
+     style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 9 3 L 9 4 L 3 4 L 3 5 L 9 5 L 9 7 L 13 7 L 13 5 L 19 5 L 19 4 L 13 4 L 13 3 L 9 3 z M 10 4 L 12 4 L 12 5 L 12 6 L 10 6 L 10 4 z M 3 16 L 3 19 L 6 19 L 6 18 L 9 18 L 9 17 L 6 17 L 6 16 L 3 16 z M 16 16 L 16 17 L 13 17 L 13 18 L 16 18 L 16 19 L 19 19 L 19 16 L 16 16 z M 4 17 L 5 17 L 5 18 L 4 18 L 4 17 z M 17 17 L 18 17 L 18 18 L 17 18 L 17 17 z "
+     class="ColorScheme-Text"
+     />
+ <path 
+     style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 9 9.5 L 11 12.5 L 13 9.5 L 9 9.5 z "
+     class="ColorScheme-Accent"
+     />
 </svg>

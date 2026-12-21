@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
+ </defs>
+ <path d="M7.556 13.5L4.056 13.5C3.196 13.5 2.5 12.811 2.5 11.962L2.5 5.038C2.5 4.189 3.196 3.5 4.056 3.5L7.944 3.5C8.804 3.5 9.5 4.189 9.5 5.038L9.5 7.731" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5 3.533L5 2.383L5.383 2L7.683 2L8 2.383L8 4L5 4Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.875 7.5L7.125 7.5L7.5 7.897L7.5 12.103L7.125 12.5L4.875 12.5L4.5 12.103L4.5 7.897L4.875 7.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".3"/>
+ <path d="M4.875 7.5L7.125 7.5L7.5 7.897L7.5 12.103L7.125 12.5L4.875 12.5L4.5 12.103L4.5 7.897L4.875 7.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.804 12.5C9.188 11.659 9.427 10.592 10.37 9.968C11.313 9.344 12.687 9.344 13.63 9.968C14.573 10.592 14.812 11.659 14.196 12.5L9.804 12.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M9.804 12.5C9.188 11.659 9.427 10.592 10.37 9.968C11.313 9.344 12.687 9.344 13.63 9.968C14.573 10.592 14.812 11.659 14.196 12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.5 11.355L12.27 10.5" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11 11.787C11 11.47 11.47 11 11.787 11C12.105 11 12.575 11.47 12.575 11.787C12.575 12.105 12.105 12.575 11.787 12.575C11.47 12.575 11 12.105 11 11.787Z" class="ColorScheme-NeutralText" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <path class="ColorScheme-Text" transform="matrix(.48189 -.48189 .48189 .48189 -6.3721 10.494)" d="m16.501 24.311-.000886 2.0879c-.000301 1.3005 1.9998 1.3079 1.9998 1e-6l.000945-2.3422c1e-4-.43701-.35414-.79133-.79115-.79133h-.0802c-.07088 0-.12835-.05747-.12835-.12835l5.9e-5-.6733c4.6e-5-.53245.43282-.95935.96278-1.0088 5.2091-.48556 9.2864-4.8694 9.2861-10.205 0-5.6609-4.5891-10.25-10.25-10.25s-10.25 4.5891-10.25 10.25c0 4.8082 3.3107 8.8432 7.7769 9.9497" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4674" stroke="currentColor"/>
- <path class="ColorScheme-Text" d="m6.5012 5.297-7.3e-5.51341" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
- <path class="ColorScheme-Text" transform="matrix(0 -1.3529 1.3509 0 -12.526 29.978)" d="m18.465 11.122.29181.53117a.6413.6413 120.61 01-.56207.95008l-3.8789-4.2e-5" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.73971" stroke="currentColor"/>
- <path class="ColorScheme-Text" transform="matrix(0 -1.3529 1.3509 0 -13.525 29.881)" d="m17.578 16.304h.05372a1.1293 1.1293 44.991 011.1293 1.1289c.000193.60343-.50509 1.0926-1.1286 1.0922-.0061-3e-6-.01225-7e-6-.01836-1e-5-.55061-.000296-1.2926-.33484-1.6573-.74737l-1.2117-1.3707a.22571.22571 159.62 00-.3948.14668l-.02458 1.971" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.73971" stroke="currentColor"/>
- <path class="ColorScheme-Text" d="m6.5012 9.297-7.3e-5.51341" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
+<svg id="svg859" version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+        .ColorScheme-Text {            color:#232629;        }
+    </style>
+    </defs>
+    <g id="layer1">
+        <path id="path289" d="m8 2a6 6 0 0 0-6 6 6 6 0 0 0 6 6 6 6 0 0 0 3.667969-1.269531l2.048828 2.048828a0.75 0.75 0 0 0 1.0625 0 0.75 0.75 0 0 0 0-1.0625l-2.048828-2.048828a6 6 0 0 0 1.269531-3.667969 6 6 0 0 0-6-6zm0 1a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2v6h3v-6h-3zm-3 3v3h2v-3h-2z" class="ColorScheme-Text" fill="currentColor" style="paint-order:markers stroke fill"/>
+    </g>
 </svg>

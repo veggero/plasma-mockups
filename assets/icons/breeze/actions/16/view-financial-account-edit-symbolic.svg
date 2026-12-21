@@ -1,17 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M5.5 6.5v-5a1 1 0 0 1 1-1h7a1 1 0 0 1 1 1v4" stroke="currentColor" class="ColorScheme-Text"/>
-  <path opacity=".6" d="M7.5 3.5h4" stroke="currentColor" class="ColorScheme-Text"/>
-  <path d="M5.5 14.5h-4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1h8q.6 0 .9.4M.5 9.5h8m-6 2h3" stroke="currentColor" class="ColorScheme-Text"/>
- </g>
- <g transform="translate(.050243 .12729)">
-  <g class="ColorScheme-Text" transform="matrix(.66345 0 0 .66464 5.7288 2.6703)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:1.506">
-   <path d="m4 16-1.0585 2.1171c-.30159.60317.33829 1.2431.94146.94146l2.1171-1.0585-.84375-.84428" style="stroke-width:1.506" stroke="currentColor" class="ColorScheme-Text"/>
-   <path d="m4.0956 15.903 7.4828-7.4809c.31293-.31292.82027-.31292 1.1332 0l.86679.86679c.31292.31293.31292.82027 0 1.1332l-5.0711 5.0736" style="stroke-width:1.506" stroke="currentColor" class="ColorScheme-Text"/>
-   <path d="m12.846 8.1548.73455-.73455c.15703-.15703.41162-.15703.56864-1e-7l.41249.41249c.15703.15703.15703.41161 0 .56864l-.71568.71568" style="stroke-width:1.506" stroke="currentColor" class="ColorScheme-Text"/>
-  </g>
- </g>
+<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <style type="text/css" id="current-color-scheme">
+    .ColorScheme-Text {
+      color:#232629;
+    }
+    .ColorScheme-NegativeText {
+      color:#da4453;
+    }
+  </style>
+<path
+    d="m3 2v6h-2v1h7v-1h-4v-5h10v4h1v-5h-12zm2 2v1h4v-1h-4zm0 2v1h3v-1h-3zm8 2-4 4v2h2l4-4-2-2zm-0.310547 1.6894531 0.591797 0.5917969-2.96875 3-0.59375-0.59375 2.970703-2.9980469zm-11.689453 0.3105469v4h7v-4h-7zm5 1h1v2h-1v-2zm-4 1h1v1h-1v-1zm2 0h1v1h-1v-1z"
+    style="fill:currentColor;fill-opacity:1;stroke:none"
+    class="ColorScheme-Text"
+    />
+<path
+    d="m10 4v1h3v-1z"
+    style="fill:currentColor;fill-opacity:1;stroke:none"
+    class="ColorScheme-NegativeText"
+    />
 </svg>

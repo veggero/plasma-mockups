@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M5.976 10.5L4.126 10.5C3.872 10.5 3.642 10.653 3.545 10.888C3.448 11.123 3.502 11.394 3.681 11.574L4.292 12.184" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.5"/>
+ <path d="M2.5 10.184L4.184 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.5"/>
+ <path d="M14.5 10.5L16.082 10.5C16.381 10.5 16.651 10.68 16.766 10.957C16.88 11.233 16.817 11.552 16.605 11.763L16.184 12.184" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.5"/>
+ <path d="M18.184 10.184L16.5 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.5"/>
+ <path d="M10.5 5.819L10.5 4.237C10.5 3.937 10.68 3.668 10.957 3.553C11.233 3.438 11.552 3.502 11.763 3.713L12.184 4.134" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.5"/>
+ <path d="M10.184 2.5L8.5 4.184" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.5"/>
+ <path d="M10.5 12.5L10.5 17.823C10.5 18.098 10.69 18.346 10.982 18.451C11.274 18.557 11.61 18.498 11.833 18.304L13.5 16.853" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M10.026 19.026L7.5 16.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M11.212 11.784C11.574 11.784 11.5 11.49 11.5 11.128L11.5 9.157C11.5 8.794 11.574 8.5 11.212 8.5L9.005 8.5C8.726 8.5 8.5 8.726 8.5 9.005L8.5 9.005L8.5 11.152C8.5 11.501 8.783 11.784 9.132 11.784" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

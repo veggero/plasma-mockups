@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="m 2.9349946,2.9619718 10.1863494,0 c 0.934128,0 0.961755,0.4580026 0.961755,1.3740078 v 7.8238154 c 0,0.916005 -0.467064,0.878233 -1.401192,0.878233 l -9.7243772,0 c -0.9341279,0 -1.0180932,-0.458003 -1.0180932,-1.374008 V 4.3359796 c 0,-0.9160052 0.06143,-1.3740078 0.995558,-1.3740078 z M 3.8076923,3.877977 h 8.4071507 c 0.622752,0 0.934128,0.305335 0.934128,0.9160051 v 6.4120359 c 0,0.61067 -0.311376,0.916005 -0.934128,0.916005 H 3.8076923 c -0.6227519,0 -0.9341278,-0.305335 -0.9341278,-0.916005 V 4.7939821 c 0,-0.6106701 0.3113759,-0.9160051 0.9341278,-0.9160051 z" fill-rule="evenodd" fill="currentColor" fill-opacity="0.1" stroke="none" style="stroke-width:0.999999"/>
-  <path d="M3.0 2.5h10.0q1.5 0 1.5 1.5v8.0q0 1.5 -1.5 1.5h-10.0q-1.5 0 -1.5 -1.5v-8.0q0 -1.5 1.5 -1.5Z" stroke="currentColor" class="ColorScheme-Text"/>
-  <path d="M3.5 5.5h4m-2 0v3" stroke="currentColor" class="ColorScheme-Text"/>
-  <path d="M9.5 5.5h3m-3 3h3m-9 3h7" opacity=".55" stroke="currentColor" class="ColorScheme-Text"/>
- </g>
+<!DOCTYPE svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" version="1.1">
+    <defs>
+        <style type="text/css" id="current-color-scheme">
+            .ColorScheme-Text {
+                color:#232629;
+            }
+        </style>
+    </defs>
+    <path style="fill-opacity:1; stroke:none; fill:currentColor" class="ColorScheme-Text" d="M 3 4 L 3 5 L 4 5 L 4 11 L 3 11 L 3 12 L 6 12 L 6 11 L 5 11 L 5 5 L 6 5 L 6 4 L 3 4 Z M 7 11 L 12 11 L 12 9 L 11 9 L 11 10 L 8 10 L 8 9 L 7 9 L 7 11 Z"/>
+    <path style="fill-opacity:1; stroke:none; fill-rule:evenodd; fill:currentColor" class="ColorScheme-Text" d="M 15 2 L 15 14 L 1 14 L 1 2 L 15 2 Z M 2 3 L 14 3 L 14 13 L 2 13 L 2 3 Z"/>
 </svg>

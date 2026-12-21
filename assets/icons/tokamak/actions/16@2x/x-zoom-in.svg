@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M6.5 3.5L6.5 5.168C6.5 5.376 6.185 5.5 5.976 5.5L4.5 5.5L4.5 6.5L5.976 6.5C6.185 6.5 6.5 6.625 6.5 6.833L6.5 8.5L7.5 8.5L7.5 6.833L7.84 6.5L9.5 6.5L9.5 5.5L7.84 5.5L7.5 5.168L7.5 3.5L6.354 3.5Z" class="ColorScheme-Highlight" fill="currentColor" fill-opacity=".088442"/>
+ <path d="M10.5 6.753L10.5 6.587C10.5 6.125 10.124 5.5 9.661 5.5L8.435 5.5L8.5 5.571L8.5 3.841C8.5 3.653 8.105 3.5 7.917 3.5L7.094 3.5C6.905 3.5 6.5 3.653 6.5 3.841L6.5 5.571L6.572 5.5L4.842 5.5C4.653 5.5 4.5 5.903 4.5 6.092L4.5 6.903C4.5 7.092 4.653 7.5 4.842 7.5L6.572 7.5L6.5 7.426L6.5 9.159C6.5 9.347 6.905 9.5 7.094 9.5L7.91 9.5C8.099 9.5 8.5 9.347 8.5 9.159L8.5 7.5L8.507 7.5L10.158 7.5C10.347 7.5 10.5 7.097 10.5 6.909L10.5 6.747" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.5 12.081L12.238 12.82C12.698 13.28 13.408 12.575 12.946 12.113L12.334 11.5M12.5 7.5C12.507 6.217 12.019 4.931 11.035 3.952C9.999 2.921 8.621 2.437 7.264 2.5C6.064 2.556 4.881 3.04 3.964 3.952C3.757 4.159 3.571 4.379 3.408 4.61C2.807 5.459 2.505 6.452 2.5 7.447M4.5 11.5C5.487 12.191 6.677 12.524 7.86 12.5C8.777 12.481 9.689 12.248 10.5 11.801" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.63 10.56L2.5 9.5L5.082 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M3.63 8.5L2.5 9.56" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.951 10.56L12.082 9.5L9.5 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.5 8.5L12.63 9.56" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

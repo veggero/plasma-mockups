@@ -1,12 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <g transform="translate(-2.2 3) scale(.5)" stroke-width="2.0">
-  <g fill="none" stroke="currentColor" stroke-linecap="round">
-   <path class="ColorScheme-Text" d="m 17.501,20.066 1.351,4.3752 M 10.8155,18.5 h 3.839 c 1.1479,0 1.9627,-1.1328 1.6108,-2.2392 L 13.6595,8.0679 C 13.46642,7.46082 12.6183,7.46081 12.4252,8.0678778 L 7.2146,24.447878" opacity=".6" stroke-linejoin="round" style="opacity:1" stroke="currentColor"/>
-  </g>
- </g>
- <path class="ColorScheme-Text" d="M9.5 15V6.5h2.3q2.2 0 2.2 2t-2.2 2h-1m1.3 0q2.4 0 2.4 2.2t-2.4 2.3h-1" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path class="ColorScheme-Highlight" d="M4.5 4.5v-2m-1.5 0 1.5-1.5L6 2.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      .ColorScheme-Accent {
+        color:#3daee9;
+      }
+      </style>
+  </defs>
+  <path 
+        style="fill:currentColor;fill-opacity:1;stroke:none"
+        d="M 3.8261719 5.9980469 L 0.99609375 13.998047 L 2.140625 13.998047 L 3.1132812 11.712891 L 5.8378906 11.712891 L 6.7109375 13.998047 L 7.8535156 13.998047 L 5.2636719 5.9980469 L 3.8261719 5.9980469 z M 8.7109375 6 L 8.7109375 14 L 12.710938 14 A 2.285714 2.285714 0 0 0 14.996094 11.714844 A 2.285714 2.285714 0 0 0 13.462891 9.5605469 A 2.285714 2.285714 0 0 0 13.853516 8.2851562 A 2.285714 2.285714 0 0 0 11.566406 6 L 9.28125 6 L 8.7109375 6 z M 9.8535156 7.1425781 L 11.566406 7.1425781 A 1.142857 1.142857 0 0 1 12.708984 8.2851562 A 1.142857 1.142857 0 0 1 11.566406 9.4277344 L 9.8535156 9.4277344 L 9.8535156 7.1425781 z M 4.5429688 7.2382812 L 5.6152344 10.570312 L 3.359375 10.570312 L 4.5429688 7.2382812 z M 9.8535156 10.572266 L 12.710938 10.572266 A 1.142857 1.142857 0 0 1 13.853516 11.714844 A 1.142857 1.142857 0 0 1 12.710938 12.857422 L 9.8535156 12.857422 L 9.8535156 10.572266 z "
+        class="ColorScheme-Text"
+        />
+  <path 
+        style="fill:currentColor;fill-opacity:1;stroke:none"
+        d="m 8.71,5 5,0 -2.5,-3 z"
+        class="ColorScheme-Accent"
+        />
 </svg>

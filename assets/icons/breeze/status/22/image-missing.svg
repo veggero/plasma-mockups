@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M12.5 18.5H4.5A2 2 0 0 1 2.5 16.5V5.5A2 2 0 0 1 4.5 3.5H17.5A2 2 0 0 1 19.5 5.5V12.5H12.5Z" fill="currentColor" fill-opacity=".1"/>
-  <path class="ColorScheme-Text" d="M12.5 18.5H4.5A2 2 0 0 1 2.5 16.5V5.5A2 2 0 0 1 4.5 3.5H17.5A2 2 0 0 1 19.5 5.5V12.5" fill="none" stroke="currentColor" stroke-opacity=".4"/>
-  <path class="ColorScheme-Text" d="M2.5 16L7.5 10.5L11.5 14" fill="none" stroke="currentColor" stroke-opacity=".4"/>
-  <path class="ColorScheme-Text" d="M13 7.5A1.5 1.5 0 0 1 16 7.5A1.5 1.5 0 0 1 13 7.5Z" fill="currentColor" fill-opacity=".4"/>
-  <path class="ColorScheme-NegativeText" d="M13.5 17.5A4 4 0 0 1 21.5 17.5A4 4 0 0 1 13.5 17.5Z" fill="currentColor" fill-opacity=".2"/>
-  <path class="ColorScheme-NegativeText" d="M13.5 17.5A4 4 0 0 1 21.5 17.5A4 4 0 0 1 13.5 17.5Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-NegativeText" d="M14.7 20.3L20.3 14.7" fill="none" stroke="currentColor"/>
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+    <defs id="defs1">
+        <style type="text/css" id="current-color-scheme">
+            .ColorScheme-NegativeText {
+                color:#da4453;
+            }
+        </style>
+    </defs>
+ <g transform="translate(-326 -534.36)">
+  <path transform="translate(326 534.36)" d="m3 5v13h16v-13zm1 1h14v11h-14zm6.4883 0.58398a5.0356 4.8826 0 0 0-4.498 5.1953 5.0356 4.8826 0 0 0 5.1973 4.541 5.0356 4.8826 0 0 0 4.8613-4.8809l-0.048828-0.67578a5.0356 4.8826 0 0 0-5.5117-4.1797zm0.09375 0.96289a4.013 3.9098 0 0 1 4.3926 3.3477l0.03906 0.54102a4.013 3.9098 0 0 1-0.93359 2.5059l-5.5195-5.5215a4.013 3.9098 0 0 1 2.0215-0.87305zm-2.7559 1.5527 5.5078 5.5098a4.013 3.9098 0 0 1-2.1953 0.73438 4.013 3.9098 0 0 1-4.1426-3.6367 4.013 3.9098 0 0 1 0.83008-2.6074z" style="fill:currentColor;fill-opacity:1;stroke:none" class="ColorScheme-NegativeText"/>
  </g>
 </svg>

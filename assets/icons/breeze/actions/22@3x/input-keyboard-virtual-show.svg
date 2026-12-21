@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-  <path opacity="1" d="M14.5 13.5h4q2 0 2-2v-8q0-2-2-2h-15q-2 0-2 2v8q0 2 2 2h10" stroke="currentColor" class="ColorScheme-Text"/>
-  <path opacity=".7" d="M3.5 4.5h1m2 0h1m2 0h1m2 0h1m2 0h1m2 0h.01M3.5 7.5h2m2 0h2m2 0h2m2 0h3M3.5 10.5h2m2 0h6m2 0h3" stroke="currentColor" class="ColorScheme-Text"/>
-  <path d="M1.5 20.5h5q1 0 1.6-.7l3-3.4q.5-.6 1 0l3.5 4.1m-2.1 0h7" stroke="currentColor" class="ColorScheme-Text"/>
- </g>
+<svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+    <style
+        type="text/css"
+        id="current-color-scheme">
+        .ColorScheme-Text {
+            color:#232629;
+        }
+    </style>
+    <path class="ColorScheme-Text" d="m11 2-5 5 0.7070312 0.7070312 4.2929688-4.2929687 4.292969 4.2929687 0.707031-0.7070312-5-5zm-9 7v11h18v-11h-18zm1 1h7 1 8v1h-16v-1zm0 2h16v7h-4-8-4v-7zm1 1v1h2v-1h-2zm3 0v1h2v-1h-2zm3 0v1h2v-1h-2zm3 0v1h2v-1h-2zm3 0v1h2v-1h-2zm-12 2v1h2v-1h-2zm3 0v1h2v-1h-2zm3 0v1h2v-1h-2zm3 0v1h2v-1h-2zm3 0v1h2v-1h-2zm-12 2v1h2v-1h-2zm3 0v1h8v-1h-8zm9 0v1h2v-1h-2z" fill="currentColor"/>
 </svg>

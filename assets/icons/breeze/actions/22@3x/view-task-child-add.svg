@@ -1,28 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <path class="ColorScheme-Text" d="M 2,3 H 12 V 6 H 2 Z" fill="currentColor" opacity="0.1"/>
- <path class="ColorScheme-Text" d="m 11,13 h 9 v 2 h -9 z" fill="currentColor" opacity="0.1"/>
- <g fill="none" stroke-linejoin="round" stroke-linecap="round">
-  <path class="ColorScheme-Text" stroke="currentColor" d="m 1.5,7.5 v 10.8 q 0,1.2 1.2,1.2 h 5.8 m 3,-17 H 8.3 l -0.8,1 h -2 L 4.7,2.5 H 3 Q 1.5,2.5 1.5,4 v 1 q 0,1.5 1.5,1.5 h 9.5"/>
-  <path class="ColorScheme-Text" stroke="currentColor" d="m 5.5,1.5 h 2"/>
-  <path class="ColorScheme-Text" stroke="currentColor" d="M 10.5,16.5 V 20 c 0,1 0.5,1.5 1.5,1.5 h 7 c 1,0 1.5,-0.5 1.5,-1.5 V 14.1 C 20.5,13.033333 20,12.5 19,12.5 h -7 c -1,0 -1.5,0.5 -1.5,1.5 v 0.3 c 0,0.8 0.4,1.2 1.2,1.2 h 6.8"/>
-  <path class="ColorScheme-Text" stroke="currentColor" d="m 12.5,11.5 h 1 m 3,0 h 1"/>
- </g>
- <path class="ColorScheme-Text" d="M4.5 10.5l1 1 2-2m-3 6l1 1 2-2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <rect class="ColorScheme-Text" fill="currentColor" opacity="0.3" x="12" y="17" width="2" height="2" rx="0.40000001"/>
- <rect class="ColorScheme-Text" fill="currentColor" opacity="0.3" x="16" y="17" width="2" height="2" rx="0.40000001"/>
- <g transform="matrix(0.76,0,0,0.76,5.5198743,-7.4803403)">
-  <g transform="translate(3.0005,-7.0279e-4)">
-   <g transform="matrix(0.82674,0,0,0.82674,-5.9753,-3.8733)" style="stroke-width:1.2096">
-    <path d="m 21.637,17.886 v 4.005 c 0,0.46026 -0.37312,0.83338 -0.83338,0.83338 h -4.0049 v 2.6288 h 4.0049 c 0.46026,0 0.83338,0.37312 0.83338,0.83338 v 4.0047 h 2.6287 v -4.0047 c 0,-0.46026 0.37312,-0.83338 0.83338,-0.83338 h 3.9004 v -2.6288 h -3.9004 c -0.46026,0 -0.83338,-0.37312 -0.83338,-0.83338 v -4.005 z" style="fill-opacity:0.25734;stroke-width:1.2096" class="ColorScheme-Highlight" fill="currentColor"/>
-    <g transform="matrix(1.3529,0,0,1.3509,1.1177,1.4737)" style="stroke-width:1.2096">
-     <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.89474">
-      <path d="m 19.517765,15.313729 -2.151539,-3.4e-5 c -0.14682,0 -0.26581,-0.11945 -0.26568,-0.26671 l 0.0027,-2.760229 c 3.81e-4,-0.28014 -0.22659,-0.50744 -0.50672,-0.50747 H 15.27207 c -0.28057,-4.48e-4 -0.50823,0.22691 -0.50817,0.50747 v 2.760229 c 0,0.1473 -0.11906,0.26671 -0.26592,0.26671 h -2.76957 c -0.28015,-6.4e-5 -0.50717,0.22794 -0.50672,0.50892 v 1.331636 c -1.3e-4,0.28085 0.2267,0.50867 0.50672,0.50892 l 2.76957,0.0027 c 0.1469,1.35e-4 0.26592,0.11961 0.26592,0.26695 v 2.824811 c -6.4e-5,0.28057 0.2276,0.50792 0.50817,0.50747 h 1.314356 c 0.28044,1.29e-4 0.50791,-0.22704 0.50817,-0.50747 l 0.0086,-2.715111 c 0,-0.20474 0.16544,-0.37075 0.36958,-0.37085 l 2.6996,-0.0013 c 0.27972,3.82e-4 0.50669,-0.22692 0.50672,-0.50747 l 3.69e-4,-0.45096 c 6.08e-4,-0.69573 -0.445427,-1.397536 -1.141161,-1.397836 l -1.726339,-5.55e-4" style="stroke-width:1.17729" class="ColorScheme-Text" stroke="currentColor"/>
-     </g>
-    </g>
-   </g>
-  </g>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path 
+    style="fill:currentColor;fill-opacity:1;stroke:none" 
+    d="M 3 3 L 3 19 L 12 19 L 12 18 L 4 18 L 4 7 L 18 7 L 18 12 L 19 12 L 19 3 L 17 3 L 17 6 L 15 6 L 15 3 L 7 3 L 7 6 L 5 6 L 5 3 L 3 3 z M 14.292969 9 L 9.7011719 13.591797 L 8.5546875 12.445312 L 7.8476562 13.152344 L 9.6933594 15 L 9.6992188 14.992188 L 9.7070312 15 L 15 9.7070312 L 14.292969 9 z M 13 13 L 13 14 L 13 19 L 19 19 L 19 14 L 19 13 L 18 13 L 18 14 L 17 14 L 17 13 L 15 13 L 15 14 L 14 14 L 14 13 L 13 13 z M 14 15 L 18 15 L 18 18 L 14 18 L 14 15 z "
+	class="ColorScheme-Text"
+    />  
 </svg>

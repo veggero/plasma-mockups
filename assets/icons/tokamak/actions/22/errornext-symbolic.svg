@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+ </defs>
+ <path d="M14.451 11.808C14.565 11.617 14.774 11.5 15 11.5C15.226 11.5 15.435 11.617 15.549 11.808L18.416 17.372C18.54 17.614 18.527 17.902 18.381 18.132C18.235 18.363 17.976 18.502 17.699 18.5L12.301 18.5C12.024 18.502 11.765 18.363 11.619 18.132C11.473 17.902 11.46 17.614 11.584 17.372L14.451 11.808Z" class="ColorScheme-NegativeText" fill="currentColor" stroke="currentColor" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M14.5 13.5L14.5 15.131M14.496 17.5L14.504 17.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M13.371 8.292L7.42 3.692C6.839 3.243 5.5 3.607 5.5 4.311L5.5 5.506C5.5 5.81 5.598 6.5 5.296 6.5L4.203 6.5C3.815 6.5 3.5 6.375 3.5 6.766L3.5 10.076C3.5 10.468 3.815 10.5 4.203 10.5L5.296 10.5C5.598 10.5 5.5 11.032 5.5 11.337L5.5 12.689C5.5 13.393 6.839 13.757 7.42 13.308L13.371 8.708L13.371 8.292" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+</svg>

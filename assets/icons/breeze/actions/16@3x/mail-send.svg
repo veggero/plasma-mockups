@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g transform="matrix(.81812 0 0 .81156 .11633 -1.5134)" style="stroke-width:1.2272">
-  <path class="ColorScheme-Text" d="m4.7471 17.883v-3.6966l-.83437-1.1538 2.1048-2.0509-4.9379-3.3267v10.227z" fill="currentColor" fill-rule="evenodd" opacity=".1" stroke-linecap="round" stroke-linejoin="round" style="opacity:.050234;stroke-width:1.2272" paint-order="stroke fill markers"/>
-  <g class="ColorScheme-Text" transform="matrix(1.3529,0,0,1.3529,-1.8824,-1.8824)" style="stroke-width:.90709">
-   <g style="stroke-width:.90709">
-    <path class="ColorScheme-Text" d="m1.7608 9.3202.0001316 4.6367c5.52e-5.61233.49647 1.1087 1.1088 1.1087h.031236a5.487 5.487 157.49 003.8818-1.609l5.2549-5.2601m-1.3062-3.138-7.6296-.012171c-.74348-.0008681-1.3501.59502-1.3625 1.3384-.00844.56082.26071 1.0896.71911 1.4128l1.9432 1.2759" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.90709" stroke="currentColor"/>
-   </g>
-  </g>
- </g>
- <path transform="matrix(.84927 0 0 .84973 -11.63 -7.9854)" d="m22.5 24.067v3.103l1.4035-1.8225m1.1386-2.1171 2.3573 2.3576a.56305.56305 165.03 00.94185-.25178l3.5946-13.355a.30137.30137 36.955 00-.44693-.33624l-13.942 8.4288a.27153.27153 74.423 00.14048.50391h2.9906" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.1772" stroke="currentColor" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 5 2 L 5 3 L 13.292969 3 L 8 8.2929688 L 5 5.2929688 L 5 6.7070312 L 5.9335938 7.640625 L 5 8.7304688 L 5 10.265625 L 6.6425781 8.3496094 L 8 9.7070312 L 9.3574219 8.3496094 L 13.341797 13 L 5 13 L 5 14 L 15 14 L 15 2 L 5 2 z M 14 3.7070312 L 14 12.232422 L 10.066406 7.640625 L 14 3.7070312 z M 1 7 L 1 8 L 4 8 L 4 7 L 1 7 z M 2 9 L 2 10 L 4 10 L 4 9 L 2 9 z "
+     class="ColorScheme-Text"
+     />
 </svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <linearGradient id="luma-gradient" x1="0" y1="1" x2="1" y2="0">
+   <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity=".4"/>
+   <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity=".05"/>
+  </linearGradient>
+ </defs>
+ <path d="M12 9.181C12 11.29 10.209 13 8 13C5.791 13 4 11.29 4 9.181C4 6.125 6.017 2.764 8.78 2C8.027 7.381 12 5.727 12 9L12 9" fill="url(#luma-gradient)"/>
+ <path d="M11.5 9.681C11.5 11.79 9.709 13.5 7.5 13.5C5.291 13.5 3.5 11.79 3.5 9.681C3.5 6.625 5.517 3.264 8.28 2.5C7.527 7.881 11.5 6.227 11.5 9.5L11.5 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M2.5 6.5L2.5 9.5L10.5 9.5L10.5 9.5L9.646 9.5C9.231 9.5 8.894 8.789 8.894 8.375C8.894 7.961 9.231 7.5 9.646 7.5L10.5 7.5L10.5 6.875L10.5 6.5L2.5 6.5L2.5 6.5ZM11.5 6.5L11.599 6.867L11.599 7.6L12.332 7.6L12.699 7.699L12.699 6.5L11.5 6.5L11.5 6.5ZM13.6 8.5L13.233 8.599L12.5 8.599L12.5 8.965L13.6 8.965L13.6 8.5Z" class="ColorScheme-Highlight" fill="currentColor" fill-rule="evenodd" fill-opacity=".24314"/>
+ <path d="M2.5 3.175C2.5 2.802 2.828 2.5 3.233 2.5L12.767 2.5C13.172 2.5 13.5 2.802 13.5 3.175L13.5 6.5M13.5 8.5L13.5 10.85C13.5 11.209 13.172 11.5 12.767 11.5L3.233 11.5C2.828 11.5 2.5 11.209 2.5 10.85L2.5 9.225" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.5 5.5L10.287 5.5M12.5 5.5L13.233 5.5M7.5 9.5L10.653 9.5M12.5 9.5L13.6 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M6.5 2.5L6.5 4.407M6.5 10.5L6.5 12.7M9.5 2.5L9.5 5.433M9.5 10.5L9.5 12.7" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M5.357 4.5L4.214 4.5C1.929 4.502 1.929 8.502 4.214 8.5L6.5 8.5M5.5 6.5L6.731 7.717L5.5 8.934" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.5 7.5L12.433 7.5M11.5 6.5L11.5 9.433" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M13.5 5.5L2.5 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/>
+ <path d="M13.5 9.5L2.5 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/>
+</svg>

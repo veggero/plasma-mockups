@@ -1,11 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g transform="translate(22 0) scale(-1 1)">
-  <defs/>
-  <path class="ColorScheme-Text" d="m7.4513 4.5c-1.3408 2.29e-5-2.587.68005-3.2979 1.7995l-2.1535 3.3941c-.69859 1.1011-.6986 2.498 0 3.599l2.1535 3.3941c.71071 1.1189 1.9576 1.7973 3.2979 1.7944l6.3564-.01195c.42278 0 .39244.06504.68662.01741.03448-.05104.1231-.28935.1231-.43742 0-.24573-.0054-.88138.0035-.93732.00022-.000874.0014-.0044.0018-.0052v-.0018h.0018v-.0018h.0054l-2.6251-3.3617-1.5969 2.2912-.0018.0018c-.40775.58576-1.2461.74083-1.8415.33976-.59661-.40086-.75457-1.2279-.34678-1.8149.000579-.000568.00119-.0012.00178-.0018l2.1741-3.119-2.1951-3.1398c-.40883-.58571-.25331-1.4124.34158-1.8149.59482-.40257 1.4344-.24943 1.8431.33634l1.616 2.3117 1.6108-2.3117c.19949-.28634.5062-.48209.85307-.54463h.0018c.34446-.061724.69994.012815.98832.20829.59487.40139.75235 1.2269.34504 1.8132-.000579.0005682-.0012.00113-.0018.00175l-2.1847 3.1363 3.2129 4.2c.62548.89447.56633 1.9886.06589 2.8273h.3017l-.17859.02386h.76118c.95292.00025 1.7255-.76047 1.7252-1.6988v-10.165c-.000279-1.1719-.96504-2.1219-2.1552-2.1222z" style="opacity:.1" fill="currentColor"/>
-  <path class="ColorScheme-Text" transform="matrix(.88775 0 0 .87415 -4.0253 -2.9303)" d="m15 12 7.2156 10.113a1.497 1.497 117.19 01-1.2156 2.3665l-8.0717.01609a4.371 4.371 28.94 01-3.7153-2.0543l-2.426-3.8816a3.8853 3.8853 90 010-4.1184l2.426-3.8816a4.3813 4.3813 151 013.7153-2.0592h11.143a2.4283 2.4283 45 012.4283 2.4283v11.629a1.9428 1.9428 135 01-1.9428 1.9428h-.85716" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:1.1352"/>
-  <path class="ColorScheme-Text" d="m14.703 7.5595-5.3907 7.7369" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" style="stroke-width:.99999"/>
- </g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   viewBox="0 0 22 22"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="edit-clear-locationbar-ltr.svg">
+  <metadata
+     id="metadata10">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="640"
+     inkscape:window-height="480"
+     id="namedview8"
+     showgrid="false"
+     inkscape:zoom="10.727273"
+     inkscape:cx="11"
+     inkscape:cy="11"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg2" />
+  <defs
+     id="defs3051">
+    <style
+       type="text/css"
+       id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+  <path
+     style="fill:currentColor;fill-opacity:1;stroke:none"
+     d="M 14,3 21.056641,10.056641 22,11 21.056641,11.943359 14,19 1.666016,19 0,19 0,3 1.666016,3 14,3 Z M 10.679688,7 8,9.6796875 5.320312,7 4,8.3203125 6.679688,11 4,13.679688 5.320312,15 8,12.320312 10.679688,15 12,13.679688 9.320312,11 12,8.3203125 10.679688,7 Z"
+     class="ColorScheme-Text"
+     id="path6"
+     inkscape:connector-curvature="0" />
 </svg>

@@ -11,6 +11,7 @@ const KIT_ROOT = new URL("..", import.meta.url);           // plasma-mockups/
 const ICON_ROOT = new URL("assets/icons/breeze/", KIT_ROOT);
 const EXTRA_ICON_ROOT = new URL("assets/icons/extra/", KIT_ROOT);
 const OCEAN_ICON_ROOT = new URL("assets/icons/ocean/", KIT_ROOT);
+const TOKAMAK_ICON_ROOT = new URL("assets/icons/tokamak/", KIT_ROOT);
 
 const pending = new Set();
 function track(p) { pending.add(p); p.finally(() => pending.delete(p)); return p; }
@@ -113,6 +114,11 @@ function oceanIconIndex() {
   oceanIndexPromise ??= track(fetch(new URL("kit/tokens/ocean-icon-index.json", KIT_ROOT)).then(r => r.json()));
   return oceanIndexPromise;
 }
+let tokamakIndexPromise = null;
+function tokamakIconIndex() {
+  tokamakIndexPromise ??= track(fetch(new URL("kit/tokens/tokamak-icon-index.json", KIT_ROOT)).then(r => r.json()));
+  return tokamakIndexPromise;
+}
 let extraIndexPromise = null;
 function extraIndex() {
   // assets/icons/extra/index.json: {"name": "file.svg"} for app icons that are not in Breeze
@@ -158,6 +164,11 @@ async function resolveIcon(name, size) {
   // turn: Ocean, then its parent hicolor (the extra app icons), then Breeze (the fallback theme).
   if (OCEAN) {
     const hit = lookup(await oceanIconIndex(), OCEAN_ICON_ROOT, name, size);
+    if (hit) return hit;
+  }
+  // Tokamak: its own icons (Ken Vermette's places, Nuno-style symbolic ones) as a theme that inherits Breeze
+  if (TOKAMAK) {
+    const hit = lookup(await tokamakIconIndex(), TOKAMAK_ICON_ROOT, name, size);
     if (hit) return hit;
   }
   const extra = await extraIndex();

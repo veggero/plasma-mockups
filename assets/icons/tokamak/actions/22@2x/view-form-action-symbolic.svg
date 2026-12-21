@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="M17.5 4.5L17.5 7.5L3.5 7.5L3.5 4.5L17.5 4.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" paint-order="stroke fill markers" opacity="0.1"/>
+ <path d="M3.5 8.5L3.5 14.942C3.5 15.802 4.173 16.5 5.004 16.5L14.5 16.5M18.5 9.5L18.5 5.108C18.5 4.22 17.726 3.5 16.771 3.5L6.412 3.5L4.857 3.5C4.107 3.5 3.5 4.065 3.5 4.762L3.5 5.613C3.5 6.282 4.08 6.5 4.8 6.5L17.201 6.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M16.5 6.004L16.5 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M14.5 6.004L14.5 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.527"/>
+ <path d="M12.5 6.004L12.5 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.527"/>
+ <path d="M15.5 9.5L16.298 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M6.306 8.5L13.694 8.5C14.139 8.5 14.5 8.821 14.5 9.217L14.5 9.783C14.5 10.179 14.139 10.5 13.694 10.5L6.306 10.5C5.861 10.5 5.5 10.179 5.5 9.783L5.5 9.217C5.5 8.821 5.861 8.5 6.306 8.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.94"/>
+ <path d="M6.306 12.5L13.694 12.5C14.139 12.5 14.5 12.821 14.5 13.217L14.5 13.783C14.5 14.179 14.139 14.5 13.694 14.5L6.306 14.5C5.861 14.5 5.5 14.179 5.5 13.783L5.5 13.217C5.5 12.821 5.861 12.5 6.306 12.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.94"/>
+ <path d="M15.497 11C15.314 11 15.036 11.213 15 11.377L15 14.897L15.49 15L16 15L16 17.694C15.918 18.082 16.469 18.343 16.685 18L18.985 14.491C19.131 14.257 18.848 14 18.555 14L18.116 14L19 11.655C19.126 11.422 18.836 11 18.553 11L15.497 11ZM16 12L18 12L17.308 13.549C17.093 13.943 17.232 14.545 17.782 14.613L17 16L17 15.337C17.106 14.929 16.576 14 16.034 14L16 14L16 12Z" class="ColorScheme-Text" fill="currentColor"/>
+</svg>

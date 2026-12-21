@@ -1,11 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path style="fill:none;stroke-width:1.60433;stroke-linecap:round;stroke-linejoin:round" class="ColorScheme-Text" d="m 10.78734,8.8121319 c -0.472016,-1.7615866 0.366074,-3.6112891 2.001726,-4.4179037 1.635653,-0.8066144 3.613316,-0.3454878 4.723532,1.1013733 1.110216,1.4468613 1.043773,3.4764865 -0.158695,4.8476385 -1.013698,1.155901 -2.596731,1.572446 -4.030493,1.119333 -0.449418,-0.14203 -1.062647,-0.08492 -1.391429,0.254008 -3.6751232,3.788539 -4.7894266,8.505792 -5.1272968,12.672165 -0.087379,1.077501 0.6034443,2.354743 1.5964207,2.781939 4.1224051,1.137427 8.0467051,1.075358 12.1061901,0 0.334113,-0.143758 0.637531,-0.38408 0.888572,-0.680639 0.495056,-0.584819 0.765435,-1.386334 0.707849,-2.1013 C 21.750233,20 21,16 18.53896,13.151554" transform="matrix(0.62166368,0,0,0.62496134,-1.001323,-1.9992603)" stroke="currentColor"/>
-
-  <path class="ColorScheme-NeutralText" d="M12.5 .78L13.294 2.688L15.353 2.853L13.784 4.197L14.263 6.207L12.5 5.13L10.737 6.207L11.216 4.197L9.647 2.853L11.706 2.688Z" fill="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M12.5 .78L13.294 2.688L15.353 2.853L13.784 4.197L14.263 6.207L12.5 5.13L10.737 6.207L11.216 4.197L9.647 2.853L11.706 2.688Z" fill="none" stroke="currentColor"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style id="current-color-scheme" type="text/css">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+  <path
+     transform="translate(-421.71,-531.79)"
+     d="m 429.71429,533.79074 c -1.65685,0 -3,1.34315 -3,3 0,1.65685 1.34315,3 3,3 1.65685,0 3,-1.34315 3,-3 0,-1.65685 -1.34315,-3 -3,-3 m 0,7 c -2.76142,0 -5,2.01472 -5,4.5 7.4e-4,0.16709 0.0118,0.33402 0.0332,0.5 h 9.93 c 0.0227,-0.16592 0.0351,-0.33284 0.0371,-0.5 0,-2.48528 -2.23858,-4.5 -5,-4.5"
+     style="fill:currentColor;fill-opacity:1;stroke:none"
+     class="ColorScheme-Text" />
 </svg>

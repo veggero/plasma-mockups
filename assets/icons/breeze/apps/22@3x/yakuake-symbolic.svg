@@ -1,12 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g transform="translate(-2,-4)" opacity=".141731">
-  <path class="ColorScheme-Text" fill="currentColor" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round" paint-order="fill markers stroke" d="M 4.0537601,6 H 21.94624 C 23.084023,6 24,6.915977 24,8.0537601 V 8.9462399 C 24,10.084023 23.084023,11 21.94624,11 H 4.0537601 C 2.915977,11 2,10.084023 2,8.9462399 V 8.0537601 C 2,6.915977 2.915977,6 4.0537601,6 Z"/>
- </g>
- <g class="ColorScheme-Text" transform="matrix(1.3481 0 0 1.3481 -45.133 -3.5193)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width=".74179">
-  <path transform="matrix(0.77782,0.77782,-0.77526,0.77526,11.79,-6.8019)" d="m 29.052572,-4.0903887 0.476836,-2.3920515 -2.384178,0.4784103" stroke-width="0.67546" paint-order="fill markers stroke"/>
- </g>
- <path class="ColorScheme-Text" fill="none" fill-opacity=".238522" fill-rule="evenodd" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" stroke-opacity="1" paint-order="fill markers stroke" d="M 2.5000005,8.4999995 V 17.936635 C 2.5000006,18.800058 3.199943,19.5 4.0633657,19.5 H 17.936635 C 18.800058,19.5 19.5,18.800058 19.5,17.936635 V 8.2957892 C 19.5,7.3040018 18.695997,6.4999993 17.70421,6.4999995 H 2.0000004 c -0.8284274,0 -1.5000005,-0.6715731 -1.5000005,-1.5000005 V 4 c 0,-0.8284274 0.6715731,-1.5000005 1.5000005,-1.5000005 H 20 c 0.828427,3e-7 1.5,0.6715733 1.5,1.5000005 v 0.999999 c 0,0.8284272 -0.671573,1.5000005 -1.5,1.5000005"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="22" height="22">
+    <style type="text/css" id="current-color-scheme">.ColorScheme-Background {color:#181818; } .ColorScheme-Accent { color:#1a73e8; } .ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#ff4747; }</style>
+    <g id="22-22-yakuake" transform="translate(32,10) translate(-32,-10)">
+    <rect id="rect2" width="22" height="22" opacity=".001"/>
+    <path id="rect43-3" class="ColorScheme-Text" d="M 2.501151,5.5495627 V 5.583045 H 19.49911 V 5.5495627 Z M 19.49911,5.583045 V 17.415973 H 2.501151 V 5.583045 H 1.832897 V 18.08312 H 20.167293 V 5.583045 Z M 11.598348,8.4737052 9.0983335,10.97372 9.9828388,11.858226 12.482854,9.3582105 Z" fill-opacity="0.3" style="fill:currentColor"/>
+    <path id="rect63-6" class="ColorScheme-Text" d="M 1.416716,3.9168386 H 20.58326 c 0.230837,0 0.416666,0.1858368 0.416666,0.4166668 v 0.8333621 c 0,0.2308371 -0.185837,0.4166668 -0.416666,0.4166668 H 1.416716 c -0.2308371,0 -0.4166668,-0.1858368 -0.4166668,-0.4166668 V 4.3335054 c 0,-0.2308371 0.1858368,-0.4166668 0.4166668,-0.4166668 z m 6.0664649,4.5574559 -0.8842196,0.8842196 2.0596553,2.0578699 -2.0596553,2.057869 0.8842196,0.88422 2.9421601,-2.942161 z m 3.5174501,6.2766805 v 1.250008 h 4.582741 v -1.250008 z" style="fill:currentColor"/>
+  </g>
 </svg>

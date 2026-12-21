@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M3.5 2.5L11.962 2.5C12.811 2.5 13.5 3.157 13.5 3.967L13.5 12.767C13.5 13.172 13.156 13.5 12.731 13.5L3.5 13.5L3.5 2.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".05"/>
+ <path d="M3.5 11.3L3.5 2.5L11.962 2.5C12.811 2.5 13.5 3.157 13.5 3.967L13.5 12.767C13.5 13.172 13.156 13.5 12.731 13.5L3.5 13.5L3.5 12.767" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.5 4.233C9.5 3.828 9.828 3.5 10.233 3.5C10.638 3.5 10.967 3.828 10.967 4.233C10.967 4.638 10.638 4.967 10.233 4.967C9.828 4.967 9.5 4.638 9.5 4.233Z" class="ColorScheme-Highlight" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".4"/>
+ <path d="M9.5 4.233C9.5 3.828 9.828 3.5 10.233 3.5C10.638 3.5 10.967 3.828 10.967 4.233C10.967 4.638 10.638 4.967 10.233 4.967C9.828 4.967 9.5 4.638 9.5 4.233Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5.5 7.5L7.989 5.583L10.011 6.25L11.1 5.5L12.5 7.5L5.5 7.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M5.5 7.5L7.989 5.583L10.011 6.25L11.1 5.5L12.5 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 9.5L5.967 9.5M5.5 9.5L5.5 12.433M8.967 9.94Q8.967 9.5 8.478 9.5L7.989 9.5Q7.5 9.5 7.5 10.233L7.5 11.7Q7.5 12.467 7.989 12.5L8.478 12.5Q8.733 12.467 8.5 11.7L8.5 10.5L8.282 10.5M10.5 12.433L10.5 10.38Q10.5 9.5 11.233 9.5Q11.733 9.5 11.5 10.38L11.5 12.433M10.5 11.5L11.967 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

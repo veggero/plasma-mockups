@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="M1.5 3.919L6.796 1.5L12.5 4L6.959 6.5L1.5 3.919Z" class="ColorScheme-Text" fill="currentColor" opacity="0.08"/>
+ <path d="M7.5 11.875L7.5 7.515C7.5 7.03 6.774 6.667 6.303 6.425L1.677 4.326L1.755 3.882L6.226 1.661C6.644 1.446 7.076 1.446 7.52 1.661L11.716 3.704C12.233 3.957 12.495 4.398 12.5 5.028L12.5 10.276C12.5 10.761 12.265 11.111 11.794 11.326L7.402 13.369C6.994 13.552 6.602 13.544 6.225 13.345L2.206 11.31C1.735 11.078 1.5 10.675 1.5 10.099L1.5 5.763M8.5 6.953L11.568 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5.884 4.692C5.884 4.955 5.343 5.383 4.942 5.383C4.541 5.383 4 4.955 4 4.692C4 4.429 4.541 4 4.942 4C5.343 4 5.884 4.429 5.884 4.692Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M7.884 4.692C7.884 4.955 7.343 5.383 6.942 5.383C6.541 5.383 6 4.955 6 4.692C6 4.429 6.541 4 6.942 4C7.343 4 7.884 4.429 7.884 4.692Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M10.884 4.692C10.884 4.955 10.343 5.383 9.942 5.383C9.541 5.383 9 4.955 9 4.692C9 4.429 9.541 4 9.942 4C10.343 4 10.884 4.429 10.884 4.692Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M5.322 8.588C5.498 8.983 5.327 9.643 5.054 9.765C4.781 9.886 4.176 9.572 4 9.177C3.824 8.782 3.995 8.122 4.268 8C4.541 7.878 5.146 8.193 5.322 8.588Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M12.322 8.177C12.146 8.572 11.541 8.886 11.268 8.765C10.995 8.643 10.824 7.983 11 7.588C11.176 7.193 11.781 6.878 12.054 7C12.327 7.122 12.498 7.782 12.322 8.177Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M10.322 11.177C10.146 11.572 9.541 11.886 9.268 11.765C8.995 11.643 8.824 10.983 9 10.588C9.176 10.193 9.781 9.878 10.054 10C10.327 10.122 10.498 10.782 10.322 11.177Z" class="ColorScheme-Text" fill="currentColor"/>
+</svg>

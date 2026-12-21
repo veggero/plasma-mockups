@@ -1,16 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <g transform="translate(0 22) scale(1 -1)">
-  <path class="ColorScheme-Highlight" d="m2 14v4c0 .55228.44772 1 1 1h12v-1h-.52473a1.4753 1.4753 45 0 1-1.4753-1.4753v-.04946a1.4753 1.4753 135 0 1 1.4753-1.4753h.52473v-1zm16 0v1h.52879a1.4712 1.4712 45 0 1 1.4712 1.4712v.05759a1.4712 1.4712 135 0 1-1.4712 1.4712h-.52879v1h1c.55228 0 1-.44772 1-1v-4z" fill="currentColor" fill-opacity=".24314" fill-rule="evenodd"/>
-  <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-   <path d="m1.5 10v-6c0-.82843.67157-1.5 1.5-1.5h16c.82843 0 1.5.67157 1.5 1.5v14c0 .82843-.67157 1.5-1.5 1.5h-.5m-4.1 0h-11.4c-.82843 0-1.5-.67157-1.5-1.5v-.5" stroke="currentColor" class="ColorScheme-Text"/>
-   <path d="m6.5 13.5h8.5m3 0h2.5" stroke="currentColor" class="ColorScheme-Text"/>
-   <path d="m2.5 8.5h18m-13-5v10m7-10v10" opacity=".5" stroke="currentColor" class="ColorScheme-Text"/>
-   <path d="m7.5 13.5v5" opacity=".3" stroke="currentColor" class="ColorScheme-Text"/>
-   <path d="m5 11.5h-1.5c-2.6667 0-2.6667 4 0 4h2.5m-1.5-1.5 1.5 1.5-1.5 1.5" stroke="currentColor" class="ColorScheme-Text"/>
-   <path d="m14.054 16.5h4.892m-2.446-2.446v4.892" stroke="currentColor" class="ColorScheme-Text"/>
-  </g>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      .ColorScheme-Accent {
+        color:#3daee9;
+      }
+      </style>
+  </defs>
+ <path 
+     style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 3 3 L 3 9 L 3 19 L 4 19 L 19 19 L 19 18 L 19 9 L 18 9 L 18 13 L 16 13 L 16 9 L 15 9 L 15 13 L 13 13 L 13 9 L 13 3 L 12 3 L 12 9 L 12 13 L 10 13 L 10 9 L 9 9 L 9 13 L 7 13 L 7 9 L 6 9 L 6 13 L 5 13 L 4 13 L 4 9 L 4 3 L 3 3 z M 16.5 3 L 14 8 L 19 8 L 16.5 3 z M 4 14 L 5 14 L 6 14 L 6 15 L 6 18 L 4 18 L 4 14 z M 7 14 L 9 14 L 9 18 L 7 18 L 7 15 L 7 14 z M 10 14 L 12 14 L 12 18 L 10 18 L 10 14 z M 13 14 L 15 14 L 15 15 L 15 18 L 13 18 L 13 14 z M 16 14 L 17.099609 14 L 18 14 L 18 18 L 16 18 L 16 15 L 16 14 z "
+     class="ColorScheme-Text"
+     />
+ <path 
+     style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 3 3 L 3 9 L 4 9 L 9.2929688 9 L 12 9 L 13 9 L 13 3 L 12 3 L 4 3 L 3 3 z M 4 4 L 4.2929688 4 L 8.2929688 8 L 4 8 L 4 4 z M 5.7070312 4 L 8.2929688 4 L 12 7.7070312 L 12 8 L 9.7070312 8 L 5.7070312 4 z M 9.7070312 4 L 12 4 L 12 6.2929688 L 9.7070312 4 z "
+     class="ColorScheme-Accent"
+     />
 </svg>

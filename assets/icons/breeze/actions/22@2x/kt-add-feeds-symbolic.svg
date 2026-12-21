@@ -1,17 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="m2.5 13v-9c0-.82843.67157-1.5 1.5-1.5h10c3.0376 0 5.5 2.4624 5.5 5.5v3.0876m-6.5 8.4124h-4" stroke="currentColor"/>
-  <circle class="ColorScheme-Text" cx="5.5" cy="16.5" r="3" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m5.5 10.5c2.5852 0 4.7886 1.635 5.6324 3.9274" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m5.5 6.5c3.5197 0 6.6147 1.8184 8.3968 4.5669" opacity=".6" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m5.5 2.5c5.4018 0 10.089 3.0593 12.424 7.5398" opacity=".4" stroke="currentColor"/>
- </g>
- <g transform="translate(.175 .075)">
-  <g transform="matrix(.55 0 0 .55 10.5 10.5)">
-   <path class="ColorScheme-Text" transform="rotate(-90,11,11)" d="m3.05 11.06 9.3836-6.57c.95-.78 2.43-.08 2.43 1.13v2.5227c0 .42.21.63.63.63h1.8064c.66274 0 1.2.53726 1.2 1.2v3.0545c0 .66274-.53726 1.2-1.2 1.2h-1.8064c-.42 0-.63.21-.63.63v2.5227c0 1.21-1.48 1.91-2.43 1.13l-9.3836-6.57c-.36667-.29333-.36667-.58667 0-.88z" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8182"/>
-  </g>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path 
+     style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 3 3 L 3 5 A 13.999998 13.999998 0 0 1 15.632812 13 L 17.820312 13 A 15.999998 15.999998 0 0 0 3 3 z M 3 7 L 3 9 A 10 10 0 0 1 11 13.029297 L 11 13 L 12 13 L 13.380859 13 A 12 12 0 0 0 3 7 z M 3 11 L 3 13 A 6 5.9999871 0 0 1 9 19 L 11 19 A 8 7.9999828 0 0 0 3 11 z M 16 14 L 16 16 L 14 16 L 14 17 L 16 17 L 16 19 L 17 19 L 17 17 L 19 17 L 19 16 L 17 16 L 17 14 L 16 14 z M 4.5 16 A 1.5 1.5 0 0 0 3 17.5 A 1.5 1.5 0 0 0 4.5 19 A 1.5 1.5 0 0 0 6 17.5 A 1.5 1.5 0 0 0 4.5 16 z "
+     class="ColorScheme-Text"
+     />
 </svg>

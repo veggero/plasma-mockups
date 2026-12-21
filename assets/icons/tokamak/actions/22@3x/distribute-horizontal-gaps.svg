@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M10.833 16.5L11.834 16.5C12.754 16.5 13.5 15.631 13.5 15.113L13.5 11.737C13.5 11.219 12.754 10.5 11.834 10.5L11.166 10.5C10.246 10.5 9.5 11.219 9.5 11.737L9.5 16.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M6.368 6.5L6.5 6.768L6.5 9.079L6.357 9.357" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.632 6.5L9.5 6.768L9.5 9.079L9.643 9.357" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M6.5 7.5L8.842 7.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M12.368 6.5L12.5 6.768L12.5 9.079L12.357 9.357" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M15.632 6.5L15.5 6.768L15.5 9.079L15.643 9.357" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M12.5 7.5L14.842 7.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 10.5L5.251 10.5C5.941 10.5 6.5 10.919 6.5 11.437L6.5 15.563C6.5 16.081 5.941 16.5 5.251 16.5L4.749 16.5C4.059 16.5 3.5 16.081 3.5 15.563L3.5 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M16.5 10.5L17.251 10.5C17.941 10.5 18.5 10.919 18.5 11.437L18.5 15.563C18.5 16.081 17.941 16.5 17.251 16.5L16.749 16.5C16.059 16.5 15.5 16.081 15.5 15.563L15.5 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+ </defs>
+ <path d="M5.387 2.5L10.84 2.5Q11.992 2.5 11.177 3.207L9.913 4.305L9.37 4.5L3.16 4.5Q2.008 4.5 2.823 3.793L4.087 2.695Q4.312 2.5 5.387 2.5L5.387 2.5Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M10.84 5.5C11.608 5.5 11.72 5.736 11.177 6.207L9.913 7.305L9.37 7.5L3.16 7.5C2.392 7.5 2.28 7.264 2.823 6.793L3.455 6.244" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1" opacity="0.4"/>
+ <path d="M10.5 8.5C11.265 8.5 11.377 8.77 10.836 9.311M9.5 10.5L3.173 10.5C2.39 10.5 2.276 10.312 2.829 9.937L3.473 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1" opacity="0.4"/>
+ <path d="M9.5 9.5L13.325 13.325" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M13.325 9.5L9.5 13.325" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round"/>
+</svg>

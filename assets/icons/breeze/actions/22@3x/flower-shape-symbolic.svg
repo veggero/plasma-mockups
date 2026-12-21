@@ -1,19 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g transform="matrix(.8 0 0 .8 -1.8 -1.8)">
-  <g class="ColorScheme-Text" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25">
-   <g id="petal">
-    <path d="m13.5 12.878c.38013-3.4035-2-3.5188-2-6.0784 0-2.1 1.8-3.3 4.5-3.3 2.2997 0 3.9465.87054 4.3842 2.4263-1.3511.78965-1.3126 2.0476-1.9346 3.3485-.73727 1.5419-2.1885 3.1134-4.9496 3.6036z" style="stroke:none" fill="currentColor" class="ColorScheme-Text"/>
-    <path d="m13.5 12.878c.38013-3.4035-2-3.5188-2-6.0784 0-2.1 1.8-3.3 4.5-3.3 2.2997 0 3.9465.87054 4.3842 2.4263" style="fill:none" stroke="currentColor" class="ColorScheme-Text"/>
-   </g>
-   <use transform="rotate(60 16 16)" href="#petal" fill="currentColor" class="ColorScheme-Text" stroke="currentColor"/>
-   <use transform="rotate(120 16 16)" href="#petal" fill="currentColor" class="ColorScheme-Text" stroke="currentColor"/>
-   <use transform="rotate(180 16 16)" href="#petal" fill="currentColor" class="ColorScheme-Text" stroke="currentColor"/>
-   <use transform="rotate(240 16 16)" href="#petal" fill="currentColor" class="ColorScheme-Text" stroke="currentColor"/>
-   <use transform="rotate(300 16 16)" href="#petal" fill="currentColor" class="ColorScheme-Text" stroke="currentColor"/>
-   <circle cx="16" cy="16" r="2.5" fill="none" stroke="currentColor" class="ColorScheme-Text"/>
-  </g>
- </g>
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <style type="text/css" id="current-color-scheme">.ColorScheme-Text {
+        color:#232629;
+      }</style>
+    </defs>
+    <path class="ColorScheme-Text" d="m11 3c-1.104854 0-2.34375 2.34375-2.34375 2.34375s-2.5317363-0.7807637-3.3125 0 0 3.3125 0 3.3125-2.34375 1.238896-2.34375 2.34375 2.34375 2.34375 2.34375 2.34375-0.7807637 2.531736 0 3.3125 3.3125 0 3.3125 0 1.238896 2.34375 2.34375 2.34375 2.34375-2.34375 2.34375-2.34375 2.531736 0.780764 3.3125 0 0-3.3125 0-3.3125 2.34375-1.238896 2.34375-2.34375-2.34375-2.34375-2.34375-2.34375 0.780764-2.5317363 0-3.3125-3.3125 0-3.3125 0-1.238896-2.34375-2.34375-2.34375zm0 4c2.209139 0 4 1.790861 4 4s-1.790861 4-4 4-4-1.790861-4-4 1.790861-4 4-4z" fill="currentColor"/>
+    <path d="m9.5274333 15.294868c-1.1591899-0.429129-2.0784984-1.29406-2.6327268-2.476999-0.3095166-0.660629-0.3351914-0.802305-0.3351914-1.849594 0-1.0492786 0.025297-1.1881666 0.3380019-1.8556682 0.5745381-1.2264151 1.5608241-2.1145282 2.7972437-2.5188122 0.4283053-0.1400473 0.8197113-0.1760051 1.5596093-0.1432793 0.850714 0.037627 1.086788 0.092971 1.701065 0.3987942 3.415951 1.7006524 3.413202 6.5386465-0.0047 8.2402615-0.649228 0.323223-0.820773 0.360018-1.792229 0.38443-0.840835 0.02113-1.1952809-0.01779-1.6310903-0.179133z" class="ColorScheme-Text" fill="currentColor" fill-opacity=".5"/>
 </svg>

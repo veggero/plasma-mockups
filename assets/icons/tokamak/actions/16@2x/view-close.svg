@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+  <linearGradient id="upper" gradientUnits="userSpaceOnUse" x1="4.1510501" y1="0" x2="8.0884466" y2="0" gradientTransform="matrix(1.25,0,0,1.25,-2,-2.375)">
+   <stop class="ColorScheme-NegativeText" stop-color="currentColor" stop-opacity="0"/>
+   <stop class="ColorScheme-NegativeText" offset="1" stop-color="currentColor"/>
+  </linearGradient>
+  <linearGradient id="lower" gradientUnits="userSpaceOnUse" x1="10.635849" y1="0" x2="7.4704256" y2="0" gradientTransform="matrix(1.25,0,0,1.25,-2,-2.375)">
+   <stop class="ColorScheme-NegativeText" stop-color="currentColor" stop-opacity="0"/>
+   <stop class="ColorScheme-NegativeText" offset="1" stop-color="currentColor"/>
+  </linearGradient>
+ </defs>
+ <path d="M8 5.5L2.5 5.5L2.5 4.833C2.5 4.097 3.157 3.5 3.967 3.5L12.033 3.5C12.843 3.5 13.5 4.097 13.5 4.833L13.5 5.5L10.933 5.5" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.1"/>
+ <path d="M2.5 6.5L2.5 11.75C2.5 12.164 2.884 12.5 3.357 12.5L5.5 12.5M8.5 12.5L12.833 12.5C13.202 12.5 13.5 12.164 13.5 11.75L13.5 6.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 5.5L7.988 5.5C11.156 5.498 12.743 9.286 10.502 11.5" fill="none" stroke="url(#upper)" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+ <path d="M11.5 12.5L8.305 12.5C4.873 12.502 3.153 8.714 5.582 6.5" fill="none" stroke="url(#lower)" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+ <path d="M6.5 7.5L8.7 9.7M8.7 7.5L6.5 9.7" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

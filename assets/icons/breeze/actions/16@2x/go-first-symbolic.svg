@@ -1,11 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g transform="rotate(90 8 8)">
-  <g transform="matrix(.72727 0 0 .72727 .018182 .57273)" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.375">
-   <path class="ColorScheme-Text" d="m15.179 16.4h3.1324c.91585 0 1.6583.74244 1.6583 1.6583v1.9022c0 .29794-.24152.53946-.53946.53946h-15.76c-.91585 0-1.6583-1.5259-1.6583-2.4417v-1.1188c0-.29794.24152-.53946.53946-.53946h6.2418c.29672 4e-6.5361-.24272.532-.53941-.039202-.2592-.1802-.49205-.39173-.6469l-5.0949-4.9224c-.3595-.34731-.56395-.82479-.56721-1.3246.085468-1.3303 1.5985-2.0496 2.6842-1.2762l8.85e-5.0001658 3.6883 2.2531c.82698.50516 1.8671.50516 2.6941 0l3.6883-2.2531c1.1841-.7233 2.7033.1289 2.7033 1.5165-.0302.42843-.23373.82603-.56361 1.1011l-5.1277 4.9261c-.24854.23878-.38901.56854-.38902.9132v.2525" fill-opacity=".1" style="stroke-width:1.375" fill="currentColor" stroke="currentColor"/>
-   <path class="ColorScheme-Text" d="m6.2639.063209 3.2249 1.0486c.97563.31722 2.0267.31722 3.0023 0l3.2249-1.0486c1.4868-.48354 3.0127.62476 3.0127 2.1883-.03689.41927-.27966.79284-.64781.99684l-5.7826 3.9033c-.79015.53331-1.8254.53169-2.6139-.0040905l-5.7623-3.9156c-.40476-.27502-.64838-.73149-.65157-1.2208.072077-1.5004 1.5924-2.4898 2.9934-1.9481z" fill-opacity=".05" style="stroke-width:1.375" fill="currentColor" stroke="currentColor"/>
-  </g>
- </g>
+<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <style
+        type="text/css"
+        id="current-color-scheme">
+        .ColorScheme-Text {
+            color:#232629;
+        }
+    </style>
+    <g class="ColorScheme-Text" fill="currentColor">
+        <path d="M7.293 8l6 6 .707-.707L8.707 8 14 2.707 13.293 2z"/>
+        <path d="M3.293 8l6 6 .707-.707L4.707 8 10 2.707 9.293 2z"/>
+        <path d="M2 2h1v12H2z"/>
+    </g>
 </svg>

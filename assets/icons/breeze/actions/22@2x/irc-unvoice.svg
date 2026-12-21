@@ -1,18 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
- </defs>
- <g transform="scale(0.85)" stroke-width="1.1764705882352942">
-  <g transform="translate(-2 -2) scale(0.8)" stroke-width="1.4705882352941178">
-   <path class="ColorScheme-Text" d="m8 12.5 14-6.8v15.809l-14-5.5094z" fill="currentColor" opacity=".06"/>
-   <path class="ColorScheme-Text" d="m13.177 20.251 1.1576 5.4665a.64833.64833 129.02 01-.63427.78264h-2.4a1.0246 1.0246 37.982 01-.99403-.77611l-1.5634-6.2537a1.2808 1.2808 37.982 00-1.2425-.97014h-1.8a1.2 1.2 45 01-1.2-1.2v-3.3a1.5 1.5 135 011.5-1.5h.012473a6.3013 6.3013 166.72 002.818-.66524l12.136-6.068a1.7506 1.7506 31.717 012.5335 1.5658v12.335a1.8748 1.8748 146.5 01-2.6074 1.7257l-10.087-4.2816a7.6934 7.6934 11.5 00-3.0061-.61162" fill="none" stroke="currentColor" stroke-linecap="round"/>
-  </g>
-  <path class="ColorScheme-Text" d="M14.5 5.5v6" fill="none" stroke="currentColor" opacity=".5" stroke-linecap="round"/>
- </g>
- <g transform="translate(4 4) scale(.8)" stroke-width="1.25">
-  <g class="ColorScheme-NegativeText" stroke="currentColor" stroke-width="1.25" stroke-linecap="round">
-   <circle cx="15.5" cy="15.5" r="4" fill="currentColor" fill-opacity=".1" stroke="currentColor" class="ColorScheme-NegativeText"/>
-   <path d="M 13.5,15.5 H 17.5" fill="none" stroke="currentColor" class="ColorScheme-NegativeText"/>
-  </g>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+    <defs id="defs3051">
+        <style type="text/css" id="current-color-scheme">
+            .ColorScheme-NegativeText {
+                color:#da4453;
+            }
+        </style>
+    </defs>
+    <path
+        style="fill:currentColor;fill-opacity:1;stroke:none" 
+        class="ColorScheme-NegativeText"
+        d="M15 4L3 7.418v6.164l1 .285V16.3l6 1.7v-2.424L15 17V4m-1 1.328v10.344L4 12.824V8.176l10-2.848M2 7.703l-1 .285v5.024l1 .285V7.703M16 10v2h5v-2h-5M5 14.152l4 1.139v1.426l-4-1.133v-1.432"/>
 </svg>

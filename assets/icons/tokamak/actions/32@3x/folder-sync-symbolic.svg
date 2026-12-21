@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="M13.142 11.5C12.459 11.499 11.905 12.125 11.904 12.834C11.904 13.544 11.351 14.5 10.668 14.5L6.46 14.5C5.393 14.5 4.504 15.018 4.5 16.126L4.5 22.737L4.5 22.738C4.495 24.262 5.682 25.5 7.148 25.5L20.416 25.5C17.65 25.484 15.416 23.15 15.415 20.277C15.415 17.391 17.667 15.051 20.444 15.052C23.221 15.051 25.472 17.391 25.472 20.277C25.472 20.915 25.359 21.548 25.139 22.145C25.366 21.721 25.5 21.321 25.5 20.99L25.5 17.544L25.5 13.506C25.5 12.399 24.637 11.5 23.571 11.5L13.142 11.5L13.142 11.5ZM22.21 25.5C21.662 25.699 21.083 25.803 20.5 25.806L21.2 25.806C21.493 25.806 21.84 25.693 22.21 25.5L22.21 25.5Z" class="ColorScheme-Text" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.1"/>
+ <path d="M16.163 25.5L7.138 25.5C5.677 25.5 4.494 24.261 4.5 22.737L4.5 22.737L4.5 16.125C4.504 15.016 5.39 14.5 6.453 14.5L10.645 14.5C11.326 14.5 11.877 13.545 11.877 12.834C11.878 12.125 12.43 11.499 13.11 11.5L23.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 12.675L4.5 6.73C4.5 6.051 5.055 5.5 5.74 5.5L14.377 5.5C15.062 5.5 15.618 6.099 15.618 6.779C15.79 7.623 16.52 7.5 17.471 7.5L23.647 7.5C24.67 7.5 25.5 8.82 25.5 9.835L25.5 17.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M15.5 20.5C15.5 18.714 16.517 17.063 18.167 16.17C19.817 15.277 21.85 15.277 23.5 16.17" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M25.5 20.5C25.5 22.768 24.034 24.754 21.925 25.341C19.817 25.928 17.591 24.97 16.5 23.006" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M25.5 20.5L27.03 22.03" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M15.24 20.24L13.5 18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M12.5 4.5L7.5 8.298L2.5 4.574L2.5 11.5L9.5 11.5L9.5 11.307L9.117 11.5L7.479 11.5C7.296 11.5 7.5 10.968 7.5 10.777L7.5 9.985L7.479 9.5L9.117 9.5L9.5 9.457L9.5 7.749L9.622 7.5L10.388 7.5L10.5 7.749L10.5 9.457L10.891 9.5L12.021 9.5L12.035 9.5L12.5 9.782L12.5 4.5L12.5 4.5ZM13.329 11.5L11.748 11.501L11.5 11.749L11.5 11.867L13.329 11.867L13.329 11.5L13.329 11.5Z" class="ColorScheme-Text" opacity="0.1"/>
+ <path d="M2.5 6.5L2.5 10.667C2.5 11.127 2.898 11.5 3.388 11.5L6.5 11.5M13.5 8.474L13.5 4.895C13.5 4.13 12.828 3.501 12 3.5L3.606 3.5C3.002 3.499 2.51 3.946 2.5 4.503C2.493 4.923 2.712 5.319 3.084 5.561L7.265 8.291C7.522 8.458 7.83 8.526 8.128 8.495M11.5 6.206L12.471 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M2.5 10.095C2.54 9.301 3.03 8.597 3.764 8.278L5.332 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.242"/>
+ <path d="M9.5 7.5L9.5 9.076L9.092 9.5L7.5 9.5L7.5 10.5L9.092 10.5L9.5 10.65L9.5 12.5L10.5 12.5L10.5 10.65C10.5 10.438 10.88 10.5 11.095 10.5L12.5 10.5L12.5 9.5L11.095 9.5C10.88 9.5 10.5 9.289 10.5 9.076L10.5 7.5L9.48 7.5Z" class="ColorScheme-Highlight" fill="currentColor" fill-opacity=".25734"/>
+ <path d="M12.622 9.5L11.434 9.5L11.5 9.569L11.5 7.848C11.5 7.656 11.098 7.5 10.905 7.5L10.101 7.5C9.908 7.5 9.5 7.656 9.5 7.848L9.5 9.569L9.569 9.5L7.848 9.5C7.656 9.5 7.5 9.908 7.5 10.101L7.5 10.9C7.5 11.092 7.656 11.5 7.848 11.5L9.569 11.5L9.5 11.433L9.5 13.152C9.5 13.344 9.908 13.5 10.101 13.5L10.898 13.5C11.091 13.5 11.5 13.344 11.5 13.152L11.5 11.509L11.507 11.5L13.152 11.5C13.344 11.5 13.5 11.098 13.5 10.906L13.5 10.597C13.5 10.12 13.113 9.5 12.636 9.5L11.74 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

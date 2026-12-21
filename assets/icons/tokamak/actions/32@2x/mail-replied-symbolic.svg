@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="M7.5 9.5L7.5 15.5C10.9 15.5 13.45 17.643 14.3 18.5L20.653 18.5C20.898 18.311 21.102 18.067 21.244 17.778L21.425 17.417C22.008 16.242 23.198 15.5 24.5 15.5L24.5 9.5L16 14.643L7.5 9.5L7.5 9.5ZM25.5 12.5L26.703 13.935L25.5 12.5Z" class="ColorScheme-Text" opacity="0.05"/>
+ <path d="M7.5 9.5L7.5 14.5M25.5 14.5L25.5 7.675C25.5 6.483 24.542 5.501 23.36 5.5L9.078 5.5C8.217 5.499 7.514 6.195 7.5 7.063C7.49 7.712 7.821 8.318 8.369 8.657L15.42 13.037C16.09 13.453 16.935 13.45 17.601 13.029L24.354 8.759" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.5 15.5C7.831 14.926 8.351 14.459 8.999 14.185L12.5 12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.242"/>
+ <path d="M24.5 15.5C24.169 14.926 23.649 14.459 23.001 14.185L19.5 12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.242"/>
+ <path d="M4.5 16.5L4.5 17.365M10.5 21.722C13.817 21.722 14.094 23.5 16.101 23.5L25.492 23.5C26.601 23.5 27.5 22.536 27.5 21.347L27.5 16.459C27.5 15.93 27.099 15.5 26.605 15.5L24.598 15.5C23.327 15.5 22.165 16.269 21.597 17.488L21.422 17.863C21.081 18.594 20.384 19.5 19.622 19.5L14.646 19.5M9.376 16.187C8.875 15.904 8.301 15.5 7.704 15.5L6.209 15.5C5.618 15.5 5.286 15.068 5.648 14.602L6.506 13.5M26.5 13.5L27.238 14.38" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M6.5 21.025L9.025 18.5M9.324 23.921L6.879 21.5L10.367 21.5C11.997 21.5 12.656 22.641 11.729 23.961L11.54 24.226L11.332 24.458C10.027 25.648 8.079 25.87 6.528 24.988C4.931 24.08 4.152 22.228 4.629 20.474C5.107 18.72 6.721 17.5 8.565 17.5C10.409 17.5 12.023 18.72 12.5 20.474" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <linearGradient id="horizontal" x1=".5" y1="0" x2="21.5" y2="0" gradientUnits="userSpaceOnUse">
+   <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity="0"/>
+   <stop class="ColorScheme-Text" offset=".25" stop-color="currentColor" stop-opacity=".25"/>
+   <stop class="ColorScheme-Text" offset=".75" stop-color="currentColor" stop-opacity=".25"/>
+   <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="vertical" x1="0" y1=".5" x2="0" y2="21.5" gradientUnits="userSpaceOnUse">
+   <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity="0"/>
+   <stop class="ColorScheme-Text" offset=".25" stop-color="currentColor" stop-opacity=".25"/>
+   <stop class="ColorScheme-Text" offset=".75" stop-color="currentColor" stop-opacity=".25"/>
+   <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <path d="M3.5 6.5L17.5 6.5M3.5 10.5L17.5 10.5M3.5 14.5L17.5 14.5" fill="none" stroke="url(#horizontal)" stroke-linecap="round"/>
+ <path d="M6.5 3.5L6.5 17.5M10.5 3.5L10.5 17.5M14.5 3.5L14.5 17.5" fill="none" stroke="url(#vertical)" stroke-linecap="round"/>
+ <path d="M7.403 6.701C7.403 6.924 6.924 7.403 6.701 7.403C6.479 7.403 6 6.924 6 6.701C6 6.479 6.479 6 6.701 6C6.924 6 7.403 6.479 7.403 6.701Z" class="ColorScheme-Text" fill="currentColor" opacity="0.797"/>
+ <path d="M7.403 10.701C7.403 10.924 6.924 11.403 6.701 11.403C6.479 11.403 6 10.924 6 10.701C6 10.479 6.479 10 6.701 10C6.924 10 7.403 10.479 7.403 10.701Z" class="ColorScheme-Text" fill="currentColor" opacity="0.797"/>
+ <path d="M7.403 14.701C7.403 14.924 6.924 15.403 6.701 15.403C6.479 15.403 6 14.924 6 14.701C6 14.479 6.479 14 6.701 14C6.924 14 7.403 14.479 7.403 14.701Z" class="ColorScheme-Text" fill="currentColor" opacity="0.534"/>
+ <path d="M11.403 6.701C11.403 6.924 10.924 7.403 10.701 7.403C10.479 7.403 10 6.924 10 6.701C10 6.479 10.479 6 10.701 6C10.924 6 11.403 6.479 11.403 6.701Z" class="ColorScheme-Text" fill="currentColor" opacity="0.797"/>
+ <path d="M11.403 10.701C11.403 10.924 10.924 11.403 10.701 11.403C10.479 11.403 10 10.924 10 10.701C10 10.479 10.479 10 10.701 10C10.924 10 11.403 10.479 11.403 10.701Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M11.403 14.701C11.403 14.924 10.924 15.403 10.701 15.403C10.479 15.403 10 14.924 10 14.701C10 14.479 10.479 14 10.701 14C10.924 14 11.403 14.479 11.403 14.701Z" class="ColorScheme-Text" fill="currentColor" opacity="0.534"/>
+ <path d="M15.403 6.701C15.403 6.924 14.924 7.403 14.701 7.403C14.479 7.403 14 6.924 14 6.701C14 6.479 14.479 6 14.701 6C14.924 6 15.403 6.479 15.403 6.701Z" class="ColorScheme-Text" fill="currentColor" opacity="0.534"/>
+ <path d="M15.403 10.701C15.403 10.924 14.924 11.403 14.701 11.403C14.479 11.403 14 10.924 14 10.701C14 10.479 14.479 10 14.701 10C14.924 10 15.403 10.479 15.403 10.701Z" class="ColorScheme-Text" fill="currentColor" opacity="0.534"/>
+ <path d="M15.403 14.701C15.403 14.924 14.924 15.403 14.701 15.403C14.479 15.403 14 14.924 14 14.701C14 14.479 14.479 14 14.701 14C14.924 14 15.403 14.479 15.403 14.701Z" class="ColorScheme-Text" fill="currentColor" opacity="0.534"/>
+ <path d="M5.833 4.5L15.167 4.5C15.905 4.5 16.5 5.095 16.5 5.833L16.5 15.167C16.5 15.905 15.905 16.5 15.167 16.5L5.833 16.5C5.095 16.5 4.5 15.905 4.5 15.167L4.5 5.833C4.5 5.095 5.095 4.5 5.833 4.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" opacity="0.24"/>
+</svg>

@@ -1,19 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g transform="translate(-1.85 -1.55) scale(0.53)">
-  <path class="ColorScheme-Text" d="m 13.895207,11.241638 4.284003,2.677291 c 0.871181,0.544445 0.871181,1.813195 0,2.35764 l -6.170216,3.856081 v -7.84554 c 0,-0.968299 1.065079,-1.55864 1.886213,-1.045472 z" fill="currentColor" opacity="0.1" style="stroke-width:1.37863" transform="matrix(1.0880282,0,0,1.0880282,-1.4337918,-1.448991)"/>
-  <path class="ColorScheme-Text" d="m 11.962194,17.099338 v -5.227196 c 1.2e-5,-1.026355 1.128809,-1.652112 1.999128,-1.108231 l 2.269778,1.418471 m 0.798957,4.82569 -1.468021,0.912873 -2.936042,1.825745 c -1.458516,0.885325 -2.242076,1.618642 -2.9936537,2.999171 -0.1375047,0.259257 -0.3846456,0.694249 -0.2249067,1.18713 M 24.277406,7.9239409 C 21.900796,5.017682 22.208773,9.4035885 18.828023,7.774035 15.56007,6.1991003 19.120794,3.6902216 15.49382,3.6902216 c -3.626974,0 -0.0663,2.5088787 -3.334203,4.0838134 C 8.7788677,9.4035885 9.0868431,5.0176665 6.7102342,7.9239409 4.4129076,10.733065 8.6277501,9.5387537 7.8207457,13.077933 6.9857675,16.739231 3.752366,13.764186 4.5406902,17.435926 c 0.648719,3.020771 1.974922,0.541746 3.7496988,1.486598" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.84201" style="stroke-linecap:round;stroke-linejoin:round"/>
- </g>
- <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" transform="matrix(1.2574701,0,0,1.2574701,-4.5764,-4.5220865)" style="stroke-width:0.795248;stroke-dasharray:none">
-  <g transform="translate(9.1 11) rotate(24) scale(0.67)" style="stroke-dasharray:none" stroke-width="1.4925373134328357">
-   <path d="M0 -1.3V-4.7" stroke="currentColor" class="ColorScheme-Text" style="stroke-dasharray:none"/>
-   <path d="m -1.9,0.6 v -1.1 q 0,-0.6 0.6,-0.6 h 2.4 q 0.6,0 0.6,0.6 v 1 Q 1.7,1 2,1.6 L 3.3,4.5 Q 0.3,5.6 -3,4.6 l 1.1,-4 h 2.7" fill="currentColor" fill-opacity="0.08" class="ColorScheme-Text" stroke="currentColor" style="stroke-dasharray:none"/>
-  </g>
-  <g transform="translate(13.8 11.65) rotate(24) scale(0.67)" style="stroke-dasharray:none" stroke-width="1.4925373134328357">
-   <path d="M0 -1.3V-6.5" stroke="currentColor" class="ColorScheme-Text" style="stroke-dasharray:none"/>
-   <path d="m -1.9,0.6 v -1.1 q 0,-0.6 0.6,-0.6 h 2.4 q 0.6,0 0.6,0.6 v 1 Q 1.7,1 2,1.6 L 3.3,4.5 Q 0.3,5.6 -3,4.6 l 1.1,-4 h 2.7" fill="currentColor" fill-opacity="0.08" class="ColorScheme-Text" stroke="currentColor" style="stroke-dasharray:none"/>
-  </g>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 7 2 L 7 3.1015625 A 5 5 0 0 0 5.2460938 3.8320312 L 4.4648438 3.0507812 L 3.0507812 4.4648438 L 3.8320312 5.2460938 A 5 5 0 0 0 3.1054688 7 L 2 7 L 2 9 L 3.1015625 9 A 5 5 0 0 0 3.8320312 10.753906 L 3.0507812 11.535156 L 4.4648438 12.949219 L 5.2460938 12.167969 A 5 5 0 0 0 7 12.894531 L 7 14 L 9 14 L 9 12.898438 L 9 11.869141 A 4 4 0 0 1 8 12 A 4 4 0 0 1 5.1308594 10.787109 A 4 4 0 0 1 4 8 A 4 4 0 0 1 5.2128906 5.1308594 A 4 4 0 0 1 8 4 A 4 4 0 0 1 10.869141 5.2128906 A 4 4 0 0 1 12 8 A 4 4 0 0 1 11.867188 9 L 12.894531 9 L 14 9 L 14 7 L 12.898438 7 A 5 5 0 0 0 12.167969 5.2460938 L 12.949219 4.4648438 L 11.535156 3.0507812 L 10.753906 3.8320312 A 5 5 0 0 0 9 3.1054688 L 9 2 L 7 2 z M 7 6 L 7 10 L 10 8 L 7 6 z M 10.666016 10 L 10 10.666016 L 11.333984 12 L 10 13.333984 L 10.666016 14 L 12 12.666016 L 13.333984 14 L 14 13.333984 L 12.666016 12 L 14 10.666016 L 13.333984 10 L 12 11.333984 L 10.666016 10 z "
+     class="ColorScheme-Text"
+     />
 </svg>

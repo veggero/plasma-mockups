@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-PositiveText { color:#27ae60; }</style>
+ </defs>
+ <path d="M7.5 10.22L16.5 21.22L11.5 26.5L11.5 4.5L16.5 9.78L7.5 20.78" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M19.357 17.5L23.643 17.5C24.116 17.5 24.5 17.907 24.5 18.409L24.5 26.591C24.5 27.093 24.116 27.5 23.643 27.5L19.357 27.5C18.884 27.5 18.5 27.093 18.5 26.591L18.5 18.409C18.5 17.907 18.884 17.5 19.357 17.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M19.357 17.5L23.643 17.5C24.116 17.5 24.5 17.907 24.5 18.409L24.5 26.591C24.5 27.093 24.116 27.5 23.643 27.5L19.357 27.5C18.884 27.5 18.5 27.093 18.5 26.591L18.5 18.409C18.5 17.907 18.884 17.5 19.357 17.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M20 16L22.179 16L22.179 17.295L20 17.295L20 16Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M20 22L24 22L24 26L20 26L20 22Z" class="ColorScheme-PositiveText" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".8"/>
+</svg>

@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <path class="ColorScheme-Text" d="M 10.3636039,3.1363961 A 0.9,0.9 0 0 1 11.6363961,3.1363961 L 18.7221825,10.2221825 A 1.1,1.1 0 0 1 18.7221825,11.7778175 L 11.5303301,18.9696699 A 0.75,0.75 0 0 1 10.4696699,18.9696699 L 2.9242641,11.4242641 A 0.6,0.6 0 0 1 2.9242641,10.5757359 Z" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path 
+    style="fill:currentColor;fill-opacity:1;stroke:none" 
+    d="m 562.28572,610.6479 -8,8 0,0 8,7.99999 8,-7.99999 z m -5.6e-4,1.4146 6.58593,6.58594 -6.58593,6.58594 -6.58594,-6.58594 z"     
+     transform="translate(-551.28571,-607.64789)"
+    class="ColorScheme-Text"
+    />  
 </svg>

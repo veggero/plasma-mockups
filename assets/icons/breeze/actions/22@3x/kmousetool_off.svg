@@ -1,14 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
- </defs>
- <path transform="translate(-.375 -.875) scale(.75)" stroke-width="1.333333333" class="ColorScheme-Text" d="M14.5 28.5 h -1.2846 c -0.52089,1e-6 -0.97867,-0.345309 -1.12176,-0.84616 L 11.777152,26.54616 C 11.622093,26.003431 11.26213,25.542232 10.773312,25.26 l -1.1112,-0.641536 C 9.1732883,24.336244 8.5938995,24.255098 8.046352,24.392168 l -1.11752,0.279768 c -0.5052981,0.126506 -1.0332372,-0.09729 -1.29368,-0.5484 l -0.72,-1.24704 c -0.2604528,-0.451103 -0.1903004,-1.02021 0.171904,-1.39456 l 0.80104,-0.82792 C 6.2805678,20.248371 6.4999872,19.706047 6.5,19.141616 V 17.858576 12.5 c 0,-4.418281 3.581722,-7.9999965 8,-7.9999965 4.418278,0 8,3.5817155 8,7.9999965 v 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path class="ColorScheme-Text" d="M10.5 4.5v3" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path class="ColorScheme-Text" d="M9.559444605854411 16.084154707161247A2.75 2.75 0 1 1 12.992346414350788 12.337799780213077" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <g transform="translate(0,2)">
-  <g class="ColorScheme-NegativeText" stroke="currentColor" stroke-width="1" stroke-linecap="round">
-   <circle cx="15.5" cy="15.5" r="4" fill="currentColor" fill-opacity=".1" stroke="currentColor" class="ColorScheme-NegativeText"/>
-   <path d="M 13.5,15.5 H 17.5" fill="none" stroke="currentColor" class="ColorScheme-NegativeText"/>
-  </g>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path 
+     style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 6 3 A 1 1 0 0 0 5 4 A 1 1 0 0 0 6 5 A 1 1 0 0 0 7 4 A 1 1 0 0 0 6 3 z M 7 6 L 7.0058594 19 L 10.900391 14.300781 L 17 14 L 7 6 z "
+     class="ColorScheme-Text"
+     />
+    <path
+     style="fill:#da4453;fill-opacity:1;stroke:none"
+     d="M 14.707031 3 L 14 3.7070312 L 15.792969 5.5 L 14 7.2929688 L 14.707031 8 L 16.5 6.2070312 L 18.292969 8 L 19 7.2929688 L 17.207031 5.5 L 19 3.7070312 L 18.292969 3 L 16.5 4.7929688 L 14.707031 3 z "
+     />
 </svg>

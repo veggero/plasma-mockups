@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M2.5 2.5L2.5 12.654Q2.5 13.5 3.346 13.5L13.5 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M5.846 10.923C5.846 11.39 5.39 11.846 4.923 11.846C4.456 11.846 4 11.39 4 10.923C4 10.456 4.456 10 4.923 10C5.39 10 5.846 10.456 5.846 10.923Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M7.846 7.923C7.846 8.39 7.39 8.846 6.923 8.846C6.456 8.846 6 8.39 6 7.923C6 7.456 6.456 7 6.923 7C7.39 7 7.846 7.456 7.846 7.923Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M9.846 9.923C9.846 10.39 9.39 10.846 8.923 10.846C8.456 10.846 8 10.39 8 9.923C8 9.456 8.456 9 8.923 9C9.39 9 9.846 9.456 9.846 9.923Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M9.846 5.923C9.846 6.39 9.39 6.846 8.923 6.846C8.456 6.846 8 6.39 8 5.923C8 5.456 8.456 5 8.923 5C9.39 5 9.846 5.456 9.846 5.923Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M13.846 3.923C13.846 4.39 13.39 4.846 12.923 4.846C12.456 4.846 12 4.39 12 3.923C12 3.456 12.456 3 12.923 3C13.39 3 13.846 3.456 13.846 3.923Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M13.846 7.923C13.846 8.39 13.39 8.846 12.923 8.846C12.456 8.846 12 8.39 12 7.923C12 7.456 12.456 7 12.923 7C13.39 7 13.846 7.456 13.846 7.923Z" class="ColorScheme-Highlight" fill="currentColor"/>
+</svg>

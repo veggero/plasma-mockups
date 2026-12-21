@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M8.5 11.5L12.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-dasharray="1 2" opacity="0.45"/>
+ <path d="M9.943 12.095C9.942 11.533 9.789 10.982 9.5 10.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" opacity="0.65"/>
+ <path d="M7.5 11.361L10.602 9.5M11.361 7.602L9.5 4.5M7.602 3.5L4.5 5.361" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M6.017 10.5L7.051 10.5C7.337 10.5 7.568 10.731 7.568 11.017L7.568 12.051C7.568 12.337 7.337 12.568 7.051 12.568L6.017 12.568C5.731 12.568 5.5 12.337 5.5 12.051L5.5 11.017C5.5 10.731 5.731 10.5 6.017 10.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M11.017 7.5L12.051 7.5C12.337 7.5 12.568 7.731 12.568 8.017L12.568 9.051C12.568 9.337 12.337 9.568 12.051 9.568L11.017 9.568C10.731 9.568 10.5 9.337 10.5 9.051L10.5 8.017C10.5 7.731 10.731 7.5 11.017 7.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M8.017 2.5L9.051 2.5C9.337 2.5 9.568 2.731 9.568 3.017L9.568 4.051C9.568 4.337 9.337 4.568 9.051 4.568L8.017 4.568C7.731 4.568 7.5 4.337 7.5 4.051L7.5 3.017C7.5 2.731 7.731 2.5 8.017 2.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M3.017 5.5L4.051 5.5C4.337 5.5 4.568 5.731 4.568 6.017L4.568 7.051C4.568 7.337 4.337 7.568 4.051 7.568L3.017 7.568C2.731 7.568 2.5 7.337 2.5 7.051L2.5 6.017C2.5 5.731 2.731 5.5 3.017 5.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round"/>
+</svg>

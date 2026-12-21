@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M7.5 1.5H14.5A2 2 0 0 1 16.5 3.5V18.5A2 2 0 0 1 14.5 20.5H7.5A2 2 0 0 1 5.5 18.5V3.5A2 2 0 0 1 7.5 1.5Z" fill="currentColor" fill-opacity=".1"/>
-  <path class="ColorScheme-Text" d="M7.5 1.5H14.5A2 2 0 0 1 16.5 3.5V18.5A2 2 0 0 1 14.5 20.5H7.5A2 2 0 0 1 5.5 18.5V3.5A2 2 0 0 1 7.5 1.5Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M9.5 6A1.5 1.5 0 0 1 12.5 6A1.5 1.5 0 0 1 9.5 6Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M7.5 14A3.5 3.5 0 0 1 14.5 14A3.5 3.5 0 0 1 7.5 14Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M10 14A1 1 0 0 1 12 14A1 1 0 0 1 10 14Z" fill="currentColor"/>
- </g>
+<svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+    <style id="current-color-scheme" type="text/css">
+        .ColorScheme-Text {
+            color:#232629;
+        }
+    </style>
+    <g class="ColorScheme-Text" fill="currentColor">
+        <path d="M5 2v18h12V2zm1 1h10v16H6z"/>
+        <circle cx="11" cy="6" r="1.5"/>
+        <path d="M11 10.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm0 1a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5z"/>
+        <circle cx="11" cy="14" r="1"/>
+    </g>
 </svg>

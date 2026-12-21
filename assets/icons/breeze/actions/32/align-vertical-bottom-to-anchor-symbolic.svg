@@ -1,10 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <path class="ColorScheme-Text" transform="rotate(90 9 24.5)" d="m8 9h3.7509a1.2491 1.2491 45 011.2491 1.2491v4.5017a1.2491 1.2491 135 01-1.2491 1.2491h-4.5017a1.2491 1.2491 45 01-1.2491-1.2491v-5.7509" style="opacity:.3;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" fill="currentColor" stroke="currentColor"/>
- <path class="ColorScheme-Text" d="m17.5 9.5v-1.7509c0-.68986.55924-1.2491 1.2491-1.2491h4.5017c.68986 0 1.2491.55924 1.2491 1.2491v2.5017c0 .68986-.55924 1.2491-1.2491 1.2491h-5.7509" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor" transform="translate(0 4.000000) "/>
- <path class="ColorScheme-Text" d="m5 18.5h22" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
- <path class="ColorScheme-Text" transform="translate(.5 .5)" d="m9 6h3.7509a1.2491 1.2491 45 011.2491 1.2491v6.5017a1.2491 1.2491 135 01-1.2491 1.2491h-4.5017a1.2491 1.2491 45 01-1.2491-1.2491v-7.7509" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
- <path class="ColorScheme-Text" transform="rotate(90 9 24.5)" d="m8 9h3.7509a1.2491 1.2491 45 011.2491 1.2491v4.5017a1.2491 1.2491 135 01-1.2491 1.2491h-4.5017a1.2491 1.2491 45 01-1.2491-1.2491v-5.7509" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs
+     id="defs3051">
+    <style
+       type="text/css"
+       id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+  <path
+     style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 4 4 L 4 16 L 14 16 L 14 4 L 4 4 z M 5 5 L 13 5 L 13 15 L 5 15 L 5 5 z M 18 6 L 18 16 L 28 16 L 28 6 L 18 6 z M 19 7 L 27 7 L 27 15 L 19 15 L 19 7 z M 4 18 L 4 20 L 28 20 L 28 18 L 4 18 z M 18 22 L 18 28 L 28 28 L 28 22 L 18 22 z "
+     id="path8" 
+     class="ColorScheme-Text"
+     />
 </svg>

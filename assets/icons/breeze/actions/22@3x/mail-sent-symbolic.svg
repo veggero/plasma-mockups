@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <path class="ColorScheme-Text" d="m1 7.5v10.5h7v-4l1.8582-1.2191" fill="currentColor" fill-rule="evenodd" opacity=".1" stroke-linecap="round" stroke-linejoin="round" style="opacity:.05" paint-order="stroke fill markers"/>
- <g class="ColorScheme-Text" transform="matrix(1.3529,0,0,1.3529,-1.8824,-1.8824)" style="stroke-width:.73913">
-  <g style="stroke-width:.73913">
-   <path class="ColorScheme-Text" d="m1.7608 6.8611.0001366 7.0959c5.52e-5.61233.49647 1.1087 1.1088 1.1087h3.257a4.5443 4.5443 159.54 002.9767-1.1106l5.3459-4.6345m2.3165-5.5161c-.33611-.34916-.80813-.56658-1.331-.56712l-12.333-.012653c-.74352-.0007588-1.3501.59519-1.3625 1.3386-.00828.55563.27701 1.0745.75064 1.3651l5.833 3.5936" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.73913" stroke="currentColor"/>
-  </g>
- </g>
- <path d="m.5 16a3.5276 3.5276 0 012.1062-3.0531l3.8938-1.9469" style="fill:none;opacity:.24217;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
- <path transform="matrix(.95176 0 0 .95176 -8.9019 -5.079)" d="m22.5 23.597v3.5738l1.4035-1.8225m.54983-2.7055 2.946 2.946a.56308.56308 165.03 00.94188-.25181l3.5946-13.355a.30137.30137 36.955 00-.44693-.33624l-13.942 8.4288a.27153.27153 74.423 00.14048.50391h1.8131" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.0507" stroke="currentColor" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path 
+    style="fill:currentColor;fill-opacity:1;stroke:none" 
+    d="M 6 3 L 6 4 L 19.537109 4 L 12 11.537109 L 6 5.5371094 L 6 6.9511719 L 9.0234375 9.9765625 L 6 13 L 6 14.414062 L 9.7304688 10.683594 L 12 12.951172 L 14.269531 10.683594 L 20.537109 16.951172 L 21 17.414062 L 21 18 L 6 18 L 6 19 L 22 19 L 22 18.414062 L 22 18 L 22 17 L 22 3 L 21.951172 3 L 21 3 L 6 3 z M 20.951172 4 L 21 4 L 21 16 L 14.976562 9.9765625 L 20.951172 4 z M 0 9 L 0 10 L 5 10 L 5 9 L 0 9 z M 2 12 L 2 13 L 5 13 L 5 12 L 2 12 z "
+    class="ColorScheme-Text"
+    />  
 </svg>

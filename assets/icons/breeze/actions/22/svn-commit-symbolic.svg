@@ -1,17 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g transform="rotate(-109.91097,15.169127,11.209296)">
-  <g transform="translate(-31.167,-6.9615)" stroke="currentColor">
-   <path class="ColorScheme-Text" d="m 48.039458,16.768853 0.02207,-0.0034 c 1.518,-0.1998 2.66491,-1.4746 2.7036,-3.0052 0.0387,-1.5307 -1.0423,-2.8618 -2.5483,-3.138 -1.506,-0.2762 -2.989,0.5847 -3.496,2.0294 -0.38305,1.0915 -0.13392,2.27097 0.58927,3.0937" stroke="currentColor" style="fill:none;stroke-width:0.99999;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5"/>
-  </g>
- </g>
- <path d="M 10.5,8.2065997 V 2.5" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5" class="ColorScheme-Text" stroke="currentColor"/>
- <path d="M 10.5,20.607 V 14.7004" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5" class="ColorScheme-Text" stroke="currentColor"/>
- <g transform="matrix(-0.05743042,-0.15855492,0.15855492,-0.05743042,10.439651,14.497835)" style="stroke-width:5.92995">
-  <g transform="translate(-31.167,-6.9615)" stroke="currentColor" style="stroke-width:5.92995">
-   <path class="ColorScheme-Text" d="m 47.759482,13.352107 c 0.230051,0.491864 -0.374066,-0.425553 0,0" stroke="currentColor" style="fill:none;stroke-width:5.92989;stroke-linecap:round;stroke-linejoin:round;stroke-dashoffset:0.5"/>
-  </g>
- </g>
+<svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+    <style type="text/css" id="current-color-scheme">
+        .ColorScheme-Text {
+            color:#232629;
+        }
+    </style>
+    <g class="ColorScheme-Text" fill="currentColor">
+        <path d="m10 4h1v5h-1z"/>
+        <path d="m10 14h1v5h-1z"/>
+        <path d="m10.5 8a3.5 3.5 0 0 0 -3.5 3.5 3.5 3.5 0 0 0 3.5 3.5 3.5 3.5 0 0 0 3.5-3.5 3.5 3.5 0 0 0 -3.5-3.5zm0 1a2.5 2.5 0 0 1 2.5 2.5 2.5 2.5 0 0 1 -2.5 2.5 2.5 2.5 0 0 1 -2.5-2.5 2.5 2.5 0 0 1 2.5-2.5z"/>
+    </g>
 </svg>

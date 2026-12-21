@@ -1,8 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
-  <path id="irc-hash" d="m 7.75,1.5 h 1.5 A 0.21362236,0.21362236 49.48646 0 1 9.4610081,1.7469405 L 8.7494919,6.2530595 A 0.21362236,0.21362236 49.48646 0 0 8.9605,6.5 h 4.5 a 0.29257236,0.29257236 139.48646 0 0 0.288992,-0.2469405 l 0.711516,-4.506119 A 0.29257236,0.29257236 139.48646 0 1 14.75,1.5 h 1.5 a 0.21362236,0.21362236 49.48646 0 1 0.211008,0.2469405 l -0.711516,4.506119 A 0.21362236,0.21362236 49.48646 0 0 15.9605,6.5 H 19.25 a 0.25,0.25 45 0 1 0.25,0.25 v 1.5 A 0.25,0.25 135 0 1 19.25,8.5 H 15.6447 A 0.29256658,0.29256658 139.4859 0 0 15.355713,8.7469413 L 14.644287,13.253059 A 0.21362658,0.21362658 49.485901 0 0 14.8553,13.5 H 19.25 a 0.25,0.25 45 0 1 0.25,0.25 v 1.5 a 0.25,0.25 135 0 1 -0.25,0.25 h -4.7105 a 0.29257236,0.29257236 139.48646 0 0 -0.288992,0.246941 l -0.711516,4.506118 A 0.29257236,0.29257236 139.48646 0 1 13.25,20.5 h -1.5 a 0.21362236,0.21362236 49.48646 0 1 -0.211008,-0.246941 l 0.711516,-4.506118 A 0.21362236,0.21362236 49.48646 0 0 12.0395,15.5 h -4.5 A 0.29257236,0.29257236 139.48646 0 0 7.2505081,15.746941 L 6.5389919,20.253059 A 0.29257236,0.29257236 139.48646 0 1 6.25,20.5 H 4.75 A 0.21362236,0.21362236 49.48646 0 1 4.5389919,20.253059 L 5.2505081,15.746941 A 0.21362236,0.21362236 49.48646 0 0 5.0395,15.5 H 2.75 A 0.25,0.25 45 0 1 2.5,15.25 v -1.5 A 0.25,0.25 135 0 1 2.75,13.5 H 5.3553 A 0.29256658,0.29256658 139.4859 0 0 5.6442871,13.253059 L 6.3557129,8.7469413 A 0.21362658,0.21362658 49.485901 0 0 6.1447,8.5 H 2.75 A 0.25,0.25 45 0 1 2.5,8.25 V 6.75 A 0.25,0.25 135 0 1 2.75,6.5 H 6.4605 A 0.29257236,0.29257236 139.48646 0 0 6.7494919,6.2530595 L 7.4610081,1.7469405 A 0.29257236,0.29257236 139.48646 0 1 7.75,1.5 Z m 0.6447,7 h 5 l -0.7894,5 h -5 z"/>
- </defs>
- <use href="#irc-hash" class="ColorScheme-Highlight" fill="currentColor" fill-opacity="0.1" fill-rule="evenodd"/>
- <use href="#irc-hash" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="22"
+   height="22"
+   version="1.1"
+   id="svg6"
+   sodipodi:docname="konversation.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     id="namedview8"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="35.136364"
+     inkscape:cx="9.4773609"
+     inkscape:cy="10.98577"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg6" />
+  <style
+     type="text/css"
+     id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#31363b;
+      }
+      .ColorScheme-Background {
+        color:#eff0f1;
+      }
+      .ColorScheme-Accent {
+        color:#3daee9;
+      }
+      .ColorScheme-ButtonText {
+        color:#31363b;
+      }
+      </style>
+  <g
+     id="konversation"
+     transform="translate(-326,-534.36218)">
+    <path
+       sodipodi:nodetypes="cccccccccccccccccccccccccccccccccccccc"
+       inkscape:connector-curvature="0"
+       id="rect3353"
+       d="m 344,538.3622 -12,3.41797 v 1.04297 4.53906 0.58203 l 1,0.28516 v 2.13281 0.30078 l 6,1.69922 v -1 -1.42383 l 5,1.42383 v -1.04297 -10.91406 z m -1,1.32813 v 10.34375 l -10,-2.84766 v -4.64844 z m -12,2.375 -1,0.28515 v 0.0117 1 3 1 0.0117 l 1,0.28516 v -0.29688 -0.74609 -3.50782 -0.74609 z m 3,6.44921 4,1.13868 v 1.42578 l -4,-1.13282 z"
+       style="opacity:1;fill:currentColor;fill-opacity:1;stroke:none;stroke-width:0.1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.299435"
+       class="ColorScheme-Text" />
+  </g>
 </svg>

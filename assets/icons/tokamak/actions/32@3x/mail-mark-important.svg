@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+ </defs>
+ <path d="M4.5 11.5L4.5 21.014C4.5 21.835 5.196 22.5 6.053 22.5L14.5 22.5M25.5 16.5L25.5 8.948C25.5 7.606 24.382 6.501 23.003 6.5L6.341 6.5C5.336 6.499 4.517 7.282 4.5 8.259C4.489 8.99 4.874 9.672 5.514 10.054L13.74 14.984C14.521 15.453 15.508 15.449 16.285 14.975L18.475 13.638M21.5 11.086L24.036 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 19.5C4.57 18.094 5.421 16.85 6.699 16.284L10.5 14.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.242"/>
+ <path d="M25.5 10.5L17.391 15.666C16.208 16.42 14.706 16.427 13.516 15.686L5.5 10.685L5.5 21.455L5.551 21.5L16.435 21.5L20.473 13.931C20.715 13.477 21.183 13.194 21.692 13.194C22.201 13.194 22.669 13.477 22.911 13.931L25.5 18.663L25.5 10.5L25.5 10.5Z" class="ColorScheme-Text" opacity="0.05"/>
+ <path d="M21.5 13.5C20.979 13.5 20.5 13.779 20.252 14.225L15.671 22.459C15.433 22.887 15.444 23.406 15.7 23.825C15.956 24.243 16.419 24.5 16.919 24.5L26.081 24.5C26.581 24.5 27.044 24.243 27.3 23.825C27.556 23.406 27.567 22.887 27.329 22.459L22.748 14.225C22.5 13.779 22.021 13.5 21.5 13.5L21.5 13.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M21.5 15.5L21.5 20.5" class="ColorScheme-Text" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M21.5 22.401L21.5 22.599" class="ColorScheme-Text" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M21.5 13.5C20.979 13.5 20.5 13.779 20.252 14.225L15.671 22.459C15.433 22.887 15.444 23.406 15.7 23.825C15.956 24.243 16.419 24.5 16.919 24.5L26.081 24.5C26.581 24.5 27.044 24.243 27.3 23.825C27.556 23.406 27.567 22.887 27.329 22.459L22.748 14.225C22.5 13.779 22.021 13.5 21.5 13.5L21.5 13.5Z" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.216"/>
+ <path d="M21.5 15.5L21.5 20.5" class="ColorScheme-NegativeText" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.216"/>
+ <path d="M21.5 22.401L21.5 22.599" class="ColorScheme-NegativeText" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.216"/>
+</svg>

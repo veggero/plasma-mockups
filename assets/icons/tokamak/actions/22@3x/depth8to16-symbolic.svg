@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; } .ColorScheme-PositiveText { color:#27ae60; } .ColorScheme-NegativeText { color:#da4453; }</style>
+ </defs>
+ <path d="M11.5 12.697L12.292 11.745C12.495 11.502 12.799 11.429 13.063 11.561C13.328 11.692 13.5 12.002 13.5 12.346L13.5 17.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M16.868 13.888L18.495 14.542C19.239 14.842 19.648 15.565 19.476 16.278C19.305 16.991 18.6 17.5 17.783 17.5L17.515 17.5C16.402 17.5 15.5 16.694 15.5 15.7L15.5 13.3C15.5 12.306 16.402 11.5 17.515 11.5L17.649 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M5.633 3.5L6.197 3.5C6.916 3.5 7.5 4.025 7.5 4.673L7.5 4.898C7.5 5.546 6.916 6.5 6.197 6.5L3.526 6.5L6.197 6.5C6.916 6.5 7.5 6.597 7.5 7.244L7.5 8.327C7.5 8.975 6.916 9.5 6.197 9.5L4.803 9.5C4.084 9.5 3.5 8.975 3.5 8.327L3.5 4.673C3.5 4.025 4.084 3.5 4.803 3.5L5.633 3.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M15.883 3L16.462 3C16.95 3 17.346 3.396 17.346 3.883L17.346 4.465C17.346 4.952 16.95 5.348 16.462 5.348L15.883 5.348C15.396 5.348 15 4.952 15 4.465L15 3.883C15 3.396 15.396 3 15.883 3Z" class="ColorScheme-NegativeText" fill="currentColor"/>
+ <path d="M17.883 3L18.462 3C18.95 3 19.346 3.396 19.346 3.883L19.346 4.465C19.346 4.952 18.95 5.348 18.462 5.348L17.883 5.348C17.396 5.348 17 4.952 17 4.465L17 3.883C17 3.396 17.396 3 17.883 3Z" class="ColorScheme-PositiveText" fill="currentColor"/>
+ <path d="M17.883 5L18.462 5C18.95 5 19.346 5.396 19.346 5.883L19.346 6.465C19.346 6.952 18.95 7.348 18.462 7.348L17.883 7.348C17.396 7.348 17 6.952 17 6.465L17 5.883C17 5.396 17.396 5 17.883 5Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M4.5 12.5L4.5 14.614C4.5 15.656 5.219 16.5 6.107 16.5L8.838 16.5C9.107 16.5 9.349 16.31 9.452 16.018C9.555 15.726 9.498 15.39 9.308 15.167L8.172 13.833" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M10.846 15.5L8.5 17.848" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+</svg>

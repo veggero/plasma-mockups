@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M3.5 2.5L11.962 2.5C12.811 2.5 13.5 3.157 13.5 3.967L13.5 12.767C13.5 13.172 13.156 13.5 12.731 13.5L3.5 13.5L3.5 2.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".05"/>
+ <path d="M3.5 11.3L3.5 2.5L11.962 2.5C12.811 2.5 13.5 3.157 13.5 3.967L13.5 12.767C13.5 13.172 13.156 13.5 12.731 13.5L3.5 13.5L3.5 12.767" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5.5 6.5L6.967 6.5L6.967 7.967L5.5 7.967L5.5 6.5Z" class="ColorScheme-Highlight" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".4"/>
+ <path d="M5.5 6.5L6.967 6.5L6.967 7.967L5.5 7.967L5.5 6.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.5 3.5L8.5 3.5L8.5 7.5L7.5 7.5L7.5 3.5Z" class="ColorScheme-Highlight" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".4"/>
+ <path d="M7.5 3.5L8.5 3.5L8.5 7.5L7.5 7.5L7.5 3.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 5.5L11.967 5.5L11.967 7.7L10.5 7.7L10.5 5.5Z" class="ColorScheme-Highlight" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".4"/>
+ <path d="M10.5 5.5L11.967 5.5L11.967 7.7L10.5 7.7L10.5 5.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 12.433L4.5 9.5L5.478 9.5Q5.967 9.5 5.967 10.233L5.478 10.5L4.5 10.5M5.5 11.5L6.184 12.967M7.989 9.5L8.478 9.5Q8.733 9.5 8.5 10.233L8.5 11.7Q8.733 12.467 8.478 12.5L7.989 12.5Q7.5 12.467 7.5 11.7L7.5 10.233Q7.5 9.5 7.989 9.5ZM10.989 9.5L11.478 9.5Q11.733 9.5 11.5 10.233L11.5 11.7Q11.733 12.467 11.478 12.5L10.989 12.5Q10.5 12.467 10.5 11.7L10.5 10.233Q10.5 9.5 10.989 9.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -8,7 +8,7 @@ Reads (paths under ~/kde/src unless noted):
   breeze/kdecoration/breeze.h                window decoration metrics
   breeze/colors/Breeze{Light,Dark}.colors    color schemes
   plasma-desktop/layout-templates/org.kde.plasma.desktop.defaultPanel/contents/layout.js   panel thickness
-  ~/kde/work/mockups-icons/breeze            icon index (what exists at which size; tools/merge-icons.py)
+  ~/kde/usr-master/share/icons/breeze        icon index (what exists at which size)
 
 Writes kit/tokens/generated.css and kit/tokens/icon-index.json. Never edit those by hand:
 put design changes in kit/tokens/overrides.css.
@@ -23,7 +23,7 @@ import re
 from pathlib import Path
 
 SRC = Path.home() / "kde/src"
-ICONS = Path.home() / "kde/work/mockups-icons/breeze"   # built by tools/merge-icons.py: Breeze + Ken's places + Nuno-style symbolic icons
+ICONS = Path.home() / "kde/usr-master/share/icons/breeze"
 # Ocean icon pack (VDG, ocean-design repo), used by ?style=ocean; served as assets/icons/ocean.
 OCEAN_ICONS = Path.home() / "kde/ocean-src/ocean-design/Icon Pack/Ocean"
 OUT = Path(__file__).resolve().parent
@@ -185,6 +185,18 @@ def main():
     (OUT / "icon-index.json").write_text(json.dumps(idx, separators=(",", ":")))
     print(f"generated.css: {len(L)} lines; icon-index.json: {len(idx)} icons")
     ocean_index()
+    tokamak_index()
+
+
+# Tokamak's own icons (tools/merge-icons.py: Ken's places and the Nuno-style symbolic set), looked up before
+# Breeze with ?style=tokamak; served as assets/icons/tokamak.
+TOKAMAK_ICONS = Path.home() / "kde/work/tokamak-icons"
+
+
+def tokamak_index():
+    idx = icon_index(TOKAMAK_ICONS)
+    (OUT / "tokamak-icon-index.json").write_text(json.dumps(idx, separators=(",", ":")))
+    print(f"tokamak-icon-index.json: {len(idx)} icons")
 
 
 def ocean_index():
@@ -195,4 +207,4 @@ def ocean_index():
 
 if __name__ == "__main__":
     import sys
-    ocean_index() if "--ocean-icons" in sys.argv else main()
+    ocean_index() if "--ocean-icons" in sys.argv else tokamak_index() if "--tokamak-icons" in sys.argv else main()

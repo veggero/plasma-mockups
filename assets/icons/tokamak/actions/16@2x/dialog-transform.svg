@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <g id="transform-node">
+   <g transform="translate(-11.603 -11.192)">
+    <path class="ColorScheme-Highlight" d="m16.703 15.692h2.5493c.41459 0 .75068.33609.75068.75068v2.4696c0 .43064-.34911.77975-.77975.77975h-2.3405c-.43064 0-.77975-.34911-.77975-.77975v-2.6202c0-.33137.26863-.6.6-.6z" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
+   </g>
+  </g>
+ </defs>
+ <path d="M4.5 3.5L12.5 3.5M3.5 4.5L3.5 12.5M4.5 12.5L8.5 12.5M12.5 4.5L12.5 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-dasharray="1 3" stroke-opacity=".5"/>
+ <path d="M7.003 6.5L9.348 6.5L9.5 7.003L9.5 9.013L9.013 9.5L7.003 9.5L6.5 9.348L6.5 7.003C6.5 6.725 6.725 6.5 7.003 6.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
+ <path d="M9.5 8.175L9.5 7.003L9.348 6.5L7.003 6.5C6.725 6.5 6.5 6.725 6.5 7.003L6.5 9.348L7.003 9.5L9.013 9.5C9.549 9.5 10.064 10.064 10.443 10.443" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 13.5L12.594 13.5C12.826 13.5 13.5 12.826 13.5 12.594L13.5 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M2.751 2.5L3.819 2.5L4.133 2.814L4.133 3.849L3.807 4.175L2.827 4.175L2.5 3.849L2.5 2.751L2.751 2.5L2.751 2.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.751 2.5L12.819 2.5L13.133 2.814L13.133 3.849L12.807 4.175L11.827 4.175L11.5 3.849L11.5 2.751L11.751 2.5L11.751 2.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M2.751 11.5L3.819 11.5L4.133 11.814L4.133 12.849L3.807 13.175L2.827 13.175L2.5 12.849L2.5 11.751L2.751 11.5L2.751 11.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

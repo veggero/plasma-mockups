@@ -1,22 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
- </defs>
- <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M3.5 2.5v-1a1 1 0 0 1 1-1h5c1.5 0 1.5 2 3 2h6a2 2 0 0 1 2 2v3" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M.5 10.5V5.75A1.25 1.25 0 0 1 1.75 4.5H8.5c1 0 1 2 2.5 2h5.5a2 2 0 0 1 2 2v.5" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M11.5 20.5H3a2.5 2.5 0 0 1-2.5-2.5v-4a1.5 1.5 0 0 1 1.5-1.5h4.5c1.5 0 .5-3 2.5-3h5.5a6.8 6.8 0 0 0-3 11z" fill="currentColor" fill-opacity=".1" stroke="none"/>
-  <path class="ColorScheme-Text" d="M11.5 20.5H3a2.5 2.5 0 0 1-2.5-2.5v-4a1.5 1.5 0 0 1 1.5-1.5h4.5c1.5 0 .5-3 2.5-3h4" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m4.5 14.5-2 2 2 2m2-4 2 2-2 2" stroke="currentColor"/>
- </g>
- <g transform="translate(1.5 0.5)">
-  <g transform="matrix(-.82537 0 0 .82607 26.848 6.8444)" style="stroke-width:1.2111">
-   <g transform="translate(9.0221,-10.024)" style="stroke-width:1.2111">
-    <path class="ColorScheme-Text" d="m11.391 23.383c1.4365-2.4899 1.023-5.6347-1.0079-7.6674-2.0309-2.0326-5.1729-2.4464-7.6606-1.0088-2.4877 1.4377-3.7007 4.3681-2.9574 7.1451.72191 2.6976 3.115 4.5966 5.8843 4.7027" stroke="currentColor" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2111"/>
-   </g>
-  </g>
-  <circle transform="rotate(-45)" cx="-.49328" cy="21.068" r="5.2414" style="fill:none;opacity:.7;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-NegativeText"/>
-  <path d="m16.913 12.882-4.7286 4.7286" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-NegativeText"/>
-  <path d="m16.836 17.534-4.575-4.575" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-NegativeText"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path 
+     style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 3 3 L 3 7 L 3 18 L 3 19 L 4 19 L 13 19 L 13 18 L 4 18 L 4 7 L 18 7 L 18 13 L 19 13 L 19 7 L 19 3 L 3 3 z "
+     class="ColorScheme-Text"
+     />
+ <path 
+     style="fill:#da4453;fill-opacity:1;stroke:none" 
+     d="M 14.707031 14 L 14 14.707031 L 15.792969 16.5 L 14 18.292969 L 14.707031 19 L 16.5 17.207031 L 18.292969 19 L 19 18.292969 L 17.207031 16.5 L 19 14.707031 L 18.292969 14 L 16.5 15.792969 L 14.707031 14 z "
+     />
 </svg>

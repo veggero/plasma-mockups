@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g class="ColorScheme-Text" transform="translate(-22.092 -1.5)" fill="currentColor">
-  <path class="ColorScheme-Text" d="m29.821 4.5c-1.4128 0-2.5757 1.073-2.7154 2.4489-.0093.091732-.01337.18561-.01337.2798v19.523c0 1.5071 1.2217 2.7287 2.7287 2.7287h12.277c.39971.019436 2.2148.019436 2.9947.019436 2.3429 0 3.006.34288 3-2l-.034503-13.458v-6.8138c0-1.5071-1.2217-2.7287-2.7287-2.7287h-15.508z" opacity=".1"/>
- </g>
- <path class="ColorScheme-Text" stroke="currentColor" d="m7.7324 2.5c-1.7908 0-3.2324 1.4408-3.2324 3.2305v6.9707 12.568c0 1.7897 1.4416 3.2305 3.2324 3.2305h2.8887 9.7578 2.8887c1.7908 0 3.2324-1.4408 3.2324-3.2305v-12.568-6.9707c0-1.7897-1.4416-3.2305-3.2324-3.2305h-15.535z" style="fill:none;opacity:.6;stroke-linecap:round;stroke-opacity:.70196"/>
- <path class="ColorScheme-Text" d="m14.086 21.221a8.0648 8.0597 0 01-6.8629-7.2298 8.0648 8.0597 0 015.4139-8.3688 8.0648 8.0597 0 019.4139 3.2865 8.0648 8.0597 0 01-.97822 9.9174" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <ellipse class="ColorScheme-Text" stroke="currentColor" cx="10" cy="25" rx=".5" ry=".5" style="fill:none;opacity:.6;stroke-linecap:round;stroke-opacity:.70196"/>
- <ellipse class="ColorScheme-Text" stroke="currentColor" cx="15.253" cy="13.246" rx=".7542" ry=".75373" style="fill:none;opacity:.6;stroke-linecap:round;stroke-opacity:.70196"/>
- <path class="ColorScheme-Text" d="m20.399 24.215-6.4897-7.6688 8.1525 5.8629a1.3512 1.3512 84.187 01.20487 2.0124 1.2534 1.2534 6.3115 01-1.8677-.20657z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="32" height="32">
+    <style type="text/css" id="current-color-scheme">
+        .ColorScheme-Text {
+            color:#232629;
+        }
+    </style>
+    <g id="drive" transform="translate(-22,0)">
+        <path id="path14" d="m22 0v32h32v-32z" fill="none"/>
+        <path id="path927" d="m29 4v24h18v-24zm5 1h8c2.209139 0 4 1.790861 4 4v3.054688c-1.162442.237281-1.998017 1.258902-2 2.445312.000129 1.187878.836122 2.211643 2 2.449219v4.050781l-4 4h-8l-4-4v-4.054688c1.162442-.237281 1.998017-1.258902 2-2.445312-.000129-1.187878-.836122-2.211643-2-2.449219v-3.050781c0-2.209139 1.790861-4 4-4zm-2 21h7v1h-7zm9 0h3v1h-3z" class="ColorScheme-Text" fill="currentColor"/>
+    </g>
 </svg>

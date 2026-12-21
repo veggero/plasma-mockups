@@ -1,13 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M2.5 1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5Z" fill="currentColor" fill-opacity=".05"/>
-  <path class="ColorScheme-Text" d="M2.5 16.5V1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5V18.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M10.03 3.528L10.97 3.528L11.605 4.927L12.175 5.256L13.705 5.107L14.175 5.921L13.281 7.171L13.281 7.829L14.175 9.079L13.705 9.893L12.175 9.744L11.605 10.073L10.97 11.472L10.03 11.472L9.395 10.073L8.825 9.744L7.295 9.893L6.825 9.079L7.719 7.829L7.719 7.171L6.825 5.921L7.295 5.107L8.825 5.256L9.395 4.927Z" fill="currentColor" fill-opacity=".1"/>
-  <path class="ColorScheme-Text" d="M10.03 3.528L10.97 3.528L11.605 4.927L12.175 5.256L13.705 5.107L14.175 5.921L13.281 7.171L13.281 7.829L14.175 9.079L13.705 9.893L12.175 9.744L11.605 10.073L10.97 11.472L10.03 11.472L9.395 10.073L8.825 9.744L7.295 9.893L6.825 9.079L7.719 7.829L7.719 7.171L6.825 5.921L7.295 5.107L8.825 5.256L9.395 4.927Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M9.3 7.5A1.2 1.2 0 0 1 11.7 7.5A1.2 1.2 0 0 1 9.3 7.5Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M3.5 14.5V18.5H5Q6.5 18.5 6.5 17V16Q6.5 14.5 5 14.5ZM11.5 14.5H9.5Q8.5 14.5 8.5 15.5Q8.5 16.5 9.5 16.5H10.5Q11.5 16.5 11.5 17.5Q11.5 18.5 10.5 18.5H8.5M13.5 14.5L13.5 18.5M16.5 14.5L13.5 16.9M14.5 16.3L16.5 18.5" fill="none" stroke="currentColor"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="22" version="1.1" xmlns="http://www.w3.org/2000/svg" height="22" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+ <defs id="defs3871"/>
+ <metadata id="metadata3874"/>
+ <g inkscape:label="Capa 1" inkscape:groupmode="layer" id="layer1" transform="matrix(1 0 0 1 -326 -534.3622)">
+  <path inkscape:connector-curvature="0" style="fill:#6c7a89" id="rect4112" d="m 329,537.3622 0,14 16,0 0,-14 -16,0 z m 1,1 14,0 0,12 -14,0 0,-12 z m 1,1 0,4 2,0 2,-2 0,-2 -4,0 z m 8.5,1 c -1.93899,0 -3.5,1.561 -3.5,3.5 0,1.939 1.56101,3.5 3.5,3.5 1.93899,0 3.5,-1.561 3.5,-3.5 0,-1.939 -1.56101,-3.5 -3.5,-3.5 z m 0,1 c 1.385,0 2.5,1.115 2.5,2.5 0,1.385 -1.115,2.5 -2.5,2.5 -1.385,0 -2.5,-1.115 -2.5,-2.5 0,-1.385 1.115,-2.5 2.5,-2.5 z m -4.5,1 -1,1 1,0 0,-1 z m 4,0 0,2 1,0 1,0 0,-1 -1,0 0,-1 -1,0 z m -8,4 0,2 2,0 1,1 0,-1 0.23633,0 0,-2 -3.23633,0 z m -2,6 0,1 16,0 0,-1 -16,0 z"/>
  </g>
 </svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M11.5 5.5C8.186 5.5 5.5 8.186 5.5 11.5C5.5 14.814 8.186 17.5 11.5 17.5C14.814 17.5 17.5 14.814 17.5 11.5C17.5 8.186 14.814 5.5 11.5 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M6.5 8.188C7.07 7.447 8.003 6.778 9.03 6.5L10.5 7.262L10.044 8.279L9.131 8.649L9.359 9.39L10.158 10.037L9.701 10.5L8.674 10.037L7.876 9.205L6.621 8.927L6.5 8.188Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M9.206 11.5L10.518 11.841L11.426 12.75C11.729 13.205 11.123 14.227 10.72 14.682L10.013 16.5L9.5 15.477L9.5 13.886L8.5 12.864L9.206 11.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M13.181 6.5C14.204 7.08 15.128 7.986 15.5 9.05L14.291 9.437L13.547 8.953L13.081 9.534L14.012 10.211L14.384 11.081L13.733 12.339L13.174 13.5L12.523 12.726L12.244 11.468L11.5 10.888L11.686 9.727L12.43 9.05L11.965 8.373L12.616 7.792L12.058 6.535" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M6.5 8.188C7.07 7.447 8.003 6.778 9.03 6.5L10.5 7.262L10.044 8.279L9.131 8.649L9.359 9.39L10.158 10.037L9.701 10.5L8.674 10.037L7.876 9.205L6.621 8.927L6.5 8.188Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity="1" opacity="0.1"/>
+ <path d="M9.206 11.5L10.518 11.841L11.426 12.75C11.729 13.205 11.123 14.227 10.72 14.682L10.013 16.5L9.5 15.477L9.5 13.886L8.5 12.864L9.206 11.5Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity="1" opacity="0.1"/>
+ <path d="M13.181 6.5C14.204 7.08 15.128 7.986 15.5 9.05L14.291 9.437L13.547 8.953L13.081 9.534L14.012 10.211L14.384 11.081L13.733 12.339L13.174 13.5L12.523 12.726L12.244 11.468L11.5 10.888L11.686 9.727L12.43 9.05L11.965 8.373L12.616 7.792L12.058 6.535" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity="1" opacity="0.1"/>
+ <path d="M18.5 11C18.5 15.142 15.142 18.5 11 18.5C6.858 18.5 3.5 15.142 3.5 11C3.5 6.858 6.858 3.5 11 3.5C15.142 3.5 18.5 6.858 18.5 11Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" opacity="0.6"/>
+</svg>

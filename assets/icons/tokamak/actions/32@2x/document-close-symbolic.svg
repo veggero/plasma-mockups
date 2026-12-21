@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+ </defs>
+ <path d="M5.5 20.5L5.5 4.5L21.302 4.5C23.068 4.5 24.5 5.93 24.5 7.694L24.5 13.2M19.5 27.5L5.5 27.5L5.5 23.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+ <path d="M13.383 23.988C11.79 21.232 12.249 17.75 14.501 15.499C16.753 13.249 20.238 12.791 22.997 14.382C25.756 15.974 27.101 19.219 26.277 22.293C25.476 25.28 22.822 27.383 19.751 27.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M24.45 15.55C27.183 18.284 27.183 22.716 24.45 25.45C21.716 28.183 17.284 28.183 14.55 25.45C11.817 22.716 11.817 18.284 14.55 15.55C17.284 12.817 21.716 12.817 24.45 15.55Z" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.7"/>
+ <path d="M22.5 17.5L16.5 23.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M22.5 23.5L16.5 17.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+</svg>

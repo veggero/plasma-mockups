@@ -1,12 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <g transform="matrix(0 -1 -1 0 22.293 22.503)">
-  <path class="ColorScheme-Highlight" d="m16.703 9.692h2.5493c.41459 0 .75068.33609.75068.75068v2.4696c0 .43064-.34911.77975-.77975.77975h-2.3405c-.43064 0-.77975-.34911-.77975-.77975v-2.6202c0-.33137.26863-.6.6-.6z" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
- </g>
- <path d="m9.392 5.3131-7.9595 11.939a.80278.80278 0 00.66795 1.2481h16.38a1.1346 1.1346 0 00.94406-1.764l-7.6156-11.423a1.4524 1.4524 0 00-2.4169 0z" style="fill-opacity:0;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
- <g transform="matrix(0 -.95273 .92481 0 12.319 34.739)" style="stroke-width:1.0653">
-  <path class="ColorScheme-Highlight" d="m16.326 6.6921h1.3722c.22316 0 .40406.1817.40406.40583v1.3351c0 .23281-.18791.42155-.41971.42155h-1.2598c-.2318 0-.41971-.18874-.41971-.42155v-1.4165c0-.17914.14459-.32437.32296-.32437z" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.0653" stroke="currentColor"/>
- </g>
+<svg version="1.1" viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <style type="text/css" id="current-color-scheme">.ColorScheme-Text {
+        color:#232629;
+      }</style>
+    </defs>
+    <path class="ColorScheme-Text" transform="translate(-551.28571-607.64789)" d="m553.28572 626.6479 0.64385-1.1428 8.35605-14.8572 8.35625 14.8572 0.64385 1.1428h-18m1.78189-1.1428h14.27347l-7.05546-12.54476-7.21801 12.54476" fill="currentColor"/>
+    <path d="m3.1759438 18.116053c1.0329208-1.89149 7.6939622-13.777058 7.7113742-13.759718 0.01319 0.013133 1.72971 3.1513397 3.814497 6.9737917 2.084788 3.822452 3.797827 6.962389 3.806755 6.977639 0.0089 0.01525-3.464224 0.02773-7.718114 0.02773h-7.734345z" class="ColorScheme-Text" fill="currentColor" fill-opacity=".50196078"/>
 </svg>

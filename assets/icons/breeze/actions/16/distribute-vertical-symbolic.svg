@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <g stroke="currentColor">
-  <path class="ColorScheme-Text" d="m5.5003 4.4999h4.7509c.68986 0 1.2491-.55924 1.2491-1.2491v-1.5017c0-.68986-.55924-1.2491-1.2491-1.2491h-5.5017c-.68986 0-1.2491.55924-1.2491 1.2491v2.7509" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m13.5 13.5v-.7509c0-.68986-.55924-1.2491-1.2491-1.2491h-8.502c-.68986 0-1.2491.55924-1.2491 1.2491v1.5017c0 .68986.55924 1.2491 1.2491 1.2491h9.751" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
-  <path class="ColorScheme-Highlight" d="m5.5001 9.8849c0-.21261.16805-.38496.37534-.38496h3.2348c.21532 0 .38988.17903.38988.39987" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
-  <path class="ColorScheme-Highlight" d="m5.5001 6.1149c0 .21261.16805.38496.37534.38496h3.2348c.21532 0 .38988-.17903.38988-.39987" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
-  <path class="ColorScheme-Highlight" d="m7.5001 9.4999v-2.8789" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 4 1 L 4 5 L 12 5 L 12 1 L 4 1 z M 5 2 L 11 2 L 11 4 L 5 4 L 5 2 z M 6 6 L 6 7 L 7 7 L 7 9 L 6 9 L 6 10 L 10 10 L 10 9 L 9 9 L 9 7 L 10 7 L 10 6 L 6 6 z M 4 11 L 4 15 L 12 15 L 12 11 L 4 11 z M 5 12 L 11 12 L 11 14 L 5 14 L 5 12 z "
+     class="ColorScheme-Text"
+     />
 </svg>

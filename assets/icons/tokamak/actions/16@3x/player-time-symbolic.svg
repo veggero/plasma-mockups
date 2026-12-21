@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="M12.5 9.5C12.5 6.739 10.261 4.5 7.5 4.5C4.739 4.5 2.5 6.739 2.5 9.5C2.5 12.261 4.739 14.5 7.5 14.5C10.261 14.5 12.5 12.261 12.5 9.5ZM6.463 6.579L10.17 8.501L10.5 9L10.17 9.499L6.463 11.421C6.267 11.523 6.023 11.526 5.823 11.431L5.5 10.963L5.5 7.037L5.823 6.569C6.023 6.474 6.305 6.477 6.5 6.579L6.5 6.579Z" class="ColorScheme-Text" fill="currentColor" fill-rule="evenodd" fill-opacity=".1"/>
+ <path d="M12.5 9.5C12.5 12.261 10.261 14.5 7.5 14.5C4.739 14.5 2.5 12.261 2.5 9.5C2.5 6.739 4.739 4.5 7.5 4.5C10.261 4.5 12.5 6.739 12.5 9.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor"/>
+ <path d="M2.5 4.413Q3.457 2.978 4.891 2.5M10.5 2.5Q11.935 2.978 12.891 4.413" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M6.463 6.579L10.17 8.501L10.5 9L10.17 9.499L6.463 11.421C6.267 11.523 6.023 11.526 5.823 11.431L5.5 10.963L5.5 7.037L5.823 6.569C6.023 6.474 6.305 6.477 6.5 6.579L6.5 6.579Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linejoin="round" opacity="0.8"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <linearGradient id="linearGradient2">
+   <stop class="ColorScheme-Highlight" stop-color="currentColor" style="stop-opacity:1" offset="0"/>
+   <stop class="ColorScheme-Highlight" stop-color="currentColor" style="stop-opacity:0" offset="1"/>
+  </linearGradient>
+  <linearGradient xlink:href="#linearGradient2" id="linearGradient3" x1="25.015226" y1="7.9549417" x2="25.015226" y2="23.646446" gradientUnits="userSpaceOnUse"/>
+  <linearGradient xlink:href="#linearGradient2" id="linearGradient4" gradientUnits="userSpaceOnUse" x1="-1.7537018" y1="16.025948" x2="25.015226" y2="16.025947"/>
+ </defs>
+ <path d="M18.14 26.5L7.14 26.5C5.682 26.5 4.5 25.318 4.5 23.86L4.5 7.14C4.5 5.682 5.682 4.5 7.14 4.5L23.86 4.5C25.318 4.5 26.5 5.682 26.5 7.14L26.5 17.612" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M22.5 14.954C22.718 18.547 20.153 21.746 16.485 22.455C12.818 23.164 9.167 21.167 7.925 17.773C6.683 14.378 8.228 10.157 11.549 8.5L9.694 8.5C9.206 8.5 8.5 8.584 8.5 8.114L8.5 7.35C8.5 6.88 9.206 6.5 9.694 6.5L15.435 6.5C15.922 6.5 16.5 6.88 16.5 7.35L16.5 12.448C16.5 12.917 15.922 13.5 15.435 13.5L14.551 13.5C14.064 13.5 13.5 12.917 13.5 12.448L13.5 11.003C11.026 11.696 9.712 14.127 10.292 16.542C10.873 18.958 13.312 20.517 15.852 20.095C18.391 19.673 20.146 17.417 19.85 14.954" class="ColorScheme-Highlight" fill="none" stroke="url(#linearGradient4)" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M11.374 21.5C6.092 18.698 6.239 11.111 11.632 8.5L9.739 8.5C9.241 8.5 8.5 8.563 8.5 8.098L8.5 7.341C8.5 6.877 9.241 6.5 9.739 6.5L15.599 6.5C16.096 6.5 16.5 6.877 16.5 7.341L16.5 12.388C16.5 12.852 16.096 13.5 15.599 13.5L14.697 13.5C14.199 13.5 13.5 12.852 13.5 12.388L13.5 10.958C9.449 12.057 8.923 17.075 12.437 19.253" class="ColorScheme-Highlight" fill="none" stroke="url(#linearGradient3)" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M21.771 27.353L16.711 20.494C16.217 19.833 16.617 19.5 17.392 19.5L19.072 19.5C19.29 19.5 19.5 18.942 19.5 18.718L19.5 16.406C19.5 15.906 19.796 15.5 20.284 15.5L23.716 15.5C24.204 15.5 24.5 15.906 24.5 16.406L24.5 18.718C24.5 18.942 24.71 19.5 24.928 19.5L26.608 19.5C27.383 19.5 27.783 19.833 27.289 20.494L22.229 27.353L21.771 27.353Z" class="ColorScheme-Highlight" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.4"/>
+</svg>

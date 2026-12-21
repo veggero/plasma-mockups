@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <path class="ColorScheme-Text" d="m2.5584 17.515 1.2436-3.4653c.44344-.78799 1.2178-1.3347 2.1088-1.4888l3.8089-.6587c.86763-.15005 1.5834-.7632 1.8649-1.5975l.93545-2.7724c.28854-.85509.9527-1.531 1.8026-1.8345l5.086-1.1735" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
- <path class="ColorScheme-Text" d="m9.5 2.395v8.5396m0 2.044v7.5214" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
- <path class="ColorScheme-Text" d="m21.567 14.486h-16.942m-2.1458 0h-2.0458" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
- <path d="m.5 18.5v1h1" style="fill:none;opacity:.8;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
- <path d="m21.5 3.5v-1h-1" style="fill:none;opacity:.8;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
- <path d="m21.5 18.5v1h-1" style="fill:none;opacity:.8;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
- <path d="m.5 3.5v-1h1" style="fill:none;opacity:.8;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path 
+     style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 18 3 L 18 5.40625 L 14 9.078125 L 14 10 L 14 11 L 11 11 L 11 4 L 10 4 L 10 11 L 3 11 L 3 12 L 10 12 L 10 15.242188 L 7 17.996094 L 7 18 L 3 18 L 3 19 L 7 19 L 7.3847656 19 L 10 16.599609 L 10 19 L 11 19 L 11 15.681641 L 15 12.009766 L 15 12 L 18 12 L 18 11 L 15 11 L 15 9.5175781 L 19 5.8457031 L 19 5 L 19 3 L 18 3 z M 11 12 L 13.53125 12 L 11 14.324219 L 11 12 z "
+     class="ColorScheme-Text"
+     />
 </svg>

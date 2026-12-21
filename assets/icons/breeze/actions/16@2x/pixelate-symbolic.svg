@@ -1,15 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <path class="ColorScheme-Text" d="m 0.5,4.5 v -2 c 0,-0.6666667 0.33333333,-1 1,-1 h 2 m 8,0 h 2 c 0.666667,0 1,0.3333333 1,1 v 2 m 0,8 v 2 c 0,0.666667 -0.333333,1 -1,1 h -2 m -8,0 h -2 c -0.66666667,0 -1,-0.333333 -1,-1 v -2" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <rect class="ColorScheme-Text" x="2" y="3" width="3" height="3" fill="currentColor" opacity="0.2" style="stroke-width:1"/>
- <rect class="ColorScheme-Text" x="6" y="3" width="3" height="3" fill="currentColor" opacity="0.2" style="stroke-width:1"/>
- <rect class="ColorScheme-Text" x="10" y="3" width="3" height="3" fill="currentColor" opacity="0.48" style="stroke-width:1"/>
- <rect class="ColorScheme-Text" x="2" y="7" width="3" height="3" fill="currentColor" opacity="0.2" style="stroke-width:1"/>
- <rect class="ColorScheme-Highlight" x="6" y="7" width="3" height="3" fill="currentColor" opacity="0.7" style="stroke-width:1"/>
- <rect class="ColorScheme-Highlight" x="10" y="7" width="3" height="3" fill="currentColor" opacity="0.7" style="stroke-width:1"/>
- <rect class="ColorScheme-Text" x="2" y="11" width="3" height="3" fill="currentColor" opacity="0.48" style="stroke-width:1"/>
- <rect class="ColorScheme-Text" x="6" y="11" width="3" height="3" fill="currentColor" opacity="0.48" style="stroke-width:1"/>
- <rect class="ColorScheme-Text" x="10" y="11" width="3" height="3" fill="currentColor" opacity="0.2" style="stroke-width:1"/>
+<svg width="16" height="16" version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <style type="text/css" id="current-color-scheme">.ColorScheme-Text {
+    color:#232629;
+}</style>
+    <path class="ColorScheme-Text" d="m2.9999999 5.0000002v1h-1v-1zm0 4.9999998v1h-1v-1zm0-3v2h-1v-2zm11-2v1h-1v-1zm0 5v1h-1v-1zm0-3.0000002v2h-1v-2zm-9.0000002 6.0000002h1v1h-1zm5 0h1.0000002v1h-1.0000002zm-3 0h2v1h-2zm-1.9999998-11h1v1h-1zm5 0h1v1h-1zm-3 0h2v1h-2zm3 8h2v2h-2zm-1e-7 -3h2.0000001v2h-2.0000001zm1e-7 -3h2v2h-2zm-3 6h2v2h-2zm-1e-7 -3h2.0000001v2h-2.0000001zm1e-7 -3h2v2h-2zm-2.9999999 5.9999998h2v2.0000002h-2zm-1e-7 -3h2.0000001v2h-2.0000001zm1e-7 -3h2v2h-2z" fill="currentColor"/>
 </svg>

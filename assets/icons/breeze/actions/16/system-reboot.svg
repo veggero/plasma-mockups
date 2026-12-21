@@ -1,14 +1,6 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
-  <linearGradient id="linearGradient2">
-   <stop class="ColorScheme-Highlight" stop-color="currentColor" style="stop-opacity:1" offset="0"/>
-   <stop class="ColorScheme-Highlight" stop-color="currentColor" style="stop-opacity:0" offset="1"/>
-  </linearGradient>
-  <linearGradient xlink:href="#linearGradient2" id="linearGradient3" x1="25.015226" y1="7.9549417" x2="25.015226" y2="23.646446" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.49800606,0,0,0.49959509,-0.40867089,1.0603106)"/>
-  <linearGradient xlink:href="#linearGradient2" id="linearGradient4" gradientUnits="userSpaceOnUse" x1="-1.7537018" y1="16.025948" x2="25.015226" y2="16.025947" gradientTransform="matrix(0.49800606,0,0,0.49959509,-0.40867089,1.0603106)"/>
- </defs>
- <path class="ColorScheme-Text" style="fill:none;stroke-width:1" d="m 2.3,1.5 h 10.4 c 0.9972,0 1.8,0.8028 1.8,1.8 v 10.4 c 0,0.9972 -0.8028,1.8 -1.8,1.8 H 2.3 C 1.3028,15.5 0.5,14.6972 0.5,13.7 V 3.3 C 0.5,2.3028 1.3028,1.5 2.3,1.5 Z" stroke="currentColor"/>
- <path class="ColorScheme-Highlight" d="M 11.392477,8.9036297 C 11.587954,12.265199 7.9922929,14.506714 5.0744594,12.842491 2.1566258,11.178268 2.237743,6.9321885 5.2172024,5.3814843 M 3.7413796,3.5 h 1.6185195 1.6185197 c 0.1375209,0 0.2620224,0.055919 0.3521436,0.1463281 0.090122,0.090409 0.1458625,0.2153076 0.1458625,0.353267 v 1.4987853 1.4987851" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" style="stroke:url(#linearGradient4);stroke-width:1"/>
- <path class="ColorScheme-Highlight" d="M 5.0744594,12.842491 C 2.1566258,11.178268 2.237743,6.9321885 5.2172024,5.3814843 M 3.7413796,3.5 h 3.2370392 c 0.2750413,0 0.4980061,0.2236764 0.4980061,0.4995951 v 2.9975704" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" style="stroke:url(#linearGradient3);stroke-width:1"/>
+<svg version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<style type="text/css" id="current-color-scheme"> .ColorScheme-Text { color:#232629; } </style>
+</defs>
+<path d="m8 2a6 6 0 0 0-5.9082031 5h1.0234375a5 5 0 0 1 4.8847656-4 5 5 0 0 1 4.564453 3h-3.564453v1h3.896484 0.103516 0.914062 0.085938v-5h-1v2.6894531a6 6 0 0 0-5-2.6894531zm-6 7v5h1v-2.699219a6 6 0 0 0 5 2.699219 6 6 0 0 0 5.908203-5h-1.023437a5 5 0 0 1-4.884766 4 5 5 0 0 1-4.5546875-3h3.5546875v-1h-3.8847656-0.1152344-0.9082031-0.0917969z" class="ColorScheme-Text" fill="currentColor"/>
 </svg>

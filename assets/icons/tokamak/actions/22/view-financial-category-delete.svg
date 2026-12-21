@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; } .ColorScheme-NegativeText { color:#da4453; }</style>
+ </defs>
+ <path d="M3.5 6.071L3.5 5.214C3.5 4.268 4.29 3.5 5.265 3.5L16.735 3.5C17.71 3.5 18.5 4.268 18.5 5.214L18.5 9.5M8.409 16.5L4.318 16.5C3.866 16.5 3.5 16.097 3.5 15.6L3.5 8.4C3.5 7.903 3.866 7.5 4.318 7.5L12.5 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5.5 10.5L10.5 10.5M5.5 12.5L8.913 12.5M5.5 13.5L8.913 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+ <path d="M5.5 5.5L8.913 5.5M10.5 5.5L12.206 5.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M15.167 13.626L17.088 11.691Q17.409 11.368 17.729 11.691L18.391 12.358L18.391 12.797L16.368 14.835L16.368 15.158L18.376 17.181L18.376 17.65L17.7 18.331L17.117 18.331L15.182 16.382L14.833 16.382L12.853 18.375L12.359 18.375L11.595 17.606L11.595 17.225L13.661 15.143L13.661 14.85L11.595 12.768L11.595 12.387L12.344 11.632L12.868 11.632L14.847 13.626L15.167 13.626L15.167 13.626Z" class="ColorScheme-NegativeText" fill="currentColor" opacity="0.1"/>
+ <path d="M16.967 11.813L17.088 11.691Q17.409 11.368 17.729 11.691L18.391 12.358L18.391 12.797L16.368 14.835L16.368 15.158L18.376 17.181L18.376 17.65L17.7 18.331L17.117 18.331L15.182 16.382L14.833 16.382L12.853 18.375L12.359 18.375L11.595 17.606L11.595 17.225L13.661 15.143L13.661 14.85L11.595 12.768L11.595 12.387L12.344 11.632L12.868 11.632L14.847 13.626L15.167 13.626L16.409 12.375" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

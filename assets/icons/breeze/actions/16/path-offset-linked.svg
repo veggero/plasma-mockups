@@ -1,10 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <g transform="scale(.5)" stroke-width="2">
-  <path class="ColorScheme-Highlight" d="M3.5 10.702a8.177 7.202 0 0 1 8.177-7.202h8.646a8.177 7.202 0 0 1 8.177 7.202v10.596a8.177 7.202 0 0 1-8.177 7.202h-8.646a8.177 7.202 0 0 1-8.177-7.202Z M12 10.5h8a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5h-8a1.5 1.5 0 0 1-1.5-1.5v-8a1.5 1.5 0 0 1 1.5-1.5Z" fill="currentColor" fill-opacity=".15" fill-rule="evenodd"/>
-  <rect class="ColorScheme-Text" x="10.5" y="10.5" width="11" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-dasharray="1 2.2" stroke-linecap="round" opacity=".45"/>
-  <path class="ColorScheme-Highlight" d="m 10.5,3.575 c -3.95,0.505 -7,3.485 -7,7.127 v 10.596 c 0,3.977555 3.6609676,7.202 8.177,7.202 h 8.646 c 4.516032,0 8.177,-3.224445 8.177,-7.202 V 10.702 C 28.5,7.06 25.45,4.08 21.5,3.575 M 14.5,2.5 h -2 c -1.999999,0 -1.999999,3 0,3 h 2 m 3,-3 h 2 c 1.999999,0 1.999999,3 0,3 h -2 M 13.5,4 h 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      .ColorScheme-Accent {
+        color:#3daee9;
+      }
+      </style>
+  </defs>
+  <path 
+        style="fill:currentColor;fill-opacity:1;stroke:none"
+        d="M 14.003906 2 A 12.00001 12.00001 0 0 0 6.0820312 5 L 7.0039062 5 L 7.0039062 5.5253906 A 11 11 0 0 1 14.003906 3 L 14.003906 2 z M 5.0039062 6.0859375 A 12.00001 12.00001 0 0 0 2.0039062 14 L 3.0039062 14 A 11 11 0 0 1 5.5253906 7 L 5.0039062 7 L 5.0039062 6.0859375 z M 14.003906 8 A 6 6 0 0 0 8.0039062 14 L 9.0039062 14 A 5 5 0 0 1 14.003906 9 L 14.003906 8 z "
+        class="ColorScheme-Text"
+        />
+  <path
+        style="fill:currentColor;fill-opacity:1;stroke:none"
+        d="M 4,4 4,8 8,8 8,4 Z M 5,5 7,5 7,7 5,7 Z"
+        class="ColorScheme-Accent"
+      />
 </svg>

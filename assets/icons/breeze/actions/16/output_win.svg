@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g class="ColorScheme-Text" transform="matrix(1.3529,0,0,1.3529,-1.8824,-1.8824)" style="stroke-width:.73913">
-  <path class="ColorScheme-Text" d="m11.37 3.9737v-.38364" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.73913" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m9.8916 3.9737v-.38364" style="fill:none;opacity:.52747;stroke-linecap:round;stroke-linejoin:round;stroke-width:.73913" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m8.4133 3.9737v-.38364" style="fill:none;opacity:.52747;stroke-linecap:round;stroke-linejoin:round;stroke-width:.73913" stroke="currentColor"/>
- </g>
- <path d="M1 2H15V4.5H6.5L3.5 7.5 1 5Z" class="ColorScheme-Text" fill="currentColor" opacity=".1"/>
- <path d="M.5 8.5V12.5Q.5 14.5 2.5 14.5H13.5Q15.5 14.5 15.5 12.5V3.5Q15.5 1.5 13.5 1.5H2Q.5 1.5 .5 3V4Q.5 4.7 1 5.2L2.8 7Q3.5 7.7 4.2 7L6.2 5Q6.7 4.5 7.5 4.5H13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M7.5 7.5H12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity=".5"/>
- <path d="M3.5 10.5H10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity=".5"/>
- <path d="M3.5 12.5H7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity=".5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 2 3 L 2 11 L 5 14 L 5 11 L 14 11 L 14 3 L 2 3 z M 3 4 L 13 4 L 13 10 L 3 10 L 3 4 z "
+     class="ColorScheme-Text"
+     />
 </svg>

@@ -1,14 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
-  <linearGradient id="arrow-fill" class="ColorScheme-Text" x1="0" x2="0" y1="6" y2="13.5" gradientUnits="userSpaceOnUse">
-   <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity=".1"/>
-   <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity="0"/>
-  </linearGradient>
- </defs>
- <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-  <path fill="url(#arrow-fill)" fill-opacity=".1" d="M1.5 14.5h1a2 2 0 0 0 2-2v-4a1 1 0 0 0-1-1H2.2q-.8 0-.3-.65L5.5 2.5q.5-.6 1 0l3.6 4.35q.5.65-.3.65H8.5a1 1 0 0 0-1 1v4a2 2 0 0 0 2 2h3" stroke="currentColor" class="ColorScheme-Text"/>
-  <circle cx="12.5" cy="11.5" r="3" fill="currentColor" fill-opacity=".1" stroke="none" class="ColorScheme-Text"/>
-  <path d="M11.3 8.75A3 3 0 0 0 9.55 12m.85 1.64a3 3 0 1 0 2.1-5.14v3l1.5 1" stroke="currentColor" class="ColorScheme-Text"/>
- </g>
+<svg id="svg1" version="1.1" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <defs id="defs3051">
+        <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
+        color:#232629;
+      }</style>
+    </defs>
+    <path id="path1" class="ColorScheme-Text" d="m8 2c-3.3137062 5.5e-6 -5.9999945 2.6862938-6 6 5.5e-6 3.313706 2.6862938 5.999994 6 6 0.335258-2e-3 0.6697622-0.03201 1-0.08984v-1.01516c-0.3289583 0.068513-0.6639853 0.103691-1 0.105-2.7614237 0-5-2.238576-5-5 0-2.7614237 2.2385763-5 5-5 2.761424 0 5 2.2385763 5 5h1c-6e-6 -3.3137062-2.686294-5.9999945-6-6m0 2v4h-3v1h4v-5zm3 9.145631v-3.09l-2 2v-1.41l2.281-2.3129999 0.219-0.187 0.219 0.187 2.281 2.3129999v1.41l-2-2v3.09z" fill="currentColor"/>
 </svg>

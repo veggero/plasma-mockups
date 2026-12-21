@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M3.5 3.5L3.5 17.618Q3.5 18.5 4.382 18.5L18.5 18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M8.206 15.103C8.206 15.712 7.712 16.206 7.103 16.206C6.494 16.206 6 15.712 6 15.103C6 14.494 6.494 14 7.103 14C7.712 14 8.206 14.494 8.206 15.103Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M10.206 11.103C10.206 11.712 9.712 12.206 9.103 12.206C8.494 12.206 8 11.712 8 11.103C8 10.494 8.494 10 9.103 10C9.712 10 10.206 10.494 10.206 11.103Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M12.206 14.103C12.206 14.712 11.712 15.206 11.103 15.206C10.494 15.206 10 14.712 10 14.103C10 13.494 10.494 13 11.103 13C11.712 13 12.206 13.494 12.206 14.103Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M13.206 9.103C13.206 9.712 12.712 10.206 12.103 10.206C11.494 10.206 11 9.712 11 9.103C11 8.494 11.494 8 12.103 8C12.712 8 13.206 8.494 13.206 9.103Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M18.206 6.103C18.206 6.712 17.712 7.206 17.103 7.206C16.494 7.206 16 6.712 16 6.103C16 5.494 16.494 5 17.103 5C17.712 5 18.206 5.494 18.206 6.103Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path d="M19.206 10.103C19.206 10.712 18.712 11.206 18.103 11.206C17.494 11.206 17 10.712 17 10.103C17 9.494 17.494 9 18.103 9C18.712 9 19.206 9.494 19.206 10.103Z" class="ColorScheme-Highlight" fill="currentColor"/>
+</svg>

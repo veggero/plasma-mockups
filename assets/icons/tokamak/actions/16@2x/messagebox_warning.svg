@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
+  <path id="triangle" d="M7.45 2.6a1.2 1.2 0 0 1 2.1 0l5 10.1a1.25 1.25 0 0 1-1.12 1.8H3.57a1.25 1.25 0 0 1-1.12-1.8Z"/>
+ </defs>
+ <path d="M7.065 3.044C7.253 2.708 7.611 2.5 8 2.5C8.389 2.5 8.747 2.708 8.935 3.044L13.388 11.918C13.557 12.258 13.536 12.66 13.333 12.982C13.131 13.303 12.774 13.499 12.39 13.5L3.61 13.5C3.226 13.499 2.869 13.303 2.667 12.982C2.464 12.66 2.443 12.258 2.612 11.918L7.065 3.044Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M7.065 3.044C7.253 2.708 7.611 2.5 8 2.5C8.389 2.5 8.747 2.708 8.935 3.044L13.388 11.918C13.557 12.258 13.536 12.66 13.333 12.982C13.131 13.303 12.774 13.499 12.39 13.5L3.61 13.5C3.226 13.499 2.869 13.303 2.667 12.982C2.464 12.66 2.443 12.258 2.612 11.918L7.065 3.044Z" class="ColorScheme-NeutralText" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1" stroke-opacity=".35"/>
+ <path d="M7.5 5.5L7.5 9.015M7.5 10.434L7.5 10.566" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

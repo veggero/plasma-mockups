@@ -1,14 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g stroke="currentColor">
-  <path class="ColorScheme-Text" d="m1.4999 15.235v-2.3254m0-7.6957v-4.7147h12.625c1.0533 0 1.944.69568 2.2374 1.6525" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m6.5 12.433v-7.9331h11.703c1.2682 0 2.2962 1.0595 2.2962 2.3665v14.633h-13.999l-1e-7-2.6802" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m6.5 9.3196a2.4737 2.4762 0 01-1.6575 2.3375 2.4737 2.4762 0 01-2.7513-.79495 2.4737 2.4762 0 01-.15814-2.8621 2.4737 2.4762 0 012.6469-1.0938" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m3.5103 13.148a2.5006 2.503 0 012.6339 1.1663 2.5006 2.503 0 01-.2104 2.8752 2.5006 2.503 0 01-2.7756.76978 2.5006 2.503 0 01-1.6587-2.3569" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
- </g>
- <g transform="matrix(.82351 0 0 .84999 -1.2161 -2.4756)" style="opacity:.2;stroke-width:1.1952">
-  <path class="ColorScheme-Text" d="m21.499 10.459v14.218h-10.054" stroke="currentColor" style="fill:none;opacity:1;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.1952"/>
- </g>
+<!DOCTYPE svg>
+<svg viewBox="0 0 22 22" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <style type="text/css" id="current-color-scheme">
+            .ColorScheme-Text {
+                color:#232629;
+            }
+        </style>
+    </defs>
+    <path class="ColorScheme-Text" style="fill:currentColor; fill-opacity:1; stroke:none" d="M 4 3 L 4 17 L 6 17 L 6 19 L 12 19 L 12 18 L 7 18 L 7 6 L 13 6 L 13 10 L 17 10 L 17 11 L 18 11 L 18 9 L 12 3 L 4 3 Z M 5 4 L 11 4 L 11 5 L 6 5 L 6 16 L 5 16 L 5 4 Z M 16 12 C 14.8954 12 14 12.8954 14 14 L 14 16 L 13 16 L 13 19 L 19 19 L 19 16 L 18 16 L 18 14 C 18 12.8954 17.1046 12 16 12 Z M 16 13 C 16.5523 13 17 13.4477 17 14 L 17 16 L 15 16 L 15 14 C 15 13.4477 15.4477 13 16 13 Z"/>
 </svg>

@@ -1,17 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g class="ColorScheme-Text" transform="translate(-2,-2)">
-  <path class="ColorScheme-Text" d="m10.453 9.6247c-.2699.11499-.50093.30357-.66788.54053m-.28499 2.8326v2.9355c0 .86504.70126 1.5663 1.5663 1.5663h4.867c.86504 0 1.5663-.70126 1.5663-1.5663v-4.645c0-.98815-.80105-1.7892-1.7892-1.7892h-2.8071c-.77524 0-1.4037.62846-1.4037 1.4037v3.7677c0 .42126.3415.76276.76276.76276h2.4745c.42128 0 .76282-.34148.76288-.76276l.000216-2.4078c6.5e-5-.42124-.3414-.76276-.76265-.76276h-1.7372m-3.1 0h-.4" style="fill:none;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
- </g>
- <g transform="translate(-.000189 -.00022546)">
-  <g transform="matrix(.65427 0 0 .65427 -2.0981 -2.4842)" style="stroke-width:1.5284">
-   <g transform="matrix(1.3529,0,0,1.3509,1.1177,1.4737)" style="stroke-width:1.5284">
-    <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1306">
-     <path d="m8.0067 19.257h-3.6586c-.61233 0-1.1087-.4964-1.1087-1.1087l.0002698-15.863h12.322c1.3057 0 2.3641 1.0584 2.3641 2.3641l-1e-6 3.3146" style="stroke-width:1.1306"/>
-    </g>
-   </g>
-  </g>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 3 2 L 3 3 L 3 13 L 3 14 L 9 14 L 9 13 L 4 13 L 4 3 L 9 3 L 9 6 L 12 6 L 12 9 L 13 9 L 13 7 L 13 6 L 13 5 L 10 2 L 8 2 L 3 2 z M 11.5 9 L 11.021484 10.345703 L 9.7324219 9.7324219 L 10.345703 11.021484 L 9 11.5 L 10.345703 11.978516 L 9.7324219 13.267578 L 11.021484 12.654297 L 11.5 14 L 11.978516 12.654297 L 13.267578 13.267578 L 12.654297 11.978516 L 14 11.5 L 12.654297 11.021484 L 13.267578 9.7324219 L 11.978516 10.345703 L 11.5 9 z "
+     class="ColorScheme-Text"
+     />
 </svg>

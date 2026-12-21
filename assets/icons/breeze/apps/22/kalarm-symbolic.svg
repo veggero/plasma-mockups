@@ -1,14 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g transform="matrix(.77778 0 0 .77778 -1.5556 -2.1111)">
-  <g class="ColorScheme-Text" fill="currentColor" opacity=".1">
-   <circle cx="15.5" cy="17.5" r="9" fill="currentColor" class="ColorScheme-Text"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="22" height="22">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#31363b;
+      }
+      .ColorScheme-Background {
+        color:#eff0f1;
+      }
+      .ColorScheme-Accent {
+        color:#3daee9;
+      }
+      .ColorScheme-ButtonText {
+        color:#31363b;
+      }
+      </style>
+    <g transform="translate(-326,-534.3622) translate(0,2e-05)" id="kalarm">
+    <path class="ColorScheme-Text" style="fill:currentColor;fill-opacity:1;stroke:none" d="m 337,537.3622 a 1.5,1.5 0 0 0 -1.5,1.5 1.5,1.5 0 0 0 0.16797,0.68555 5,5 0 0 0 -3.66797,4.81445 3.5,6 0 0 1 -3,5.93164 l 0,1.02149 0,0.0469 11.08789,0 a 1.5,1.5 0 0 0 -0.0879,0.5 1.5,1.5 0 0 0 1.5,1.5 1.5,1.5 0 0 0 1.5,-1.5 1.5,1.5 0 0 0 -0.0879,-0.5 l 2.08789,0 0,-0.0469 0,-1.02148 a 3.5,6 0 0 1 -3,-5.93165 5,5 0 0 0 -3.66602,-4.81836 1.5,1.5 0 0 0 0.16602,-0.68164 1.5,1.5 0 0 0 -1.5,-1.5 z m 0,3 a 4,4 0 0 1 4,4 4.5,7 0 0 0 2.19531,6 l -12.39062,0 a 4.5,7 0 0 0 2.19531,-6 4,4 0 0 1 4,-4 z" id="path4183"/>
   </g>
-  <path class="ColorScheme-Text" d="m13.5 8.725a9 9 0 102-.225v8.35q0 .65.52 1.04l4.48 3.36" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2857" stroke="currentColor"/>
-  <path class="ColorScheme-Text" transform="matrix(-.25882 -.96593 -.96593 .25882 37.375 29.139)" d="m20.623 6.6c2.5564-1.4202 5.1129.27709 5.3998 2.4734.13615 1.0421-.98621 1.3145-1.799.62356l-1.4269-1.2128" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2857" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m9.5 24.5-2 3m14-3 2 3" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2857" stroke="currentColor"/>
-  <path class="ColorScheme-Text" transform="rotate(-75 15.799 18.725)" d="m20.623 6.6c2.5564-1.4202 5.1129.27709 5.3998 2.4734.13615 1.0421-.98621 1.3145-1.799.62356l-1.4269-1.2128" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2857" stroke="currentColor"/>
- </g>
 </svg>

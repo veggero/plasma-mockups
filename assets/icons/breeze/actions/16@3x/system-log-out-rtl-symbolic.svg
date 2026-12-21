@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
-  <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="8" y1="15" x2="8" y2="5" gradientTransform="translate(-0.5,1)">
-   <stop class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".14901961"/>
-   <stop class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0" offset="1"/>
-  </linearGradient>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" stroke="currentColor" fill="none" d="m 3.5,15.5 h -1 c -1.1045695,0 -2,-0.895431 -2,-2 v -10 c 0,-1.1045695 0.8954305,-2 2,-2 h 10 c 1.104569,0 2,0.8954305 2,2 v 10 c 0,1.104569 -0.895431,2 -2,2 h -1"/>
-  <path class="ColorScheme-Highlight" stroke="currentColor" fill="url(#shade)" d="M 2.5,5.5 H 4 C 5,5.5 5.5,6 5.5,7 v 3.5 L 4,9 l -1.5,1.5 5,5 5,-5 L 11,9 9.5,10.5 V 7 C 9.5,6 10,5.5 11,5.5 h 1.5" style="fill:url(#shade)"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+    <path 
+        style="fill:currentColor;fill-opacity:1;stroke:none" 
+        d="M 4.75 2 C 4.5 2.24 4.25 2.5 4 2.7 C 5.8 4.5 7.7 6.26 9.5 8 C 7.67 9.7 5.8 11.5 4 13.3 L 4.74 14 C 6.8 12 8.9 10 11 8 C 8.9 6 6.8 4 4.75 2 z "
+        class="ColorScheme-Text"
+        />
 </svg>

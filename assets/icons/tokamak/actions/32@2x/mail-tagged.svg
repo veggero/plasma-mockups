@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="M4.5 10.5L4.5 20.878C4.5 21.774 5.241 22.5 6.154 22.5L17.5 22.5M20.118 22.5L25.859 22.5C26.766 22.5 27.5 21.787 27.5 20.908L27.5 8.174C27.5 6.708 26.275 5.501 24.765 5.5L6.516 5.5C5.416 5.499 4.518 6.355 4.5 7.422C4.488 8.22 4.91 8.964 5.611 9.382L14.62 14.767C15.476 15.279 16.556 15.275 17.407 14.757L26.036 9.507" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M4.5 19.5C4.57 18.094 5.421 16.85 6.699 16.284L10.5 14.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.242"/>
+ <path d="M27.5 10.5L18.58 16.135C17.279 16.958 15.626 16.966 14.318 16.157L5.5 10.701L5.5 22.451L5.556 22.5L27.352 22.5L27.5 22.451L27.5 10.5ZM23.463 15.5C24.392 15.488 25.294 15.91 25.881 16.675C26.664 17.695 26.711 19.101 25.996 20.17C25.282 21.239 23.966 21.735 22.724 21.402C21.411 21.046 20.67 20.079 20.5 18.503C20.5 17.217 21.319 16.074 22.537 15.66C22.841 15.557 23.154 15.504 23.463 15.5L23.463 15.5Z" class="ColorScheme-Text" opacity="0.05"/>
+ <path d="M20.672 18.916C20.247 17.836 20.622 16.607 21.578 15.944C22.534 15.282 23.821 15.359 24.69 16.132C25.559 16.904 25.782 18.17 25.229 19.191C24.676 20.212 23.492 20.722 22.367 20.423" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M24.5 23.432C24.5 24.131 23.642 25.473 22.234 25.473C19.932 25.473 13.654 25.748 12.602 24.729C12.334 24.47 12.635 23.953 13.007 23.83C15.844 22.891 20.725 24.765 20.008 22.456C19.671 21.922 19.406 20.929 19.539 20.254C19.785 19.014 20.367 18.18 21.702 17.613C22.289 17.365 23.017 17.518 23.369 17.933" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+</svg>

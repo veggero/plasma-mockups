@@ -1,15 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="96" version="1.1" width="96">
-<defs id="primary-definitions">
-<style id="current-color-scheme" type="text/css">
-      .ColorScheme-Accent { color:#3daee9; }
-    </style><linearGradient id="u7a">
-<stop offset="0"/>
-<stop offset="1" stop-opacity="0"/>
-</linearGradient>
-<linearGradient id="u7b">
-<stop offset="0" stop-color="#fff"/>
-<stop offset="1" stop-color="#fff" stop-opacity="0"/>
-</linearGradient>
-<radialGradient cx=".5" cy="0" id="u7d" r="1" xlink:href="#u7b"/><linearGradient id="u7e" xlink:href="#u7a" y1="1" y2=".5"/><path d="m 14,12 c -2.2,0 -4,1.8 -4,4 v 4 8 c -2.2,0 -4,1.8 -4,4 v 48 c 0,2.2 1.8,4 4,4 h 76 c 2.2,0 4,-1.8 4,-4 V 50 32 28 c 0,-2.2 -1.8,-4 -4,-4 v -4 c 0,-2.2 -1.8,-4 -4,-4 H 42 c -6,0 -6,-4 -12,-4 z" id="u7f"/><path d="m 14,12 c -2.2,0 -4,1.8 -4,4 v 4 8 h 20 c 6,0 6,-4 12,-4 h 44 v -4 c 0,-2.2 -1.8,-4 -4,-4 H 42 c -6,0 -6,-4 -12,-4 z" id="u7g"/></defs>
-<g id="content" transform="translate(0,0)"><use class="ColorScheme-Accent" fill="currentColor" href="#u7f"/><use fill="#000000" href="#u7f" opacity=".1"/><g id="panorama" transform="translate(6,24)"><path d="m 56,0 v 42 c 2.58e-4,.4 .4,.6 .73,.44 L 65,38.57 l 8.27,3.9 C 73.7,42.6 74,42.4 74,42 V 0 Z" fill="#31363b" opacity=".6"/><path d="M 56 0 L 56 42 C 56 42.4 56.4 42.6 56.73 42.44 L 65 38.57 L 73.27 42.44 C 73.7 42.6 74 42.4 74 42 L 74 0 L 56 0 z M 56.5 0.5 L 73.5 0.5 L 73.5 42 A .5 .5 0 0 0 73.5 42 L 65.2 38.1 A .5 .5 0 0 0 64.8 38.1 L 56.5 42 A .5 .5 0 0 0 56.5 42 L 56.5 0.5 z " fill="#31363b" opacity=".6"/></g><use href="#u7g" opacity=".4"/><use fill="url(#u7e)" href="#u7g" opacity=".2"/><path d="m 42,24 c -6,0 -6,4 -12,4 H 10 c -2.2,0 -4,1.8 -4,4 v 48 c 0,2.2 1.8,4 4,4 h 76 c 2.2,0 4,-1.8 4,-4 V 50 32 28 c 0,-2.2 -1.8,-4 -4,-4 z" fill="url(#u7d)" opacity=".2"/><path d="m 6,79 v 1 c 0,2.2 1.8,4 4,4 h 76 c 2.2,0 4,-1.8 4,-4 v -1 c 0,2.2 -1.8,4 -4,4 H 10 C 7.8,83 6,81.2 6,79 Z" fill="#000000" opacity=".1"/><path d="M 6,79.5 V 80 c 0,2.2 1.8,4 4,4 h 76 c 2.2,0 4,-1.8 4,-4 v -0.5 c 0,2.2 -1.8,4 -4,4 H 10 c -2.2,0 -4,-1.8 -4,-4 z" fill="#000000" opacity=".2"/><path d="m 42,24 c -6,0 -6,4 -12,4 H 10 c -2.2,0 -4,1.8 -4,4 v 1 c 0,-2.2 1.8,-4 4,-4 h 20 c 6,0 6,-4 12,-4 h 44 c 2.2,0 4,1.8 4,4 v -1 c 0,-2.2 -1.8,-4 -4,-4 z" fill="#fff" opacity=".1"/><path d="m 42,24 c -6,0 -6,4 -12,4 H 10 c -2.2,0 -4,1.8 -4,4 v 0.5 c 0,-2.2 1.8,-4 4,-4 h 20 c 6,0 6,-4 12,-4 h 44 c 2.2,0 4,1.8 4,4 V 28 c 0,-2.2 -1.8,-4 -4,-4 z" fill="#fff" opacity=".2"/><path d="m 42,23 c -6,0 -6,4 -12,4 H 10 v 1 h 20 c 6,0 6,-4 12,-4 h 44 v -1 z" opacity=".1"/><path d="m 42,23.5 c -6,0 -6,4 -12,4 H 10 V 28 h 20 c 6,0 6,-4 12,-4 h 44 v -0.5 z" opacity=".2"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      .ColorScheme-Accent {
+        color:#3daee9;
+      }
+      </style>
+  </defs>
+ <path 
+     style="fill:currentColor" 
+     d="M 6 9 L 6 30 L 5 30 L 5 87 L 91 87 L 91 24 L 90 24 L 90 15 L 48 15 L 42 9 L 6 9 z "
+     class="ColorScheme-Accent"
+     />
+ <path 
+     style="fill-opacity:0.33"
+     d="M 6 9 L 6 30 L 33 30 L 39 24 L 90 24 L 90 15 L 48 15 L 42 9 L 6 9 z "
+     />
+ <path 
+     style="fill:#ffffff;fill-opacity:0.2"
+     d="M 42 9 L 47 16 L 90 16 L 90 15 L 48 15 L 42 9 z M 39 24 L 33 30 L 5 30 L 5 31 L 34 31 L 39 24 z "
+     />
+ <path 
+     style="fill-opacity:0.2;fill-rule:evenodd"
+     d="M 39 24 L 32 29 L 6 29 L 6 30 L 33 30 L 39 24 z M 5 86 L 5 87 L 91 87 L 91 86 L 5 86 z "
+     class="ColorScheme-Text"
+     />
+ <path 
+     style="fill:currentColor;fill-opacity:0.6;stroke:none"  
+     d="M 38 41 L 38 71 L 48 66.3 L 58 71 L 58 41 L 38 41 z M 39 42 L 57 42 L 57 69.4 L 48 65.2 L 39 69.4 L 39 42 z "
+     class="ColorScheme-Text"
+     />
 </svg>

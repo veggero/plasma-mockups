@@ -1,15 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <clipPath>
+   <path d="m7 1023.36h1v1h-1z" style="fill:#f2f2f2"/>
+  </clipPath>
  </defs>
- <path class="ColorScheme-Text" d="m21.5 14.5h-12.001m-5.7013 0h-3.2977" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
- <path d="m9.5002 14.5c0 .95482-.67448 1.7767-1.611 1.9629s-1.8741-.31491-2.2395-1.197-.05676-1.8995.73714-2.43c.79391-.53047 1.852-.42626 2.5272.2489" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
- <path class="ColorScheme-Text" d="m21.5 19.5h-3.001m-5.7013 0h-12.298" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
- <path d="m18.5 19.5c0 .95482-.67448 1.7767-1.611 1.9629s-1.8741-.31491-2.2395-1.197c-.3654-.88214-.05676-1.8995.73714-2.43.79391-.53047 1.852-.42626 2.5272.2489" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor" class="ColorScheme-Text"/>
- <path d="m3.7 5.25a1.9107 1.9107 0 001.8-2.0153 2.0001 2.0001 0 00-2.0153-1.9847h-2.4847a.5.5 0 00-.5.5v7.5-3.0688a.93993.93993 0 011.6354-.63226l3.3646 3.701" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke:#000"/>
- <path d="m13.5 3.25a2 2 0 00-2-2h-1a2.0103 2.0103 0 00-2.0103 2l-.003.57944a184.14 184.14 0 00.0073 2.8411l.001.10018a2.5051 2.5051 0 002.505 2.4793h.02045a2.4745 2.4745 0 002.4744-2.5l-.0105-1.0206a.48439.48439 0 00-.48436-.4794h-1.5206" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke:#000"/>
- <path d="m19.7 5.25a1.8285 1.8285 0 001.8-1.8566v-.28681a1.8566 1.8566 0 00-1.8566-1.8566h-3.1434v8h3.1434a1.8566 1.8566 0 001.8566-1.8566v-.28681a1.8566 1.8566 0 00-1.8566-1.8566h-1.1434" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke:#000"/>
- <path d="m3.7 5.25a1.9107 1.9107 0 001.8-2.0153 2.0001 2.0001 0 00-2.0153-1.9847h-2.4847a.5.5 0 00-.5.5v7.5-3.0688a.93993.93993 0 011.6354-.63226l3.3646 3.701" style="fill:none;opacity:.6;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="#f00"/>
- <path d="m13.5 3.25a2 2 0 00-2-2h-1a2.0103 2.0103 0 00-2.0103 2l-.0077 1.5a64.81 64.81 0 00.0026.99998l.0105 1.0207a2.5051 2.5051 0 002.5049 2.4793h.02045a2.4745 2.4745 0 002.4744-2.5l-.0105-1.0206a.48439.48439 0 00-.48436-.4794h-1.5206" style="fill:none;opacity:.6;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke:#0f0"/>
- <path d="m19.7 5.25a1.8285 1.8285 0 001.8-1.8566v-.28681a1.8566 1.8566 0 00-1.8566-1.8566h-3.1434v8h3.1434a1.8566 1.8566 0 001.8566-1.8566v-.28681a1.8566 1.8566 0 00-1.8566-1.8566h-1.1434" style="fill:none;opacity:.6;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round;stroke:#005bff"/>
+ <path d="m11.5 9c-1.213861 0-2.219022.855928-2.449219 2h-6.05078v1h6.05078c.230197 1.144072 1.235358 2 2.449219 2 1.213861 0 2.219022-.855928 2.449219-2h5.05078v-1h-5.05078c-.230197-1.144072-1.235358-2-2.449219-2" style="fill:#2ecc71"/>
+ <path d="m5.5 14c-1.385 0-2.5 1.115-2.5 2.5 0 1.385 1.115 2.5 2.5 2.5 1.21386 0 2.219022-.855928 2.449219-2h11.05078v-1h-11.05078c-.230196-1.144072-1.235358-2-2.449219-2m0 1c.831 0 1.5.669 1.5 1.5 0 .831-.669 1.5-1.5 1.5-.831 0-1.5-.669-1.5-1.5 0-.831.669-1.5 1.5-1.5" style="fill:#1d99f3"/>
+ <path d="m14.5 3c-1.21386 0-2.219022.855928-2.449219 2h-9.05078v1h9.05078c.230197 1.144072 1.235359 2 2.449219 2 1.21386 0 2.219022-.855928 2.449219-2h2.050781v-1h-2.050781c-.230197-1.144072-1.235359-2-2.449219-2m0 1c.831 0 1.5.669 1.5 1.5 0 .831-.669 1.5-1.5 1.5-.831 0-1.5-.669-1.5-1.5 0-.831.669-1.5 1.5-1.5" style="fill:#da4453"/>
 </svg>

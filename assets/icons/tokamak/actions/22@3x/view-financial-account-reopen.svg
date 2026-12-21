@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <linearGradient id="return-fade" x1="0" x2="0" y1="11.5" y2="9.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(2,2)">
+   <stop class="ColorScheme-Highlight" offset="0" stop-color="currentColor"/>
+   <stop class="ColorScheme-Highlight" offset="1" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <path d="M7.5 8.75L7.5 4.25C7.5 3.836 7.852 3.5 8.286 3.5L16.929 3.5C17.796 3.5 18.5 4.172 18.5 5L18.5 12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9.5 5.5L14.5 5.5M9.5 8.5L12.584 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+ <path d="M13.13 18.1C13.031 18.367 12.784 18.5 12.389 18.5L4.241 18.5C3.832 18.5 3.5 18.142 3.5 17.7L3.5 11.3C3.5 10.858 3.832 10.5 4.241 10.5L12.389 10.5C12.883 10.5 13.253 10.713 13.5 11.14M3.5 12.5L11.5 12.5M5.5 16.5L7.813 16.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M16.5 14.5L18.5 14.5L18.5 11.5M17.423 12.851C16.477 12.269 15.315 12.393 14.48 13.163C13.646 13.933 13.303 15.198 13.612 16.367C13.921 17.536 14.821 18.378 15.892 18.5C16.962 18.622 17.992 18 18.5 16.924" class="ColorScheme-Highlight" fill="none" stroke="url(#return-fade)" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

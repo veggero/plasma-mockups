@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <radialGradient id="radial-fill">
+   <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity=".0"/>
+   <stop class="ColorScheme-Text" offset=".5" stop-color="currentColor" stop-opacity=".10"/>
+   <stop class="ColorScheme-Text" offset=".75" stop-color="currentColor" stop-opacity=".20"/>
+   <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity=".40"/>
+  </radialGradient>
+ </defs>
+ <path d="M13.5 8C13.5 11.038 11.038 13.5 8 13.5C4.962 13.5 2.5 11.038 2.5 8C2.5 4.962 4.962 2.5 8 2.5C11.038 2.5 13.5 4.962 13.5 8Z" class="ColorScheme-Text" fill="url(#radial-fill)" stroke="currentColor"/>
+ <path d="M9 8C9 8.552 8.552 9 8 9C7.448 9 7 8.552 7 8C7 7.448 7.448 7 8 7C8.552 7 9 7.448 9 8Z" class="ColorScheme-Highlight" fill="currentColor"/>
+</svg>

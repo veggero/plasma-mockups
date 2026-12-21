@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; } .ColorScheme-PositiveText { color:#27ae60; } .ColorScheme-NegativeText { color:#da4453; }</style>
- </defs>
- <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M7.5,4.5 V13.5 Q7.5,14.5 8.5,14.5 H17.5" stroke="currentColor" class="ColorScheme-Text"/>
-  <path d="M3.914213562373095,18.085786437626904 L7.792893,14.207107" stroke="currentColor" class="ColorScheme-Text"/>
- </g>
- <circle cx="19.5" cy="14.5" r="1.5" fill="currentColor" fill-opacity=".15" stroke="currentColor" stroke-width="1" class="ColorScheme-NegativeText"/>
- <circle cx="7.5" cy="2.5" r="1.5" fill="currentColor" fill-opacity=".15" stroke="currentColor" stroke-width="1" class="ColorScheme-PositiveText"/>
- <circle cx="2.5" cy="19.5" r="1.5" fill="currentColor" fill-opacity=".15" stroke="currentColor" stroke-width="1" class="ColorScheme-Highlight"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path 
+     style="fill:currentColor;fill-opacity:1;stroke:none" 
+	 d="M 7 3 L 7 14 L 7 14.208984 L 1.921875 19.289062 C 1.921875 19.289062 2.6015381 19.99939 2.6113281 20 C 2.6113281 20 6.6314125 15.991631 7.6328125 14.988281 L 19 15 L 19 14 L 8 14 L 8 3 L 7 3 z "
+	 class="ColorScheme-Text"
+     />
 </svg>

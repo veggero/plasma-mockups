@@ -1,17 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="m3.1571 20.5c-1.466 1.3e-5-2.6525-1.1909-2.6463-2.6559l.00032844 8.4e-5.022443-5.417c.0044855-1.0657.87023-1.9272 1.9365-1.9272h4.8049c.6829 0 1.2365-.55326 1.2365-1.2358.0006855-.68179.55429-1.765 1.2365-1.7642h9.8226c1.065 0 1.9284.8628 1.9284 1.9272l3.7e-5 3.8809 3.9e-5 4.536c0 1.4668-1.1898 2.6559-2.6576 2.6559z" style="opacity:.1" fill="currentColor" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m21.499 9.4272 3.7e-5 3.8809 3.9e-5 4.536c0 1.4668-1.1898 2.6559-2.6576 2.6559h-15.684c-1.466 1.3e-5-2.6525-1.1909-2.6463-2.6559l.00032844 8.4e-5.022443-5.417c.0044855-1.0657.87023-1.9272 1.9365-1.9272h4.8049c.6829 0 1.2365-.55326 1.2365-1.2358.0006855-.68179.55429-1.765 1.2365-1.7642h9.8226" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m.5 9.3389v-6.5989c0-.68464.55535-1.2397 1.2405-1.2397h8.6368c.68507 0 1.1405.80199 1.1405 1.7704 0 .72939 1.0018 1.2294 1.9529 1.2294h6.1764c1.0234 0 1.8529.82905 1.8529 1.8518v4.8513" stroke="currentColor"/>
- </g>
-
-  <path class="ColorScheme-Text" d="M9.5 12.5H12.5C14.5 12.5 14.5 18.5 14 18.5C13 18.5 12 16.5 11 16.5C10 16.5 9 18.5 8 18.5C7.5 18.5 7.5 12.5 9.5 12.5Z" fill="currentColor" fill-opacity=".1"/>
-  <path class="ColorScheme-Text" d="M9.5 12.5H12.5C14.5 12.5 14.5 18.5 14 18.5C13 18.5 12 16.5 11 16.5C10 16.5 9 18.5 8 18.5C7.5 18.5 7.5 12.5 9.5 12.5Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M8.74 15.1L10.74 15.1M9.74 14.1L9.74 16.1" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Highlight" d="M11.66 15.1A.6 .6 0 0 1 12.86 15.1A.6 .6 0 0 1 11.66 15.1Z" fill="currentColor"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+    <path
+       style="fill:currentColor"
+       d="M 6 6 C 4.343 6 3 8.2 3 11 L 3 14.5 A 1.5 1.5 0 0 0 5.6 15.6 L 8.1 13 A 1.5 1.5 0 0 0 11 12.5 A 1.5 1.5 0 0 0 13.9 13 L 16.4 15.6 A 1.5 1.5 0 0 0 19 14.5 L 19 11 C 19 8.2 17.6 6 16 6 L 6 6 z M 6 7 L 16 7 C 17.1 7 18 8.8 18 11 L 18 14.5 A 0.5 0.5 0 0 1 17.1 14.9 L 14.3 12 L 13 12 L 13 12.5 A 0.5 0.5 0 0 1 12 12.5 L 12 12 L 10 12 L 10 12.5 A 0.5 0.5 0 0 1 9 12.5 L 9 12 L 7.7 12 L 4.9 14.9 A 0.5 0.5 0 0 1 4 14.5 L 4 11 C 4 8.8 4.9 7 6 7 z M 14.5 7.9 A 0.6 0.6 0 0 0 13.9 8.5 A 0.6 0.6 0 0 0 14.5 9.1 A 0.6 0.6 0 0 0 15.1 8.5 A 0.6 0.6 0 0 0 14.5 7.9 z M 7 8 L 7 9 L 6 9 L 6 10 L 7 10 L 7 11 L 8 11 L 8 10 L 9 10 L 9 9 L 8 9 L 8 8 L 7 8 z M 13.5 8.9 A 0.6 0.6 0 0 0 12.9 9.5 A 0.6 0.6 0 0 0 13.5 10.1 A 0.6 0.6 0 0 0 14.1 9.5 A 0.6 0.6 0 0 0 13.5 8.9 z M 15.5 8.9 A 0.6 0.6 0 0 0 14.9 9.5 A 0.6 0.6 0 0 0 15.5 10.1 A 0.6 0.6 0 0 0 16.1 9.5 A 0.6 0.6 0 0 0 15.5 8.9 z M 14.5 9.9 A 0.6 0.6 0 0 0 13.9 10.5 A 0.6 0.6 0 0 0 14.5 11.1 A 0.6 0.6 0 0 0 15.1 10.5 A 0.6 0.6 0 0 0 14.5 9.9 z "
+       class="ColorScheme-Text" />
 </svg>

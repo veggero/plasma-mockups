@@ -1,14 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
- </defs>
- <g class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M8.5 15.5h-7a1 1 0 0 1-1-1V5.8a2 2 0 0 1 .4-1.2l2.1-2.8A2.5 2.5 0 0 1 5 .5h6a2.5 2.5 0 0 1 2 1l2.1 2.8a2 2 0 0 1 .4 1.2v1" stroke="currentColor" class="ColorScheme-Text"/>
-  <path d="M1.5 4.5h13m-7-4v7" stroke="currentColor" class="ColorScheme-Text"/>
-  <path d="M3.5 11.5h1" opacity=".4" stroke="currentColor" class="ColorScheme-Text"/>
- </g>
- <g class="ColorScheme-NegativeText" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
-  <circle cx="11.5" cy="11.5" r="3.5" fill="currentColor" fill-opacity=".1" stroke="currentColor" class="ColorScheme-NegativeText"/>
-  <path d="M11.5 9.5v2l1.5 1" fill="none" stroke="currentColor" class="ColorScheme-NegativeText"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      .ColorScheme-Accent {
+        color:#3daee9;
+      }
+      .ColorScheme-NegativeText {
+        color:#da4453;
+      }
+      </style>
+  </defs>
+  <path 
+        style="fill:currentColor;fill-opacity:1;stroke:none"
+        d="M 5 2 C 4.448 2 4 2.448 4 3 L 4 5 L 2 5 L 2 8 L 3 8 L 3 6 L 13 6 L 13 8 L 14 8 L 14 5 L 12 5 L 12 3 C 12 2.448 11.552 2 11 2 L 5 2 z M 5 3 L 11 3 L 11 5 L 5 5 L 5 3 z M 4.0039062 9 A 1 1 0 0 0 3.0039062 10 A 1 1 0 0 0 4.0039062 11 A 1 1 0 0 0 5.0039062 10 A 1 1 0 0 0 4.0039062 9 z M 2.6835938 12 A 2 2 0 0 0 2.0039062 13.5 L 2.0039062 14 L 6.0039062 14 L 6.0039062 13.5 A 2 2 0 0 0 5.3242188 12 L 2.6835938 12 z "
+        class="ColorScheme-Text"
+        />
+  <path
+      style="fill:currentColor;fill-opacity:1;stroke:none" 
+     class="ColorScheme-NegativeText"
+    d="m 11,8 c -1.662,0 -3,1.338 -3,3 0,1.662 1.338,3 3,3 1.662,0 3,-1.338 3,-3 0,-1.662 -1.338,-3 -3,-3 m 0,1 c 1.108,0 2,0.892 2,2 0,1.108 -0.892,2 -2,2 C 9.892,13 9,12.108 9,11 9,9.892 9.892,9 11,9 m -1,1 0,2 2,0 0,-1 -1,0 0,-1 z" />
 </svg>

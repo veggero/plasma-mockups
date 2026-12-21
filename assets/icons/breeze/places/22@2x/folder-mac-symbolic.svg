@@ -1,16 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="m3.1571 20.5c-1.466 1.3e-5-2.6525-1.1909-2.6463-2.6559l.00032844 8.4e-5.022443-5.417c.0044855-1.0657.87023-1.9272 1.9365-1.9272h4.8049c.6829 0 1.2365-.55326 1.2365-1.2358.0006855-.68179.55429-1.765 1.2365-1.7642h9.8226c1.065 0 1.9284.8628 1.9284 1.9272l3.7e-5 3.8809 3.9e-5 4.536c0 1.4668-1.1898 2.6559-2.6576 2.6559z" style="opacity:.1" fill="currentColor" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m21.499 9.4272 3.7e-5 3.8809 3.9e-5 4.536c0 1.4668-1.1898 2.6559-2.6576 2.6559h-15.684c-1.466 1.3e-5-2.6525-1.1909-2.6463-2.6559l.00032844 8.4e-5.022443-5.417c.0044855-1.0657.87023-1.9272 1.9365-1.9272h4.8049c.6829 0 1.2365-.55326 1.2365-1.2358.0006855-.68179.55429-1.765 1.2365-1.7642h9.8226" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m.5 9.3389v-6.5989c0-.68464.55535-1.2397 1.2405-1.2397h8.6368c.68507 0 1.1405.80199 1.1405 1.7704 0 .72939 1.0018 1.2294 1.9529 1.2294h6.1764c1.0234 0 1.8529.82905 1.8529 1.8518v4.8513" stroke="currentColor"/>
- </g>
-
-  <path class="ColorScheme-Text" d="M11 14.9C9.4 13.4 7.5 13.9 7.5 16.3C7.5 17.3 9.4 18.8 11 17.7C12.6 18.8 14.5 17.3 14.5 16.3C14.5 13.9 12.6 13.4 11 14.9Z" fill="currentColor" fill-opacity=".1"/>
-  <path class="ColorScheme-Text" d="M11 14.9C9.4 13.4 7.5 13.9 7.5 16.3C7.5 17.3 9.4 18.8 11 17.7C12.6 18.8 14.5 17.3 14.5 16.3C14.5 13.9 12.6 13.4 11 14.9Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M11 14.4Q11.5 12.5 13 11.5" fill="none" stroke="currentColor"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 22">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+    <path
+       style="fill:currentColor"
+       d="M 3,3 V 19 H 19 V 3 Z M 4,6 H 18 V 18 H 4 Z m 4.0644531,1 2.2851559,4.322266 -2.7929684,4.699218 h 1.5800782 l 2.0019532,-3.445312 2,3.445312 h 1.507812 c 0.0173,-0.0145 0.03674,-0.02837 0.05274,-0.04297 L 12,11.322266 14.21875,7 H 12.603516 L 11.136719,10.064453 9.6699219,7 Z"
+       class="ColorScheme-Text" />
 </svg>

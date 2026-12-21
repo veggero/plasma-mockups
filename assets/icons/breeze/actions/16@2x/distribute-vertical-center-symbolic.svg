@@ -1,13 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <g stroke="currentColor">
-  <path class="ColorScheme-Highlight" d="m15.5 12.885c0-.21261-.16805-.38496-.37534-.38496h-3.2348c-.21532 0-.38988.17903-.38988.39987" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
-  <path class="ColorScheme-Highlight" d="m15.5 3.115c0 .21261-.16805.38496-.37534.38496h-3.2348c-.21532 0-.38988-.17903-.38988-.39987" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
-  <path class="ColorScheme-Highlight" d="m13.5 12.5v-8.2789" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99999" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m7.5067 14.167v-3.0012c0-.91984-.70413-1.6655-1.5727-1.6655h-1.8548c-.86859 0-1.5727.74567-1.5727 1.6655v2.669c0 .91983.70413 1.6655 1.5727 1.6655h1.7494" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="m8.5069 1.8332v3.0012c0 .91984-.70413 1.6655-1.5727 1.6655h-2.8548c-.86859 0-1.5727-.74567-1.5727-1.6655v-2.669c0-.91983.70413-1.6655 1.5727-1.6655h2.7494" style="fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" stroke="currentColor"/>
-  <path d="m4.2627 12.5h1.3719m3.3719 0h1.5001m-6.2439-9h2.7438m3.1361 0h.364m-9.8001 9h.5001m-.364-9h.364" style="fill:none;opacity:.5;stroke-linecap:round;stroke-linejoin:round;stroke-width:.99997" class="ColorScheme-Text" stroke="currentColor"/>
- </g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   viewBox="0 0 16 16"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="distribute-vertical-center.svg">
+  <metadata
+     id="metadata10">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1025"
+     id="namedview8"
+     showgrid="false"
+     inkscape:zoom="14.75"
+     inkscape:cx="-4.3389831"
+     inkscape:cy="7.4576271"
+     inkscape:window-x="0"
+     inkscape:window-y="26"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <defs
+     id="defs3051">
+    <style
+       type="text/css"
+       id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+  <path
+     style="fill:currentColor;fill-opacity:1;stroke:none"
+     d="m 14,7 -2,-3 -2,3 4,0 z m 0,2 -4,0 2,3 2,-3 z M 10,4 9,4 9,2 4,2 3,2 3,4 2,4 2,5 3,5 3,6 3,7 9,7 9,6 9,5 10,5 10,4 Z m 0,7 -1,0 0,-2 -5,0 -1,0 0,2 -1,0 0,1 1,0 0,1 0,1 6,0 0,-1 0,-1 1,0 0,-1 z M 8,3 8,6 4,6 4,3 8,3 Z m 0,7 0,3 -4,0 0,-3 4,0 z"
+     class="ColorScheme-Text"
+     id="path6"
+     inkscape:connector-curvature="0" />
 </svg>

@@ -1,12 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
-  <linearGradient id="gradient" class="ColorScheme-Text" x1="10.40058" y1="20.599419" x2="26" y2="5" gradientUnits="userSpaceOnUse">
-   <stop offset="0" stop-color="currentColor" stop-opacity=".05"/>
-   <stop offset="1" stop-color="currentColor" stop-opacity=".4"/>
-  </linearGradient>
- </defs>
- <path fill="url(#gradient)" d="M2.5 2.5h10q1 0 1 1v8h-4v-4q0-1-1-1h-6z" style="fill:url(#gradient)"/>
- <path class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M2.5 2.5h10q1 0 1 1v8m-11-5h6q1 0 1 1v4"/>
- <path class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M2.5 11.5h3m0-1.5 1.5 1.5-1.5 1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      .ColorScheme-Accent {
+        color:#3daee9;
+      }
+      </style>
+  </defs>
+ <path 
+    style="fill:currentColor;fill-opacity:0.5;stroke:none" 
+	d="M 2 3 L 2 6 L 10 6 L 10 11 L 13 11 L 13 3 L 2 3 z "
+	class="ColorScheme-Text"
+    />
+ <path 
+    style="fill:currentColor;fill-opacity:1;stroke:none" 
+	d="M 2 2 L 2 3 L 13 3 L 13 11 L 14 11 L 14 2 L 2 2 z M 2 6 L 2 7 L 9 7 L 9 11 L 10 11 L 10 6 L 2 6 z "
+	class="ColorScheme-Text"
+    />
+  <path
+    style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 5.2 8.7 L 4.5 9.4 L 6.1 11 L 2 11 L 2 12 L 6.1 12 L 4.5 13.6 L 5.2 14.3 L 7.3 12.2 L 8 11.5 L 5.2 8.7 z "
+	class="ColorScheme-Accent"
+     />
 </svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <linearGradient id="fade-0" x1="2.5" y1="0.5" x2="2.5" y2="15.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fade-1" x1="7.5" y1="0.5" x2="7.5" y2="15.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fade-2" x1="12.5" y1="0.5" x2="12.5" y2="15.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient x1="15.5" y1="1.5" x2="13.5" y2="0.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fade-4" x1="15.5" y1="6.5" x2="3.5" y2="0.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fade-5" x1="0.5" y1="4.0" x2="15.5" y2="11.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fade-6" x1="0.5" y1="9.0" x2="13.5" y2="15.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient x1="0.5" y1="14.0" x2="3.5" y2="15.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient x1="0.5" y1="1.0" x2="1.5" y2="0.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fade-9" x1="0.5" y1="6.0" x2="11.5" y2="0.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fade-10" x1="0.5" y1="11.0" x2="15.5" y2="3.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fade-11" x1="15.5" y1="8.5" x2="1.5" y2="15.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="fade-12" x1="15.5" y1="13.5" x2="11.5" y2="15.5" gradientUnits="userSpaceOnUse" class="ColorScheme-Text">
+   <stop offset="0" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+   <stop offset=".25" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset=".75" class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".25"/>
+   <stop offset="1" class="ColorScheme-Text" stop-color="currentColor" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <path d="M3.5 2.5L3.5 13.5" class="ColorScheme-Text" fill="none" stroke="url(#fade-0)" stroke-linecap="round"/>
+ <path d="M7.5 2.5L7.5 13.5" class="ColorScheme-Text" fill="none" stroke="url(#fade-1)" stroke-linecap="round"/>
+ <path d="M11.5 2.5L11.5 13.5" class="ColorScheme-Text" fill="none" stroke="url(#fade-2)" stroke-linecap="round"/>
+ <path d="M13.5 6.5L4.5 2.5" class="ColorScheme-Text" fill="none" stroke="url(#fade-4)" stroke-linecap="round"/>
+ <path d="M2.5 5.5L13.5 10.5" class="ColorScheme-Text" fill="none" stroke="url(#fade-5)" stroke-linecap="round"/>
+ <path d="M2.5 8.5L12.5 13.5" class="ColorScheme-Text" fill="none" stroke="url(#fade-6)" stroke-linecap="round"/>
+ <path d="M2.5 6.5L10.5 2.5" class="ColorScheme-Text" fill="none" stroke="url(#fade-9)" stroke-linecap="round"/>
+ <path d="M2.5 9.5L13.5 4.5" class="ColorScheme-Text" fill="none" stroke="url(#fade-10)" stroke-linecap="round"/>
+ <path d="M13.5 8.5L3.5 13.5" class="ColorScheme-Text" fill="none" stroke="url(#fade-11)" stroke-linecap="round"/>
+ <path d="M13.433 12.5L10.5 13.967" class="ColorScheme-Text" fill="none" stroke="url(#fade-12)" stroke-linecap="round"/>
+ <path d="M4.233 5.867L3.867 6.233L3.5 5.867L3.867 5.5L4.233 5.867Z" class="ColorScheme-Text" fill="currentColor" opacity="0.311"/>
+ <path d="M4.233 9.867L3.867 10.233L3.5 9.867L3.867 9.5L4.233 9.867Z" class="ColorScheme-Text" fill="currentColor" opacity="0.311"/>
+ <path d="M4.233 12.867L3.867 13.233L3.5 12.867L3.867 12.5L4.233 12.867Z" class="ColorScheme-Text" fill="currentColor" opacity="0.05"/>
+ <path d="M8.233 3.867L7.867 4.233L7.5 3.867L7.867 3.5L8.233 3.867Z" class="ColorScheme-Text" fill="currentColor" opacity="0.311"/>
+ <path d="M8.367 7.683C8.367 7.886 7.886 8.367 7.683 8.367C7.481 8.367 7 7.886 7 7.683C7 7.481 7.481 7 7.683 7C7.886 7 8.367 7.481 8.367 7.683Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path d="M8.367 11.683C8.367 11.886 7.886 12.367 7.683 12.367C7.481 12.367 7 11.886 7 11.683C7 11.481 7.481 11 7.683 11C7.886 11 8.367 11.481 8.367 11.683Z" class="ColorScheme-Text" fill="currentColor" opacity="0.61"/>
+ <path d="M12.367 5.683C12.367 5.886 11.886 6.367 11.683 6.367C11.481 6.367 11 5.886 11 5.683C11 5.481 11.481 5 11.683 5C11.886 5 12.367 5.481 12.367 5.683Z" class="ColorScheme-Text" fill="currentColor" opacity="0.61"/>
+ <path d="M12.367 9.683C12.367 9.886 11.886 10.367 11.683 10.367C11.481 10.367 11 9.886 11 9.683C11 9.481 11.481 9 11.683 9C11.886 9 12.367 9.481 12.367 9.683Z" class="ColorScheme-Text" fill="currentColor" opacity="0.61"/>
+ <path d="M11.233 12.867L10.867 13.233L10.5 12.867L10.867 12.5L11.233 12.867Z" class="ColorScheme-Text" fill="currentColor" opacity="0.05"/>
+</svg>

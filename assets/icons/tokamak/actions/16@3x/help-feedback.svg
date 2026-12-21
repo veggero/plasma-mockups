@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <radialGradient id="face-background" cx="7.92" cy="3.8449999999999998" fx="7.92" fy="3.8449999999999998" r="12.391304347826088" gradientUnits="userSpaceOnUse">
+   <stop class="ColorScheme-Text" offset="0" stop-color="currentColor" stop-opacity=".02"/>
+   <stop class="ColorScheme-Text" offset=".45" stop-color="currentColor" stop-opacity=".06"/>
+   <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity=".18"/>
+  </radialGradient>
+ </defs>
+ <path d="M13 7.5C13 10.538 10.538 13 7.5 13C4.462 13 2 10.538 2 7.5C2 4.462 4.462 2 7.5 2C10.538 2 13 4.462 13 7.5Z" fill="url(#face-background)"/>
+ <path d="M11.88 11.889C9.869 13.898 6.66 14.055 4.462 12.253C2.263 10.452 1.792 7.279 3.372 4.917C4.952 2.556 8.069 1.777 10.577 3.115C13.085 4.454 14.167 7.474 13.079 10.098" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M10.453 5.977C10.453 6.24 10.24 6.453 9.977 6.453C9.713 6.453 9.5 6.24 9.5 5.977C9.5 5.713 9.713 5.5 9.977 5.5C10.24 5.5 10.453 5.713 10.453 5.977Z" class="ColorScheme-Text" fill="none" stroke="currentColor"/>
+ <path d="M5.5 5.5C5.5 5.763 5.713 5.977 5.977 5.977C6.24 5.977 6.453 5.763 6.453 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+ <path d="M10.5 9.5C9.984 10.738 9.031 11.5 8 11.5C6.969 11.5 6.016 10.738 5.5 9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
+</svg>

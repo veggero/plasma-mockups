@@ -1,10 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <path class="ColorScheme-Text" d="m14.043 4.0426c0-1.4042-1.1384-2.5426-2.5426-2.5426s-2.5426 1.1384-2.5426 2.5426c0 1.4042 1.1384 2.5426 2.5426 2.5426s2.5426-1.1384 2.5426-2.5426z" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
- <path class="ColorScheme-Text" transform="translate(1)" d="m10.5 6.7v2.7557a2.0443 2.0443 45 002.0443 2.0443h1.9115a2.0443 2.0443 45 012.0443 2.0443v1.9413" stroke="currentColor" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round"/>
- <path class="ColorScheme-Text" d="m20.043 18.043c0-1.4042-1.1384-2.5426-2.5426-2.5426s-2.5426 1.1384-2.5426 2.5426 1.1384 2.5426 2.5426 2.5426 2.5426-1.1384 2.5426-2.5426z" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
- <path class="ColorScheme-Text" transform="matrix(-1,0,0,1,22,0)" d="m11.272 11.056c.34919.27811.79147.4443 1.2726.4443h1.9115c1.129 0 2.0443.91524 2.0443 2.0443v1.9413" stroke="currentColor" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round"/>
- <path class="ColorScheme-Text" d="m2.9574 18.043c0-1.4042 1.1384-2.5426 2.5426-2.5426s2.5426 1.1384 2.5426 2.5426-1.1384 2.5426-2.5426 2.5426-2.5426-1.1384-2.5426-2.5426z" style="fill:none;stroke-dashoffset:.5;stroke-linecap:round;stroke-linejoin:round" stroke="currentColor"/>
+<svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg">
+    <style type="text/css" id="current-color-scheme">
+        .ColorScheme-Text {
+            color:#232629;
+        }
+    </style>
+    <g class="ColorScheme-Text" fill="currentColor">
+        <path d="m5.5 14a2.5 2.5 0 0 0 -2.5 2.5 2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0 -2.5-2.5zm0 1a1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1 -1.5 1.5 1.5 1.5 0 0 1 -1.5-1.5 1.5 1.5 0 0 1 1.5-1.5z"/>
+        <path d="m15.5 14a2.5 2.5 0 0 0 -2.5 2.5 2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0 -2.5-2.5zm0 1a1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1 -1.5 1.5 1.5 1.5 0 0 1 -1.5-1.5 1.5 1.5 0 0 1 1.5-1.5z"/>
+        <path d="m10.5 3a2.5 2.5 0 0 0 -2.5 2.5 2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0 -2.5-2.5zm0 1a1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1 -1.5 1.5 1.5 1.5 0 0 1 -1.5-1.5 1.5 1.5 0 0 1 1.5-1.5z"/>
+        <path d="m10 7v3h-3a2 2 0 0 0 -.0488281 0 2 2 0 0 0 -1.9511719 2v3h1v-3a1 1 0 0 1 1-1h7a1 1 0 0 1 1 1v3h1v-3a2 2 0 0 0 -1.951172-2 2 2 0 0 0 -.048828 0h-3v-3z"/>
+    </g>
 </svg>

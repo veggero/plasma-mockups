@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
+ </defs>
+ <path d="M15.9 27.5L8.1 27.5C6.664 27.5 5.5 26.325 5.5 24.875L5.5 9.125C5.5 7.675 6.664 6.5 8.1 6.5L15.9 6.5C17.336 6.5 18.5 7.675 18.5 9.125L18.5 17.438" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9 7L9 4.857C9 4.384 9.373 4 9.833 4L13.167 4C13.627 4 14 4.384 14 4.857L14 7L9 7Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M8.4 23.5L15.6 23.5C16.097 23.5 16.5 23.948 16.5 24.5L16.5 24.5C16.5 25.052 16.097 25.5 15.6 25.5L8.4 25.5C7.903 25.5 7.5 25.052 7.5 24.5L7.5 24.5C7.5 23.948 7.903 23.5 8.4 23.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".3"/>
+ <path d="M8.4 23.5L15.6 23.5C16.097 23.5 16.5 23.948 16.5 24.5L16.5 24.5C16.5 25.052 16.097 25.5 15.6 25.5L8.4 25.5C7.903 25.5 7.5 25.052 7.5 24.5L7.5 24.5C7.5 23.948 7.903 23.5 8.4 23.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M18.047 26.5C16.939 24.539 17.369 22.048 19.066 20.592C20.763 19.136 23.237 19.136 24.934 20.592C26.631 22.048 27.061 24.539 25.953 26.5L18.047 26.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M18.047 26.5C16.939 24.539 17.369 22.048 19.066 20.592C20.763 19.136 23.237 19.136 24.934 20.592C26.631 22.048 27.061 24.539 25.953 26.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M22.5 24.723L24.501 22.5" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M21 23.927C21 23.455 21.455 23 21.927 23C22.399 23 22.854 23.455 22.854 23.927C22.854 24.399 22.399 24.854 21.927 24.854C21.455 24.854 21 24.399 21 23.927Z" class="ColorScheme-NeutralText" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

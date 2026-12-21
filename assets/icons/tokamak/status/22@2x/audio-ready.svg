@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
+ </defs>
+ <path d="M12.5 4.5L12.5 17.5L9.699 13.896C9.397 13.508 8.964 13.5 8.51 13.5L8.5 13.5L8.5 8.5L8.51 8.5C8.964 8.5 9.397 8.492 9.699 8.104L12.5 4.5ZM4 8.5L4.484 8.5L4.5 8.516L4.5 12.5L4 12.5C3.718 12.5 3.5 12.283 3.5 12L3.5 9C3.5 8.718 3.718 8.5 4 8.5L4 8.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.4"/>
+ <path d="M5.5 8.1L5.5 12.9C5.5 13.231 5.276 13.5 5 13.5L4.538 13.5C3.965 13.5 3.5 12.943 3.5 12.255L3.5 8.745C3.5 8.057 3.965 7.5 4.538 7.5L5 7.5C5.276 7.5 5.5 7.769 5.5 8.1L5.5 8.1Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linejoin="round"/>
+ <path d="M7.5 8.345L7.5 12.666L7.647 13.046L8 13.5L8 13.5C8.318 13.497 8.621 13.342 8.832 13.597L11.959 17.389L12.3 17.479L12.5 17.167L12.5 3.833L12.3 3.521L11.959 3.611L8.832 7.403C8.621 7.659 8.318 7.805 8 7.805C7.724 7.805 7.5 8.047 7.5 8.344L7.5 8.345Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linejoin="round"/>
+ <path d="M19 10C19 11.105 18.105 12 17 12C15.895 12 15 11.105 15 10C15 8.895 15.895 8 17 8C18.105 8 19 8.895 19 10Z" class="ColorScheme-NeutralText" fill="currentColor"/>
+</svg>

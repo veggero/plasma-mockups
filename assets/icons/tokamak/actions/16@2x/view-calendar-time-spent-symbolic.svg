@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="M12.5 3.5L12.5 5.5L2.5 5.5L2.5 3.5L12.5 3.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" paint-order="stroke fill markers" opacity="0.1"/>
+ <path d="M2.5 6.904L2.5 12.301C2.5 12.963 3.012 13.5 3.643 13.5L12.357 13.5C12.988 13.5 13.5 12.963 13.5 12.301L13.5 4.869C13.5 4.113 12.916 3.5 12.195 3.5L11.667 3.5L11.5 3.885L11.5 3.886C11.5 4.098 11.136 4.5 10.934 4.5L9.467 4.5C9.264 4.5 9.5 4.098 9.5 3.886L9.5 3.885C9.5 3.672 8.936 3.5 8.734 3.5L7.285 3.5C7.081 3.5 6.505 3.671 6.5 3.884L6.5 3.886C6.495 4.099 6.738 4.5 6.534 4.5L5.067 4.5C4.865 4.5 4.5 4.098 4.5 3.886L4.5 3.885L4.334 3.5L3.524 3.5C2.958 3.5 2.5 3.981 2.5 4.574L2.5 4.779C2.5 5.349 2.938 5.5 3.481 5.5L12.519 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M5.5 2.5L6.348 2.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M9.5 2.5L10.348 2.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M5.5 7.5L6.988 7.5L5.5 7.5ZM6.5 7.5L6.5 11.5L6.5 7.5ZM9.5 9.5L10.988 9.5L9.5 9.5ZM10.5 9.5L10.5 11.634L10.5 9.5ZM5.5 11.5L6.988 11.5L5.5 11.5ZM9.5 11.5L10.988 11.5L9.5 11.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5" opacity="0.7"/>
+</svg>

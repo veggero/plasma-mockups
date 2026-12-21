@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+ </defs>
+ <path d="M6.5 3.946L7.402 3.037C8.113 2.321 9.257 2.321 9.967 3.037C10.678 3.753 10.678 4.906 9.967 5.622L9.096 6.5M6.72 8.044C6.277 8.021 5.84 7.84 5.5 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M6.632 9.201L5.746 9.998C5.002 10.667 3.803 10.667 3.058 9.998C2.314 9.328 2.314 8.25 3.058 7.58L4.812 6.002C5.557 5.333 6.755 5.333 7.5 6.002" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M13.5 10.5C13.5 12.157 12.157 13.5 10.5 13.5C8.843 13.5 7.5 12.157 7.5 10.5C7.5 8.843 8.843 7.5 10.5 7.5C12.157 7.5 13.5 8.843 13.5 10.5Z" class="ColorScheme-Highlight" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".1"/>
+ <path d="M8 9.05C8.264 8.629 8.95 8.158 9.424 8L10.223 8.436L9.929 9.244L9.577 9.42L9.632 9.64L10.085 10.093L9.665 10.619L9.014 10.257L8.66 9.802L8 9.622L8 9.05Z" class="ColorScheme-Highlight" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M9.487 10L10.334 10.195L10.852 10.656C11.01 10.867 10.711 11.55 10.5 11.761L10.031 12.832L9 12.097L9 11.359L9 10.836L9.487 10Z" class="ColorScheme-Highlight" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+ <path d="M10.276 8L11.379 8C12.046 8.301 12.757 8.992 13 9.543L11.975 9.803L11.547 9.582L11.45 9.679L11.948 9.967L12.241 10.512L11.78 11.22L11.308 12L10.695 11.422L10.517 10.786L10 10.466L10.147 9.736L10.565 9.434L10.261 9.082L10.705 8.768L10.276 8Z" class="ColorScheme-Highlight" fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+</svg>

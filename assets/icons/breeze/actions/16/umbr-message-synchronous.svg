@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" stroke="currentColor" fill="currentColor" fill-opacity=".08" d="M1.5 2.5h4v3h-4zm9 0h4v3h-4z"/>
-  <path class="ColorScheme-Text" stroke="currentColor" opacity=".65" stroke-dasharray="1 2" d="M3.5 6.5v7m9-7v7"/>
-  <path class="ColorScheme-Highlight" stroke="currentColor" d="M3.5 9.5h6"/>
-  <path class="ColorScheme-Highlight" fill="currentColor" d="M9.5 7.5l3 2-3 2z"/>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs id="defs3051">
+    <style type="text/css" id="current-color-scheme">
+      .ColorScheme-Text {
+        color:#232629;
+      }
+      </style>
+  </defs>
+ <path style="fill:currentColor;fill-opacity:1;stroke:none" 
+     d="M 8.484909,2 7.756539,2.7263772 11.995976,6.9542136 2,7 2,8 12.060363,7.9815758 7.756539,12.273622 8.484909,13 14,7.4999998 Z"
+     class="ColorScheme-Text"
+     />
 </svg>

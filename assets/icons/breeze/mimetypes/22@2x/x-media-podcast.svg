@@ -1,12 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M2.5 1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5Z" fill="currentColor" fill-opacity=".05"/>
-  <path class="ColorScheme-Text" d="M2.5 16.5V1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5V18.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M4 11A1 1 0 0 1 6 11A1 1 0 0 1 4 11Z" fill="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M4.5 5.5A6 6 0 0 1 10.5 11.5M4.5 -.5A12 12 0 0 1 16.5 11.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M3.5 18.5V14.5H5.5Q6.5 14.5 6.5 15.5Q6.5 16.5 5.5 16.5H3.5M9.5 14.5H10.5Q11.5 14.5 11.5 15.5V17.5Q11.5 18.5 10.5 18.5H9.5Q8.5 18.5 8.5 17.5V15.5Q8.5 14.5 9.5 14.5ZM13.5 14.5V18.5H15Q16.5 18.5 16.5 17V16Q16.5 14.5 15 14.5Z" fill="none" stroke="currentColor"/>
- </g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="22" version="1.1" xmlns="http://www.w3.org/2000/svg" height="22" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+ <defs id="defs3871"/>
+ <metadata id="metadata3874"/>
+ <path inkscape:label="Capa 1" inkscape:groupmode="layer" style="fill:#8e44ad;fill-rule:evenodd" id="path6169" d="M 11 3 A 4 4 0 0 0 7.1308594 6 L 10 6 L 10 8 L 7 8 L 7 10 L 10 10 L 10 12 L 7.1328125 12 A 4 4 0 0 0 11 15 A 4 4 0 0 0 14.869141 12 L 12 12 L 12 10 L 15 10 L 15 8 L 12 8 L 12 6 L 14.867188 6 A 4 4 0 0 0 11 3 z M 5 12 A 6 5 0 0 0 10 16.929688 L 10 17 L 8 19 L 14 19 L 12 17 L 12 16.923828 A 6 5 0 0 0 17 12 L 16 12 A 5 4 0 0 1 11 16 A 5 4 0 0 1 6 12 L 5 12 z "/>
 </svg>

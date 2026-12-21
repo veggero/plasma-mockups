@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+ </defs>
+ <path d="M27.5 7.5L27.5 11.5L5.5 11.5L5.5 7.5L27.5 7.5Z" class="ColorScheme-Text" fill="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" paint-order="stroke fill markers" opacity="0.1"/>
+ <path d="M4.5 12.038L4.5 23.583C4.5 24.642 5.374 25.5 6.451 25.5L25.55 25.5C26.627 25.5 27.5 24.642 27.5 23.583L27.5 8.69C27.5 7.481 26.503 6.5 25.273 6.5L8.251 6.5L6.247 6.5C5.282 6.5 4.5 7.269 4.5 8.218L4.5 9.377C4.5 10.289 5.247 11.5 6.174 11.5L25.825 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M24.5 9.149L24.5 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M22.5 9.149L22.5 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.527"/>
+ <path d="M19.5 9.149L19.5 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.527"/>
+ <path d="M10.5 13.5L15.5 13.5L15.5 18.5L10.5 18.5L10.5 13.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M10.5 19.5L15.5 19.5L15.5 24.5L10.5 24.5L10.5 19.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M17.5 13.5L22.5 13.5L22.5 18.5L17.5 18.5L17.5 13.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+ <path d="M17.5 19.5L22.5 19.5L22.5 24.5L17.5 24.5L17.5 19.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-dashoffset=".5"/>
+</svg>

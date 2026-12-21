@@ -1,16 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M2.5 1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5Z" fill="currentColor" fill-opacity=".05"/>
-  <path class="ColorScheme-Text" d="M2.5 16.5V1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5V18.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M5.5 4.5L15.5 4.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M5.5 6.5L15.5 6.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
-  <path class="ColorScheme-Text" d="M5.5 8.5L11.5 8.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
-  <path class="ColorScheme-Text" d="M5.5 10.5L15.5 10.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
-  <path class="ColorScheme-Text" d="M5.5 12.5L15.5 12.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
-  <path class="ColorScheme-Text" d="M5.5 14.5L11.5 14.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
-  <path class="ColorScheme-Text" d="M5.5 16.5L15.5 16.5" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="22" version="1.1" xmlns="http://www.w3.org/2000/svg" height="22" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+ <defs id="defs3871"/>
+ <metadata id="metadata3874"/>
+ <g inkscape:label="Capa 1" inkscape:groupmode="layer" id="layer1" transform="matrix(1 0 0 1 -326 -534.3622)">
+  <g inkscape:label="Capa 1" id="layer1-23">
+   <path style="fill:#22a7f0;stroke-linecap:round;stroke-linejoin:round;stroke-width:2" id="rect4847" d="M 3 3 L 3 4 L 11 4 L 11 3 L 3 3 z M 3 7 L 3 8 L 19 8 L 19 7 L 3 7 z M 3 11 L 3 12 L 10 12 L 10 11 L 3 11 z M 11 11 L 11 19 L 19 19 L 19 11 L 11 11 z M 12 12 L 18 12 L 18 18 L 12 18 L 12 12 z M 3 14 L 3 15 L 10 15 L 10 14 L 3 14 z M 3 18 L 3 19 L 10 19 L 10 18 L 3 18 z " transform="matrix(1 0 0 1 326 534.3622)"/>
+  </g>
  </g>
 </svg>

@@ -1,13 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M2.5 1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5Z" fill="currentColor" fill-opacity=".05"/>
-  <path class="ColorScheme-Text" d="M2.5 16.5V1.5H16A2.5 2.5 0 0 1 18.5 4V19A1.5 1.5 0 0 1 17 20.5H2.5V18.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Highlight" d="M10.5 3.5L16.5 6.5L10.5 9.5L4.5 6.5Z" fill="currentColor" fill-opacity=".35"/>
-  <path class="ColorScheme-Text" d="M10.5 3.5L16.5 6.5L16.5 8.5L10.5 11.5L4.5 8.5L4.5 6.5Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M4.5 6.5L10.5 9.5L16.5 6.5M10.5 9.5L10.5 11.5" fill="none" stroke="currentColor" stroke-opacity=".6"/>
-  <path class="ColorScheme-Text" d="M3.5 14.5L5 18.5L6.5 14.5M8.5 16.5H10.5Q11.5 16.5 11.5 17.5Q11.5 18.5 10.5 18.5H8.5V14.5H10.3Q11.3 14.5 11.3 15.5Q11.3 16.5 10.3 16.5M13.5 14.5L16.5 18.5M16.5 14.5L13.5 18.5" fill="none" stroke="currentColor"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="22" version="1.1" xmlns="http://www.w3.org/2000/svg" height="22" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+ <defs id="defs3871"/>
+ <metadata id="metadata3874"/>
+ <g inkscape:label="Capa 1" inkscape:groupmode="layer" id="layer1" transform="matrix(1 0 0 1 -326 -534.3622)">
+  <g inkscape:label="Capa 1" id="layer1-23">
+   <path inkscape:connector-curvature="0" style="fill:#22a7f0;stroke-linecap:square;stroke-width:2" id="rect4153" d="m 329,537.3622 0,16 16,0 0,-16 -16,0 z m 1,1 14,0 0,2 -14,0 0,-2 z m 0,3 1,0 0,2 -1,0 0,-2 z m 2,0 1,0 0,2 -1,0 0,-2 z m 2,0 1,0 0,2 -1,0 0,-2 z m 2,0 1,0 0,2 -1,0 0,-2 z m 2,0 1,0 0,2 -1,0 0,-2 z m 2,0 1,0 0,2 -1,0 0,-2 z m 2,0 2,0 0,1 -2,0 0,-1 z m -12,3 14,0 0,2 -14,0 0,-2 z m 0,3 1,0 0,2 -1,0 0,-2 z m 2,0 1,0 0,2 -1,0 0,-2 z m 2,0 1,0 0,2 -1,0 0,-2 z m 2,0 1,0 0,2 -1,0 0,-2 z m 2,0 1,0 0,2 -1,0 0,-2 z m 2,0 1,0 0,2 -1,0 0,-2 z m 2,0 2,0 0,1 -2,0 0,-1 z m -12,3 12,0 2,0 0,2 -14,0 0,-2 z"/>
+  </g>
  </g>
 </svg>

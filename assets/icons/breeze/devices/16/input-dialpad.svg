@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M2.25 2A1.25 1.25 0 0 1 4.75 2A1.25 1.25 0 0 1 2.25 2Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M6.75 2A1.25 1.25 0 0 1 9.25 2A1.25 1.25 0 0 1 6.75 2Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M11.25 2A1.25 1.25 0 0 1 13.75 2A1.25 1.25 0 0 1 11.25 2Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M2.25 6A1.25 1.25 0 0 1 4.75 6A1.25 1.25 0 0 1 2.25 6Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M6.75 6A1.25 1.25 0 0 1 9.25 6A1.25 1.25 0 0 1 6.75 6Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M11.25 6A1.25 1.25 0 0 1 13.75 6A1.25 1.25 0 0 1 11.25 6Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M2.25 10A1.25 1.25 0 0 1 4.75 10A1.25 1.25 0 0 1 2.25 10Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M6.75 10A1.25 1.25 0 0 1 9.25 10A1.25 1.25 0 0 1 6.75 10Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M11.25 10A1.25 1.25 0 0 1 13.75 10A1.25 1.25 0 0 1 11.25 10Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M2.25 14A1.25 1.25 0 0 1 4.75 14A1.25 1.25 0 0 1 2.25 14Z" fill="currentColor" fill-opacity=".4"/>
-  <path class="ColorScheme-Text" d="M6.75 14A1.25 1.25 0 0 1 9.25 14A1.25 1.25 0 0 1 6.75 14Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M11.25 14A1.25 1.25 0 0 1 13.75 14A1.25 1.25 0 0 1 11.25 14Z" fill="currentColor" fill-opacity=".4"/>
- </g>
+<svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <style type="text/css" id="current-color-scheme">
+        .ColorScheme-Text {
+            color:#232629;
+        }
+    </style>
+    <g class="ColorScheme-Text" fill="currentColor" fill-rule="evenodd">
+        <path d="m3 1h2v2h-2z"/>
+        <path d="m7 1h2v2h-2z"/>
+        <path d="m11 1h2v2h-2z"/>
+        <path d="m3 5h2v2h-2z"/>
+        <path d="m7 5h2v2h-2z"/>
+        <path d="m11 5h2v2h-2z"/>
+        <path d="m3 9h2v2h-2z"/>
+        <path d="m7 9h2v2h-2z"/>
+        <path d="m11 9h2v2h-2z"/>
+        <path d="m7 13h2v2h-2z"/>
+    </g>
 </svg>

@@ -1,16 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
- </defs>
- <g class="ColorScheme-Text" fill="none" stroke="currentColor">
-  <rect x="5.5" y="5.5" width="6" height="6" rx="1" stroke="currentColor" class="ColorScheme-Text"/>
-  <rect x="19.5" y="5.5" width="6" height="6" rx="1" stroke="currentColor" class="ColorScheme-Text"/>
-  <rect x="5.5" y="19.5" width="6" height="6" rx="1" stroke="currentColor" class="ColorScheme-Text"/>
- </g>
- <g class="ColorScheme-Text" fill="currentColor">
-  <rect x="7" y="7" width="3" height="3" rx=".45" fill="currentColor" class="ColorScheme-Text"/>
-  <rect x="21" y="7" width="3" height="3" rx=".45" fill="currentColor" class="ColorScheme-Text"/>
-  <rect x="7" y="21" width="3" height="3" rx=".45" fill="currentColor" class="ColorScheme-Text"/>
-  <path d="M14 5h1v1h-1ZM16 5h1v1h-1ZM17 5h1v1h-1ZM14 6h1v1h-1ZM15 6h1v1h-1ZM16 6h1v1h-1ZM13 7h1v1h-1ZM14 7h1v1h-1ZM16 7h1v1h-1ZM17 7h1v1h-1ZM14 8h1v1h-1ZM16 8h1v1h-1ZM15 9h1v1h-1ZM17 9h1v1h-1ZM17 10h1v1h-1ZM13 11h1v1h-1ZM15 11h1v1h-1ZM17 11h1v1h-1ZM13 12h1v1h-1ZM14 12h1v1h-1ZM16 12h1v1h-1ZM17 12h1v1h-1ZM5 13h1v1h-1ZM6 13h1v1h-1ZM7 13h1v1h-1ZM9 13h1v1h-1ZM10 13h1v1h-1ZM11 13h1v1h-1ZM12 13h1v1h-1ZM13 13h1v1h-1ZM14 13h1v1h-1ZM15 13h1v1h-1ZM16 13h1v1h-1ZM18 13h1v1h-1ZM19 13h1v1h-1ZM23 13h1v1h-1ZM6 14h1v1h-1ZM10 14h1v1h-1ZM12 14h1v1h-1ZM15 14h1v1h-1ZM19 14h1v1h-1ZM23 14h1v1h-1ZM5 15h1v1h-1ZM9 15h1v1h-1ZM10 15h1v1h-1ZM11 15h1v1h-1ZM12 15h1v1h-1ZM14 15h1v1h-1ZM17 15h1v1h-1ZM21 15h1v1h-1ZM23 15h1v1h-1ZM5 16h1v1h-1ZM7 16h1v1h-1ZM9 16h1v1h-1ZM10 16h1v1h-1ZM13 16h1v1h-1ZM15 16h1v1h-1ZM19 16h1v1h-1ZM22 16h1v1h-1ZM8 17h1v1h-1ZM11 17h1v1h-1ZM12 17h1v1h-1ZM14 17h1v1h-1ZM15 17h1v1h-1ZM17 17h1v1h-1ZM19 17h1v1h-1ZM21 17h1v1h-1ZM22 17h1v1h-1ZM23 17h1v1h-1ZM24 17h1v1h-1ZM25 17h1v1h-1ZM13 18h1v1h-1ZM15 18h1v1h-1ZM16 18h1v1h-1ZM18 18h1v1h-1ZM20 18h1v1h-1ZM24 18h1v1h-1ZM13 19h1v1h-1ZM14 19h1v1h-1ZM15 19h1v1h-1ZM16 19h1v1h-1ZM18 19h1v1h-1ZM19 19h1v1h-1ZM20 19h1v1h-1ZM23 19h1v1h-1ZM24 19h1v1h-1ZM25 19h1v1h-1ZM13 20h1v1h-1ZM15 20h1v1h-1ZM16 20h1v1h-1ZM17 20h1v1h-1ZM18 20h1v1h-1ZM20 20h1v1h-1ZM21 20h1v1h-1ZM22 20h1v1h-1ZM23 20h1v1h-1ZM25 20h1v1h-1ZM13 21h1v1h-1ZM15 21h1v1h-1ZM16 21h1v1h-1ZM18 21h1v1h-1ZM19 21h1v1h-1ZM20 21h1v1h-1ZM25 21h1v1h-1ZM15 22h1v1h-1ZM19 22h1v1h-1ZM20 22h1v1h-1ZM22 22h1v1h-1ZM24 22h1v1h-1ZM13 23h1v1h-1ZM14 23h1v1h-1ZM17 23h1v1h-1ZM21 23h1v1h-1ZM22 23h1v1h-1ZM25 23h1v1h-1ZM13 24h1v1h-1ZM14 24h1v1h-1ZM19 24h1v1h-1ZM20 24h1v1h-1ZM24 24h1v1h-1ZM25 24h1v1h-1ZM13 25h1v1h-1ZM14 25h1v1h-1ZM15 25h1v1h-1ZM17 25h1v1h-1ZM19 25h1v1h-1ZM21 25h1v1h-1ZM23 25h1v1h-1ZM25 25h1v1h-1Z" fill="currentColor" class="ColorScheme-Text"/>
- </g>
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+    <style type="text/css" id="current-color-scheme">
+        .ColorScheme-Text{
+            color:#232629;
+        }
+    </style>
+    <path d="M16 7V6h1v1zm0 3V9h1v1zm-2 1V9h1v2zm12 12v1h-1v-1zm1-1v1h-1v-1zm-4 3v1h-2v-1zm-1 0v1h-1v-1zm0 2v1h-1v-1zm2-1v2h-1v-2zm4 2h-2v-1h2zm-2-2v2h-1v-2zm1-1v1h-3v-1zm1-2v2h-1v-2zm-9 1h1v1h-1zm1 1h1v1h-1zm-2 2v-1h3v1zm6-7h-1v-1h1zm0-1h-2v-1h2zm-3 0h-1v-1h1zm-3 1h1v2h-1zm0 2h1v1h-1zm10-6h-1v-2h1zm0-1h-1v-1h1zm-1-1h-3v-1h3zm-1 1h-1v-1h1zm1 2h-2v-1h2zm-2 4v-2h1v2zm2-2h-2v-1h2zm1 1h-1v-3h1zm0 2h-2v-1h2zm-8-4h-1v-2h1zm2-4h-1v-1h1zm-1 2h-2v-2h2zm1 2h-1v-1h1zm0-1v-2h1v2zm2-2h-2v-1h2zm1 1h-1v-1h1zm0 2h-2v-1h2zM9 13h1v2H9zm5 4h1v1h-1zm-1-1h1v1h-1zm0 11h3v1h-3zm5 0h1v1h-1zm-5-2h1v1h-1zm1 1h1v1h-1zm2-2v2h-1v-2zm0 2h1v1h-1zm1 0v-4h1v4zm-4-4h4v1h-4zm7 1h3v1h-3zm3 1v-4h1v4zm0-3h-3v-1h3zm-2-1v3h-1v-3zm-5-1v2h-1v-2zm-2 2h2v1h-2zm-4-4h2v1h-2zm3 1h2v1h-2zm5-1v-1h1v1zm-2 2v-2h1v2zm1 1v-4h1v4zM15 5V4h1v1zm0 4V8h1v1zm-8 8h1v1H7zm7-4h2v1h-2zm-3 0h2v1h-2zm1 1h2v1h-2zm-2 1h7v1h-7zm-2 0h2v2H8zm-1-2h1v1H7zm0 1v2H6v-2zm-2 2h2v1H5zm-1-1h1v1H4zm0 3h4v1H4zm0-5h2v1H4zm12-1v-1h1v1zm3 0h-6v1h6zm-6 0V8h1v4zm4-1v-1h1v1zm1 2V8h1v5zm-1-5V7h1v1zm1-1V6h1v1zm-1-1V5h1v1zm0-1V4h2v1zm-4 2V5h1v2zm1 1V4h1v4zM6 26v-4h4v4zm-2 2v-1h8v1zm8 0h-1v-8h1zm0-8v1H4v-1zm-8 0h1v8H4zm18-10V6h4v4zm-2 2v-1h8v1zm8 0h-1V4h1zm0-8v1h-8V4zm-8 0h1v8h-1zM6 10V6h4v4zm-2 2v-1h8v1zm8 0h-1V4h1zm0-8v1H4V4zM4 4h1v8H4z" class="ColorScheme-Text" fill="currentColor"/>
 </svg>
