@@ -282,3 +282,6 @@
 [data-style="tokamak"] .kme .page.off .k-textfield { background: var(--tk-subtle); border-color: var(--tk-well-border); box-shadow: none; }
 [data-style="tokamak"] .kme .page.off .k-button { background: var(--tk-subtle); box-shadow: inset 0 0 0 1px var(--tk-well-border); border-color: transparent; --icon-fg: var(--fg-disabled); }
 [data-style="tokamak"] .kme .page.off .k-check::before { background: var(--tk-subtle); box-shadow: inset 0 0 0 1px var(--tk-well-border); border-color: transparent; }
+
+/* Dolphin's context menu: Tokamak's wider popup padding pushed it past the window's right edge */
+[data-style="tokamak"] .dolphin .k-menu { left: 378px !important; }
