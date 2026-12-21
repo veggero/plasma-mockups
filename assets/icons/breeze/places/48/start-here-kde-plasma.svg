@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="48" version="1.1" width="48">
+<defs id="primary-definitions">
+<style id="current-color-scheme" type="text/css">
+      .ColorScheme-Accent { color:#3daee9; }
+      .ColorScheme-NeutralText { color:#f67400; }
+      .ColorScheme-PositiveText { color:#27ae60; }
+      .ColorScheme-Text { color:#232629; }
+    </style><linearGradient id="uUg">
+<stop offset="0"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="uUh">
+<stop offset="0" stop-color="#fff"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<g id="content" transform="translate(0,0)"><path class="ColorScheme-Text" d="M 30,6 25.5,10.5 33,18 25.5,25.5 30,30 42,18 Z" fill="currentColor"/><path class="ColorScheme-NeutralText" d="m 15,6 a 3,3 0 0 0 -3,3 3,3 0 0 0 3,3 3,3 0 0 0 3,-3 3,3 0 0 0 -3,-3 z" fill="currentColor"/><path class="ColorScheme-PositiveText" d="M 9.75,19.5 A 3.75,3.75 0 0 0 6,23.25 3.75,3.75 0 0 0 9.75,27 3.75,3.75 0 0 0 13.5,23.25 3.75,3.75 0 0 0 9.75,19.5 Z" fill="currentColor"/><path class="ColorScheme-Accent" d="M 19.5,33 A 4.5,4.5 0 0 0 15,37.5 4.5,4.5 0 0 0 19.5,42 4.5,4.5 0 0 0 24,37.5 4.5,4.5 0 0 0 19.5,33 Z" fill="currentColor"/><path d="M 15 6 A 3 3 0 0 0 12 9 A 3 3 0 0 0 15 12 A 3 3 0 0 0 18 9 A 3 3 0 0 0 15 6 z M 15 7 A 1 1 0 0 1 16 8 A 1 1 0 0 1 15 9 A 1 1 0 0 1 14 8 A 1 1 0 0 1 15 7 z M 9.75 19.5 A 3.75 3.75 0 0 0 6 23.25 A 3.75 3.75 0 0 0 9.75 27 A 3.75 3.75 0 0 0 13.5 23.25 A 3.75 3.75 0 0 0 9.75 19.5 z M 9.75 20.5 A 1.75 1.75 0 0 1 11.5 22.25 A 1.75 1.75 0 0 1 9.75 24 A 1.75 1.75 0 0 1 8 22.25 A 1.75 1.75 0 0 1 9.75 20.5 z M 19.5 33 A 4.5 4.5 0 0 0 15 37.5 A 4.5 4.5 0 0 0 19.5 42 A 4.5 4.5 0 0 0 24 37.5 A 4.5 4.5 0 0 0 19.5 33 z M 19.5 34 A 2.5 2.5 0 0 1 22 36.5 A 2.5 2.5 0 0 1 19.5 39 A 2.5 2.5 0 0 1 17 36.5 A 2.5 2.5 0 0 1 19.5 34 z " fill="#000000" opacity=".05"/><path d="M 15 6 A 3 3 0 0 0 12 9 A 3 3 0 0 0 15 12 A 3 3 0 0 0 18 9 A 3 3 0 0 0 15 6 z M 15 6.5 A 2 2 0 0 1 17 8.5 A 2 2 0 0 1 15 10.5 A 2 2 0 0 1 13 8.5 A 2 2 0 0 1 15 6.5 z M 9.75 19.5 A 3.75 3.75 0 0 0 6 23.25 A 3.75 3.75 0 0 0 9.75 27 A 3.75 3.75 0 0 0 13.5 23.25 A 3.75 3.75 0 0 0 9.75 19.5 z M 9.75 19.96 A 2.8 2.8 0 0 1 12.54 22.75 A 2.8 2.8 0 0 1 9.75 25.54 A 2.8 2.8 0 0 1 6.96 22.75 A 2.8 2.8 0 0 1 9.75 19.96 z M 19.5 33 A 4.5 4.5 0 0 0 15 37.5 A 4.5 4.5 0 0 0 19.5 42 A 4.5 4.5 0 0 0 24 37.5 A 4.5 4.5 0 0 0 19.5 33 z M 19.5 33.5 A 3.5 3.5 0 0 1 23 37 A 3.5 3.5 0 0 1 19.5 40.5 A 3.5 3.5 0 0 1 16 37 A 3.5 3.5 0 0 1 19.5 33.5 z " fill="#000000" opacity=".1"/><path d="M 15 6 A 3 3 0 0 0 12 9 A 3 3 0 0 0 15 12 A 3 3 0 0 0 18 9 A 3 3 0 0 0 15 6 z M 15 6.25 A 2.5 2.5 0 0 1 17.5 8.75 A 2.5 2.5 0 0 1 15 11.25 A 2.5 2.5 0 0 1 12.5 8.75 A 2.5 2.5 0 0 1 15 6.25 z M 9.75 19.5 A 3.75 3.75 0 0 0 6 23.25 A 3.75 3.75 0 0 0 9.75 27 A 3.75 3.75 0 0 0 13.5 23.25 A 3.75 3.75 0 0 0 9.75 19.5 z M 9.75 19.75 A 3.25 3.25 0 0 1 13 23 A 3.25 3.25 0 0 1 9.75 26.25 A 3.25 3.25 0 0 1 6.5 23 A 3.25 3.25 0 0 1 9.75 19.75 z M 19.5 33 A 4.5 4.5 0 0 0 15 37.5 A 4.5 4.5 0 0 0 19.5 42 A 4.5 4.5 0 0 0 24 37.5 A 4.5 4.5 0 0 0 19.5 33 z M 19.5 33.25 A 4 4 0 0 1 23.5 37.25 A 4 4 0 0 1 19.5 41.25 A 4 4 0 0 1 15.5 37.25 A 4 4 0 0 1 19.5 33.25 z " fill="#000000" opacity=".2"/></g>
+</svg>

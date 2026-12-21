@@ -1,7 +1,7 @@
 /* One stylesheet for every mockup. Order matters: generated tokens, then design overrides. */
-@import url(tokens/generated.css?v=1797869169);
-@import url(tokens/overrides.css?v=1797869169);
-@import url(base.css?v=1797869169);
-@import url(components.css?v=1797869169);
-@import url(plasma.css?v=1797869169);
-@import url(wallpapers.css?v=1797869169);
+@import url(tokens/generated.css?v=1797871933);
+@import url(tokens/overrides.css?v=1797871933);
+@import url(base.css?v=1797871933);
+@import url(components.css?v=1797871933);
+@import url(plasma.css?v=1797871933);
+@import url(wallpapers.css?v=1797871933);

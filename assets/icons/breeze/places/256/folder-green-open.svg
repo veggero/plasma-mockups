@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="256" version="1.1" width="256">
+<defs id="primary-definitions">
+<linearGradient id="u18a">
+<stop offset="0"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="u18b">
+<stop offset="0" stop-color="#fff"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient cx=".5" cy="0" id="u18d" r="1" xlink:href="#u18b"/><linearGradient id="u18e" xlink:href="#u18a" y1="1" y2=".5"/><path d="m 40,32 c -6.65,0 -11,5.43 -12,12 v 52 h -8 c -6.65,0 -12.5,5.37 -12,12 l 8,72 v 32 c 0,6.65 5.35,12 12,12 h 200 c 6.65,0 11.53,-5.37 12,-12 v -32 l 8,-80 c .66,-6.6 -5.35,-12 -12,-12 h -8 V 52 c 0,-6.65 -5.35,-12 -12,-12 H 112 C 96,40 96,32 84,32 Z" id="u18f"/><path d="m 40,32 c -6.65,0 -12,5.35 -12,12 v 52 h 52 c 16,0 16,-7.9 28,-8 H 228 V 52 c 0,-6.65 -5.35,-12 -12,-12 H 112 C 96,40 96,32 84,32 Z" id="u18g"/></defs>
+<g id="content" transform="translate(0,0)"><use fill="#3bb566" href="#u18f"/><use fill="#000000" href="#u18f" opacity=".1"/><use href="#u18g" opacity=".4"/><use fill="url(#u18e)" href="#u18g" opacity=".2"/><path d="M 108,88 C 96,88 96,96 80,96 H 20 c -6.65,0 -12.5,5.37 -12,12 l 8,72 v 32 c 0,6.65 5.35,12 12,12 h 200 c 6.65,0 11.53,-5.37 12,-12 v -32 l 8,-80 c .66,-6.6 -5.35,-12 -12,-12 z" fill="url(#u18d)" opacity=".2"/><path d="m 16,211 v 1 c 0,6.65 5.35,12 12,12 h 200 c 6.65,0 12,-5.35 12,-12 v -1 c 0,6.65 -5.35,12 -12,12 H 28 c -6.65,0 -12,-5.35 -12,-12 z" fill="#000000" opacity=".1"/><path d="m 16,211.5 v 0.5 c 0,6.65 5.35,12 12,12 h 200 c 6.65,0 12,-5.35 12,-12 v -0.5 c 0,6.65 -5.35,12 -12,12 H 28 c -6.65,0 -12,-5.35 -12,-12 z" fill="#000000" opacity=".2"/><path d="M 108,88 C 96,88 96,96 80,96 H 20 c -6.65,0 -12,5.35 -12,12 v 1 c 0,-6.65 5.35,-12 12,-12 h 60 c 16,0 16,-8 28,-8 h 128 c 6.65,0 12,5.35 12,12 v -1 c 0,-6.65 -5.35,-12 -12,-12 z" fill="#fff" opacity=".1"/><path d="M 108,88 C 96,88 96,96 80,96 H 20 c -6.65,0 -12,5.35 -12,12 v 0.5 c 0,-6.65 5.35,-12 12,-12 h 60 c 16,0 16,-8 28,-8 h 128 c 6.65,0 12,5.35 12,12 V 100 c 0,-6.65 -5.35,-12 -12,-12 z" fill="#fff" opacity=".2"/><path d="M 108,87 C 96,87 96,95 80,95 H 28 v 1 h 52 c 16,0 16,-8 28,-8 h 120 v -1 z" opacity=".1"/><path d="m 108,87.5 c -12,0 -12,8 -28,8 H 28 V 96 h 52 c 16,0 16,-8 28,-8 h 120 v -0.5 z" opacity=".2"/></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="96" version="1.1" width="96">
+<defs id="primary-definitions">
+<linearGradient id="u12o">
+<stop offset="0"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="u12p">
+<stop offset="0" stop-color="#fff"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient cx=".5" cy="0" id="u12r" r="1" xlink:href="#u12p"/><linearGradient id="u12s" xlink:href="#u12o" y1="1" y2=".5"/><path d="m 14,12 c -2.2,0 -4,1.8 -4,4 v 4 17 H 7 C 4.8,37 2.83,38.8 3,41 L 6,67.5 V 80 c 0,2.2 1.8,4 4,4 h 76 c 2.2,0 3.85,-1.8 4,-4 V 67.5 L 93,37 c .2,-2.2 -1.8,-4 -4,-4 H 86 V 20 c 0,-2.2 -1.8,-4 -4,-4 H 42 c -6,0 -6,-4 -12,-4 z" id="u12t"/><path d="m 14,12 c -2.2,0 -4,1.8 -4,4 v 4 17 h 20 c 6,0 6,-3.86 12,-4 H 86 V 20 c 0,-2.2 -1.8,-4 -4,-4 H 42 c -6,0 -6,-4 -12,-4 z" id="u12u"/></defs>
+<g id="content" transform="translate(0,0)"><use fill="#3e3e3e" href="#u12t"/><use fill="#000000" href="#u12t" opacity=".1"/><use href="#u12u" opacity=".4"/><use fill="url(#u12s)" href="#u12u" opacity=".2"/><path d="m 42,33 c -6,0 -6,4 -12,4 H 7 C 4.8,37 2.83,38.8 3,41 L 6,67.5 V 80 c 0,2.2 1.8,4 4,4 h 76 c 2.2,0 3.85,-1.8 4,-4 V 67.5 L 93,37 c .2,-2.2 -1.8,-4 -4,-4 z" fill="url(#u12r)" opacity=".2"/><path d="m 6,79 v 1 c 0,2.2 1.8,4 4,4 h 76 c 2.2,0 4,-1.8 4,-4 v -1 c 0,2.2 -1.8,4 -4,4 H 10 C 7.8,83 6,81.2 6,79 Z" fill="#000000" opacity=".1"/><path d="M 6,79.5 V 80 c 0,2.2 1.8,4 4,4 h 76 c 2.2,0 4,-1.8 4,-4 v -0.5 c 0,2.2 -1.8,4 -4,4 H 10 c -2.2,0 -4,-1.8 -4,-4 z" fill="#000000" opacity=".2"/><path d="m 42,33 c -6,0 -6,4 -12,4 H 7 c -2.2,0 -4,1.8 -4,4 v 1 c 0,-2.2 1.8,-4 4,-4 h 23 c 6,0 6,-4 12,-4 h 47 c 2.2,0 4,1.8 4,4 v -1 c 0,-2.2 -1.8,-4 -4,-4 z" fill="#fff" opacity=".1"/><path d="m 42,33 c -6,0 -6,4 -12,4 H 7 c -2.2,0 -4,1.8 -4,4 v 0.5 c 0,-2.2 1.8,-4 4,-4 h 23 c 6,0 6,-4 12,-4 h 47 c 2.2,0 4,1.8 4,4 V 37 c 0,-2.2 -1.8,-4 -4,-4 z" fill="#fff" opacity=".2"/><path d="m 42,32 c -6,0 -6,4 -12,4 H 10 v 1 h 20 c 6,0 6,-4 12,-4 h 44 v -1 z" opacity=".1"/><path d="m 42,32.5 c -6,0 -6,4 -12,4 H 10 V 37 h 20 c 6,0 6,-4 12,-4 h 44 v -0.5 z" opacity=".2"/></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" height="128" version="1.1" width="128">
+<defs id="primary-definitions">
+<style id="current-color-scheme" type="text/css">
+      .ColorScheme-Accent { color:#3daee9; }
+    </style><linearGradient id="uuC">
+<stop offset="0"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="uuD">
+<stop offset="0" stop-color="#fff"/>
+<stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient cx=".5" cy="0" id="uuF" r="1" xlink:href="#uuD"/><linearGradient id="uuG" xlink:href="#uuC" y1="1" y2=".5"/><path d="m 20,16 c -3.3,0 -6,2.7 -6,6 v 14 c -3.3,0 -6,2.7 -6,6 v 64 c 0,3.3 2.7,6 6,6 h 100 c 3.3,0 6,-2.7 6,-6 V 52 42 38 c 0,-3.3 -2.7,-6 -6,-6 v -6 c 0,-3.3 -2.7,-6 -6,-6 H 56 c -8,0 -8,-4 -14,-4 z" id="uuH"/><path d="m 20,16 c -3.3,0 -6,2.7 -6,6 v 14 h 26 c 8,0 8,-4 14,-4 h 60 v -6 c 0,-3.3 -2.7,-6 -6,-6 H 56 c -8,0 -8,-4 -14,-4 z" id="uuI"/></defs>
+<g id="content" transform="translate(0,0)"><use class="ColorScheme-Accent" fill="currentColor" href="#uuH"/><use fill="#000000" href="#uuH" opacity=".1"/><g id="decal" transform="translate(32,42)"><path d="M 32 8 A 12 12 0 0 0 20 20 A 12 12 0 0 0 32 32 A 12 12 0 0 0 44 20 A 12 12 0 0 0 32 8 z M 32 34 C 20.92 34 12 42.92 12 54 C 12 55.1 12.9 56 14 56 L 50 56 C 51.1 56 52 55.1 52 54 C 52 42.92 43.08 34 32 34 z " fill="#31363b" opacity=".6"/><path d="M 32 8 A 12 12 0 0 0 20 20 A 12 12 0 0 0 32 32 A 12 12 0 0 0 44 20 A 12 12 0 0 0 32 8 z M 32 8.5 C 38.36 8.5 43.5 13.64 43.5 20 C 43.5 26.36 38.36 31.5 32 31.5 C 25.64 31.5 20.5 26.36 20.5 20 C 20.5 13.64 25.64 8.5 32 8.5 z M 32 34 C 20.92 34 12 42.92 12 54 C 12 55.1 12.9 56 14 56 L 50 56 C 51.1 56 52 55.1 52 54 C 52 42.92 43.08 34 32 34 z M 32 34.5 C 42.8 34.5 51.5 43.2 51.5 54 C 51.5 54.84 50.84 55.5 50 55.5 L 14 55.5 C 13.16 55.5 12.5 54.84 12.5 54 C 12.5 43.2 21.2 34.5 32 34.5 z " fill="#31363b" opacity=".6"/></g><use href="#uuI" opacity=".4"/><use fill="url(#uuG)" href="#uuI" opacity=".2"/><path d="m 54,32 c -6,0 -6,4 -14,4 H 14 c -3.3,0 -6,2.7 -6,6 v 64 c 0,3.3 2.7,6 6,6 h 100 c 3.3,0 6,-2.7 6,-6 V 52 42 38 c 0,-3.3 -2.7,-6 -6,-6 z" fill="url(#uuF)" opacity=".2"/><path d="m 8,105 v 1 c 0,3.3 2.7,6 6,6 h 100 c 3.3,0 6,-2.7 6,-6 v -1 c 0,3.3 -2.7,6 -6,6 H 14 c -3.3,0 -6,-2.7 -6,-6 z" fill="#000000" opacity=".1"/><path d="m 8,105.5 v 0.5 c 0,3.3 2.7,6 6,6 h 100 c 3.3,0 6,-2.7 6,-6 v -0.5 c 0,3.3 -2.7,6 -6,6 H 14 c -3.3,0 -6,-2.7 -6,-6 z" fill="#000000" opacity=".2"/><path d="m 54,32 c -6,0 -6,4 -14,4 H 14 c -3.3,0 -6,2.7 -6,6 v 1 c 0,-3.3 2.7,-6 6,-6 h 26 c 8,0 8,-4 14,-4 h 60 c 3.3,0 6,2.7 6,6 v -1 c 0,-3.3 -2.7,-6 -6,-6 z" fill="#fff" opacity=".1"/><path d="m 54,32 c -6,0 -6,4 -14,4 H 14 c -3.3,0 -6,2.7 -6,6 v 0.5 c 0,-3.3 2.7,-6 6,-6 h 26 c 8,0 8,-4 14,-4 h 60 c 3.3,0 6,2.7 6,6 V 38 c 0,-3.3 -2.7,-6 -6,-6 z" fill="#fff" opacity=".2"/><path d="m 54,31 c -6,0 -6,4 -14,4 H 14 v 1 h 26 c 8,0 8,-4 14,-4 h 60 v -1 z" opacity=".1"/><path d="m 54,31.5 c -6,0 -6,4 -14,4 H 14 V 36 h 26 c 8,0 8,-4 14,-4 h 60 v -0.5 z" opacity=".2"/></g>
+</svg>
