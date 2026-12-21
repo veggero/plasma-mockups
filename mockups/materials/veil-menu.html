@@ -3,23 +3,23 @@
 <title>Materials: a context menu without and with the veil</title>
 <meta name="mockup-size" content="760x816">
 <meta name="mockup-schemes" content="light dark">
-<link rel="stylesheet" href="../../kit/kit.css?v=1797884260">
-<link rel="stylesheet" href="../apps/dolphin/app.css?v=1797884260">
-<link rel="stylesheet" href="figures.css?v=1797884260">
+<link rel="stylesheet" href="../../kit/kit.css?v=1797884858">
+<link rel="stylesheet" href="../apps/dolphin/app.css?v=1797884858">
+<link rel="stylesheet" href="figures.css?v=1797884858">
 <style>
   /* the same screen twice: on top without the veil, below with it */
   .k-stage { position: absolute; left: 0; width: 760px; height: 400px; }
   #without { top: 0; } #with { top: 416px; }
 </style>
 <script type="module">
-import { dolphin, menu, settled, done } from "./figures.js?v=1797884260";
+import { dolphin, menu, settled, done } from "./figures.js?v=1797884858";
 for (const s of document.querySelectorAll(".k-stage")) s.innerHTML = dolphin({ x: 28, y: 24, w: 704, h: 352 }) + menu(526, 172);
 await settled();
 document.querySelectorAll("#without .tk-veil").forEach(v => v.remove());
 await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
 done();
 </script>
-<script type="module" src="../../kit/plasma.js?v=1797884260"></script>
+<script type="module" src="../../kit/plasma.js?v=1797884858"></script>
 </head><body>
 <div class="k-stage" id="without"></div>
 <div class="k-stage" id="with"></div>

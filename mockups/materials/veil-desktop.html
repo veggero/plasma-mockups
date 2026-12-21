@@ -1,20 +1,26 @@
 <!doctype html>
 <html data-wall="milkyway"><head><meta charset="utf-8">
-<title>Materials: the desktop menu on Milky Way, for the veil</title>
+<title>Materials: the desktop menu among desktop icons, for the veil</title>
 <meta name="mockup-size" content="1280x800">
 <meta name="mockup-schemes" content="light dark">
-<link rel="stylesheet" href="../../kit/kit.css?v=1797884260">
-<script type="module" src="../../kit/plasma.js?v=1797884260"></script>
+<link rel="stylesheet" href="../../kit/kit.css?v=1797884858">
+<script type="module" src="../../kit/plasma.js?v=1797884858"></script>
 <style>
   .ctx { --bg: color-mix(in srgb, var(--window-background-normal), var(--view-background-normal) 33%); padding: 2px 0 4px; }
   .ctx .k-menuitem { height: 29px; padding-left: 13px; gap: 4px; }
   .ctx .k-menuitem .shortcut { margin-right: 14px; color: color-mix(in srgb, currentColor 69%, transparent); }
   .ctx .k-menu-separator { margin: 3px 6px 1px 8px; }
+  /* desktop icons (Folder View): a 48px icon over a white label with a shadow */
+  .dicons { position: absolute; left: 8px; top: 8px; display: grid; grid-template-columns: repeat(4, 84px); grid-auto-rows: 78px; }
+  .dicons > span { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 4px; font-size: 13px; line-height: 16px;
+    color: #fff; text-shadow: 0 1px 2px rgb(0 0 0 / .9), 0 0 4px rgb(0 0 0 / .5); text-align: center; }
 </style>
 </head><body>
-<!-- a scene of the veil bento: the desktop's context menu (as plasma/desktop-context-menu.html) -->
+<!-- a scene of the veil bento: the desktop's context menu (as plasma/desktop-context-menu.html), opened under the
+     desktop icons, whose labels show the veil's blur -->
 <p-screen>
-  <div class="k-menu ctx" style="left:602px;top:301px;width:320px">
+  <div class="dicons"><span><k-icon name="user-home" size="48"></k-icon>Home</span><span><k-icon name="user-trash" size="48"></k-icon>Trash</span><span><k-icon name="folder-documents" size="48"></k-icon>Documents</span><span><k-icon name="folder-download" size="48"></k-icon>Downloads</span><span><k-icon name="application-pdf" size="48"></k-icon>report.pdf</span><span><k-icon name="text-plain" size="48"></k-icon>notes.txt</span><span><k-icon name="image-jpeg" size="48"></k-icon>beach.jpg</span><span><k-icon name="folder-pictures" size="48"></k-icon>Pictures</span></div>
+  <div class="k-menu ctx" style="left:22px;top:176px;width:320px">
     <div class="k-menuitem"><k-icon name="document-new" size="16"></k-icon>Create New<span class="submenu-arrow"></span></div>
     <div class="k-menuitem"><k-icon name="edit-paste" size="16"></k-icon><span class="ellipsis">Paste Clipboard Contents…</span><span class="shortcut">Ctrl+V</span></div>
     <div class="k-menuitem disabled"><k-icon name="edit-undo" size="16"></k-icon>Undo<span class="shortcut">Ctrl+Z</span></div>

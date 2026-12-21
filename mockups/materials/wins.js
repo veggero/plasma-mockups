@@ -1,5 +1,5 @@
 // The windows of the materials bentos (win.html): small, whole windows drawn from kit pieces.
-import { dolphin, settled, done } from "./figures.js?v=1797884260";
+import { dolphin, settled, done } from "./figures.js?v=1797884858";
 
 const M = 28;
 const ico = (n, s = 22) => `<k-icon name="${n}" size="${s}"></k-icon>`;

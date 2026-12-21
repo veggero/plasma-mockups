@@ -371,7 +371,9 @@
 
 /* ===== OSD: a frost pill ======================================================================================= */
 [data-style="tokamak"] .osd { border-radius: 99px; height: 44px; padding: 0 7px 0 13px; width: 292px; left: calc(50% - 146px); }
-[data-style="tokamak"] .osd .p-progress { height: 6px; }
+/* the OSD's track is a slider's track (as in the Volume popup): D at rest with its outline, set up to the value */
+[data-style="tokamak"] .osd .p-progress { height: 6px; background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border); }
+[data-style="tokamak"] .osd .p-progress .fill { box-shadow: var(--tk-accent-set); }
 [data-style="tokamak"] .osd .value { font-variant-numeric: tabular-nums; font-weight: 600; }
 
 /* ===== KRunner: a frost sheet hanging from the top edge, results in rows like Kickoff's ======================== */
