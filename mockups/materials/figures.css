@@ -1,0 +1,8 @@
+/* shared by the figures of materials.html */
+html, body { margin: 0; overflow: hidden; }
+body { background: var(--tk-a); font: round(var(--font-size), 1px) / var(--line-height) var(--font-family); color: var(--window-foreground-normal); }
+:root { --page-wall: url(../../assets/wallpapers/next-light.jpg); }
+:root[data-scheme="dark"] { --page-wall: url(../../assets/wallpapers/next-dark.jpg); }
+.k-stage { background: var(--page-wall) center / cover no-repeat; }
+.ctx .k-menuitem { height: 29px; padding-left: 13px; gap: 4px; }
+.ctx .k-menu-separator { margin: 3px 6px 1px 8px; }

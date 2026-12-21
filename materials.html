@@ -16,9 +16,8 @@
     set(); new MutationObserver(set).observe(h, { attributes: true, attributeFilter: ["data-wall", "data-scheme"] });
   })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1797874826">
-<link rel="stylesheet" href="mockups/apps/dolphin/app.css?v=1797874826">
-<script type="module" src="kit/plasma.js?v=1797874826"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1797875926">
+<script type="module" src="kit/plasma.js?v=1797875926"></script>
 <style>
   html, body { margin: 0; }
   html { background: var(--tk-a); }
@@ -66,46 +65,24 @@
   figure { margin: 24px 0 30px; }
   figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--muted); }
   .shot { position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); isolation: isolate; }
-  .fit { position: relative; overflow: hidden; }
-  .fit > .s { position: absolute; left: 0; top: 0; }
   /* what's inside a figure is Plasma: its fonts and sizes, not the document's */
   .scene { font: round(var(--font-size), 1px) / var(--line-height) var(--font-family); color: var(--window-foreground-normal); text-rendering: geometricPrecision; }
   .doc :is(.k-stage, .p-screen) { background: var(--page-wall) center / cover no-repeat; }
   .tag { font-size: 13.5px; color: var(--muted); margin: 0 0 6px; }
-  .tag + .shot + .tag { margin-top: 14px; }
-  .crop iframe { position: absolute; border: 0; background: transparent; }
-  .crop { margin-inline: auto; }
-  /* plasmashell's and Dolphin's QMenu (as mockups/plasma/desktop-context-menu.html) */
-  .ctx .k-menuitem { height: 29px; padding-left: 13px; gap: 4px; }
-  .ctx .k-menu-separator { margin: 3px 6px 1px 8px; }
+  .tag + .cut + .tag { margin-top: 14px; }
 
-  /* ---- the layers, taken apart: real pieces of one Dolphin window on flat 2D projections (backdrops don't work
-     in a 3D scene). The kit lays everything out flat first; the projection is applied once it has settled. -------- */
-  .stack { pointer-events: none; }
-  .stack .pl { position: absolute; left: 84px; width: 760px; height: 480px; border-radius: 16px; transform-origin: 0 0; }
-  .stack.ready .pl { transform: matrix(.64, .08, -.16, .32, 0, 0); }
-  .stack .pl-c { width: 760px; height: 480px; background: rgb(var(--tk-ink) / .03); box-shadow: inset 0 0 0 2px rgb(var(--tk-ink) / .16);
-    mask: linear-gradient(#000 0 0), linear-gradient(#000 0 0) 80px 60px / 600px 360px no-repeat; mask-composite: exclude; }
-  .stack .ghost { position: absolute; left: 80px; top: 60px; width: 600px; height: 360px; border-radius: 12px; box-shadow: inset 0 0 0 2px rgb(var(--tk-ink) / .2); background: rgb(var(--tk-ink) / .02); }
-  .stack .pl-w { background: var(--page-wall) center / cover; box-shadow: 0 30px 60px rgb(0 0 0 / .2); }
-  /* A: the window's body only */
-  .stack .pl-a .k-window { background: transparent; backdrop-filter: none; box-shadow: 0 0 0 1px rgb(var(--tk-ink) / .1), 0 24px 50px rgb(0 0 0 / .16); }
-  .stack .pl-a :is(.k-titlebar, .k-toolbar), .stack .pl-a .k-window::after { visibility: hidden; }
-  /* B: the frame where it shows (header), and the menu */
-  .stack .pl-b .k-window { mask: linear-gradient(#000 var(--tk-head), transparent var(--tk-head)); box-shadow: none; }
-  .stack .pl-b :is(.tk-layer, .body) { visibility: hidden; }
-  /* C: the veil, drawn as a tint so it shows (each of its layers is a little wider than the last) */
-  .stack .pl-c > :not(.tk-veil) { visibility: hidden; }
-  .stack .pl-c .tk-veil { backdrop-filter: none !important; background: hsl(var(--tk-hue) 80% 55% / .1); }
-  /* D: the glaze on the item under the pointer */
-  .stack .pl-d .k-menu { background: none; backdrop-filter: none; box-shadow: none; }
-  .stack .pl-d .k-menu > :not(.hover), .stack .pl-d .k-menuitem.hover > * { visibility: hidden; }
-  .stack .pl-d .k-menuitem.hover { color: transparent; box-shadow: inset 0 0 0 2px hsl(var(--tk-hue) 85% 58% / .9), 0 0 22px hsl(var(--tk-hue) 85% 58% / .55); background: hsl(var(--tk-hue) 85% 60% / .25); }
-  .stack .cursor { position: absolute; z-index: 6; width: 18px; height: 26px; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .3)); }
-  .stack .drop { position: absolute; z-index: 6; height: 72px; border-left: 1.5px dashed hsl(var(--tk-hue) 85% 58% / .75); }
-  .stack .tick { position: absolute; left: 584px; width: 22px; height: 1px; background: rgb(var(--tk-ink) / .3); }
-  .stack .lbl { position: absolute; left: 614px; font: 16.5px/22px "Noto Sans", sans-serif; color: var(--tk-a-fg); white-space: nowrap; }
-  .stack .lbl b { font-weight: 600; } .stack .lbl span { display: block; color: var(--muted); font-size: 14px; line-height: 19px; }
+  /* a region of a render in renders-tokamak/ (--x --y --w --h of a --W wide page), at most at its real size;
+     the light or the dark render, as this page */
+  .cut { position: relative; display: block; overflow: hidden; border-radius: 10px; aspect-ratio: var(--w) / var(--h); max-width: calc(var(--w) * 1px); }
+  .cut::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--line); pointer-events: none; }
+  .cut img { position: absolute; max-width: none; height: auto; width: calc(var(--W) / var(--w) * 100%); left: calc(var(--x) / var(--w) * -100%); top: calc(var(--y) / var(--h) * -100%); }
+  .cut .d, [data-scheme="dark"] .cut .l { display: none; }
+  [data-scheme="dark"] .cut .d { display: block; }
+  /* close-ups from the mockups */
+  .ex { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; margin: 16px 0 30px; }
+  .ex figure { margin: 0; }
+  .ex figcaption { margin-top: 8px; }
+  @media (max-width: 600px) { .ex { grid-template-columns: minmax(0, 1fr); gap: 22px; } }
 
   /* A: the same window on three wallpapers */
   .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
@@ -167,7 +144,7 @@
     </table>
 
     <figure>
-      <div class="fit" data-w="790" data-h="530"><div class="s scene stack" id="stack" style="width: 790px; height: 530px"></div></div>
+      <div class="cut" style="--x: 0; --y: 0; --w: 790; --h: 530; --W: 790"><img class="l" src="renders-tokamak/materials/layers.png" alt="Dolphin with a context menu, its layers taken apart" loading="lazy"><img class="d" src="renders-tokamak/materials/layers-dark.png" alt="Dolphin with a context menu, its layers taken apart" loading="lazy"></div>
       <figcaption>Dolphin with a context menu open, taken apart. The veil lies between the wallpaper and the window; the glaze is on top.</figcaption>
     </figure>
 
@@ -177,9 +154,9 @@
     <p>It is tinted 10% toward the hue of the wallpaper. Windows look like they belong to their desktop without letting the desktop through.</p>
     <figure>
       <div class="three">
-        <div><div class="shot fit crop" data-w="250" data-h="330" data-page="mockups/apps/systemsettings/home.html" data-wall="next" data-x="14" data-y="14"></div><div class="name">Next</div></div>
-        <div><div class="shot fit crop" data-w="250" data-h="330" data-page="mockups/apps/systemsettings/home.html" data-wall="scarlettree" data-x="14" data-y="14"></div><div class="name">Scarlet Tree</div></div>
-        <div><div class="shot fit crop" data-w="250" data-h="330" data-page="mockups/apps/systemsettings/home.html" data-wall="path" data-x="14" data-y="14"></div><div class="name">Path</div></div>
+        <div><div class="cut" style="--x: 0; --y: 0; --w: 250; --h: 330; --W: 774"><img class="l" src="renders-tokamak/materials/pastel-walls.png" alt="System Settings on Next" loading="lazy"><img class="d" src="renders-tokamak/materials/pastel-walls-dark.png" alt="System Settings on Next" loading="lazy"></div><div class="name">Next</div></div>
+        <div><div class="cut" style="--x: 262; --y: 0; --w: 250; --h: 330; --W: 774"><img class="l" src="renders-tokamak/materials/pastel-walls.png" alt="System Settings on Scarlet Tree" loading="lazy"><img class="d" src="renders-tokamak/materials/pastel-walls-dark.png" alt="System Settings on Scarlet Tree" loading="lazy"></div><div class="name">Scarlet Tree</div></div>
+        <div><div class="cut" style="--x: 524; --y: 0; --w: 250; --h: 330; --W: 774"><img class="l" src="renders-tokamak/materials/pastel-walls.png" alt="System Settings on Path" loading="lazy"><img class="d" src="renders-tokamak/materials/pastel-walls-dark.png" alt="System Settings on Path" loading="lazy"></div><div class="name">Path</div></div>
       </div>
       <figcaption>System Settings on three wallpapers. The pastel takes a little of each wallpaper's hue, and the accent follows it.</figcaption>
     </figure>
@@ -187,9 +164,21 @@
     <h3>Wells</h3>
     <p>Fields, slider tracks and grouped cards are wells: one step deeper than the pastel, with a hairline and a soft inner shadow.</p>
     <figure>
-      <div class="shot fit crop" data-w="592" data-h="254" data-page="mockups/apps/systemsettings/home.html" data-x="326" data-y="336"></div>
+      <a class="cut" href="mockups/apps/systemsettings/home.html?style=tokamak" style="--x: 326; --y: 336; --w: 592; --h: 254; --W: 994"><img class="l" src="renders-tokamak/apps/systemsettings/home.png" alt="The Behavior card in System Settings" loading="lazy"><img class="d" src="renders-tokamak/apps/systemsettings/home-dark.png" alt="The Behavior card in System Settings" loading="lazy"></a>
       <figcaption>The Behavior card in System Settings is a well, and so is the slider's track inside it.</figcaption>
     </figure>
+
+    <h3>In Plasma</h3>
+    <div class="ex">
+      <figure><a class="cut" href="mockups/apps/dolphin/icons.html?style=tokamak" style="--x: 0; --y: 60; --w: 352; --h: 264; --W: 824"><img class="l" src="renders-tokamak/apps/dolphin/icons.png" alt="Dolphin" loading="lazy"><img class="d" src="renders-tokamak/apps/dolphin/icons-dark.png" alt="Dolphin" loading="lazy"></a>
+        <figcaption><a href="mockups/apps/dolphin/icons.html?style=tokamak">Dolphin</a>: the places panel and the view.</figcaption></figure>
+      <figure><a class="cut" href="mockups/apps/kate/editor.html?style=tokamak" style="--x: 60; --y: 150; --w: 352; --h: 264; --W: 1164"><img class="l" src="renders-tokamak/apps/kate/editor.png" alt="Kate" loading="lazy"><img class="d" src="renders-tokamak/apps/kate/editor-dark.png" alt="Kate" loading="lazy"></a>
+        <figcaption><a href="mockups/apps/kate/editor.html?style=tokamak">Kate</a>: the editor.</figcaption></figure>
+      <figure><a class="cut" href="mockups/apps/okular/contents.html?style=tokamak" style="--x: 20; --y: 150; --w: 352; --h: 264; --W: 1164"><img class="l" src="renders-tokamak/apps/okular/contents.png" alt="Okular" loading="lazy"><img class="d" src="renders-tokamak/apps/okular/contents-dark.png" alt="Okular" loading="lazy"></a>
+        <figcaption><a href="mockups/apps/okular/contents.html?style=tokamak">Okular</a>: the contents side bar.</figcaption></figure>
+      <figure><a class="cut" href="mockups/apps/elisa/albums.html?style=tokamak" style="--x: 30; --y: 260; --w: 352; --h: 264; --W: 1164"><img class="l" src="renders-tokamak/apps/elisa/albums.png" alt="Elisa" loading="lazy"><img class="d" src="renders-tokamak/apps/elisa/albums-dark.png" alt="Elisa" loading="lazy"></a>
+        <figcaption><a href="mockups/apps/elisa/albums.html?style=tokamak">Elisa</a>: the side bar and the albums.</figcaption></figure>
+    </div>
 
     <h3>Where it's used</h3>
     <ul class="plain">
@@ -201,13 +190,8 @@
     <h2 id="b"><span class="l">B</span>Vibrant frost</h2>
     <p>Vibrant frost is glass. It frames content (title bars, tool bars, status bars and the panel) and it carries everything that comes and goes: popups, menus, tooltips, dialogs, notifications and OSDs.</p>
     <figure>
-      <div class="shot fit" data-w="760" data-h="330">
-        <p-screen class="s scene" style="--screen-w: 760px; --screen-h: 330px">
-          <p-notification app="Firefox" summary="Download complete" body="report.pdf has been saved to Downloads" image="firefox" timeout="31" style="right: 24px"></p-notification>
-          <p-panel floating clock="3:28 PM|12/11/26"></p-panel>
-        </p-screen>
-      </div>
-      <figcaption>A notification and the panel. The wallpaper's colours come through the frost; its shapes don't.</figcaption>
+      <a class="cut" href="mockups/plasma/notification.html?style=tokamak" style="--x: 560; --y: 470; --w: 720; --h: 330; --W: 1280"><img class="l" src="renders-tokamak/plasma/notification.png" alt="A notification over the panel" loading="lazy"><img class="d" src="renders-tokamak/plasma/notification-dark.png" alt="A notification over the panel" loading="lazy"></a>
+      <figcaption>A <a href="mockups/plasma/notification.html?style=tokamak">notification</a> and the panel. The wallpaper's colours come through the frost; its shapes don't.</figcaption>
     </figure>
 
     <h3>How it's made</h3>
@@ -217,6 +201,18 @@
       <div class="chain-cap"><span>Wallpaper<small>behind</small></span><span>Blur<small>27px</small></span><span>Saturate<small>215%</small></span><span>Contrast<small>128%</small></span><span>Brightness<small>96%</small></span><span>Tint<small>88%</small></span></div>
       <figcaption>The recipe, step by step, on the same piece of the wallpaper. Each step is applied on top of the ones before it.</figcaption>
     </figure>
+
+    <h3>In Plasma</h3>
+    <div class="ex">
+      <figure><a class="cut" href="mockups/apps/dolphin/icons.html?style=tokamak" style="--x: 472; --y: 0; --w: 352; --h: 264; --W: 824"><img class="l" src="renders-tokamak/apps/dolphin/icons.png" alt="Dolphin" loading="lazy"><img class="d" src="renders-tokamak/apps/dolphin/icons-dark.png" alt="Dolphin" loading="lazy"></a>
+        <figcaption><a href="mockups/apps/dolphin/icons.html?style=tokamak">Dolphin</a>: the title bar and the tool bar.</figcaption></figure>
+      <figure><a class="cut" href="mockups/apps/kate/editor.html?style=tokamak" style="--x: 812; --y: 528; --w: 352; --h: 264; --W: 1164"><img class="l" src="renders-tokamak/apps/kate/editor.png" alt="Kate" loading="lazy"><img class="d" src="renders-tokamak/apps/kate/editor-dark.png" alt="Kate" loading="lazy"></a>
+        <figcaption><a href="mockups/apps/kate/editor.html?style=tokamak">Kate</a>: the status bar.</figcaption></figure>
+      <figure><a class="cut" href="mockups/plasma/osd.html?style=tokamak" style="--x: 464; --y: 370; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/osd.png" alt="The volume OSD" loading="lazy"><img class="d" src="renders-tokamak/plasma/osd-dark.png" alt="The volume OSD" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/osd.html?style=tokamak">Volume OSD</a>.</figcaption></figure>
+      <figure><a class="cut" href="mockups/plasma/tray-network.html?style=tokamak" style="--x: 770; --y: 260; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/tray-network.png" alt="The Networks popup" loading="lazy"><img class="d" src="renders-tokamak/plasma/tray-network-dark.png" alt="The Networks popup" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/tray-network.html?style=tokamak">Networks</a>, a tray popup.</figcaption></figure>
+    </div>
 
     <h3>Where it's used</h3>
     <ul class="plain">
@@ -230,9 +226,9 @@
     <p>Nothing is dimmed and nothing is hidden. The rest of the screen just steps back a little.</p>
     <figure>
       <p class="tag">Without the veil</p>
-      <div class="shot fit" data-w="760" data-h="400"><div class="s scene k-stage c-stage" id="c-without" style="width: 760px; height: 400px"></div></div>
+      <div class="cut" style="--x: 0; --y: 0; --w: 760; --h: 400; --W: 760"><img class="l" src="renders-tokamak/materials/veil-menu.png" alt="Dolphin with a context menu, without the veil" loading="lazy"><img class="d" src="renders-tokamak/materials/veil-menu-dark.png" alt="Dolphin with a context menu, without the veil" loading="lazy"></div>
       <p class="tag">With the veil</p>
-      <div class="shot fit" data-w="760" data-h="400"><div class="s scene k-stage c-stage" id="c-with" style="width: 760px; height: 400px"></div></div>
+      <div class="cut" style="--x: 0; --y: 416; --w: 760; --h: 400; --W: 760"><img class="l" src="renders-tokamak/materials/veil-menu.png" alt="Dolphin with a context menu, with the veil" loading="lazy"><img class="d" src="renders-tokamak/materials/veil-menu-dark.png" alt="Dolphin with a context menu, with the veil" loading="lazy"></div>
       <figcaption>A context menu opened on Documents. With the veil, the folders around the menu and the wallpaper around the window go soft; Documents, which the menu was opened on, stays sharp.</figcaption>
     </figure>
 
@@ -242,6 +238,29 @@
       <div class="shot plot-box"><svg class="plot" id="plot" width="100%" role="img" aria-label="Blur by distance from the edge of a menu and of a tooltip"></svg></div>
       <figcaption>How much blur the veil adds, by distance from the edge of what has focus.</figcaption>
     </figure>
+
+    <h3>In Plasma</h3>
+    <figure>
+      <p class="tag">Before the dialog</p>
+      <a class="cut" href="mockups/apps/kate/editor.html?style=tokamak" style="--x: 96; --y: 120; --w: 720; --h: 380; --W: 1164"><img class="l" src="renders-tokamak/apps/kate/editor.png" alt="Kate" loading="lazy"><img class="d" src="renders-tokamak/apps/kate/editor-dark.png" alt="Kate" loading="lazy"></a>
+      <p class="tag">With the dialog</p>
+      <a class="cut" href="mockups/apps/kate/close-dialog.html?style=tokamak" style="--x: 96; --y: 120; --w: 720; --h: 380; --W: 1164"><img class="l" src="renders-tokamak/apps/kate/close-dialog.png" alt="Kate with its Close Document dialog" loading="lazy"><img class="d" src="renders-tokamak/apps/kate/close-dialog-dark.png" alt="Kate with its Close Document dialog" loading="lazy"></a>
+      <figcaption><a href="mockups/apps/kate/close-dialog.html?style=tokamak">Kate's Close Document dialog</a> veils its whole parent window.</figcaption>
+    </figure>
+    <div class="ex">
+      <figure><a class="cut" href="mockups/plasma/desktop-context-menu.html?style=tokamak" style="--x: 660; --y: 220; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/desktop-context-menu.png" alt="The desktop context menu" loading="lazy"><img class="d" src="renders-tokamak/plasma/desktop-context-menu-dark.png" alt="The desktop context menu" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/desktop-context-menu.html?style=tokamak">Desktop menu</a>: the starburst next to it goes soft.</figcaption></figure>
+      <figure><a class="cut" href="mockups/plasma/krunner.html?style=tokamak" style="--x: 700; --y: 0; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/krunner.png" alt="KRunner" loading="lazy"><img class="d" src="renders-tokamak/plasma/krunner-dark.png" alt="KRunner" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/krunner.html?style=tokamak">KRunner</a>.</figcaption></figure>
+      <figure><a class="cut" href="mockups/plasma/kickoff.html?style=tokamak" style="--x: 440; --y: 200; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/kickoff.png" alt="Kickoff" loading="lazy"><img class="d" src="renders-tokamak/plasma/kickoff-dark.png" alt="Kickoff" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/kickoff.html?style=tokamak">Kickoff</a>.</figcaption></figure>
+      <figure><a class="cut" href="mockups/plasma/tray-volume.html?style=tokamak" style="--x: 570; --y: 290; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/tray-volume.png" alt="The Volume popup" loading="lazy"><img class="d" src="renders-tokamak/plasma/tray-volume-dark.png" alt="The Volume popup" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/tray-volume.html?style=tokamak">Volume</a>, a tray popup.</figcaption></figure>
+      <figure><a class="cut" href="mockups/apps/dolphin/tooltip.html?style=tokamak" style="--x: 452; --y: 24; --w: 352; --h: 264; --W: 824"><img class="l" src="renders-tokamak/apps/dolphin/tooltip.png" alt="A tooltip in Dolphin" loading="lazy"><img class="d" src="renders-tokamak/apps/dolphin/tooltip-dark.png" alt="A tooltip in Dolphin" loading="lazy"></a>
+        <figcaption><a href="mockups/apps/dolphin/tooltip.html?style=tokamak">A tooltip in Dolphin</a>: its veil reaches 110px.</figcaption></figure>
+      <figure><a class="cut" href="mockups/plasma/task-tooltip.html?style=tokamak" style="--x: 0; --y: 400; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/task-tooltip.png" alt="A task manager tooltip" loading="lazy"><img class="d" src="renders-tokamak/plasma/task-tooltip-dark.png" alt="A task manager tooltip" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/task-tooltip.html?style=tokamak">A task tooltip</a>: the window behind goes soft near it.</figcaption></figure>
+    </div>
 
     <h3>Where it's used</h3>
     <ul class="plain">
@@ -289,6 +308,18 @@
       <figcaption>A push button glazes in ink, a list item in the accent. Hover, press and selection fill the same shape.</figcaption>
     </figure>
 
+    <h3>In Plasma</h3>
+    <div class="ex">
+      <figure><a class="cut" href="mockups/plasma/kickoff.html?style=tokamak" style="--x: 120; --y: 220; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/kickoff.png" alt="Kickoff" loading="lazy"><img class="d" src="renders-tokamak/plasma/kickoff-dark.png" alt="Kickoff" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/kickoff.html?style=tokamak">Kickoff</a>: the highlighted favourite.</figcaption></figure>
+      <figure><a class="cut" href="mockups/plasma/krunner-results.html?style=tokamak" style="--x: 380; --y: 0; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/krunner-results.png" alt="KRunner" loading="lazy"><img class="d" src="renders-tokamak/plasma/krunner-results-dark.png" alt="KRunner" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/krunner-results.html?style=tokamak">KRunner</a>: the result Enter would open.</figcaption></figure>
+      <figure><a class="cut" href="mockups/plasma/calendar.html?style=tokamak" style="--x: 900; --y: 300; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/calendar.png" alt="The calendar" loading="lazy"><img class="d" src="renders-tokamak/plasma/calendar-dark.png" alt="The calendar" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/calendar.html?style=tokamak">Calendar</a>: today, and the selected tab.</figcaption></figure>
+      <figure><a class="cut" href="mockups/plasma/tray-volume.html?style=tokamak" style="--x: 760; --y: 536; --w: 352; --h: 264; --W: 1280"><img class="l" src="renders-tokamak/plasma/tray-volume.png" alt="The Volume popup" loading="lazy"><img class="d" src="renders-tokamak/plasma/tray-volume-dark.png" alt="The Volume popup" loading="lazy"></a>
+        <figcaption><a href="mockups/plasma/tray-volume.html?style=tokamak">Volume</a>: radio buttons, a switch and the open popup's tray icon.</figcaption></figure>
+    </div>
+
     <h3>Where it's used</h3>
     <ul class="plain">
       <li>Buttons, items, menu items and tabs.</li>
@@ -307,89 +338,14 @@
 </div>
 
 <script type="module">
-const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-const html = document.documentElement;
-
-// ---- Dolphin, as mockups/apps/dolphin/icons.html draws it, and its context menu ------------------------------------
-const FOLDERS = [["user-desktop", "Desktop"], ["folder-documents", "Documents"], ["folder-download", "Downloads"], ["folder-music", "Music"],
-  ["folder-pictures", "Pictures"], ["folder-publicshare", "Public"], ["folder-templates", "Templates"], ["folder-videos", "Videos"]];
-const PLACES = [["user-home", "Home"], ["user-desktop", "Desktop"], ["folder-documents", "Documents"], ["folder-download", "Downloads"],
-  ["folder-music", "Music"], ["folder-pictures", "Pictures"], ["folder-videos", "Videos"], ["user-trash-full", "Trash"]];
-const tool = (n, c = "") => `<span class="k-toolbutton icon-only ${c}"><k-icon name="${n}" size="22"></k-icon></span>`;
-const dolphin = ({ x, y, w, h, places = 202 }) => `<k-window class="dolphin qtwidgets" title="Home — Dolphin" icon="org.kde.dolphin" x="${x}" y="${y}" w="${w}" h="${h}">
-  <div class="k-toolbar cs-header">${tool("go-previous", "disabled popup")}${tool("go-next", "disabled popup")}${tool("view-list-icons")}
-    <span class="urlnav"><k-icon name="arrow-right" size="16"></k-icon><b>Home</b></span>${tool("search")}${tool("application-menu")}</div>
-  <div class="body">
-    <div class="places" style="width: ${places}px"><div class="section">Places</div>
-      ${PLACES.map(([i, n], k) => `<div class="k-item${k ? "" : " selected"}"><k-icon name="${i}" size="22"></k-icon>${n}</div>`).join("")}</div>
-    <div class="view"><div class="icons">${FOLDERS.map(([i, n], k) => `<div class="k-item${k === 1 ? " selected current" : ""}"><k-icon name="${i}" size="64"></k-icon><span class="name">${n}</span></div>`).join("")}</div></div>
-  </div></k-window>`;
-const MENU = [["tab-new", "Open in New Tab"], 0, ["edit-cut", "Cut"], ["edit-copy", "Copy"], ["edit-rename", "Rename…"],
-  ["user-trash", "Move to Trash"], 0, ["document-properties", "Properties"]];
-const menu = (x, y, hover = "") => `<div class="k-menu ctx" style="left: ${x}px; top: ${y}px; width: 200px; z-index: 4">${MENU.map(m => !m ? `<div class="k-menu-separator"></div>`
-  : `<div class="k-menuitem${m[1] === hover ? " hover" : ""}"${m[1] === hover ? " data-highlight" : ""}><k-icon name="${m[0]}" size="16"></k-icon>${m[1]}</div>`).join("")}</div>`;
-
-// C: the same screen twice; the kit veils both, and the first loses its veil once it has settled
-for (const s of $$(".c-stage")) s.innerHTML = dolphin({ x: 28, y: 24, w: 704, h: 352 }) + menu(526, 172);
-
-// the layers: five copies of one screen, each showing only its own material
-{
-  const Y = [12, 84, 156, 228, 300];   // tops: D, B, A, C, wallpaper
-  const win = dolphin({ x: 80, y: 60, w: 600, h: 360, places: 128 }), m = hover => menu(406, 190, hover);
-  const planes = [["d", `<div class="ghost"></div>${m("Copy")}`], ["b", `<div class="ghost"></div>${win}${m()}`], ["a", win], ["c k-stage", win + m()], ["w", ""]];
-  const labels = [["D", "Specular glaze", "under the pointer"], ["B", "Vibrant frost", "header and menu"], ["A", "Solid pastel", "the content"],
-    ["C", "Focus veil", "around what has focus"], ["", "Wallpaper", ""]];
-  $("#stack").innerHTML = planes.map(([k, inner], i) => `<div class="pl pl-${k}" style="top: ${Y[i]}px; z-index: ${5 - i}">${inner}</div>`).join("")
-    + labels.map(([l, n, d], i) => `<i class="tick" style="top: ${Y[i] + 61}px"></i><div class="lbl" style="top: ${Y[i] + 50}px">${l ? `<b>${l}</b> ` : ""}${n}${d ? `<span>${d}</span>` : ""}</div>`).join("")
-    + `<svg class="cursor" viewBox="0 0 18 26"><path d="M1.5 1.5v19.5l5-5 3.8 8 3.4-1.6-3.7-7.8h7.2Z" fill="#fff" stroke="#16181d" stroke-width="1.4" stroke-linejoin="round"/></svg>`;
-}
+const $ = s => document.querySelector(s);
 
 // B: the recipe, each swatch one more step
 $("#chain").innerHTML = ["", "blur(13.5px)", "saturate(215%)", "contrast(128%)", "brightness(96%)", ""].map((f, k, all) => {
   const chain = all.slice(0, k + 1).join(" ").trim() || "none";
   return `<div class="sw"><i class="img" style="filter: ${chain}"></i>${k === 5 ? `<i style="background: rgb(var(--tk-b-rgb) / .88)"></i><span>Aa</span>` : ""}</div>`;
 }).join("");
-
-// A: crops of real mockup pages. Each keeps its own wallpaper; light and dark follow this page.
-for (const c of $$(".crop")) {
-  const f = document.createElement("iframe"), u = new URL(c.dataset.page, location.href);
-  u.search = new URLSearchParams({ style: "tokamak", scheme: html.dataset.scheme || "light", wall: c.dataset.wall || html.dataset.wall || "next" });
-  Object.assign(f, { src: u, width: 994, height: 742, loading: "lazy", tabIndex: -1, title: "" });
-  Object.assign(f.style, { left: -c.dataset.x + "px", top: -c.dataset.y + "px" });
-  f.onload = () => { const w = f.contentWindow, look = w.kitLook; if (c.dataset.wall) w.kitLook = o => look?.({ scheme: o.scheme }); };
-  c.style.maxWidth = c.dataset.w + "px";
-  const s = document.createElement("div");
-  s.className = "s"; s.style.cssText = `width: ${c.dataset.w}px; height: ${c.dataset.h}px; overflow: hidden`;
-  s.append(f); c.append(s);
-}
 if (matchMedia("(hover: none)").matches) $("#d-cap").textContent = "Touch the buttons and the check box and slide across them: the glaze follows your finger.";
-
-// (kit.js waits for its stylesheet before it defines kitReady)
-while (!window.kitReady) await new Promise(r => setTimeout(r, 20));
-await window.kitReady;
-$("#c-without").querySelectorAll(".tk-veil").forEach(v => v.remove());
-$$(".stack .pl:not(.pl-c) .tk-veil").forEach(v => v.remove());
-$("#stack").classList.add("ready");
-{ // the pointer stands upright on the projected item
-  const st = $("#stack"), it = st.querySelector(".pl-d .hover").getBoundingClientRect(), r = st.getBoundingClientRect(), k = r.width / st.offsetWidth;
-  Object.assign(st.querySelector(".cursor").style, { left: (it.left + it.width * .55 - r.left) / k + "px", top: (it.top + it.height * .45 - r.top) / k + "px" });
-  // guides from the glaze down to the item it lights on the frost
-  const h = st.querySelector(".pl-d .hover"), x = 406 + h.offsetLeft, y = 190 + h.offsetTop + h.offsetHeight;
-  for (const xx of [x, x + h.offsetWidth]) st.insertAdjacentHTML("beforeend", `<i class="drop" style="left: ${84 + .64 * xx - .16 * y}px; top: ${12 + .08 * xx + .32 * y}px"></i>`);
-}
-
-// ---- scale each figure to the column (after the kit has measured everything at its real size)
-// (zoom, not a transform: Chrome samples a backdrop under a scale transform from the unscaled place)
-const fit = () => { for (const f of $$(".fit")) { const k = Math.min(1, f.clientWidth / f.dataset.w), s = f.firstElementChild;
-  s.style.zoom = k; s.style.left = (f.clientWidth - f.dataset.w * k) / 2 / k + "px"; f.style.height = f.dataset.h * k + "px"; f.k = k; } };
-
-// Chrome at a fractional device scale samples a masked backdrop that is partly scrolled out of view from the wrong
-// place: each veil covers only the part of its screen that is on screen
-const clipVeils = () => { for (const st of $$("#c-with")) {
-  const r = st.getBoundingClientRect(), k = st.parentElement.k || 1, H = +st.parentElement.dataset.h;
-  const c0 = Math.max(0, Math.floor(-r.top / k)), c1 = Math.min(H, Math.ceil((innerHeight - r.top) / k));
-  for (const v of st.querySelectorAll(".tk-veil")) Object.assign(v.style, { bottom: "auto", top: c0 + "px", height: Math.max(0, c1 - c0) + "px", maskPosition: `0 ${-c0}px`, webkitMaskPosition: `0 ${-c0}px` });
-} };
 
 // ---- C: how much blur the veil adds at a distance from the edge. Each of its n layers blurs by 2px/√n and is masked
 // to a rect grown by g_k, softened by a Gaussian of σ = reach/n/2; k layers on top of each other blur by 2px·√(k/n).
@@ -412,10 +368,7 @@ const plot = () => {
   el.innerHTML = s;
 };
 
-let raf = 0;
-const redo = () => { fit(); plot(); clipVeils(); };
-addEventListener("resize", redo);
-addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; clipVeils(); }); }, { passive: true });
-redo();
+addEventListener("resize", plot);
+plot();
 </script>
 </body></html>

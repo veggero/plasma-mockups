@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Materials: System Settings on three wallpapers</title>
+<meta name="mockup-size" content="774x330">
+<meta name="mockup-schemes" content="light dark">
+<style>
+  html, body { margin: 0; overflow: hidden; background: #888; }
+  body { display: flex; gap: 12px; }
+  div { position: relative; width: 250px; height: 330px; overflow: hidden; }
+  iframe { position: absolute; left: -14px; top: -14px; width: 994px; height: 742px; border: 0; }
+</style>
+<script>
+  // System Settings' sidebar on Next, Scarlet Tree and Path, in this page's scheme
+  const q = new URLSearchParams(location.search), frames = [];
+  window.kitReady = new Promise(resolve => addEventListener("DOMContentLoaded", async () => {
+    for (const wall of ["next", "scarlettree", "path"]) {
+      const d = document.createElement("div"), f = document.createElement("iframe");
+      f.src = "../apps/systemsettings/home.html?" + new URLSearchParams({ style: q.get("style") || "tokamak", scheme: q.get("scheme") || "light", wall });
+      d.append(f); document.body.append(d); frames.push(f);
+    }
+    await Promise.all(frames.map(f => new Promise(r => f.onload = r)));
+    for (const f of frames) { for (let i = 0; i < 200 && !f.contentWindow.kitReady; i++) await new Promise(r => setTimeout(r, 20)); await f.contentWindow.kitReady; }
+    resolve();
+  }));
+</script>
+</head><body></body></html>

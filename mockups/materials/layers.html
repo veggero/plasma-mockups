@@ -1,0 +1,63 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Materials: the layers taken apart</title>
+<meta name="mockup-size" content="790x530">
+<meta name="mockup-schemes" content="light dark">
+<link rel="stylesheet" href="../../kit/kit.css?v=1797875926">
+<link rel="stylesheet" href="../apps/dolphin/app.css?v=1797875926">
+<link rel="stylesheet" href="figures.css?v=1797875926">
+<style>
+  /* Real pieces of one Dolphin window on flat 2D projections (backdrops don't work in a 3D scene). The kit lays
+     everything out flat first; the projection is applied once it has settled. */
+  #stack { position: relative; width: 790px; height: 530px; pointer-events: none; }
+  #stack .pl { position: absolute; left: 84px; width: 760px; height: 480px; border-radius: 16px; transform-origin: 0 0; }
+  #stack.ready .pl { transform: matrix(.64, .08, -.16, .32, 0, 0); }
+  #stack .pl-c { background: rgb(var(--tk-ink) / .03); box-shadow: inset 0 0 0 2px rgb(var(--tk-ink) / .16);
+    mask: linear-gradient(#000 0 0), linear-gradient(#000 0 0) 80px 60px / 600px 360px no-repeat; mask-composite: exclude; }
+  #stack .ghost { position: absolute; left: 80px; top: 60px; width: 600px; height: 360px; border-radius: 12px; box-shadow: inset 0 0 0 2px rgb(var(--tk-ink) / .2); background: rgb(var(--tk-ink) / .02); }
+  #stack .pl-w { background: var(--page-wall) center / cover; box-shadow: 0 30px 60px rgb(0 0 0 / .2); }
+  /* A: the window's body only */
+  #stack .pl-a .k-window { background: transparent; backdrop-filter: none; box-shadow: 0 0 0 1px rgb(var(--tk-ink) / .1), 0 24px 50px rgb(0 0 0 / .16); }
+  #stack .pl-a :is(.k-titlebar, .k-toolbar), #stack .pl-a .k-window::after { visibility: hidden; }
+  /* B: the frame where it shows (header), and the menu */
+  #stack .pl-b .k-window { mask: linear-gradient(#000 var(--tk-head), transparent var(--tk-head)); box-shadow: none; }
+  #stack .pl-b :is(.tk-layer, .body) { visibility: hidden; }
+  /* C: the veil, drawn as a tint so it shows (each of its layers is a little wider than the last) */
+  #stack .pl-c > :not(.tk-veil) { visibility: hidden; }
+  #stack .pl-c .tk-veil { backdrop-filter: none !important; background: hsl(var(--tk-hue) 80% 55% / .1); }
+  /* D: the glaze on the item under the pointer */
+  #stack .pl-d .k-menu { background: none; backdrop-filter: none; box-shadow: none; }
+  #stack .pl-d .k-menu > :not(.hover), #stack .pl-d .k-menuitem.hover > * { visibility: hidden; }
+  #stack .pl-d .k-menuitem.hover { color: transparent; box-shadow: inset 0 0 0 2px hsl(var(--tk-hue) 85% 58% / .9), 0 0 22px hsl(var(--tk-hue) 85% 58% / .55); background: hsl(var(--tk-hue) 85% 60% / .25); }
+  #stack .cursor { position: absolute; z-index: 6; width: 18px; height: 26px; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .3)); }
+  #stack .drop { position: absolute; z-index: 6; height: 72px; border-left: 1.5px dashed hsl(var(--tk-hue) 85% 58% / .75); }
+  #stack .tick { position: absolute; left: 584px; width: 22px; height: 1px; background: rgb(var(--tk-ink) / .3); }
+  #stack .lbl { position: absolute; left: 614px; font: 16.5px/22px "Noto Sans", sans-serif; color: var(--tk-a-fg); white-space: nowrap; }
+  #stack .lbl b { font-weight: 600; } #stack .lbl span { display: block; color: var(--tk-a-muted); font-size: 14px; line-height: 19px; }
+</style>
+<script type="module">
+import { dolphin, menu, settled, done } from "./figures.js?v=1797875926";
+const st = document.getElementById("stack");
+const Y = [12, 84, 156, 228, 300];   // tops: D, B, A, C, wallpaper
+const win = dolphin({ x: 80, y: 60, w: 600, h: 360, places: 128 }), m = hover => menu(406, 190, hover);
+const planes = [["d", `<div class="ghost"></div>${m("Copy")}`], ["b", `<div class="ghost"></div>${win}${m()}`], ["a", win], ["c k-stage", win + m()], ["w", ""]];
+const labels = [["D", "Specular glaze", "under the pointer"], ["B", "Vibrant frost", "header and menu"], ["A", "Solid pastel", "the content"],
+  ["C", "Focus veil", "around what has focus"], ["", "Wallpaper", ""]];
+st.innerHTML = planes.map(([k, inner], i) => `<div class="pl pl-${k}" style="top: ${Y[i]}px; z-index: ${5 - i}">${inner}</div>`).join("")
+  + labels.map(([l, n, d], i) => `<i class="tick" style="top: ${Y[i] + 61}px"></i><div class="lbl" style="top: ${Y[i] + 50}px">${l ? `<b>${l}</b> ` : ""}${n}${d ? `<span>${d}</span>` : ""}</div>`).join("")
+  + `<svg class="cursor" viewBox="0 0 18 26"><path d="M1.5 1.5v19.5l5-5 3.8 8 3.4-1.6-3.7-7.8h7.2Z" fill="#fff" stroke="#16181d" stroke-width="1.4" stroke-linejoin="round"/></svg>`;
+await settled();
+st.querySelectorAll(".pl:not(.pl-c) .tk-veil").forEach(v => v.remove());
+st.classList.add("ready");
+// the pointer stands upright on the projected item; dashed guides drop from the glaze to the item it lights
+const h = st.querySelector(".pl-d .hover"), it = h.getBoundingClientRect(), r = st.getBoundingClientRect();
+Object.assign(st.querySelector(".cursor").style, { left: it.left + it.width * .55 - r.left + "px", top: it.top + it.height * .45 - r.top + "px" });
+const x = 406 + h.offsetLeft, y = 190 + h.offsetTop + h.offsetHeight;
+for (const xx of [x, x + h.offsetWidth]) st.insertAdjacentHTML("beforeend", `<i class="drop" style="left: ${84 + .64 * xx - .16 * y}px; top: ${12 + .08 * xx + .32 * y}px"></i>`);
+await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+done();
+</script>
+<script type="module" src="../../kit/plasma.js?v=1797875926"></script>
+</head><body>
+<div id="stack"></div>
+</body></html>
