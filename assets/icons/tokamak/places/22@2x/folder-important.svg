@@ -1,10 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <path d="M5.265 17.5C4.287 17.5 3.496 16.676 3.5 15.661L3.5 15.661L3.5 11.911C3.503 11.173 4.096 10.5 4.807 10.5L8.012 10.5C8.467 10.5 8.837 10.194 8.837 9.721C8.837 9.249 9.207 8.499 9.662 8.5L16.214 8.5C16.924 8.5 17.5 9.097 17.5 9.834L17.5 12.521L17.5 15.661C17.5 16.677 16.706 17.5 15.727 17.5L5.265 17.5Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.1"/>
- <path d="M17.5 9.834L17.5 12.521L17.5 15.661C17.5 16.677 16.706 17.5 15.727 17.5L5.265 17.5C4.287 17.5 3.496 16.676 3.5 15.661L3.5 15.661L3.5 11.911C3.503 11.173 4.096 10.5 4.807 10.5L8.012 10.5C8.468 10.5 8.837 10.194 8.837 9.721C8.837 9.249 9.207 8.499 9.662 8.5L16.214 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M3.5 10.155L3.5 5.394C3.5 4.9 3.87 4.5 4.327 4.5L10.085 4.5C10.542 4.5 10.845 5.079 10.845 5.777C10.845 6.303 11.513 6.5 12.147 6.5L16.265 6.5C16.947 6.5 17.5 7.262 17.5 8L17.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M10.5 12.5L10.5 14.454" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M10 15.704C10 15.479 10.479 15 10.704 15C10.928 15 11.407 15.479 11.407 15.704C11.407 15.928 10.928 16.407 10.704 16.407C10.479 16.407 10 15.928 10 15.704Z" class="ColorScheme-NegativeText" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M10.5 3.5L10.5 14.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M9 17.348C9 16.603 9.603 16 10.348 16C11.092 16 11.696 16.603 11.696 17.348C11.696 18.092 11.092 18.696 10.348 18.696C9.603 18.696 9 18.092 9 17.348Z" class="ColorScheme-NegativeText" fill="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -2,5 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M8.112 8C7.821 7.54 7.406 7.155 6.894 6.902L6.669 6.554C6.703 5.241 7.267 3.954 8.241 3.073L8.528 2.834C8.229 2.702 7.922 2.59 7.608 2.5C5.222 3.533 3.103 5.62 2.59 8.298C2.49 8.82 2.451 9.697 2.585 10.211C2.874 11.327 3.726 12.364 4.927 12.616C6.47 12.941 8.003 12.026 8.457 10.511C8.537 10.242 8.579 9.97 8.586 9.702C8.595 9.334 8.656 8.765 8.854 8.455C9.555 7.357 10.629 6.009 11.79 5.5L11.79 5.5C12.019 5.567 12.244 6.143 12.462 6.24L12.253 6.417C11.541 7.07 11.128 8.022 11.103 8.995L11.268 9.253C12.231 9.735 12.725 10.863 12.41 11.926C12.079 13.047 10.958 13.725 9.83 13.484C9.101 13.329 8.548 12.774 8.26 12.117" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" fill-opacity="0.1"/>
+ <g stroke-linecap="round" stroke-linejoin="round">
+  <path class="ColorScheme-Text" d="M3.8 4.5A1.5 1.5 0 0 1 6.8 4.5A1.5 1.5 0 0 1 3.8 4.5Z" fill="currentColor"/>
+  <path class="ColorScheme-Text" d="M6.8 4.5Q6.8 7.5 4.3 8.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="ColorScheme-Text" d="M8.6 4.5A1.5 1.5 0 0 1 11.6 4.5A1.5 1.5 0 0 1 8.6 4.5Z" fill="currentColor"/>
+  <path class="ColorScheme-Text" d="M11.6 4.5Q11.6 7.5 9.1 8.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
 </svg>
