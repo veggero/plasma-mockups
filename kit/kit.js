@@ -588,12 +588,20 @@ function tokamakVeils() {
     // a menu drawn inside a window is a window of its own over it: it moves to the stage (same place on screen),
     // so its veil reaches over the whole window and the desktop around it
     const stage = !top && pop.closest(".k-stage");
+    // the selected thing it was opened on (the menu opens at the click, so on or right by it) stays sharp
+    const pr = pop.getBoundingClientRect(), gap = el => { const r = el.getBoundingClientRect();
+      return Math.hypot(Math.max(r.left - pr.left, 0, pr.left - r.right), Math.max(r.top - pr.top, 0, pr.top - r.bottom)); };
+    const opener = [...(pop.closest("k-window, .p-screen, .k-stage") ?? document).querySelectorAll(".selected, [data-highlight]")]
+      .filter(el => !el.closest(".k-menu, .p-popup") && el.getClientRects().length && gap(el) < 40).sort((x, y) => gap(x) - gap(y))[0];
+    const or = opener?.getBoundingClientRect();
     if (stage && pop.parentElement !== stage) {
       const r = pop.getBoundingClientRect(), sr = stage.getBoundingClientRect(), w = r.width;
       stage.append(pop);
       Object.assign(pop.style, { left: r.left - sr.left - stage.clientLeft + "px", top: r.top - sr.top - stage.clientTop + "px", width: w + "px", zIndex: 3 });
     }
-    tokamakHalo(pop.parentElement, pop, pop.getBoundingClientRect(), 200, { radius: radiusOf(pop), z: top ? 0 : stage ? 3 : "auto" });
+    const hr = pop.parentElement.getBoundingClientRect();
+    const hole = or && roundRect(or.left - hr.left, or.top - hr.top, or.right - hr.left, or.bottom - hr.top, Math.min(radiusOf(opener) || 6, or.height / 2));
+    tokamakHalo(pop.parentElement, pop, pop.getBoundingClientRect(), 200, { radius: radiusOf(pop), z: top ? 0 : stage ? 3 : "auto", hole });
   }
   // a tooltip: not over what it belongs to
   for (const tip of document.querySelectorAll("[anchor]")) {
