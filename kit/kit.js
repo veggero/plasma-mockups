@@ -633,13 +633,23 @@ function splitTop(s, sep) {
 function stateSelector(cls) {
   const has = new RegExp(`\\.${cls}(?![\\w-])`), all = new RegExp(`\\.${cls}(?![\\w-])`, "g"), out = new Set();
   const subject = s => {
+    // the compound ends at the first combinator after the class outside any parentheses (the class may sit in an
+    // :is(.hover, .selected) list, whose commas and spaces are not combinators)
     let depth = 0, end = s.length;
-    for (let i = s.search(has); i < s.length; i++) {
+    const at = s.search(has);
+    for (let i = 0; i < s.length; i++) {
       const c = s[i];
       if (c === "(" || c === "[") depth++; else if (c === ")" || c === "]") depth--;
-      else if (!depth && /[\s>+~]/.test(c)) { end = i; break; }
+      else if (i > at && !depth && /[\s>+~]/.test(c)) { end = i; break; }
     }
-    const comp = s.slice(0, end).replace(/::?(before|after|placeholder|marker)\b/g, "");
+    // an :is()/:where() list holding the class is one of its alternatives: drop the whole list
+    let comp = s.slice(0, end).replace(/::?(before|after|placeholder|marker)\b/g, "");
+    const group = () => { for (let g, re = /:(?:is|where)\(/g; (g = re.exec(comp)); ) {
+      let j = g.index + g[0].length, k = 1;
+      while (j < comp.length && k) { if (comp[j] === "(") k++; else if (comp[j] === ")") k--; j++; }
+      if (has.test(comp.slice(g.index, j))) return [g.index, j];
+    } };
+    for (let g; (g = group()); ) comp = comp.slice(0, g[0]) + comp.slice(g[1]);
     const last = comp.slice(comp.search(/[^\s>+~]*$/));
     return last.replace(all, "").trim() ? comp.replace(all, "").trim() : null;
   };
@@ -649,7 +659,8 @@ function stateSelector(cls) {
     else if (r.cssRules) walk(r.cssRules);
   } };
   for (const sh of document.styleSheets) { try { walk(sh.cssRules); } catch {} }
-  return [...out].filter(s => { try { document.querySelector(s); return true; } catch { return false; } }).join(", ");
+  // (an unclosed parenthesis passes querySelector but would swallow every selector joined after it)
+  return [...out].filter(s => { try { document.querySelector(s); return s.split("(").length === s.split(")").length; } catch { return false; } }).join(", ");
 }
 function tokamakGlaze() {
   const HOVER = stateSelector("hover"), R = 80;
