@@ -235,12 +235,17 @@
    are all equal. Buttons have 14px of padding either side; a tab 12px | 15px, which evens out the room its icon
    leaves (the glyph is 3px inside the icon box), so its icon and label sit in the middle of the tab's shape. The current tab hangs from the divider and ends 6px above the
    popup's bottom edge; every icon and label is on that tab's centre line. */
-[data-style="tokamak"] .kickoff .footer { background: transparent; border-top: 0; padding: 0 12px; height: 44px; justify-content: space-between; align-items: flex-start; }
+[data-style="tokamak"] .kickoff .footer { background: transparent; border-top: 0; padding: 0 12px; height: 44px; justify-content: space-between; align-items: center; }
 [data-style="tokamak"] .kickoff .footer :is(.tabs, .power) { display: contents; }
 [data-style="tokamak"] .kickoff .footer .p-tab { padding: 0 15px 0 12px; }
 [data-style="tokamak"] .kickoff .footer .p-tab > * { top: 0; }
-[data-style="tokamak"] .kickoff .footer .tk-sel { align-self: stretch; margin: 3px 0 9px; }
-[data-style="tokamak"] .kickoff .footer .p-toolbutton { height: 30px; margin: 4px 0 0; padding: 0 14px; }
+/* a tab that isn't current hovers in the tool buttons' 30px box, as wide as its tab would be (3px past the item), not its whole cell */
+[data-style="tokamak"] :is(.kickoff .footer, .tray-popup.page-volume .p-heading) .p-tab:not(.tk-sel-on).hover::before {
+  content: "" !important; position: absolute; inset: 4px -3px; border-radius: var(--tk-r); pointer-events: none;   /* (controls.css empties a selector item's pseudos) */
+  background: var(--tk-glaze-fill); box-shadow: none;
+}
+[data-style="tokamak"] .kickoff .footer .tk-sel { align-self: stretch; margin: 3px 0; }   /* its notch runs from the divider to the edge: the label on the footer's centre line */
+[data-style="tokamak"] .kickoff .footer .p-toolbutton { height: 30px; margin: 0; padding: 0 14px; }
 
 /* ===== System tray: one heading (back, title or tabs, actions; a tool row under it), bodies on the same grid ==== */
 [data-style="tokamak"] .p-heading.tray { padding: var(--tk-pop-in); gap: var(--tk-pop-in); }
@@ -258,11 +263,14 @@
 [data-style="tokamak"] .tray-popup.page-network .row2 .p-toolbutton.disabled:not(.icon-only) { margin-left: 4px; }
 [data-style="tokamak"] .tray-popup.page-network .row2 .p-textfield { margin-left: 2px; }
 [data-style="tokamak"] .tray-popup.page-notifications .p-heading .row2 { min-height: 30px; }
-/* the volume heading holds its Devices | Applications selector: the current tab hangs from the divider and ends
-   6px below the popup's top; its label is in the middle of it, and the back and tool buttons on the same line */
-[data-style="tokamak"] .tray-popup.page-volume .p-heading.tray { padding: 10px var(--tk-pop-in) 4px; }
-[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs { gap: 4px; align-self: stretch; margin: -1px 4px -5px 0; padding-top: 0; }
-[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs .p-tab { padding: 0 12px 4px; }
+/* the volume heading holds its Devices | Applications selector, laid out like Kickoff's footer: the row on the
+   heading's centre line, 6px between everything, the current tab's notch from the divider to the popup's edge so its
+   label sits on that same line */
+[data-style="tokamak"] .tray-popup.page-volume .p-heading.tray { padding: 7px var(--tk-pop-in); }
+[data-style="tokamak"] .tray-popup.page-volume .p-heading.tray .row1 { gap: 6px; }
+[data-style="tokamak"] .tray-popup.page-volume .p-heading.tray .row1 > .p-toolbutton { margin-left: 0; }
+[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs { gap: 12px; align-self: stretch; margin: -4px 3px; padding-top: 0; }   /* tab shapes reach 3px past their items: 6px between shapes */
+[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs .p-tab { padding: 0 12px; }
 [data-style="tokamak"] .tray-popup .body { padding: var(--tk-pop-in); }
 [data-style="tokamak"] .tray-popup .dim { color: var(--tk-a-muted); opacity: 1; }
 
