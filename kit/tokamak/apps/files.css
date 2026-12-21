@@ -13,7 +13,7 @@
 [data-style="tokamak"] .dolphin .body { border-top: 0; }
 
 /* places: rows inset like every side bar, labels aligned with the icons */
-[data-style="tokamak"] .dolphin .places { width: 158px; padding: 4px 0 6px; border-right: 0; box-shadow: 1px 0 0 var(--tk-divider); }
+[data-style="tokamak"] .dolphin .places { width: 158px; padding: 4px 0 6px; border-right: 1px solid var(--tk-divider); }
 [data-style="tokamak"] .dolphin .places .k-item { margin: 0 6px; padding: 0 5px; gap: 6px; border-block: 0; background-clip: border-box; }
 [data-style="tokamak"] .dolphin .places .section { padding: 10px 11px 5px; height: 30px; }
 [data-style="tokamak"] .dolphin .places .section:first-child { height: 24px; padding-top: 4px; }
@@ -56,7 +56,7 @@
 [data-style="tokamak"] .ark .row:nth-child(even)::before { content: ""; position: absolute; inset: 0 6px; border-radius: 7px; background: rgb(var(--tk-ink) / .03); z-index: -1; }
 [data-style="tokamak"] .ark .row > span:not(.name) { color: var(--tk-a-muted); }
 [data-style="tokamak"] .ark .row > .c1 { padding-left: 4px; color: var(--tk-a-fg); }
-[data-style="tokamak"] .ark .info { width: 168px; border-left: 0; box-shadow: -1px 0 0 var(--tk-divider); padding-top: 22px; }
+[data-style="tokamak"] .ark .info { width: 168px; border-left: 1px solid var(--tk-divider); padding-top: 22px; }
 [data-style="tokamak"] .ark .info .fname { margin-top: 10px; font-weight: 650; }
 
 /* the extract dialog: one tool bar across the window (the header, its view modes cut from A), places | files |
@@ -70,7 +70,7 @@
 [data-style="tokamak"] .ark-extract .form { grid-column: 2; grid-row: 4; padding: 8px 10px 12px; column-gap: 8px; row-gap: 8px; }
 [data-style="tokamak"] .ark-extract .form > .label { color: var(--tk-a-muted); }
 [data-style="tokamak"] .ark-extract .buttons { grid-column: 1 / -1; grid-row: 5; padding: 8px 10px; gap: 8px; }
-[data-style="tokamak"] .ark-extract .places { grid-column: 1; grid-row: 2 / 5; width: auto; padding: 6px 0; box-shadow: 1px 0 0 var(--tk-divider); }
+[data-style="tokamak"] .ark-extract .places { grid-column: 1; grid-row: 2 / 5; width: auto; padding: 6px 0; border-right: 1px solid var(--tk-divider); }
 [data-style="tokamak"] .ark-extract .places .section { padding: 9px 12px 4px; }
 [data-style="tokamak"] .ark-extract .places .section:first-child { padding-top: 4px; }
 [data-style="tokamak"] .ark-extract .places .k-item { margin: 0 6px; padding: 0 6px; gap: 8px; height: 27px; }
@@ -78,7 +78,7 @@
 [data-style="tokamak"] .ark-extract .places .cap { margin: -6px 12px 0 36px; background: rgb(var(--tk-ink) / .1); }
 [data-style="tokamak"] .ark-extract .places .cap::after { background: var(--tk-accent-fill); }
 [data-style="tokamak"] .ark-extract .urlnav { background: var(--tk-well); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow); border-radius: var(--tk-r); color: var(--tk-a-fg); }
-[data-style="tokamak"] .ark-extract .arkpanel { grid-column: 3; grid-row: 2 / 5; width: auto; border-left: 0; box-shadow: -1px 0 0 var(--tk-divider); padding: 10px 12px 12px; gap: 10px; }
+[data-style="tokamak"] .ark-extract .arkpanel { grid-column: 3; grid-row: 2 / 5; width: auto; border-left: 1px solid var(--tk-divider); padding: 10px 12px 12px; gap: 10px; }
 [data-style="tokamak"] .ark-extract .arkpanel > .title { height: 52px; gap: 10px; }
 [data-style="tokamak"] .ark-extract .arkpanel > .title .label { font-weight: 600; }
 [data-style="tokamak"] .ark-extract .arkpanel .k-groupbox { box-shadow: none; padding: 10px 12px 12px 10px; gap: 8px; }
@@ -126,8 +126,8 @@
 [data-style="tokamak"] .gwenview .gw-status .k-combobox { background: var(--tk-well); color: var(--tk-a-fg); border-color: var(--tk-well-border); box-shadow: var(--tk-well-shadow); }
 /* view: the image on A, the side bar a calm column of labelled facts */
 [data-style="tokamak"] .gwenview .docview { background: transparent; }
-[data-style="tokamak"] .gwenview .gw-sidebar { width: 240px; border-right: 0; }
-[data-style="tokamak"] .gwenview .gw-sidebar .page { padding: 12px; box-shadow: 1px 0 0 var(--tk-divider); }
+[data-style="tokamak"] .gwenview .gw-sidebar { width: 240px; border-right: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .gwenview .gw-sidebar .page { padding: 12px; }
 [data-style="tokamak"] .gwenview .gw-sidebar .group-title { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); margin-bottom: 8px; }
 [data-style="tokamak"] .gwenview .gw-sidebar .key { color: var(--tk-a-muted); }
 [data-style="tokamak"] .gwenview .gw-sidebar .value { padding-left: 0; margin-bottom: 6px; }
@@ -144,7 +144,7 @@
 [data-style="tokamak"] .okular .tools { border-bottom: 0; }
 [data-style="tokamak"] .okular .tools .sep { height: 24px; background: var(--tk-divider); }
 /* the side bar: its tabs on a strip of B, a labelled panel, the list straight on A (no frame) */
-[data-style="tokamak"] .okular .side { width: 202px; border-right: 0; box-shadow: 1px 0 0 var(--tk-divider); position: relative; z-index: 1; }
+[data-style="tokamak"] .okular .side { width: 202px; border-right: 1px solid var(--tk-divider); position: relative; z-index: 1; }
 [data-style="tokamak"] .okular .ptitle { text-align: left; height: auto; line-height: 1; padding: 14px 12px 9px; font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); }
 [data-style="tokamak"] .okular .psearch { margin: 0 8px; gap: 4px; }
 [data-style="tokamak"] .okular .psearch .filter { width: 30px; height: 30px; align-items: center; border-radius: var(--tk-r); color: var(--tk-a-muted); }
@@ -178,7 +178,7 @@
 [data-style="tokamak"] .pm .k-docktitle { height: 34px; padding: 4px 6px 0 12px; border-bottom: 0; font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); }
 [data-style="tokamak"] .pm .k-docktitle .k-dockbutton { opacity: .7; }
 [data-style="tokamak"] .pm .list { background: transparent; padding: 0 6px; }
-[data-style="tokamak"] .pm .devices { width: 260px; border-right: 0; box-shadow: 1px 0 0 var(--tk-divider); position: relative; z-index: 1; }
+[data-style="tokamak"] .pm .devices { width: 260px; border-right: 1px solid var(--tk-divider); position: relative; z-index: 1; }
 [data-style="tokamak"] .pm .devices .dev { gap: 8px; height: 42px; padding: 0 8px; margin-bottom: 2px; }
 /* the disk: partitions as rounded blocks in their file system colors, the current one ringed in the accent */
 [data-style="tokamak"] .pm .graph { height: 80px; gap: 3px; padding: 8px 8px 6px; }
@@ -214,9 +214,9 @@
 [data-style="tokamak"] .kate .urlbar { height: 24px; padding-left: 10px; color: var(--tk-a-muted); }
 [data-style="tokamak"] .kate .urlbar .crumb.file { color: var(--tk-a-fg); }
 /* side bars: the strips draw their own hairlines */
-[data-style="tokamak"] .kate .lsb { border-right: 0; }
+[data-style="tokamak"] .kate .lsb { border-right: 1px solid var(--tk-divider); }
 [data-style="tokamak"] .kate .lsb .k-toolbutton { border-radius: var(--tk-r-item); }
-[data-style="tokamak"] .kate .panel { border-right: 0; box-shadow: 1px 0 0 var(--tk-divider); position: relative; z-index: 1; }
+[data-style="tokamak"] .kate .panel { border-right: 1px solid var(--tk-divider); position: relative; z-index: 1; }
 [data-style="tokamak"] .kate .panel .ptools { height: 30px; border-bottom: 0; box-shadow: 0 1px 0 var(--tk-divider); padding: 0 4px; }
 [data-style="tokamak"] .kate .panel .ptools .sep { background: linear-gradient(var(--tk-divider), var(--tk-divider)) center / 1px 16px no-repeat; }
 [data-style="tokamak"] .kate .tree { --branch: rgb(var(--tk-ink) / .18); background: transparent; padding-top: 4px; }
@@ -256,7 +256,7 @@
 [data-style="tokamak"] .kme .bars { background: transparent; }
 [data-style="tokamak"] .kme .k-toolbar { border-bottom: 0; }
 [data-style="tokamak"] .kme .k-toolbar .k-separator.v { height: 24px; }
-[data-style="tokamak"] .kme .left { border-right: 0; box-shadow: 1px 0 0 var(--tk-divider); position: relative; z-index: 1; }
+[data-style="tokamak"] .kme .left { border-right: 1px solid var(--tk-divider); position: relative; z-index: 1; }
 [data-style="tokamak"] .kme .left .search { padding: 8px 8px 6px; border-bottom: 0; }
 [data-style="tokamak"] .kme .tree { background: transparent; padding: 0 6px; }
 [data-style="tokamak"] .kme .k-treerow { border-radius: var(--tk-r-item); padding-left: 2px; }
