@@ -3,7 +3,7 @@
 //   <k-icon name="document-save" size="16"></k-icon>
 //   <k-window title="Dolphin" icon="system-file-manager" x="40" y="40" w="900" h="560">…</k-window>
 //
-// Page URL options: ?scheme=dark  ?w=1920&h=1080  (desktop size)  ?style=ocean (Ocean layer, kit/ocean/)
+// Page URL options: ?scheme=dark  ?wall=flow (kit/wallpapers.json)  ?w=1920&h=1080  (desktop size)  ?style=ocean (Ocean layer, kit/ocean/)
 //                   ?style=vellum (Vellum layer, kit/vellum/)  ?style=haze (Haze layer, kit/haze/)
 //                   ?style=blueocean (Blue Ocean layer, kit/blueocean/)  ?style=tokamak (Tokamak layer, kit/tokamak/)
 
@@ -20,6 +20,10 @@ const params = new URLSearchParams(location.search);
 const html = document.documentElement;
 if (params.get("scheme")) html.dataset.scheme = params.get("scheme");
 if (!html.dataset.scheme) html.dataset.scheme = "light";
+// the wallpaper (and with Tokamak the colors it gives): ?wall=, else the one last picked on a page of the kit
+const storage = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch {} };
+const WALL = params.get("wall") || (params.has("embed") || navigator.webdriver ? null : storage("kit-wall"));
+if (WALL && WALL !== "next") html.dataset.wall = WALL;
 // ?style=ocean: KDE's Ocean design (kit/ocean/ocean.css on top of the Breeze kit, Ocean icons first).
 // The layer is loaded before anything else runs, so elements that read CSS values see Ocean's.
 const OCEAN = params.get("style") === "ocean";
@@ -271,6 +275,7 @@ class KEmbed extends HTMLElement {
     const url = new URL(a("src"), location.href);
     url.searchParams.set("embed", "1");
     url.searchParams.set("scheme", html.dataset.scheme);
+    url.searchParams.set("wall", html.dataset.wall || "next");
     if (LAYER) url.searchParams.set("style", LAYER);
     if (a("active") === "false") url.searchParams.set("inactive", "1");
     if (a("w") && a("h")) url.searchParams.set("win", `${a("w")}x${a("h")}`);
@@ -786,6 +791,68 @@ function sameColor(c, surf) {
   return x.every((v, i) => Math.abs(v - y[i]) <= 3);
 }
 
+// ---- light/dark and wallpaper ---------------------------------------------------------------
+// A page and the pages embedded in it take a scheme and a wallpaper at once (Tokamak's colors follow the wallpaper:
+// kit/tokamak/scheme.css has a pair for each). The URL keeps them, so a reload shows the same.
+window.kitLook = ({ scheme, wall }) => {
+  if (scheme) html.dataset.scheme = scheme;
+  if (wall) { if (wall === "next") delete html.dataset.wall; else html.dataset.wall = wall; }
+  for (const f of document.querySelectorAll("iframe")) try { f.contentWindow.kitLook?.({ scheme, wall }); } catch {}
+};
+// the switcher: on a page opened by itself in a browser, not in renders (webdriver) or embedded pages
+async function lookSwitcher() {
+  if (navigator.webdriver || params.has("embed") || window.top !== window) return;
+  const walls = await fetch(new URL("kit/wallpapers.json", KIT_ROOT)).then(r => r.json()).catch(() => []);
+  const host = document.createElement("div"), root = host.attachShadow({ mode: "open" });
+  host.id = "kit-look";
+  host.style.cssText = "position: fixed; top: 8px; right: 8px; z-index: 2147483647;";
+  const thumb = w => new URL(`assets/wallpapers/${w.thumb}`, KIT_ROOT).href;
+  root.innerHTML = `<style>
+    :host { all: initial; font: 12px/1.3 system-ui, sans-serif; }
+    .bar { display: flex; gap: 4px; padding: 4px; border-radius: 12px; background: rgb(20 22 28 / .72); backdrop-filter: blur(12px);
+           box-shadow: 0 2px 10px rgb(0 0 0 / .25); opacity: .55; transition: opacity .15s; }
+    .bar:hover, .bar.open { opacity: 1; }
+    button { all: unset; box-sizing: border-box; cursor: pointer; border-radius: 8px; display: grid; place-items: center; }
+    .mode { width: 28px; height: 28px; color: #fff; }
+    .mode:hover { background: rgb(255 255 255 / .14); }
+    .mode svg { width: 16px; height: 16px; }
+    .cur { width: 44px; height: 28px; background: center / cover; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .35); }
+    .grid { display: none; grid-template-columns: repeat(3, 72px); gap: 6px; padding: 6px 2px 2px; }
+    .open .grid { display: grid; }
+    .grid button { width: 72px; height: 41px; background: center / cover; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .2); }
+    .grid button.on { box-shadow: 0 0 0 2px #fff; }
+    .col { display: flex; flex-direction: column; align-items: flex-end; }
+    .row { display: flex; gap: 4px; }
+  </style>
+  <div class="bar"><div class="col"><div class="row">
+    <button class="mode" title="Light / dark"></button><button class="cur" title="Wallpaper"></button></div>
+    <div class="grid">${walls.map(w => `<button data-wall="${w.id}" title="${w.name}" style="background-image: url('${thumb(w)}')"></button>`).join("")}</div>
+  </div></div>`;
+  const bar = root.querySelector(".bar"), mode = root.querySelector(".mode"), cur = root.querySelector(".cur");
+  const SUN = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/></svg>`;
+  const MOON = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5 5.8 5.8 0 1 0 13.5 9.6z"/></svg>`;
+  const show = () => {
+    const wall = html.dataset.wall || "next", w = walls.find(v => v.id === wall) || walls[0];
+    mode.innerHTML = html.dataset.scheme === "dark" ? MOON : SUN;
+    if (w) cur.style.backgroundImage = `url('${thumb(w)}')`;
+    root.querySelectorAll(".grid button").forEach(b => b.classList.toggle("on", b.dataset.wall === wall));
+  };
+  const set = look => {
+    window.kitLook(look);
+    const u = new URL(location.href);
+    u.searchParams.set("scheme", html.dataset.scheme);
+    if (look.wall) { u.searchParams.set("wall", look.wall); storage("kit-wall", look.wall); }
+    history.replaceState(null, "", u);
+    show();
+  };
+  mode.onclick = () => set({ scheme: html.dataset.scheme === "dark" ? "light" : "dark" });
+  cur.onclick = () => bar.classList.toggle("open");
+  root.querySelector(".grid").onclick = e => { const b = e.target.closest("button"); if (b) set({ wall: b.dataset.wall }); };
+  addEventListener("pointerdown", e => { if (!e.composedPath().includes(host)) bar.classList.remove("open"); });
+  show();
+  document.body.appendChild(host);
+}
+
 // ---- readiness for the renderer -------------------------------------------------------------
 async function settle() {
   await document.fonts.ready;
@@ -799,7 +866,7 @@ async function settle() {
   await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
 }
 window.kitReady = new Promise(resolve => {
-  const go = () => settle().then(resolve);
+  const go = () => settle().then(resolve).then(lookSwitcher);
   if (document.readyState === "complete") go(); else window.addEventListener("load", go);
 });
 
