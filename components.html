@@ -19,6 +19,9 @@
 <link rel="stylesheet" href="kit/kit.css">
 <script type="module" src="kit/plasma.js"></script>
 <style>
+  /* Tokamak: a demo that is a small surface (tab bars) has the window's B frame; kit.js paints its A body */
+  html[data-style="tokamak"] .g-demo[data-tk-surface] { background: var(--tk-b); backdrop-filter: var(--tk-b-filter); position: relative; }
+  html[data-style="tokamak"] .g-demo[data-tk-surface] > :is(.k-tabbar, .k-qtabbar) { width: 100% !important; box-sizing: border-box; padding: 6px 8px 0; }
   /* Page chrome (same look as the mockups gallery). Kit variables (--bg, --fg, --hl…) are left to the kit. */
   :root { --g-bg: #eff0f1; --g-fg: #232629; --g-dim: #707d8a; --g-card: #fff; --g-line: #d1d3d5; --g-hl: #3daee9; color-scheme: light; }
   :root[data-theme="dark"] { --g-bg: #141618; --g-fg: #fcfcfc; --g-dim: #a1a9b1; --g-card: #202326; --g-line: #3a3e42; color-scheme: dark; }
@@ -184,26 +187,27 @@ add("Separator", "k-separator h v line",
 // ---- Tabs ----------------------------------------------------------------------------------
 section("Tabs");
 add("Tab bar", "k-tabbar k-tab active",
-`<div class="k-tabbar"><span class="k-tab active">Clip Monitor</span><span class="k-tab">Library</span><span class="k-tab">Notes</span></div>`, undefined, { cls: "flush" });
+`<div class="k-tabbar" data-tk-head><span class="k-tab active">Clip Monitor</span><span class="k-tab">Library</span><span class="k-tab">Notes</span></div>`,
+`<div class="k-tabbar"><span class="k-tab active">Clip Monitor</span><span class="k-tab">Library</span><span class="k-tab">Notes</span></div>`, { cls: "flush", tk: true, same: "tabs" });
 add("Document tabs", "k-tabbar document k-tab k-tab-close closable last",
 `<div class="k-tabbar document"><span class="k-tab">${I("text-x-python")}<span class="label">hello.py</span><span class="k-tab-close"></span></span><span class="k-tab active last">${I("text-x-c++src")}<span class="label">main.cpp</span><span class="k-tab-close"></span></span></div>`,
 `<div class="k-tabbar document">
   <span class="k-tab">${I("text-x-python")}<span class="label">hello.py</span><span class="k-tab-close"></span></span>
   <span class="k-tab active last">${I("text-x-c++src")}<span class="label">main.cpp</span><span class="k-tab-close"></span></span>
-</div>`, { cls: "flush" });
+</div>`, { cls: "flush", tk: true, same: "tabs" });
 add("Static tabs", "k-tabbar static k-tab expanding",
-`<div class="k-tabbar static" style="width:100%"><span class="k-tab active">General</span><span class="k-tab">Advanced</span></div>`,
-`<div class="k-tabbar static"><span class="k-tab active">General</span><span class="k-tab">Advanced</span></div>`, { cls: "flush" });
+`<div class="k-tabbar static" data-tk-head style="width:100%"><span class="k-tab active">General</span><span class="k-tab">Advanced</span></div>`,
+`<div class="k-tabbar static"><span class="k-tab active">General</span><span class="k-tab">Advanced</span></div>`, { cls: "flush", tk: true, same: "tabs" });
 add("QQC2 tab bar", "k-qtabbar k-qtab active",
-`<div class="k-qtabbar" style="width:100%"><span class="k-qtab active">Overview</span><span class="k-qtab">Details</span><span class="k-qtab">History</span></div>`,
-`<div class="k-qtabbar"><span class="k-qtab active">Overview</span><span class="k-qtab">Details</span></div>`, { cls: "flush" });
+`<div class="k-qtabbar" data-tk-head style="width:100%"><span class="k-qtab active">Overview</span><span class="k-qtab">Details</span><span class="k-qtab">History</span></div>`,
+`<div class="k-qtabbar"><span class="k-qtab active">Overview</span><span class="k-qtab">Details</span></div>`, { cls: "flush", tk: true, same: "tabs" });
 add("Navigation tab bar", "k-navtabbar k-navtab checked hover tabs kirigami",
 `<div class="k-navtabbar cs-header" style="--tabs:3; width:100%"><div class="k-navtab checked">${I("camera-photo", 22)}<span>Screenshot</span></div><div class="k-navtab">${I("camera-video", 22)}<span>Recording</span></div><div class="k-navtab hover">${I("configure", 22)}<span>Settings</span></div></div>`,
 `<div class="k-navtabbar cs-header" style="--tabs:3">
   <div class="k-navtab checked">${I("camera-photo", 22)}<span>Screenshot</span></div>
   <div class="k-navtab">${I("camera-video", 22)}<span>Recording</span></div>
   …
-</div>`, { cls: "flush", wide: true });
+</div>`, { cls: "flush", wide: true, tk: true, same: "tabs" });
 
 // ---- Menus & bars --------------------------------------------------------------------------
 section("Menus & bars");
@@ -449,8 +453,8 @@ surf(`<div class="col gap-s"><span class="p-textfield">${I("search")}<span class
 `<span class="p-textfield">${I("search")}<span class="placeholder">Search…</span></span>
 <span class="p-textfield focus">…</span>`, { cls: "wall" });
 add("Plasma tabs", "p-tabbar p-tab active below",
-surf(`<div class="p-tabbar" style="height:36px"><span class="p-tab active below">Devices</span><span class="p-tab">Applications</span></div>`),
-`<div class="p-tabbar"><span class="p-tab active below">Devices</span><span class="p-tab">Applications</span></div>`, { cls: "wall" });
+surf(`<div class="p-tabbar" data-tk-head style="height:36px"><span class="p-tab active below">Devices</span><span class="p-tab">Applications</span></div><div style="height:48px"></div>`, 300, "0; overflow:hidden").replace('class="p-surface"', 'class="p-surface" data-tk-surface'),
+`<div class="p-tabbar"><span class="p-tab active below">Devices</span><span class="p-tab">Applications</span></div>`, { cls: "wall", same: "tabs" });
 add("Plasma switch", "p-switch on track knob",
 surf(`<div class="row gap-m"><span class="p-switch"><span class="track"></span><span class="knob"></span></span><span class="p-switch on"><span class="track"></span><span class="knob"></span></span></div>`, 160),
 `<span class="p-switch on"><span class="track"></span><span class="knob"></span></span>`, { cls: "wall" });
@@ -477,6 +481,14 @@ const dedent = s => {
 };
 const main = document.getElementById("main");
 const sections = [...new Set(S.map(c => c.sec))];
+// Tokamak draws every kind of tab bar the same way: one card stands for them all (found by any of their names)
+const TK = new URLSearchParams(location.search).get("style") === "tokamak";
+const sameFirst = {};
+if (TK) for (const c of S) if (c.same) {
+  const f = sameFirst[c.same] ??= Object.assign(c, { name: "Tabs", allKeys: "" });
+  f.allKeys += ` ${c.name} ${c.keys}`;
+  if (f !== c) c.hide = true;
+}
 for (const name of sections) {
   const el = document.createElement("section");
   el.innerHTML = `<h2>${name}</h2><div class="g-cards"></div>`;
@@ -484,8 +496,9 @@ for (const name of sections) {
   for (const c of S.filter(c => c.sec === name)) {
     const card = document.createElement("article");
     card.className = "g-card" + (c.wide ? " wide" : "");
-    card.dataset.hay = `${c.name} ${c.keys} ${c.sec}`.toLowerCase();
-    card.innerHTML = `<div class="g-demo ${c.cls || ""}">${c.demo}</div><div class="g-meta"><b></b><pre><code></code></pre></div>`;
+    if (c.hide) continue;
+    card.dataset.hay = `${c.name} ${c.keys} ${c.allKeys || ""} ${c.sec}`.toLowerCase();
+    card.innerHTML = `<div class="g-demo ${c.cls || ""}"${c.tk ? " data-tk-surface" : ""}>${c.demo}</div><div class="g-meta"><b></b><pre><code></code></pre></div>`;
     card.querySelector("b").textContent = c.name;
     card.querySelector("code").textContent = dedent(c.code);
     grid.append(card);

@@ -120,19 +120,22 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
 }
 [data-style="tokamak"] .k-switch.on::after { left: calc(var(--sw-h) + 3px); }
 
-/* ===== Sliders and progress: a well track, accent fill, an accent knob ringed in white ======================= */
+/* ===== Sliders and progress: D like the switch. The track is D at rest, the part up to the value is set
+   (accent fill with its sheen and glow), the knob is the switch's white knob ======================================= */
 [data-style="tokamak"] .k-slider::before, [data-style="tokamak"] k-window .k-slider::before {
-  background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow);
+  left: 0; right: 0; height: 6px; background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border);
 }
-[data-style="tokamak"] .k-slider::after, [data-style="tokamak"] k-window .k-slider::after { background: var(--tk-accent-fill); box-shadow: none; }
+[data-style="tokamak"] .k-slider::after, [data-style="tokamak"] k-window .k-slider::after {
+  left: 0; height: 6px; max-width: none; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set);
+}
 [data-style="tokamak"] .k-slider > .handle {
-  background: var(--tk-accent-lo); border: 2.5px solid #fff; box-shadow: var(--tk-knob-shadow);
-  width: 16px; height: 16px; margin: 2px;
+  background: #fff; border: 0; box-shadow: var(--tk-knob-shadow), 0 0 0 1px rgb(var(--tk-ink) / .06);
+  width: 18px; height: 18px; margin: 1px;
 }
 [data-style="tokamak"] .k-slider > .tickmarks > i { background: var(--tk-divider); }
-[data-style="tokamak"] .k-slider > .tickmarks > i.on { background: hsl(var(--tk-hue) 78% 56% / .7); }
-[data-style="tokamak"] .k-progress { border: 0; background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
-[data-style="tokamak"] .k-progress::after { inset: 0 auto 0 0; border: 0; background: var(--tk-accent-fill); width: max(var(--breeze-progress-bar-thickness), var(--value)); }
+[data-style="tokamak"] .k-slider > .tickmarks > i.on { background: var(--tk-accent); }
+[data-style="tokamak"] .k-progress { border: 0; background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border); }
+[data-style="tokamak"] .k-progress::after { inset: 0 auto 0 0; border: 0; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); width: max(var(--breeze-progress-bar-thickness), var(--value)); }
 
 /* ===== Scroll bars: a thin ink thumb ======================================================================== */
 [data-style="tokamak"] .k-scrollbar.shown { border-left: 0; }
@@ -185,6 +188,13 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
 [data-style="tokamak"] .k-tabbar.document > .k-tab { margin: 0 3px; }
 [data-style="tokamak"] .k-tabbar.static > .k-tab + .k-tab::before { display: none; }
 [data-style="tokamak"] .k-qtabbar { border-bottom-color: var(--tk-divider); }
+/* every tab bar is a selector (kit.js): the current tab is cut from A, so no underline or frame of its own */
+[data-style="tokamak"] :is(.k-qtab, .k-tab).tk-sel::after { display: none; }
+[data-style="tokamak"] :is(.k-qtab, .k-tab).tk-sel::before { display: none; }
+/* the reference's metrics: 12px each side on a tab, 16px on the current one (static tabs share the width) */
+[data-style="tokamak"] :is(.k-qtabbar, .k-tabbar:not(.static)) > :is(.k-qtab, .k-tab).tk-sel { padding-inline: 12px; min-width: 0; }
+[data-style="tokamak"] :is(.k-qtabbar, .k-tabbar:not(.static)) > :is(.k-qtab, .k-tab).tk-sel.tk-sel-on { padding-inline: 16px; }
+[data-style="tokamak"] .k-qtabbar:has(> .tk-sel) { border-bottom-color: transparent; }
 [data-style="tokamak"] .k-qtab.active::after { left: 30%; right: 30%; height: 3px; border-radius: 3px 3px 0 0; background: var(--tk-accent-fill); }
 [data-style="tokamak"] .k-navtabbar { border-color: transparent; }
 

@@ -352,7 +352,7 @@ function oceanLayout() {
 const TK_SURFACE = ".k-window, .p-popup:not(.osd, .krunner), .k-card:has(> .card-footer), [data-tk-surface]";
 const TK_HEAD = ".cs-header, .k-toolbar, .k-menubar, .k-pageheader, .k-navtabbar, .k-tabbar.document, .elisa .headerbar, .p-heading:not(.footer), .notification > .head, [data-tk-head]";
 const TK_FOOT = ".k-statusbar, .footer, .bottom:not(.kdenlive .bottom), .ss-footer, .p-heading.footer, .card-footer, .gwenview :is(.gw-status, .gw-tabs), [data-tk-foot]";
-const TK_SEL = ".k-tabbar:is(.document, .static, .dtabs) > .k-tab, .k-navtabbar > .k-navtab, .p-tab, [data-select]";
+const TK_SEL = ".k-tabbar > .k-tab, .k-qtabbar > .k-qtab, .k-navtabbar > .k-navtab, .p-tab, [data-select]";
 const TK_ON = ".active, .checked, .on, [data-select=on]";
 const TK_STRIP = ".tabrow, [data-tk-strip]";
 function tokamakSurfaces() {
