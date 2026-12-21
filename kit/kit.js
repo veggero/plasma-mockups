@@ -475,14 +475,12 @@ function tokamakSurfaces() {
     }
     // the notches are a path of their own: a notch pointing up winds against the body's cells, and in one path
     // their 2px overlap would cancel out into a gap
-    // the divider is A's own edge, 1px inside it (a 2px stroke clipped to A): a separator over the opaque A, not a
-    // translucent line over the frost, where it would take the wallpaper's colours like a shadow
-    const svg = (l, ...fs) => {
-      const id = `tk-a-${++uid}`, paths = fs.filter(Boolean).map(f => `<path d="${f}"/>`).join("");
-      return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><clipPath id="${id}">${paths}</clipPath>`
-        + `<g style="fill: var(--tk-a)">${paths}</g>`
-        + `<path d="${l}" fill="none" style="stroke: var(--tk-divider)" stroke-width="2" clip-path="url(#${id})"/></svg>`;
-    };
+    // the divider is drawn over a stroke of A, so where it lies on the frost it is the same solid line as over A
+    // (translucent on the frost it took the wallpaper's colours, like a shadow)
+    const svg = (l, ...fs) => `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`
+      + `<path d="${l}" fill="none" style="stroke: var(--tk-a)" stroke-width="2"/>`
+      + `<path d="${l}" fill="none" style="stroke: var(--tk-divider)" stroke-width="2"/>`
+      + fs.filter(Boolean).map(f => `<path d="${f}" style="fill: var(--tk-a)"/>`).join("") + `</svg>`;
     const layer = document.createElement("div");
     layer.className = "tk-layer";
     // A surface whose header or footer is an opaque bar over its content (Plasma Studio's footer covers the last

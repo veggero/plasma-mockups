@@ -57,6 +57,18 @@
 }
 [data-style="tokamak"] .p-panel:is(.left, .right) :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop)::before { inset: 1px 0; }
 [data-style="tokamak"] .p-panel .p-tray .item::before { inset: 0; }
+/* the end cells reach the panel's ends (past the applets' 5px padding), rounded with it */
+[data-style="tokamak"] .p-panel { --tk-panel-r: var(--tk-r-window); }
+[data-style="tokamak"] .p-panel:not(.floating), [data-style="tokamak"] .p-panel.defloated { --tk-panel-r: 0px; }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets > :first-child::before { left: -5px; border-radius: var(--tk-panel-r) 0 0 var(--tk-panel-r); }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets > :last-child::before { right: -5px; border-radius: 0 var(--tk-panel-r) var(--tk-panel-r) 0; }
+[data-style="tokamak"] .p-panel:is(.left, .right) > .applets > :first-child::before { top: -5px; border-radius: var(--tk-panel-r) var(--tk-panel-r) 0 0; }
+[data-style="tokamak"] .p-panel:is(.left, .right) > .applets > :last-child::before { bottom: -5px; border-radius: 0 0 var(--tk-panel-r) var(--tk-panel-r); }
+/* a defloated panel keeps its applets where they were floating (Plasma: --panel-margin further in) */
+[data-style="tokamak"] .p-panel.defloated:is(.bottom, .top) > .applets > :first-child::before { left: calc(-5px - var(--panel-margin)); }
+[data-style="tokamak"] .p-panel.defloated:is(.bottom, .top) > .applets > :last-child::before { right: calc(-5px - var(--panel-margin)); }
+[data-style="tokamak"] .p-panel.defloated:is(.left, .right) > .applets > :first-child::before { top: calc(-5px - var(--panel-margin)); }
+[data-style="tokamak"] .p-panel.defloated:is(.left, .right) > .applets > :last-child::before { bottom: calc(-5px - var(--panel-margin)); }
 /* one rhythm along the panel: the end cells 6px from the panel's ends (as from its long edges), 6px between
    applets and between tasks, 2px between tray icons */
 [data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets { padding: 0 5px; }
