@@ -112,6 +112,22 @@
   }
  },
  {
+  "page": "mockups/apps/dolphin/tooltip.html",
+  "title": "Dolphin: a tool bar tooltip",
+  "group": "dolphin",
+  "size": "824x625",
+  "light": "thumbs/apps/dolphin/tooltip.webp",
+  "dark": "thumbs/apps/dolphin/tooltip-dark.webp",
+  "ocean": {
+   "light": "thumbs-ocean/apps/dolphin/tooltip.webp",
+   "dark": "thumbs-ocean/apps/dolphin/tooltip-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/dolphin/tooltip.webp",
+   "dark": "thumbs-tokamak/apps/dolphin/tooltip-dark.webp"
+  }
+ },
+ {
   "page": "mockups/apps/drkonqi/crash.html",
   "title": "DrKonqi: crash dialog",
   "group": "drkonqi",
@@ -221,6 +237,22 @@
   "tokamak": {
    "light": "thumbs-tokamak/apps/gwenview/view.webp",
    "dark": "thumbs-tokamak/apps/gwenview/view-dark.webp"
+  }
+ },
+ {
+  "page": "mockups/apps/kate/close-dialog.html",
+  "title": "Kate: close a modified document",
+  "group": "kate",
+  "size": "1164x792",
+  "light": "thumbs/apps/kate/close-dialog.webp",
+  "dark": "thumbs/apps/kate/close-dialog-dark.webp",
+  "ocean": {
+   "light": "thumbs-ocean/apps/kate/close-dialog.webp",
+   "dark": "thumbs-ocean/apps/kate/close-dialog-dark.webp"
+  },
+  "tokamak": {
+   "light": "thumbs-tokamak/apps/kate/close-dialog.webp",
+   "dark": "thumbs-tokamak/apps/kate/close-dialog-dark.webp"
   }
  },
  {

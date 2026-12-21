@@ -130,46 +130,27 @@
 [data-style="tokamak"] .k-header > span { border-right-color: transparent; }
 [data-style="tokamak"] .k-header > span + span { box-shadow: -1px 0 0 0 var(--tk-divider); }
 
-/* ===== Tabs ================================================================================================= */
-/* Document tabs: the current tab is cut from A and eats up into the header, concave fillets at its feet;
-   the others are quiet labels on the glass. */
-[data-style="tokamak"] .k-tabbar.document { --tk-fillet: 10px; }
-[data-style="tokamak"] .k-tabbar.document::after { display: none; }
-[data-style="tokamak"] .k-tabbar.document > .k-tab { background: transparent; color: var(--tk-a-muted); border-radius: var(--tk-r-item); margin: 0 0 4px; height: calc(100% - 6px); }
-[data-style="tokamak"] .k-tabbar.document > .k-tab.active {
-  background: var(--tk-a); color: var(--tk-a-fg); border: 0; font-weight: 600;
-  border-radius: var(--tk-fillet) var(--tk-fillet) 0 0; margin: 0 var(--tk-fillet); height: 100%;
-  padding: 0 var(--breeze-tab-bar-tab-margin-width);
-  box-shadow: 0 -2px 8px rgb(10 16 28 / .04);
+/* ===== Selectors: what the view shows ======================================================================== */
+/* Tabs, view-mode buttons, workspace switchers, dock tabs. kit.js finds them (TK_SEL, or data-select on an
+   item), sets them on B (the header, the footer, or a strip of B it cuts under them in the body) and cuts the
+   current one from the view's A, reaching into the B with concave fillets at its foot. The others are quiet
+   labels on the glass that glaze neutral under the pointer. */
+[data-style="tokamak"] :is(.k-tabbar, .k-navtabbar, .p-tabbar, .tabs):has(> .tk-sel) { background: transparent; box-shadow: none; border-color: transparent; --tab-base: transparent; }
+[data-style="tokamak"] :is(.k-tabbar, .k-navtabbar):has(> .tk-sel)::after { display: none; }
+[data-style="tokamak"] .tk-sel {
+  background: transparent !important; box-shadow: none !important; border-color: transparent !important;
+  color: var(--tk-a-muted); --fg: var(--tk-a-muted); --icon-fg: var(--tk-a-muted); border-radius: var(--tk-r-item);
 }
-[data-style="tokamak"] .k-tabbar.document > .k-tab.active:first-child { margin-left: var(--tk-fillet); }
-[data-style="tokamak"] .k-tabbar.document > .k-tab.active::before,
-[data-style="tokamak"] .k-tabbar.document > .k-tab.active::after {
-  content: ""; display: block; position: absolute; top: auto; bottom: 0; width: var(--tk-fillet); height: var(--tk-fillet);
-  border-radius: 0; z-index: 0;
-}
-[data-style="tokamak"] .k-tabbar.document > .k-tab.active::before { left: calc(-1 * var(--tk-fillet)); right: auto; background: radial-gradient(circle at 0 0, transparent calc(var(--tk-fillet) - .5px), var(--tk-a) var(--tk-fillet)); }
-[data-style="tokamak"] .k-tabbar.document > .k-tab.active::after { right: calc(-1 * var(--tk-fillet)); left: auto; background: radial-gradient(circle at 100% 0, transparent calc(var(--tk-fillet) - .5px), var(--tk-a) var(--tk-fillet)); }
-[data-style="tokamak"] .k-tabbar.document > .k-tab.hover { background: var(--tk-glaze-fill-n); }
+[data-style="tokamak"] .tk-sel::before, [data-style="tokamak"] .tk-sel::after { content: none !important; }
+[data-style="tokamak"] .tk-sel.hover { background: var(--tk-glaze-fill-n) !important; box-shadow: inset 0 0 0 1px var(--tk-rim-mid) !important; color: var(--tk-a-fg); --fg: var(--tk-a-fg); }
+[data-style="tokamak"] .tk-sel.tk-sel-on { color: var(--tk-a-fg); --fg: var(--tk-a-fg); --icon-fg: currentColor; font-weight: 600; }
+[data-style="tokamak"] .tk-sel.tk-sel-on.hover { background: transparent !important; box-shadow: none !important; }
 [data-style="tokamak"] .k-tab-close { background: currentColor; opacity: .55; }
-
-/* Static tabs and QQC2 tab bars: segmented, the current one set */
-[data-style="tokamak"] .k-tabbar.static { --tab-base: transparent; height: auto; padding: 3px; gap: 2px; background: var(--tk-well); border-radius: var(--tk-r); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
-[data-style="tokamak"] .k-tabbar.static::after { display: none; }
-[data-style="tokamak"] .k-tabbar.static > .k-tab { margin: 0; height: 26px; border-radius: calc(var(--tk-r) - 3px); background: transparent; }
+[data-style="tokamak"] .k-tabbar.document > .k-tab { margin: 0 3px; }
 [data-style="tokamak"] .k-tabbar.static > .k-tab + .k-tab::before { display: none; }
-[data-style="tokamak"] .k-tabbar.static > .k-tab.active,
-[data-style="tokamak"] .k-tabbar.static > .k-tab.active:is(:first-child, :last-child) { background: var(--tk-accent-fill); color: #fff; box-shadow: var(--tk-accent-set); --icon-fg: #fff; }
-[data-style="tokamak"] .k-tab.active::after { background: transparent; }
 [data-style="tokamak"] .k-qtabbar { border-bottom-color: var(--tk-divider); }
 [data-style="tokamak"] .k-qtab.active::after { left: 30%; right: 30%; height: 3px; border-radius: 3px 3px 0 0; background: var(--tk-accent-fill); }
-
-/* Navigation tab bars: the checked one set */
 [data-style="tokamak"] .k-navtabbar { border-color: transparent; }
-[data-style="tokamak"] .k-navtab::before { border: 0; border-radius: var(--tk-r); }
-[data-style="tokamak"] .k-navtab.checked::before { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
-[data-style="tokamak"] .k-navtab.checked { color: #fff; --icon-fg: #fff; }
-[data-style="tokamak"] .k-navtab.hover::before { background: var(--tk-glaze-fill); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 56% / .3); }
 
 /* ===== Menus and tooltips: B ================================================================================ */
 [data-style="tokamak"] .k-menu {

@@ -222,13 +222,15 @@ A(1106, 848, 326, 30, "addfx", '<svg class="dash" width="326" height="30"><rect 
   + icon("list-add", 12) + '<span>Add effect</span><span class="kcap">E</span>')
 
 # ------------------------------------------------------------------ footer (Header set)
-A(0, 886, 1440, 42, "ftr cs-header")
+out.append('<div class="a ftr cs-header" data-tk-foot style="left:0px;top:886px;width:1440px;height:42px;"></div>')
 A(567, 890, 97, 34, "pill")
 A(1351, 890, 85, 34, "pill")
 for tx, n, t in ((40, "folder", "Files"), (115, "view-media-playlist", "Project Bin"), (229, "view-list-tree", "Node Tree"),
                  (603, "chronometer", "Timeline"), (704, "keyframe", "Keyframes"), (817, "view-presentation", "Screens"),
                  (1387, "configure", "Effects")):
     item(tx - 1, 886, 41, n, t)
+    # dock tabs: what each side of the window shows (Timeline and Effects are open, as the pills say)
+    out[-1] = out[-1].replace('<div class="a', '<div data-select%s class="a' % ('="on"' if t in ("Timeline", "Effects") else ""), 1)
 A(1081, 887, None, 41, "it status", "<span>1920×1080 · 60 fps</span>")
 A(1190, 903, 7, 7, "gdot")
 A(1201, 887, None, 41, "it status", "<span>GPU · OpenGL</span>")

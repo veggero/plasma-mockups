@@ -1,9 +1,9 @@
 /* Tokamak tokens: the four materials and the geometry that goes with them. */
 :root[data-style="tokamak"] {
-  /* radii: windows and popups 14, menus and grouped cards 12, fields and buttons 9, items 8 */
-  --tk-r-window: 14px;
-  --tk-r-popup: 14px;
-  --tk-r-card: 12px;
+  /* radii: windows, popups and the panel 9, menus and grouped cards 8, fields and buttons 9, items 8 */
+  --tk-r-window: 9px;
+  --tk-r-popup: 9px;
+  --tk-r-card: 8px;
   --tk-r: 9px;
   --tk-r-item: 8px;
   --k-corner-radius: var(--tk-r);

@@ -338,66 +338,204 @@ function oceanLayout() {
   }
 }
 
-// ---- Tokamak: where each window's header and footer end ------------------------------------------
-// A Tokamak window is B (frosted glass) at the top and bottom and A (solid pastel) in between. The frame
-// paints both (kit/tokamak/frame.css) from --tk-head and --tk-foot, measured here: the header runs from the
-// title bar down through every header-like bar that starts where the previous one ends (menu bar, tool
-// bars, Kirigami page headers side by side, a document tab bar), as long as together they span the
-// window; the footer is the same from the bottom (status bars, footers, button rows).
-const TK_HEAD = ".cs-header, .k-toolbar, .k-menubar, .k-pageheader, .k-navtabbar, .k-tabbar.document, .elisa .headerbar, [data-tk-head]";
-const TK_FOOT = ".k-statusbar, .footer, .bottom, .ss-footer, [data-tk-foot]";
-function tokamakZones() {
-  for (const win of document.querySelectorAll(".k-window")) {
-    const wr = win.getBoundingClientRect();
-    if (!wr.width) continue;
-    const rects = sel => [...win.querySelectorAll(sel)].filter(el => el.closest(".k-window") === win && !el.closest(".k-menu, [data-tk-skip]"))
-      .map(el => el.getBoundingClientRect()).filter(r => r.width > 0 && r.height > 0);
+// ---- Tokamak: B frames, A bodies, and the selectors cut from A --------------------------------------
+// A Tokamak surface (a window, a plasmoid popup, a card with a footer) is B (frosted glass, its own
+// background in kit/tokamak) with an A body (solid pastel) painted here, under its content, as one SVG:
+//   header   from the top (a window's title bar) down through every header-like bar that starts where the
+//            previous one ends (menu bar, tool bars, page headers side by side, a document tab bar), as long
+//            as together they span the surface; the footer is the same from the bottom
+//   strips   a selector that sits in the body (a sidebar's tab bar, Kate's tab row, a dock's tabs) gets a
+//            strip of B under it, cut out of A
+//   notches  the current item of a selector ("what the view shows": tabs, view-mode buttons, workspaces) is
+//            cut from the view's A and reaches into the B it sits on, with concave fillets at its foot
+// Hairline dividers run along every edge between A and B. --tk-head / --tk-foot are set for the CSS.
+const TK_SURFACE = ".k-window, .p-popup:not(.osd, .krunner), .k-card:has(> .card-footer), [data-tk-surface]";
+const TK_HEAD = ".cs-header, .k-toolbar, .k-menubar, .k-pageheader, .k-navtabbar, .k-tabbar.document, .elisa .headerbar, .p-heading:not(.footer), .notification > .head, [data-tk-head]";
+const TK_FOOT = ".k-statusbar, .footer, .bottom, .ss-footer, .p-heading.footer, .card-footer, .gwenview :is(.gw-status, .gw-tabs), [data-tk-foot]";
+const TK_SEL = ".k-tabbar:is(.document, .static, .dtabs) > .k-tab, .k-navtabbar > .k-navtab, .p-tab, [data-select]";
+const TK_ON = ".active, .checked, .on, [data-select=on]";
+const TK_STRIP = ".tabrow, [data-tk-strip]";
+function tokamakSurfaces() {
+  const surfs = [...document.querySelectorAll(TK_SURFACE)];
+  // first the classes (the current item is set heavier, which moves things), then every measurement
+  for (const it of document.querySelectorAll(TK_SEL)) {
+    if (!it.closest(TK_SURFACE)) continue;
+    it.classList.add("tk-sel");
+    if (it.matches(TK_ON)) it.classList.add("tk-sel-on");
+  }
+  for (const surf of surfs) {
+    const sr = surf.getBoundingClientRect();
+    if (!sr.width || !sr.height) continue;
+    const W = sr.width, H = sr.height, isWin = surf.matches(".k-window");
+    const own = el => el.closest(TK_SURFACE) === surf && !el.closest(".k-menu, .k-tooltip, .tk-layer, [data-tk-skip]");
+    const rel = el => { const r = el.getBoundingClientRect(); return { l: r.left - sr.left, t: r.top - sr.top, r: r.right - sr.left, b: r.bottom - sr.top, w: r.width, h: r.height }; };
+    const rects = sel => [...surf.querySelectorAll(sel)].filter(own).map(rel).filter(r => r.w > 0 && r.h > 0);
     const covers = band => {
-      const xs = band.map(r => [Math.max(r.left, wr.left), Math.min(r.right, wr.right)]).sort((a, b) => a[0] - b[0]);
+      const xs = band.map(r => [Math.max(r.l, 0), Math.min(r.r, W)]).sort((a, b) => a[0] - b[0]);
       let total = 0, end = -Infinity;
       for (const [l, r] of xs) { if (r <= end) continue; total += r - Math.max(l, end); end = r; }
-      return total >= wr.width * 0.9;
+      return total >= W * 0.9;
     };
-    const tb = win.querySelector(":scope > .k-titlebar");
-    let head = tb ? tb.getBoundingClientRect().bottom - wr.top : 0;
+    // ---- header and footer
+    const tb = surf.querySelector(":scope > .k-titlebar");
+    let head = tb ? tb.getBoundingClientRect().bottom - sr.top : 0, tol = isWin ? 1.5 : 10;
     const heads = rects(TK_HEAD);
     for (let grew = true; grew;) {
       grew = false;
-      const band = heads.filter(r => r.top - wr.top <= head + 1.5 && r.bottom - wr.top > head + .5);
+      const band = heads.filter(r => r.t <= head + tol && r.b > head + .5);
       if (band.length && covers(band)) {
-        const next = Math.max(...band.map(r => r.bottom - wr.top));
-        if (next > head + .5) { head = next; grew = true; }
+        const next = Math.max(...band.map(r => r.b));
+        if (next > head + .5) { head = next; grew = true; tol = 1.5; }
       }
     }
-    let foot = 0;
+    let foot = 0; tol = isWin ? 1.5 : 10;
     const foots = rects(TK_FOOT);
     for (let grew = true; grew;) {
       grew = false;
-      const band = foots.filter(r => wr.bottom - r.bottom <= foot + 1.5 && wr.bottom - r.top > foot + .5);
+      const band = foots.filter(r => H - r.b <= foot + tol && H - r.t > foot + .5);
       if (band.length && covers(band)) {
-        const next = Math.max(...band.map(r => wr.bottom - r.top));
-        if (next > foot + .5) { foot = next; grew = true; }
+        const next = Math.max(...band.map(r => H - r.t));
+        if (next > foot + .5) { foot = next; grew = true; tol = 1.5; }
       }
     }
-    // Containers that paint their own opaque background across a zone edge (a side bar running up into the
-    // header, an app's root) would hide the frame's B: their paint stops at the edges.
-    const bodyTop = head, bodyBottom = wr.height - foot;
-    for (const el of win.querySelectorAll("*")) {
-      if (el.closest(".k-window") !== win || el.closest(".k-titlebar, .k-menu, [data-tk-skip]")) continue;
-      const r = el.getBoundingClientRect();
-      if (r.width < 60 || r.height < 4) continue;
-      const top = r.top - wr.top, bottom = r.bottom - wr.top;
-      const cutTop = top < bodyTop - 1 && bottom > bodyTop + 2, cutBottom = foot && top < bodyBottom - 2 && bottom > bodyBottom + 1;
-      if (!cutTop && !cutBottom) continue;
+    head = Math.round(head); foot = Math.round(foot);
+    const top = head, bot = H - foot;
+    // ---- selectors: strips of B for the ones in the body, a notch for each current item
+    const groups = new Map();
+    for (const it of surf.querySelectorAll(".tk-sel")) if (own(it)) {
+      const g = it.parentElement;
+      if (!groups.has(g)) groups.set(g, []);
+      groups.get(g).push(it);
+    }
+    const holes = [], sels = [];
+    for (const [g, items] of groups) {
+      const ir = items.map(rel), gr = { t: Math.min(...ir.map(r => r.t)), b: Math.max(...ir.map(r => r.b)) };
+      const sel = { ons: items.filter(i => i.classList.contains("tk-sel-on")) };
+      if (gr.b <= top + 2) Object.assign(sel, { side: "down", edge: top });
+      else if (gr.t >= bot - 2) Object.assign(sel, { side: "up", edge: bot });
+      else {
+        const strip = g.closest(TK_STRIP) || g, s = rel(strip), p = rel(strip.parentElement);
+        const snap = (v, ts) => { for (const t of ts) if (Math.abs(v - t) < 10) return t; return v; };
+        const hole = { l: snap(s.l, [0, p.l]), r: snap(s.r, [W, p.r]), t: snap(s.t, [top, p.t]), b: snap(s.b, [bot, p.b]), parent: p, el: strip };
+        if (holes.some(h => h.el === strip)) continue;
+        holes.push(hole); sel.hole = hole;
+      }
+      sels.push(sel);
+    }
+    const inA = (x, y) => x > 0 && x < W && y > top && y < bot && !holes.some(h => x > h.l && x < h.r && y > h.t && y < h.b);
+    for (const sel of sels) if (sel.hole) {
+      const h = sel.hole, p = h.parent, mx = (h.l + h.r) / 2, my = (h.t + h.b) / 2;
+      const probes = { down: [mx, h.b + 6, h.b], up: [mx, h.t - 6, h.t], right: [h.r + 6, my, h.r], left: [h.l - 6, my, h.l] };
+      for (const [side, [x, y, edge]] of Object.entries(probes))
+        if (inA(x, y) && x > p.l && x < p.r && y > p.t && y < p.b) { Object.assign(sel, { side, edge }); break; }
+    }
+    // ---- the A region: the body minus the strips, cut on a grid of their edges
+    const xs = [...new Set([0, W, ...holes.flatMap(h => [h.l, h.r])].map(Math.round))].filter(v => v >= 0 && v <= W).sort((a, b) => a - b);
+    const ys = [...new Set([top, bot, ...holes.flatMap(h => [h.t, h.b])].map(Math.round))].filter(v => v >= top && v <= bot).sort((a, b) => a - b);
+    const filled = (i, j) => i >= 0 && j >= 0 && i < xs.length - 1 && j < ys.length - 1 && inA((xs[i] + xs[i + 1]) / 2, (ys[j] + ys[j + 1]) / 2);
+    let fill = "", line = "";
+    for (let j = 0; j < ys.length - 1; j++) for (let i = 0; i < xs.length - 1; i++) {
+      const [x0, x1, y0, y1] = [xs[i], xs[i + 1], ys[j], ys[j + 1]];
+      if (!filled(i, j)) continue;
+      fill += `M${x0} ${y0}H${x1}V${y1}H${x0}Z`;
+      // an edge between A and B inside the surface gets a divider (not the surface's own outline)
+      if (!filled(i, j - 1) && y0 > 0) line += `M${x0} ${y0}H${x1}`;
+      if (!filled(i, j + 1) && y1 < H) line += `M${x0} ${y1}H${x1}`;
+      if (!filled(i - 1, j) && x0 > 0) line += `M${x0} ${y0}V${y1}`;
+      if (!filled(i + 1, j) && x1 < W) line += `M${x1} ${y0}V${y1}`;
+    }
+    // ---- notches: the current item, cut from A, from its far end to the edge it reaches into
+    let nfill = "", nline = "";
+    const K = .5523, n2 = v => Math.round(v * 100) / 100;
+    for (const sel of sels) for (const on of sel.ons) {
+      if (!sel.side) continue;
+      const r = rel(on), vert = sel.side === "left" || sel.side === "right";
+      const P = (u, v) => vert ? `${n2(v)} ${n2(u)}` : `${n2(u)} ${n2(v)}`;
+      let [a, b] = vert ? [r.t, r.b] : [r.l, r.r];
+      const F = { down: r.t, up: r.b, right: r.l, left: r.r }[sel.side], A = sel.edge, s = Math.sign(A - F) || 1;
+      const span = vert ? H : W, c = Math.min(8, (b - a) / 2, Math.abs(A - F) / 2);
+      const fa = a - 8 < 1 ? 0 : 8, fb = b + 8 > span - 1 ? 0 : 8;
+      const arc = (p0, k, p3) => `C${P(p0[0] + (k[0] - p0[0]) * K, p0[1] + (k[1] - p0[1]) * K)} ${P(p3[0] + (k[0] - p3[0]) * K, p3[1] + (k[1] - p3[1]) * K)} ${P(...p3)}`;
+      const outline = `M${P(a - fa, A)}${fa ? arc([a - fa, A], [a, A], [a, A - s * fa]) : ""}L${P(a, F + s * c)}${arc([a, F + s * c], [a, F], [a + c, F])}`
+        + `L${P(b - c, F)}${arc([b - c, F], [b, F], [b, F + s * c])}L${P(b, A - s * fb)}${fb ? arc([b, A - s * fb], [b, A], [b + fb, A]) : ""}`;
+      nline += outline;
+      nfill += outline + `L${P(b + fb, A + s * 2)}L${P(a - fa, A + s * 2)}Z`;
+    }
+    const svg = (l, f) => `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`
+      + `<path d="${l}" fill="none" style="stroke: var(--tk-divider)" stroke-width="2"/><path d="${f}" style="fill: var(--tk-a)"/></svg>`;
+    const layer = document.createElement("div");
+    layer.className = "tk-layer";
+    // A surface whose header or footer is an opaque bar over its content (Plasma Studio's footer covers the last
+    // timeline lane) sets --tk-notch-z: the notches then go in a layer of their own, stacked at that z-index
+    // just before the first selector item, above the bar and under the items.
+    const nz = getComputedStyle(surf).getPropertyValue("--tk-notch-z").trim(), first = surf.querySelector(".tk-sel");
+    if (nz && nfill && first) {
+      layer.innerHTML = svg(line, fill);
+      const host = first.parentElement, hr = host.getBoundingClientRect(), nl = document.createElement("div");
+      nl.className = "tk-layer tk-notches";
+      nl.style.cssText = `inset:auto; left:${sr.left - hr.left - host.clientLeft}px; top:${sr.top - hr.top - host.clientTop}px; width:${W}px; height:${H}px; z-index:${nz}; border-radius:0`;
+      nl.innerHTML = svg(nline, nfill);
+      host.insertBefore(nl, first);
+    } else layer.innerHTML = svg(line + nline, fill + nfill);
+    // Opaque boxes that run into the B (a side bar up into the header, a pane under a strip) would hide it:
+    // where they repeat A they go transparent, otherwise their paint stops at the header and footer.
+    const nonA = [{ l: 0, r: W, t: 0, b: top }, { l: 0, r: W, t: bot, b: H }, ...holes];
+    for (const el of surf.querySelectorAll("*")) {
+      if (!own(el) || el.closest(".k-titlebar, .tk-sel")) continue;
+      const r = rel(el);
+      if (r.w < 60 || r.h < 4) continue;
+      Object.assign(r, { l: Math.max(r.l, 0), r: Math.min(r.r, W), t: Math.max(r.t, 0), b: Math.min(r.b, H) });
+      const hit = nonA.filter(z => z.b > z.t && Math.min(r.r, z.r) - Math.max(r.l, z.l) > 2 && Math.min(r.b, z.b) - Math.max(r.t, z.t) > 2);
+      if (!hit.length) continue;
       const cs = getComputedStyle(el), m = cs.backgroundColor.match(/[\d.]+/g);
       if (!m || (m.length > 3 && +m[3] < .5) || cs.backgroundImage !== "none") continue;
-      const a = cutTop ? bodyTop - top : 0, b = cutBottom ? bodyBottom - top : r.height;
-      el.style.setProperty("background", `linear-gradient(to bottom, transparent ${a}px, ${cs.backgroundColor} ${a}px ${b}px, transparent ${b}px)`, "important");
+      const within = z => r.l >= z.l - 1 && r.r <= z.r + 1 && r.t >= z.t - 1 && r.b <= z.b + 1;
+      const isA = sameColor(cs.backgroundColor, surf);
+      if (!isA && hit.some(z => !z.el && within(z))) continue;   // a box of its own inside the header or footer keeps its color
+      if (isA || hit.some(z => z.el)) { el.style.setProperty("background", "transparent", "important"); continue; }
+      const a = r.t < top - 1 ? top - r.t : 0, b2 = foot && r.b > bot + 1 ? bot - r.t : r.h;
+      el.style.setProperty("background", `linear-gradient(to bottom, transparent ${a}px, ${cs.backgroundColor} ${a}px ${b2}px, transparent ${b2}px)`, "important");
     }
-    win.style.setProperty("--tk-head", head + "px");
-    win.style.setProperty("--tk-foot", foot + "px");
-    win.style.setProperty("--tk-foot-line", foot ? "1px" : "0px");
+    surf.prepend(layer);
+    surf.style.setProperty("--tk-head", head + "px");
+    surf.style.setProperty("--tk-foot", foot + "px");
   }
+}
+// ---- Tooltips that name what they belong to: <div class="k-tooltip" anchor="<selector>"> opens under it ----------
+function anchorTooltips() {
+  for (const tip of document.querySelectorAll(".k-tooltip[anchor]")) {
+    const a = document.querySelector(tip.getAttribute("anchor")), host = tip.offsetParent;
+    if (!a || !host) continue;
+    const ar = a.getBoundingClientRect(), hr = host.getBoundingClientRect(), tr = tip.getBoundingClientRect();
+    const x = Math.max(4, Math.min(ar.left + ar.width / 2 - tr.width / 2 - hr.left, hr.width - tr.width - 4));
+    Object.assign(tip.style, { left: x + "px", top: ar.bottom - hr.top + 6 + "px" });
+  }
+}
+
+// ---- Tokamak: the veil (C) behind a tooltip covers everything but the tooltip and what it belongs to ------------
+function tokamakVeils() {
+  for (const tip of document.querySelectorAll("[anchor]")) {
+    const a = document.querySelector(tip.getAttribute("anchor")), host = tip.parentElement;
+    if (!a || !host) continue;
+    const hr = host.getBoundingClientRect(), ar = a.getBoundingClientRect(), r = Math.min(parseFloat(getComputedStyle(a).borderTopLeftRadius) || 0, ar.height / 2);
+    const [x0, y0, x1, y1] = [ar.left - hr.left, ar.top - hr.top, ar.right - hr.left, ar.bottom - hr.top];
+    const hole = `M${x0 + r} ${y0}H${x1 - r}Q${x1} ${y0} ${x1} ${y0 + r}V${y1 - r}Q${x1} ${y1} ${x1 - r} ${y1}H${x0 + r}Q${x0} ${y1} ${x0} ${y1 - r}V${y0 + r}Q${x0} ${y0} ${x0 + r} ${y0}Z`;
+    const veil = document.createElement("div");
+    veil.className = "tk-veil";
+    veil.style.clipPath = `path(evenodd, "M0 0H${hr.width}V${hr.height}H0Z${hole}")`;
+    host.insertBefore(veil, tip);
+    tip.classList.add("tk-over-veil");
+  }
+}
+
+// is this color the A the surface's layer paints?
+function sameColor(c, surf) {
+  const probe = document.createElement("span");
+  probe.style.cssText = "position:absolute;width:0;height:0;background:var(--tk-a)";
+  surf.appendChild(probe);
+  const a = getComputedStyle(probe).backgroundColor; probe.remove();
+  const p = s => s.match(/[\d.]+/g).slice(0, 3).map(Number), [x, y] = [p(c), p(a)];
+  return x.every((v, i) => Math.abs(v - y[i]) <= 3);
 }
 
 // ---- readiness for the renderer -------------------------------------------------------------
@@ -408,7 +546,8 @@ async function settle() {
     oceanLayout();
     for (let i = 0; i < 50 && pending.size; i++) await Promise.allSettled([...pending]);
   }
-  if (TOKAMAK) tokamakZones();
+  anchorTooltips();
+  if (TOKAMAK) { tokamakSurfaces(); tokamakVeils(); }
   await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
 }
 window.kitReady = new Promise(resolve => {

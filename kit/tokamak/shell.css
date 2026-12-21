@@ -1,9 +1,9 @@
 /* Tokamak Plasma shell. Same layouts as Breeze, in the materials:
- *   panel        A: calm and opaque, floating with a 13px radius and the frost's hairline
+ *   panel        A: calm and opaque, floating with the windows' radius and the frost's hairline
  *   applets      D: tasks glaze neutral (launching is an action) with a short accent dash while running;
  *                the applet whose popup is open is set (accent fill)
- *   popups       B: Kickoff, tray, calendar, KRunner, notifications, OSDs, tooltips; their parts sit on
- *                the frost, split by dividers, fields are wells
+ *   popups       B with an A body: a plasmoid's heading and footer are frost, its content is the pastel
+ *                (kit.js paints it, as in windows); KRunner, OSDs and tooltips are all frost; fields are wells
  *   veil         C: windows that don't have focus, and the desktop under an open popup
  */
 
@@ -15,13 +15,14 @@
   box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), var(--tk-shadow-popup);
   color: var(--tk-a-fg);
 }
+[data-style="tokamak"] .p-popup { isolation: isolate; }
 [data-style="tokamak"] .p-popup { --fg: var(--tk-a-fg); --fg-inactive: var(--tk-a-muted); --p-line: var(--tk-divider); }
 
 /* ===== A: the panel ============================================================================================= */
 [data-style="tokamak"] .p-panel, [data-style="tokamak"] .p-panel.opaque {
   --fg: var(--tk-a-fg); --fg-inactive: var(--tk-a-muted);
   background: var(--tk-a); backdrop-filter: none; color: var(--tk-a-fg);
-  border-radius: 13px;
+  border-radius: var(--tk-r-window);
   box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-panel);
 }
 /* an edge panel (or one a window touches) is part of the screen's edge: square, a hairline towards the desktop */
@@ -94,9 +95,9 @@
 [data-style="tokamak"] .p-clock.expanded .date { color: rgb(255 255 255 / .82); }
 
 /* ===== Popup parts ============================================================================================== */
-/* headings and footers are the same frost, split from the content by a divider */
-[data-style="tokamak"] .p-heading { background: transparent; border-bottom-color: var(--tk-divider); }
-[data-style="tokamak"] .p-heading.footer { border-top-color: var(--tk-divider); }
+/* headings and footers are frost over the A content; kit.js draws the divider between them */
+[data-style="tokamak"] .p-heading { background: transparent; border-bottom-color: transparent; }
+[data-style="tokamak"] .p-heading.footer { border-top-color: transparent; }
 [data-style="tokamak"] .p-heading .title { font-weight: 600; letter-spacing: -.01em; }
 
 /* tool buttons: neutral glaze; checked ones set */
@@ -139,10 +140,7 @@
 [data-style="tokamak"] .p-scrollbar { border-left: 0; }
 [data-style="tokamak"] .p-scrollbar .handle { left: 7px; width: 4px; border: 0; border-radius: 2px; background: rgb(var(--tk-ink) / .24); }
 
-/* tabs: a segmented well, the current tab set */
-[data-style="tokamak"] .p-tab { border-radius: var(--tk-r-item); }
-[data-style="tokamak"] .p-tab.active::before { content: none; }
-[data-style="tokamak"] .p-tab.active { background: var(--tk-a); box-shadow: 0 0 0 1px var(--tk-well-border), 0 1px 3px rgb(10 16 28 / .08); font-weight: 600; }
+/* tabs are selectors (controls.css): the current one is cut from the content's A */
 
 /* switches and progress bars, as in windows */
 [data-style="tokamak"] .p-switch { width: 40px; }
@@ -154,7 +152,7 @@
 [data-style="tokamak"] .p-progress .fill { border-radius: 3px; background: var(--tk-accent-fill); box-shadow: inset 0 1px 0 rgb(255 255 255 / .22); }
 
 /* ===== Kickoff: all frost; the search a well, categories select (accent), apps launch (neutral) ============= */
-[data-style="tokamak"] .kickoff .p-heading { border-bottom: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .kickoff .p-heading { border-bottom: 0; }
 [data-style="tokamak"] .kickoff .user .name { font-weight: 600; }
 [data-style="tokamak"] .kickoff .sidebar { border-right-color: var(--tk-divider); padding: 6px; }
 [data-style="tokamak"] .kickoff .sidebar .p-listitem { margin-bottom: 2px; }
@@ -162,22 +160,22 @@
 [data-style="tokamak"] .kickoff .grid { padding: 6px; gap: 0; }
 [data-style="tokamak"] .kickoff .cell { margin: 2px; }
 [data-style="tokamak"] .kickoff .cell .label { width: 89px; }
-[data-style="tokamak"] .kickoff .footer { background: transparent; border-top-color: var(--tk-divider); }
-[data-style="tokamak"] .kickoff .footer .tabs { margin: 8px 0; padding: 3px; column-gap: 3px; border-radius: var(--tk-r); background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
+[data-style="tokamak"] .kickoff .footer { background: transparent; border-top-color: transparent; }
+[data-style="tokamak"] .kickoff .footer .tabs { column-gap: 4px; margin-bottom: 6px; }
 [data-style="tokamak"] .kickoff .footer .p-tab { padding: 0 12px; }
 [data-style="tokamak"] .kickoff .footer .p-tab > * { top: 0; }
 
 /* ===== System tray ============================================================================================ */
-[data-style="tokamak"] .p-heading.tray { border-bottom-color: var(--tk-divider); }
+[data-style="tokamak"] .p-heading.tray { border-bottom-color: transparent; }
 [data-style="tokamak"] .tray-popup .items .p-listitem { margin: 1px; }
 [data-style="tokamak"] .tray-popup .network .conn { border-radius: var(--tk-r-item); }
-[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs { padding: 3px; margin: 2px 0; border-radius: var(--tk-r); background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
+[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs { gap: 4px; align-self: stretch; padding-top: 6px; }
 [data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs .p-tab { padding: 0 12px; }
 [data-style="tokamak"] .tray-popup .battery .dim, [data-style="tokamak"] .tray-popup .network .conn .sub { color: var(--tk-a-muted); opacity: 1; }
 [data-style="tokamak"] .tray-popup .notifications .placeholder { color: var(--tk-a-muted); }
 
 /* ===== Calendar: today is set ================================================================================== */
-[data-style="tokamak"] .calendar-popup .cal .tabs { padding: 3px; margin: 4px 0; gap: 3px; border-radius: var(--tk-r); background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border), var(--tk-well-shadow); }
+[data-style="tokamak"] .calendar-popup .cal .tabs { gap: 4px; margin-left: 6px; }
 [data-style="tokamak"] .calendar-popup .days .dow { font-size: 11px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); opacity: 1; }
 [data-style="tokamak"] .calendar-popup .days .d { font-variant-numeric: tabular-nums; }
 [data-style="tokamak"] .calendar-popup .days .d.other { opacity: .32; }
@@ -257,3 +255,13 @@
   backdrop-filter: var(--tk-c-filter); background: rgb(15 18 24 / .03);
 }
 [data-style="tokamak"] .p-screen:has(> .p-popup:not(.notification, .osd), > .k-menu) > :is(.p-panel, .p-popup, .k-menu) { z-index: 1; }
+/* a modal dialog veils its parent window and everything else under it */
+[data-style="tokamak"] .k-stage:has(> k-window.dialog)::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  backdrop-filter: var(--tk-c-filter); background: rgb(15 18 24 / .03);
+}
+[data-style="tokamak"] .k-stage > k-window.dialog { z-index: 2; }
+[data-style="tokamak"] .k-stage:has(> k-window.dialog) > k-embed { filter: none; }
+/* a tooltip veils everything but itself and what it belongs to (kit.js cuts that out of the veil) */
+[data-style="tokamak"] .tk-veil { position: absolute; inset: 0; z-index: 5; pointer-events: none; backdrop-filter: var(--tk-c-filter); background: rgb(15 18 24 / .03); }
+[data-style="tokamak"] .tk-over-veil { z-index: 6; }

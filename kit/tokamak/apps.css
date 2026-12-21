@@ -1,5 +1,5 @@
 /* Tokamak app pages: where an app paints its areas itself.
- * The frame (frame.css, kit.js tokamakZones) finds each window's header and footer; the rules here only
+ * The frame (frame.css, kit.js tokamakSurfaces) finds each window's header and footer; the rules here only
  * move an app's own parts onto the right material. */
 
 /* ---- Places panels (Dolphin, the file dialog): section labels like every other side bar ---------------------- */
@@ -18,3 +18,18 @@
 
 /* ---- Elisa: the header bar is part of the window's header; idle, it is plain frost ----------------------------- */
 [data-style="tokamak"] .elisa .headerbar.idle { background: transparent; }
+
+/* ---- Plasma Studio: the open dock tabs are selectors (kit.js cuts them from A), not pills ------------------- */
+[data-style="tokamak"] .ps .ed .pill { display: none; }
+
+/* ---- Kdenlive: the workspace switcher sits at the end of the tool bar, so its current workspace can reach
+        down into the window's body like any other selector ---------------------------------------------------- */
+[data-style="tokamak"] .kdenlive .tools { position: relative; }
+[data-style="tokamak"] .kdenlive .switcher { position: absolute; right: 6px; bottom: 4px; height: 32px; margin: 0; padding: 0; gap: 2px; background: transparent; }
+[data-style="tokamak"] .kdenlive .switcher > span { width: 72px; }
+/* its footer is an opaque bar over the last timeline lane: frost of its own, the notches above it */
+[data-style="tokamak"] .ps { --tk-notch-z: 2; }
+[data-style="tokamak"] .ps .ed .ftr { background: var(--tk-b-strong); border-top: 1px solid var(--tk-divider); }
+
+/* ---- Plasmoidviewer: the calendar applet is a surface of its own, like the calendar popup ------------------- */
+[data-style="tokamak"] .plasmoidviewer .cal-tabs { gap: 4px; margin-left: 6px; }

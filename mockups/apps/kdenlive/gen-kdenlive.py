@@ -144,7 +144,7 @@ html = f'''<!doctype html>
     <div class="k-menubar">
       <span>File</span><span>Edit</span><span>View</span><span>Media</span><span>Sequence</span><span>Tool</span><span>Monitor</span><span>Markers</span><span>Settings</span><span>Help</span>
       <span class="grow"></span>
-      <span class="switcher"><span>Logging</span><span class="on">Editing</span><span>Audio</span><span>Effects</span><span>Color</span></span>
+      <span class="switcher"><span data-select>Logging</span><span data-select class="on">Editing</span><span data-select>Audio</span><span data-select>Effects</span><span data-select>Color</span></span>
     </div>
     <div class="k-toolbar main">
       <span class="handle"></span>
