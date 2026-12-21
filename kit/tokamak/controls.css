@@ -160,7 +160,6 @@ html.tk-measuring *, html.tk-measuring *::before, html.tk-measuring *::after { t
 [data-style="tokamak"] .k-formcard .k-formdelegate.hover::before { display: none; }
 [data-style="tokamak"] .k-formcard .k-formseparator { margin-block: 2px; }
 [data-style="tokamak"] .tk-glaze.norim::before { display: none; }
-[data-style="tokamak"] .tk-glaze.norim.down::after { box-shadow: inset 0 1.5px 4px var(--tk-press-shade), inset 0 0 6px var(--tk-press-shade); }
 [data-style="tokamak"] .k-formheader { --bg: transparent; color: var(--tk-a-muted); font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; }
 [data-style="tokamak"] .k-formseparator { background: var(--tk-divider); opacity: 1; }
 [data-style="tokamak"] .k-inline-message { border: 0; border-radius: var(--tk-r-card); background: color-mix(in srgb, var(--tone) 12%, var(--tk-a)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tone) 30%, transparent); }

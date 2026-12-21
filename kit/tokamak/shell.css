@@ -24,12 +24,12 @@
 }
 [data-style="tokamak"] :is(.p-popup, .widget-explorer) { isolation: isolate; --fg: var(--tk-a-fg); --fg-inactive: var(--tk-a-muted); --p-line: var(--tk-divider); }
 
-/* ===== A: the panel ============================================================================================= */
+/* ===== B: the panel ============================================================================================= */
 [data-style="tokamak"] .p-panel, [data-style="tokamak"] .p-panel.opaque {
   --fg: var(--tk-a-fg); --fg-inactive: var(--tk-a-muted);
-  background: var(--tk-a); backdrop-filter: none; color: var(--tk-a-fg);
+  background: var(--tk-b); backdrop-filter: var(--tk-b-filter); color: var(--tk-a-fg);
   border-radius: var(--tk-r-window);
-  box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-panel);
+  box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), var(--tk-shadow-panel);
 }
 /* an edge panel (or one a window touches) is part of the screen's edge: square, a hairline towards the desktop */
 [data-style="tokamak"] .p-panel:not(.floating), [data-style="tokamak"] .p-panel.defloated { border-radius: 0; }
@@ -56,23 +56,26 @@
   content: ""; position: absolute; inset: 0 1px; z-index: -1; border-radius: 0; pointer-events: none;
 }
 [data-style="tokamak"] .p-panel:is(.left, .right) :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop)::before { inset: 1px 0; }
-[data-style="tokamak"] .p-panel .p-tray .item::before { inset: 0; }
-/* the end cells reach the panel's ends (past the applets' 5px padding), rounded with it */
-[data-style="tokamak"] .p-panel { --tk-panel-r: var(--tk-r-window); }
+[data-style="tokamak"] .p-panel:is(.bottom, .top, .left, .right) .p-tray .item::before { inset: 0; }   /* (2px apart; the end ones as below) */
+/* the end cells reach the panel's ends, rounded with it: the applets' end gap (5px; a defloated panel keeps its
+   applets where they were floating, --panel-margin further in) goes into the first and last cell, half on each
+   side of its content, so the content stays centred in the cell */
+[data-style="tokamak"] .p-panel { --tk-panel-r: var(--tk-r-window); --tk-panel-end: 5px; }
 [data-style="tokamak"] .p-panel:not(.floating), [data-style="tokamak"] .p-panel.defloated { --tk-panel-r: 0px; }
-[data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets > :first-child::before { left: -5px; border-radius: var(--tk-panel-r) 0 0 var(--tk-panel-r); }
-[data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets > :last-child::before { right: -5px; border-radius: 0 var(--tk-panel-r) var(--tk-panel-r) 0; }
-[data-style="tokamak"] .p-panel:is(.left, .right) > .applets > :first-child::before { top: -5px; border-radius: var(--tk-panel-r) var(--tk-panel-r) 0 0; }
-[data-style="tokamak"] .p-panel:is(.left, .right) > .applets > :last-child::before { bottom: -5px; border-radius: 0 0 var(--tk-panel-r) var(--tk-panel-r); }
-/* a defloated panel keeps its applets where they were floating (Plasma: --panel-margin further in) */
-[data-style="tokamak"] .p-panel.defloated:is(.bottom, .top) > .applets > :first-child::before { left: calc(-5px - var(--panel-margin)); }
-[data-style="tokamak"] .p-panel.defloated:is(.bottom, .top) > .applets > :last-child::before { right: calc(-5px - var(--panel-margin)); }
-[data-style="tokamak"] .p-panel.defloated:is(.left, .right) > .applets > :first-child::before { top: calc(-5px - var(--panel-margin)); }
-[data-style="tokamak"] .p-panel.defloated:is(.left, .right) > .applets > :last-child::before { bottom: calc(-5px - var(--panel-margin)); }
+[data-style="tokamak"] .p-panel.defloated { --tk-panel-end: calc(5px + var(--panel-margin)); }
+[data-style="tokamak"] .p-panel:is(.bottom, .top, .left, .right) > .applets { padding: 0; margin: 0; }   /* (over plasma.css's defloated margin) */
+[data-style="tokamak"] .p-panel > .applets > :is(:first-child, :last-child) { box-sizing: content-box; }
+/* (and 1px more on the inner side, where its highlight keeps the 1px every cell keeps from its neighbours) */
+[data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets > :first-child { padding-inline: calc(var(--tk-panel-end) / 2) calc(var(--tk-panel-end) / 2 + 1px); }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets > :last-child { padding-inline: calc(var(--tk-panel-end) / 2 + 1px) calc(var(--tk-panel-end) / 2); }
+[data-style="tokamak"] .p-panel:is(.left, .right) > .applets > :first-child { padding-block: calc(var(--tk-panel-end) / 2) calc(var(--tk-panel-end) / 2 + 1px); }
+[data-style="tokamak"] .p-panel:is(.left, .right) > .applets > :last-child { padding-block: calc(var(--tk-panel-end) / 2 + 1px) calc(var(--tk-panel-end) / 2); }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets > :first-child::before { left: 0; border-radius: var(--tk-panel-r) 0 0 var(--tk-panel-r); }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets > :last-child::before { right: 0; border-radius: 0 var(--tk-panel-r) var(--tk-panel-r) 0; }
+[data-style="tokamak"] .p-panel:is(.left, .right) > .applets > :first-child::before { top: 0; border-radius: var(--tk-panel-r) var(--tk-panel-r) 0 0; }
+[data-style="tokamak"] .p-panel:is(.left, .right) > .applets > :last-child::before { bottom: 0; border-radius: 0 0 var(--tk-panel-r) var(--tk-panel-r); }
 /* one rhythm along the panel: the end cells 6px from the panel's ends (as from its long edges), 6px between
    applets and between tasks, 2px between tray icons */
-[data-style="tokamak"] .p-panel:is(.bottom, .top) > .applets { padding: 0 5px; }
-[data-style="tokamak"] .p-panel:is(.left, .right) > .applets { padding: 5px 0; }
 [data-style="tokamak"] .p-panel:is(.bottom, .top) .p-tasks { margin-left: 2px; }
 [data-style="tokamak"] .p-panel:is(.left, .right) .p-tasks { margin-top: 2px; }
 [data-style="tokamak"] .p-panel:is(.bottom, .top) .p-tray { padding: 0; }
@@ -100,7 +103,9 @@
 /* the expanded applet is set: no edge line, the accent fill instead */
 [data-style="tokamak"] :is(.p-applet.expanded, .p-tray .item.expanded)::after { content: none; }
 [data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded { color: #fff; --fg: #fff; --icon-fg: #fff; }
-[data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded::before { background: var(--tk-accent-fill); box-shadow: none; }
+/* the active applet stands up from the panel: lit at the top, shaded at the bottom, a soft accent shadow (no outline) */
+[data-style="tokamak"] .p-panel { --tk-panel-set: linear-gradient(rgb(255 255 255 / .16), rgb(255 255 255 / 0) 45%, rgb(0 0 0 / .1)), var(--tk-accent-fill); --tk-panel-set-shadow: 0 2px 10px hsl(var(--tk-hue) 70% 40% / .35); }
+[data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded::before { background: var(--tk-panel-set); box-shadow: var(--tk-panel-set-shadow); }
 [data-style="tokamak"] .p-tray .item.expanded > k-icon, [data-style="tokamak"] .p-task.hover > k-icon { filter: none; }
 [data-style="tokamak"] .p-tray.expanded .item.arrow::before { background: var(--tk-glaze-fill-n); box-shadow: none; }
 [data-style="tokamak"] :is(.p-task, .p-kickoff, .p-tray .item, .p-clock, .p-showdesktop).hover::before { background: var(--tk-glaze-fill-n); box-shadow: none; }
@@ -122,10 +127,10 @@
 [data-style="tokamak"] .p-task.active::after { content: none; }   /* the accent fill says it; no line under it */
 /* the active window is the selection: the accent fill, its label white */
 [data-style="tokamak"] .p-task.active { color: #fff; --fg: #fff; }
-[data-style="tokamak"] .p-task.active::before { background: var(--tk-accent-fill); box-shadow: none; }
+[data-style="tokamak"] .p-task.active::before { background: var(--tk-panel-set); box-shadow: var(--tk-panel-set-shadow); }
 [data-style="tokamak"] .p-task.attention { --line: var(--window-foreground-neutral); }
 [data-style="tokamak"] .p-task.attention::before { background: color-mix(in srgb, var(--window-foreground-neutral) 16%, transparent); box-shadow: none; }
-[data-style="tokamak"] .p-task.active.hover::before { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%), var(--tk-accent-fill); box-shadow: none; }
+[data-style="tokamak"] .p-task.active.hover::before { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%), var(--tk-panel-set); box-shadow: var(--tk-panel-set-shadow); }
 /* a group of windows: the dash splits in two */
 [data-style="tokamak"] .p-task.group::after { width: 16px; background: linear-gradient(90deg, var(--line) 0 42%, transparent 42% 58%, var(--line) 58%); }
 /* with labels: the dash sits under the icon */

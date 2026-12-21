@@ -40,7 +40,6 @@
   --tk-rim-hi: rgb(15 25 42 / .28);  --tk-rim-mid: rgb(15 25 42 / .12);  --tk-rim-lo: rgb(15 25 42 / .03);
   --tk-fill-hi: rgb(15 25 42 / .075); --tk-fill-lo: rgb(15 25 42 / .025);
   --tk-press-hi: rgb(15 25 42 / .13); --tk-press-lo: rgb(15 25 42 / .05);
-  --tk-press-shade: rgb(10 16 28 / .24);   /* a press without a rim (panel, cards) sinks: shade along its top */
   --tk-a-fg: rgb(27 34 48);
   --tk-a-muted: rgb(90 102 125);
   --tk-shadow-window: 0 18px 46px rgb(10 16 28 / .22), 0 3px 10px rgb(10 16 28 / .09);
@@ -66,7 +65,6 @@
   --tk-rim-hi: rgb(255 255 255 / .34); --tk-rim-mid: rgb(255 255 255 / .15); --tk-rim-lo: rgb(255 255 255 / .04);
   --tk-fill-hi: rgb(255 255 255 / .10); --tk-fill-lo: rgb(255 255 255 / .035);
   --tk-press-hi: rgb(255 255 255 / .16); --tk-press-lo: rgb(255 255 255 / .06);
-  --tk-press-shade: rgb(0 0 0 / .5);
   --tk-a-fg: rgb(239 243 250);
   --tk-a-muted: rgb(158 169 190);
   --tk-shadow-window: 0 18px 46px rgb(0 0 0 / .5), 0 3px 10px rgb(0 0 0 / .3);
