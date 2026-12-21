@@ -4,6 +4,7 @@
 .card .section { padding: 4px 8px 6px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--tk-a-muted); }
 .card .k-item { display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 8px; }
 .card .row { display: flex; gap: 6px; padding: 4px 4px 10px; }
-.card .row.bottom { padding: 14px 4px 4px; }
+.card .row.bottom { padding: 14px 0 2px; }
+.card .row.bottom .k-button { flex: 1 1 0; min-width: 0; padding-left: 6px; padding-right: 6px; justify-content: center; }
 .card .toggles { display: flex; flex-direction: column; gap: 8px; padding: 10px 8px 4px; }
 .k-item.selected { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); color: #fff; }

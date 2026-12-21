@@ -1,19 +1,21 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
 <title>Materials: where Plasma uses the veil</title>
-<meta name="mockup-size" content="960x1004">
+<meta name="mockup-size" content="960x812">
 <meta name="mockup-schemes" content="light dark">
-<link rel="stylesheet" href="../../kit/kit.css?v=1797880397">
-<link rel="stylesheet" href="figures.css?v=1797880397">
+<link rel="stylesheet" href="../../kit/kit.css?v=1797883056">
+<link rel="stylesheet" href="figures.css?v=1797883056">
 <script type="module">
-import { bento } from "./figures.js?v=1797880397";
-// KRunner, a dialog over its window, the desktop menu, a task tooltip: regions of their 2x renders
+import { bento } from "./figures.js?v=1797883056";
+// KRunner with results over Konsole, a task tooltip over the bare desktop, a dialog over its window, the desktop menu: regions of
+// 2x renders of the veil-*.html scenes, each on its own wallpaper (render those first)
+const R = "renders-tokamak/materials";
 bento([
-  { x: 0, y: 0, w: 960, h: 140, img: "plasma/krunner", at: [160, 0] },
-  { x: 0, y: 152, w: 960, h: 540, img: "apps/kate/close-dialog", at: [0, 12] },
-  { x: 0, y: 704, w: 474, h: 300, img: "plasma/desktop-context-menu", at: [520, 272] },
-  { x: 486, y: 704, w: 474, h: 300, img: "plasma/task-tooltip", at: [0, 500] },
+  { x: 0, y: 0, w: 600, h: 380, img: "veil-krunner", from: R, at: [340, 0] },
+  { x: 612, y: 0, w: 348, h: 380, img: "veil-task", from: R, at: [0, 420] },
+  { x: 0, y: 392, w: 588, h: 420, img: "veil-dialog", from: R, at: [0, 0] },
+  { x: 600, y: 392, w: 360, h: 420, img: "veil-desktop", from: R, at: [582, 213] },
 ]);
 </script>
-<script type="module" src="../../kit/plasma.js?v=1797880397"></script>
+<script type="module" src="../../kit/plasma.js?v=1797883056"></script>
 </head><body><div id="bento"></div></body></html>

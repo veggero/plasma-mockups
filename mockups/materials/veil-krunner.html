@@ -1,0 +1,54 @@
+<!doctype html>
+<html data-wall="next"><head><meta charset="utf-8">
+<title>Materials: KRunner over Konsole, for the veil</title>
+<meta name="mockup-size" content="1280x800">
+<meta name="mockup-schemes" content="light dark">
+<link rel="stylesheet" href="../../kit/kit.css?v=1797883056">
+<link rel="stylesheet" href="../apps/konsole/app.css?v=1797883056">
+<script type="module" src="../../kit/plasma.js?v=1797883056"></script>
+</head><body>
+<!-- a scene of the veil bento (veil.html shows a region of its 2x render): KRunner with a few results over Konsole,
+     whose text shows the veil's blur (as apps/konsole/ls.html) -->
+<p-screen>
+  <k-window class="konsole qtwidgets" title="~ : bash — Konsole" icon="utilities-terminal" x="350" y="40" w="580" h="330" active="false">
+  <div class="k-toolbar cs-header">
+    <span class="k-toolbutton popup"><k-icon name="tab-new" size="22"></k-icon>New Tab</span>
+    <span class="k-toolbutton"><k-icon name="view-split-left-right" size="22"></k-icon>Split View<span class="k-arrow-down"></span></span>
+    <span class="spacer"></span>
+    <span class="k-toolbutton disabled"><k-icon name="edit-copy" size="22"></k-icon>Copy</span>
+    <span class="k-toolbutton"><k-icon name="edit-paste" size="22"></k-icon>Paste</span>
+    <span class="k-toolbutton"><k-icon name="edit-find" size="22"></k-icon>Find</span>
+    <span class="k-toolbutton icon-only"><k-icon name="application-menu" size="22"></k-icon></span>
+  </div>
+  <pre class="term"><span class="lines"><b class="c2">kdetest@luna</b>:<b class="c4">~</b>$ ls -la
+total 92
+drwxr-x--- 16 kdetest kdetest 4096 Dec 11 15:29 <b class="c4">.</b>
+drwxr-xr-x  9 root    root    4096 Dec  2 15:17 <b class="c4">..</b>
+-rw-r--r--  1 kdetest kdetest 1600 Jan 28  2026 .Xdefaults
+-rw-------  1 kdetest kdetest  187 Dec  9 17:44 .bash_history
+-rw-r--r--  1 kdetest kdetest  220 Feb 13  2026 .bash_logout
+-rw-r--r--  1 kdetest kdetest 3771 Feb 13  2026 .bashrc
+drwxrwxr-x 53 kdetest kdetest 4096 Dec 11 15:12 <b class="c4">.cache</b>
+drwxr-xr-x 19 kdetest kdetest 4096 Dec 11 15:29 <b class="c4">.config</b>
+-rw-rw-r--  1 kdetest kdetest  340 Dec 11 15:24 .gtkrc-2.0
+drwx------  5 kdetest kdetest 4096 Oct 25 19:46 <b class="c4">.local</b>
+drwxr-xr-x  8 kdetest kdetest 4096 Dec 11 15:29 <b class="c4">.mozilla</b>
+drwx------  3 kdetest kdetest 4096 Oct 22 00:01 <b class="c4">.pki</b>
+-rw-r--r--  1 kdetest kdetest  807 Feb 13  2026 .profile
+drwxrwxr-x  3 kdetest kdetest 4096 Oct 21 22:50 <b class="c4">.var</b>
+-rw-r--r--  1 kdetest kdetest   14 Jan 28  2026 .xscreensaver
+drwxr-xr-x  2 kdetest kdetest 4096 Dec 11 15:24 <b class="c4">Desktop</b>
+drwxr-xr-x  3 kdetest kdetest 4096 Dec 10 10:47 <b class="c4">Documents</b>
+drwxr-xr-x  2 kdetest kdetest 4096 Nov  3 16:46 <b class="c4">Downloads</b>
+drwxr-xr-x  2 kdetest kdetest 4096 Oct 21 22:50 <b class="c4">Music</b>
+drwxr-xr-x  2 kdetest kdetest 4096 Oct 21 22:50 <b class="c4">Pictures</b>
+drwxr-xr-x  2 kdetest kdetest 4096 Oct 21 22:50 <b class="c4">Public</b>
+drwxr-xr-x  2 kdetest kdetest 4096 Oct 21 22:50 <b class="c4">Templates</b>
+drwxr-xr-x  2 kdetest kdetest 4096 Oct 21 22:50 <b class="c4">Videos</b>
+<b class="c2">kdetest@luna</b>:<b class="c4">~</b>$ <span class="cursor"></span></span><span class="scrolled" data-rows="10"></span><span class="sb"><i></i></span></pre>
+</k-window>
+  <p-krunner query="edit"></p-krunner>
+  <p-panel floating clock="3:28 PM|12/11/26"></p-panel>
+</p-screen>
+
+</body></html>

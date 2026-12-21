@@ -1,0 +1,30 @@
+<!doctype html>
+<html data-wall="scarlettree"><head><meta charset="utf-8">
+<title>Materials: Kate's Close Document dialog on Scarlet Tree, for the veil</title>
+<meta name="mockup-size" content="588x420">
+<meta name="mockup-schemes" content="light dark">
+<link rel="stylesheet" href="../../kit/kit.css?v=1797883056">
+<link rel="stylesheet" href="../apps/kate/app.css?v=1797883056">
+<script type="module" src="../../kit/kit.js?v=1797883056"></script>
+<style>
+  .kmb .msg { display: flex; gap: 14px; padding: 16px 18px 12px; align-items: flex-start; }
+  .kmb .msg .text { line-height: 1.45; padding-top: 4px; }
+  .kmb .bottom { display: flex; justify-content: flex-end; gap: 6px; padding: 8px 10px 10px; }
+</style>
+</head><body>
+<!-- a scene of the veil bento: Kate behind its modal dialog (as apps/kate/close-dialog.html) -->
+<div class="k-stage">
+<k-embed src="../apps/kate/editor.html" x="24" y="24" w="540" h="372" active="false"></k-embed>
+<k-window class="kmb dialog" title="Close Document — Kate" icon="kate" w="460" h="182" style="position: absolute; left: 64px; top: 124px">
+  <div class="msg">
+    <k-icon name="dialog-warning" size="48"></k-icon>
+    <div class="text">The document "main.cpp" has been modified.<br>Do you want to save your changes or discard them?</div>
+  </div>
+  <div class="bottom">
+    <span class="k-button default"><k-icon name="document-save" size="16"></k-icon>Save</span>
+    <span class="k-button"><k-icon name="edit-delete" size="16"></k-icon>Discard</span>
+    <span class="k-button"><k-icon name="dialog-cancel" size="16"></k-icon>Cancel</span>
+  </div>
+</k-window>
+</div>
+</body></html>

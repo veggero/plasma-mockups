@@ -548,11 +548,15 @@ function tokamakHalo(host, before, rect, reach, { radius = 9, hole = null, z = 0
   const hr = host.getBoundingClientRect(), W = Math.ceil(hr.width), H = Math.ceil(hr.height);
   const [x0, y0, x1, y1] = [rect.left - hr.left, rect.top - hr.top, rect.right - hr.left, rect.bottom - hr.top];
   const soft = reach / n * .5;
+  // a hole stays clear of the veil by about three times the blur all n veils add up to, so they don't smear what's
+  // in it (the blue of a selected item) out over its edge
+  const edge = Math.ceil(3 * blur);
   const out = [];
   for (let k = 1; k <= n; k++) {
     const g = reach * (1 - Math.sqrt((k - .5) / n));   // k of the n veils reach out to g
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><filter id="f" filterUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><feGaussianBlur stdDeviation="${soft.toFixed(2)}"/></filter>`
-      + (hole ? `<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#fff"/><path d="${hole}"/></mask><g mask="url(#m)">` : "<g>")
+      + (hole ? `<filter id="e" filterUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><feGaussianBlur stdDeviation="${(edge / 3).toFixed(2)}"/></filter>` : "")
+      + (hole ? `<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="#fff"/><path d="${hole}" stroke="#000" stroke-width="${2 * edge}" stroke-linejoin="round" filter="url(#e)"/></mask><g mask="url(#m)">` : "<g>")
       + `<rect x="${(x0 - g).toFixed(1)}" y="${(y0 - g).toFixed(1)}" width="${(x1 - x0 + 2 * g).toFixed(1)}" height="${(y1 - y0 + 2 * g).toFixed(1)}" rx="${(radius + g).toFixed(1)}" filter="url(#f)"/></g></svg>`;
     const v = document.createElement("div");
     v.className = "tk-veil";
@@ -886,7 +890,8 @@ window.kitLook = ({ scheme, wall }) => {
 // the switcher: on a page opened by itself in a browser, not in renders (webdriver) or embedded pages
 async function lookSwitcher() {
   if (navigator.webdriver || params.has("embed") || window.top !== window) return;
-  const walls = await fetch(new URL("kit/wallpapers.json", KIT_ROOT)).then(r => r.json()).catch(() => []);
+  // a page whose pictures don't follow the wallpaper (<html data-look="scheme">) only gets the light/dark button
+  const walls = html.dataset.look === "scheme" ? [] : await fetch(new URL("kit/wallpapers.json", KIT_ROOT)).then(r => r.json()).catch(() => []);
   const host = document.createElement("div"), root = host.attachShadow({ mode: "open" });
   host.id = "kit-look";
   host.style.cssText = "position: fixed; top: 8px; right: 8px; z-index: 2147483647;";
@@ -909,7 +914,7 @@ async function lookSwitcher() {
     .row { display: flex; gap: 4px; }
   </style>
   <div class="bar"><div class="col"><div class="row">
-    <button class="mode" title="Light / dark"></button><button class="cur" title="Wallpaper"></button></div>
+    <button class="mode" title="Light / dark"></button>${walls.length ? `<button class="cur" title="Wallpaper"></button>` : ""}</div>
     <div class="grid">${walls.map(w => `<button data-wall="${w.id}" title="${w.name}" style="background-image: url('${thumb(w)}')"></button>`).join("")}</div>
   </div></div>`;
   const bar = root.querySelector(".bar"), mode = root.querySelector(".mode"), cur = root.querySelector(".cur");
@@ -918,7 +923,7 @@ async function lookSwitcher() {
   const show = () => {
     const wall = html.dataset.wall || "next", w = walls.find(v => v.id === wall) || walls[0];
     mode.innerHTML = html.dataset.scheme === "dark" ? MOON : SUN;
-    if (w) cur.style.backgroundImage = `url('${thumb(w)}')`;
+    if (w && cur) cur.style.backgroundImage = `url('${thumb(w)}')`;
     root.querySelectorAll(".grid button").forEach(b => b.classList.toggle("on", b.dataset.wall === wall));
   };
   const set = look => {
@@ -930,7 +935,7 @@ async function lookSwitcher() {
     show();
   };
   mode.onclick = () => set({ scheme: html.dataset.scheme === "dark" ? "light" : "dark" });
-  cur.onclick = () => bar.classList.toggle("open");
+  if (cur) cur.onclick = () => bar.classList.toggle("open");
   root.querySelector(".grid").onclick = e => { const b = e.target.closest("button"); if (b) set({ wall: b.dataset.wall }); };
   addEventListener("pointerdown", e => { if (!e.composedPath().includes(host)) bar.classList.remove("open"); });
   show();

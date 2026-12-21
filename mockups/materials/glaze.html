@@ -3,18 +3,19 @@
 <title>Materials: where Plasma uses the glaze</title>
 <meta name="mockup-size" content="960x612">
 <meta name="mockup-schemes" content="light dark">
-<link rel="stylesheet" href="../../kit/kit.css?v=1797880397">
-<link rel="stylesheet" href="../apps/dolphin/app.css?v=1797880397">
-<link rel="stylesheet" href="figures.css?v=1797880397">
-<link rel="stylesheet" href="hero.css?v=1797880397">
+<link rel="stylesheet" href="../../kit/kit.css?v=1797883056">
+<link rel="stylesheet" href="../apps/dolphin/app.css?v=1797883056">
+<link rel="stylesheet" href="figures.css?v=1797883056">
+<link rel="stylesheet" href="hero.css?v=1797883056">
 <style>
   .card.settings { padding: 10px 14px 12px; }
   .settings .section { padding: 6px 0 4px; }
   .settings .opt { display: flex; align-items: center; justify-content: space-between; height: 34px; }
   .settings hr { border: 0; border-top: 1px solid rgb(var(--tk-ink) / .1); margin: 8px 0 4px; }
+  .frozen .tk-glaze, .frozen .tk-glaze::before, .frozen .tk-glaze::after { transition: none !important; }
 </style>
 <script type="module">
-import { bento, dolphin, menu, pointer } from "./figures.js?v=1797880397";
+import { bento, dolphin, menu, pointAt } from "./figures.js?v=1797883056";
 const dialog = `<k-window class="kmb" title="Close Document — Kate" icon="kate" buttons="close" x="50" y="44" w="460">
   <div class="msg"><k-icon name="dialog-warning" size="48"></k-icon>
     <div class="text">The document "main.cpp" has been modified. Do you want to save your changes or discard them?</div></div>
@@ -36,10 +37,28 @@ bento([
   { x: 572, y: 0, w: 388, h: 300, html: menu(94, 30, "Copy"), cls: "point" },
   { x: 0, y: 312, w: 474, h: 300, html: dolphin({ x: 24, y: 24, w: 720, h: 520, hover: "Music" }), cls: "point" },
   { x: 486, y: 312, w: 474, h: 300, html: settings },
-], () => document.querySelectorAll(".point").forEach(t => {
-  const h = t.querySelector(".hover").getBoundingClientRect(), o = t.getBoundingClientRect();
-  t.insertAdjacentHTML("beforeend", pointer(h.left - o.left + h.width * .62, h.top - o.top + h.height * .58));
-}));
+], async () => {
+  // the kit's own glaze, one pointer at a time: each tile's glaze is kept as it is before the pointer moves on
+  const frozen = document.createElement("div"), hot = [];
+  frozen.className = "tk-glazes";
+  for (const t of document.querySelectorAll(".point")) {
+    const el = t.querySelector(".hover");
+    el.classList.remove("hover"); el.removeAttribute("data-highlight");
+    const h = el.getBoundingClientRect(), x = h.left + h.width * .62, y = h.top + h.height * .58;
+    dispatchEvent(new PointerEvent("pointermove", { clientX: x, clientY: y, pointerType: "mouse", bubbles: true }));
+    await new Promise(r => setTimeout(r, 500));
+    document.querySelectorAll("body > .tk-glazes:not(.frozen) > .tk-glaze").forEach(g => frozen.appendChild(g.cloneNode(true)));
+    hot.push({ el, on: el.classList.contains("tk-hot"), x, y });
+  }
+  document.querySelectorAll("body > .tk-glazes").forEach(l => l.remove());
+  frozen.classList.add("frozen");
+  document.body.appendChild(frozen);
+  for (const h of hot) { if (h.on) h.el.classList.add("tk-hot"); pointAt(h.x, h.y); }
+  // the faint rims a little stronger, so they read at this size
+  frozen.querySelectorAll(".tk-glaze").forEach(g => { const v = parseFloat(g.style.getPropertyValue("--prox-rim"));
+    if (v < 1) g.style.setProperty("--prox-rim", Math.min(1, v * 1.6).toFixed(3)); });
+  await new Promise(r => setTimeout(r, 300));
+});
 </script>
-<script type="module" src="../../kit/plasma.js?v=1797880397"></script>
+<script type="module" src="../../kit/plasma.js?v=1797883056"></script>
 </head><body><div id="bento"></div></body></html>
