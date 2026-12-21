@@ -579,12 +579,12 @@ function tokamakGlaze() {
   const HOVER = stateSelector("hover"), R = 80;
   if (!HOVER) return;
   // materials.html's D: accent on what selects or toggles, neutral ink on one-shot actions, white on what is set
-  const ACCENT = ".k-item, .k-delegate, .p-listitem, .tk-sel, .k-navtab, .k-check, .k-radio, .k-switch, .k-slider > .handle, [data-highlight]";
+  const ACCENT = ".k-item, .k-delegate, .p-listitem, .tk-sel, .k-navtab, .k-check, .k-radio, .k-switch, .p-switch, [data-highlight]";
   const SET = ".selected:not([data-highlight='focus']), .default, .checked, .on, .p-task.active, [data-highlight='selected']";
   // D is for buttons, items, menu items and tabs; scroll bars, sliders and fields (A-well) don't glaze
   const SKIP = ".tk-sel-on, .disabled, [disabled], .k-window, p-panel, .p-panel, html, body, .k-scrollbar, [class*=scrollbar], .k-slider, .k-textfield, .k-spinbox, .k-progress";
   // controls the stylesheets give no .hover look of their own that still react: toggles and slider knobs
-  const PART = ".k-check, .k-radio, .k-switch";
+  const PART = ".k-check, .k-radio, .k-switch, .p-switch";
   const LIVE = `${HOVER}, ${PART}, .k-slider > .handle`;
   const INK = ["--tk-hue", "--tk-rim-hi", "--tk-rim-mid", "--tk-rim-lo", "--tk-fill-hi", "--tk-fill-lo", "--tk-press-hi", "--tk-press-lo"];
   // [data-highlight] marks a highlight drawn with .hover that isn't the pointer (Plasma's current item): it stays
@@ -620,6 +620,10 @@ function tokamakGlaze() {
   // toggles are lit on their indicator (the box, the circle, the track), not on their label
   const partShape = el => {
     if (!el.matches(PART)) return null;
+    // Plasma's switch: its track is an element of its own
+    const track = el.matches(".p-switch") && el.querySelector(":scope > .track");
+    if (track) { const r = el.getBoundingClientRect(), t = track.getBoundingClientRect();
+      return { dx: t.left - r.left, dy: t.top - r.top, w: t.width, h: t.height, radius: getComputedStyle(track).borderRadius }; }
     const cs = getComputedStyle(el, "::before"), ecs = getComputedStyle(el), f = (c, k) => parseFloat(c[k]) || 0;
     if (cs.content === "none") return null;
     const { w, h } = outer(cs);

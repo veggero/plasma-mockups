@@ -256,10 +256,10 @@
 [data-style="tokamak"] .tray-popup.page-network .row2 .p-textfield { margin-left: 2px; }
 [data-style="tokamak"] .tray-popup.page-notifications .p-heading .row2 { min-height: 30px; }
 /* the volume heading holds its Devices | Applications selector: the current tab hangs from the divider and ends
-   6px below the popup's top; the back and tool buttons sit on its centre line */
-[data-style="tokamak"] .tray-popup.page-volume .p-heading.tray { padding: 10px var(--tk-pop-in) 4px; }
-[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs { gap: 4px; align-self: stretch; margin: -1px 4px -1px 0; padding-top: 0; }
-[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs .p-tab { padding: 0 12px; }
+   9px below the popup's top; the back and tool buttons sit on the heading's centre line */
+[data-style="tokamak"] .tray-popup.page-volume .p-heading.tray { padding: 7px var(--tk-pop-in); }   /* the buttons on the heading's centre line */
+[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs { gap: 4px; align-self: stretch; margin: 2px 4px -8px 0; padding-top: 0; }
+[data-style="tokamak"] .tray-popup.page-volume .p-heading .tabs .p-tab { padding: 0 12px 8px; }   /* labels on the buttons' centre line too */
 [data-style="tokamak"] .tray-popup .body { padding: var(--tk-pop-in); }
 [data-style="tokamak"] .tray-popup .dim { color: var(--tk-a-muted); opacity: 1; }
 
@@ -433,6 +433,16 @@
 [data-style="tokamak"] .overview .search { height: 32px; top: 140px; }
 [data-style="tokamak"] .overview .area { top: 184px; border-radius: var(--tk-r-window); box-shadow: 0 0 0 1px var(--tk-b-border), 0 18px 46px rgb(10 16 28 / .22); }
 [data-style="tokamak"] .overview .caption span { background: var(--tk-b); backdrop-filter: var(--tk-b-filter); border-radius: 99px; padding: 3px 12px; box-shadow: 0 0 0 1px var(--tk-b-border); }
+/* scaled windows (overview, task tooltip) keep their round corners, and their shadow is drawn outside the
+   iframe, which would cut it: the iframe is clipped to the window (it sits 32px in), the backdrop under it
+   takes the window's radius and shadow at the embed's scale */
+[data-style="tokamak"] :is(.overview > k-embed, .task-tooltip .preview k-embed) > iframe { clip-path: inset(32px round var(--tk-r-window)); }
+[data-style="tokamak"] .overview > k-embed { --tk-embed-scale: .648; }
+[data-style="tokamak"] .overview > k-embed > .k-embed-backdrop {
+  border-radius: calc(var(--tk-r-window) * var(--tk-embed-scale)) !important;
+  box-shadow: 0 0 0 1px var(--tk-b-border), 0 12px 30px rgb(10 16 28 / .22), 0 2px 6px rgb(10 16 28 / .09);
+}
+[data-scheme="dark"][data-style="tokamak"] .overview > k-embed > .k-embed-backdrop { box-shadow: 0 0 0 1px var(--tk-b-border), 0 12px 30px rgb(0 0 0 / .5), 0 2px 6px rgb(0 0 0 / .3); }
 
 /* ===== Lock and logout: frost over the blurred wallpaper; actions are round glaze buttons ====================== */
 [data-style="tokamak"] .lock .clock .t { font-weight: 300; letter-spacing: -4px; }

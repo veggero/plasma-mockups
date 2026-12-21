@@ -10,9 +10,9 @@
  *   zones.css      the zones every window and popup is made of (glass, header, side, content, footer) and item states
  *   app-fixes.css  app page details the zones don't cover
  */
-@import url(scheme.css?v=1797854504);
-@import url(tokens.css?v=1797854504);
-@import url(apps.css?v=1797854504);
-@import url(shell.css?v=1797854504);
-@import url(zones.css?v=1797854504);
-@import url(app-fixes.css?v=1797854504);
+@import url(scheme.css?v=1797854667);
+@import url(tokens.css?v=1797854667);
+@import url(apps.css?v=1797854667);
+@import url(shell.css?v=1797854667);
+@import url(zones.css?v=1797854667);
+@import url(app-fixes.css?v=1797854667);
