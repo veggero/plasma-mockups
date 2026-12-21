@@ -599,7 +599,10 @@ function tokamakGlaze() {
     g = document.createElement("div");
     const cs = getComputedStyle(el);
     g.className = "tk-glaze" + (el.matches(SET) ? " set" : el.matches(ACCENT) ? "" : " neutral");
-    g.style.borderRadius = cs.borderRadius;
+    // the rounded shape is often drawn by a child or a pseudo-element: never square, at least an item's 8px
+    const pr = el => ["", "::before", "::after"].map(ps => parseFloat(getComputedStyle(el, ps || null).borderTopLeftRadius) || 0);
+    const rad = Math.max(...pr(el), ...[...el.children].filter(c => Math.abs(c.offsetWidth - el.offsetWidth) < 4).flatMap(pr));
+    g.style.borderRadius = rad >= 1 ? (cs.borderRadius !== "0px" && parseFloat(cs.borderTopLeftRadius) >= 1 ? cs.borderRadius : rad + "px") : "var(--tk-r-item, 8px)";
     for (const p of INK) g.style.setProperty(p, cs.getPropertyValue(p));
     layer.appendChild(g); lit.set(el, g);
     return g;
