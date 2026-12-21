@@ -351,7 +351,7 @@ function oceanLayout() {
 // Hairline dividers run along every edge between A and B. --tk-head / --tk-foot are set for the CSS.
 const TK_SURFACE = ".k-window, .p-popup:not(.osd, .krunner), .k-card:has(> .card-footer), [data-tk-surface]";
 const TK_HEAD = ".cs-header, .k-toolbar, .k-menubar, .k-pageheader, .k-navtabbar, .k-tabbar.document, .elisa .headerbar, .p-heading:not(.footer), .notification > .head, [data-tk-head]";
-const TK_FOOT = ".k-statusbar, .footer, .bottom, .ss-footer, .p-heading.footer, .card-footer, .gwenview :is(.gw-status, .gw-tabs), [data-tk-foot]";
+const TK_FOOT = ".k-statusbar, .footer, .bottom:not(.kdenlive .bottom), .ss-footer, .p-heading.footer, .card-footer, .gwenview :is(.gw-status, .gw-tabs), [data-tk-foot]";
 const TK_SEL = ".k-tabbar:is(.document, .static, .dtabs) > .k-tab, .k-navtabbar > .k-navtab, .p-tab, [data-select]";
 const TK_ON = ".active, .checked, .on, [data-select=on]";
 const TK_STRIP = ".tabrow, [data-tk-strip]";
@@ -401,14 +401,16 @@ function tokamakSurfaces() {
     head = Math.round(head); foot = Math.round(foot);
     const top = head, bot = H - foot;
     // ---- selectors: strips of B for the ones in the body, a notch for each current item
+    // one group per parent element, or per data-select-group name where unrelated selectors share a parent
     const groups = new Map();
     for (const it of surf.querySelectorAll(".tk-sel")) if (own(it)) {
-      const g = it.parentElement;
-      if (!groups.has(g)) groups.set(g, []);
-      groups.get(g).push(it);
+      const key = it.dataset.selectGroup || it.parentElement;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(it);
     }
     const holes = [], sels = [];
-    for (const [g, items] of groups) {
+    for (const items of groups.values()) {
+      const g = items[0].parentElement;
       const ir = items.map(rel), gr = { t: Math.min(...ir.map(r => r.t)), b: Math.max(...ir.map(r => r.b)) };
       const sel = { ons: items.filter(i => i.classList.contains("tk-sel-on")) };
       if (gr.b <= top + 2) Object.assign(sel, { side: "down", edge: top });
@@ -461,8 +463,11 @@ function tokamakSurfaces() {
       nline += outline;
       nfill += outline + `L${P(b + fb, A + s * 2)}L${P(a - fa, A + s * 2)}Z`;
     }
-    const svg = (l, f) => `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`
-      + `<path d="${l}" fill="none" style="stroke: var(--tk-divider)" stroke-width="2"/><path d="${f}" style="fill: var(--tk-a)"/></svg>`;
+    // the notches are a path of their own: a notch pointing up winds against the body's cells, and in one path
+    // their 2px overlap would cancel out into a gap
+    const svg = (l, ...fs) => `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`
+      + `<path d="${l}" fill="none" style="stroke: var(--tk-divider)" stroke-width="2"/>`
+      + fs.filter(Boolean).map(f => `<path d="${f}" style="fill: var(--tk-a)"/>`).join("") + `</svg>`;
     const layer = document.createElement("div");
     layer.className = "tk-layer";
     // A surface whose header or footer is an opaque bar over its content (Plasma Studio's footer covers the last
@@ -476,7 +481,7 @@ function tokamakSurfaces() {
       nl.style.cssText = `inset:auto; left:${sr.left - hr.left - host.clientLeft}px; top:${sr.top - hr.top - host.clientTop}px; width:${W}px; height:${H}px; z-index:${nz}; border-radius:0`;
       nl.innerHTML = svg(nline, nfill);
       host.insertBefore(nl, first);
-    } else layer.innerHTML = svg(line + nline, fill + nfill);
+    } else layer.innerHTML = svg(line + nline, fill, nfill);
     // Opaque boxes that run into the B (a side bar up into the header, a pane under a strip) would hide it:
     // where they repeat A they go transparent, otherwise their paint stops at the header and footer.
     const nonA = [{ l: 0, r: W, t: 0, b: top }, { l: 0, r: W, t: bot, b: H }, ...holes];

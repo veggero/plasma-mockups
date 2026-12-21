@@ -1,0 +1,271 @@
+/* Tokamak: system apps, streamlined for the four materials (see tokamak.css).
+ *
+ * One vocabulary for every page here:
+ *   section labels   10.5px, 650, uppercase, .07em, muted; no trailing rule
+ *   grouped cards    A-well, 1px well border, radius 8, no shadow (Kirigami forms become label/value cards)
+ *   list rows        radius 8, neutral glaze on hover, the accent fill when current
+ *   secondary text   muted ink, never opacity
+ *
+ * Kirigami.Form grids (Info Center, Display Configuration, Quick Settings) get their cards from the grid
+ * itself: ::before/::after are absolutely positioned on grid lines, so a card spans exactly the rows of one
+ * group without wrapping them in anything. The row numbers below follow each page's markup. */
+
+/* ===== Shared: section labels ================================================================================ */
+[data-style="tokamak"] :is(.ss, .kdeconnect) .k-section-header > .label,
+[data-style="tokamak"] :is(.ss, .kdeconnect) .k-formheader,
+[data-style="tokamak"] .ss :is(.kic-form, .ss-form) > .group {
+  font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase;
+  color: var(--tk-a-muted); opacity: 1;
+}
+[data-style="tokamak"] :is(.ss, .kdeconnect) .k-section-header::after { content: none; }
+
+/* ===== System Settings and Info Center ======================================================================= */
+[data-style="tokamak"] .ss .ss-list .k-delegate > .arrow { opacity: 1; --icon-fg: var(--tk-a-muted); }
+[data-style="tokamak"] .ss .ss-list .k-delegate.selected > .arrow { --icon-fg: rgb(255 255 255 / .8); }
+[data-style="tokamak"] .ss .ss-footer .k-button { min-width: 86px; }
+
+/* ---- Kirigami forms as cards: a label column (muted) and a value column on A-well ---------------------------- */
+[data-style="tokamak"] .ss :is(.kic-form, .ss-form) { position: relative; isolation: isolate; row-gap: 0; column-gap: 0; }
+[data-style="tokamak"] .ss :is(.kic-form, .ss-form)::before,
+[data-style="tokamak"] .ss :is(.kic-form, .ss-form)::after {
+  position: absolute; inset: -5px 0; grid-column: 1 / -1; z-index: -1; pointer-events: none;
+  background: var(--tk-well); border: 1px solid var(--tk-well-border); border-radius: var(--tk-r-card);
+}
+[data-style="tokamak"] .ss :is(.kic-form, .ss-form) > .group {
+  grid-column: 1 / -1; justify-self: stretch; text-align: left; transform: none;
+  margin: 26px 0 13px; padding-left: 2px; line-height: 14px;
+}
+[data-style="tokamak"] .ss :is(.kic-form, .ss-form) > .group:first-child { margin-top: 0; }
+[data-style="tokamak"] .ss .kic-form > :is(.label, .field) { transform: none; min-height: 32px; }
+[data-style="tokamak"] .ss .kic-form > .label { display: flex; align-items: center; justify-content: flex-start; text-align: left; color: var(--tk-a-muted); padding: 0 20px 0 16px; }
+[data-style="tokamak"] .ss .kic-form > .field { padding-right: 16px; gap: 8px; }
+[data-style="tokamak"] .ss .kic-form .help-btn { width: 26px; height: 26px; margin: 0 0 0 2px; }
+[data-style="tokamak"] .ss .kic-form .help-btn k-icon { --icon-fg: var(--tk-a-muted); }
+[data-style="tokamak"] .ss .kic-form .k-badge { padding: 0 7px; border-radius: 99px; font-size: 11px; font-weight: 600; line-height: 18px; background: hsl(var(--tk-hue) 80% 56% / .14); color: var(--tk-a-fg); }
+
+/* ---- About this System: the distribution, then Software and Hardware -------------------------------------- */
+[data-style="tokamak"] .ss .about { padding-top: 22px; gap: 0; }
+[data-style="tokamak"] .ss .about .distro { gap: 18px; margin: 0 0 26px; }
+[data-style="tokamak"] .ss .about .distro .name { font-weight: 650; }
+[data-style="tokamak"] .ss .about .kic-form { transform: none; width: 540px; grid-template-columns: 186px minmax(0, 1fr); }
+[data-style="tokamak"] .ss .about .kic-form::before { content: ""; grid-row: 2 / 7; }
+[data-style="tokamak"] .ss .about .kic-form::after { content: ""; grid-row: 8 / 11; }
+
+/* ---- Energy: the batteries are what the page shows, so they are a selector on a strip of B --------------- */
+[data-style="tokamak"] .ss .en-head { border-bottom: 0; padding: 10px 0 0; align-items: flex-end; }
+[data-style="tokamak"] .ss .en-head .devices { gap: 6px; }
+[data-style="tokamak"] .ss .en-head .dev { margin: 0; padding: 9px 14px 11px; gap: 6px; border-radius: var(--tk-r-item) var(--tk-r-item) 0 0 !important; font-weight: 400; }
+[data-style="tokamak"] .ss .en-head .dev .top { gap: 8px; }
+[data-style="tokamak"] .ss .en-head .dev .name { font-weight: 600; color: var(--tk-a-fg); }
+[data-style="tokamak"] .ss .en-head .dev:not(.tk-sel-on) .name { color: var(--tk-a-muted); }
+[data-style="tokamak"] .ss .en-head .dev .product { color: var(--tk-a-muted); font-size: 12px; }
+[data-style="tokamak"] .ss .en-head .dev .bottom { gap: 8px; font-size: 12px; font-variant-numeric: tabular-nums; }
+[data-style="tokamak"] .ss .en-head .dev .k-progress { height: 6px; border-radius: 3px; }
+[data-style="tokamak"] .ss .en-head .dev .k-progress::after { border-radius: 3px; }
+
+[data-style="tokamak"] .ss .energy { padding: 18px 22px 0; gap: 0; }
+[data-style="tokamak"] .ss .energy .graph { margin-bottom: 2px; }
+[data-style="tokamak"] .ss .energy .graph .bg { fill: rgb(var(--tk-ink) / .025); }
+[data-style="tokamak"] .ss .energy .graph .main { fill: rgb(var(--tk-ink) / .09); }
+[data-style="tokamak"] .ss .energy .graph .sub { fill: rgb(var(--tk-ink) / .045); }
+[data-style="tokamak"] .ss .energy .graph .axis { fill: rgb(var(--tk-ink) / .28); }
+[data-style="tokamak"] .ss .energy .graph text { fill: var(--tk-a-muted); }
+[data-style="tokamak"] .ss .energy .graph .nohist .k-heading { color: var(--tk-a-muted); font-size: 15px; font-weight: 600; }
+[data-style="tokamak"] .ss .energy .graph .card-footer { gap: 4px; }
+[data-style="tokamak"] .ss .energy .graph .card-footer .k-combobox { margin-right: 4px; }
+[data-style="tokamak"] .ss .energy .kic-form { grid-template-columns: 220px minmax(0, 1fr); justify-content: stretch; }
+[data-style="tokamak"] .ss .energy .kic-form > .group.first { margin: 26px 0 13px; }
+[data-style="tokamak"] .ss .energy .kic-form::before { content: ""; grid-row: 2 / 11; }
+[data-style="tokamak"] .ss .energy .kic-form::after { content: ""; grid-row: 12 / 17; }
+
+/* ---- Display Configuration: the output's settings, then the global one ------------------------------------ */
+[data-style="tokamak"] .ss .display { padding-top: 22px; }
+[data-style="tokamak"] .ss .display .ss-form { width: 540px; --label-w: 150px; }
+[data-style="tokamak"] .ss .display .ss-form > :is(.label, .field) { min-height: 44px; margin-top: 0; }
+[data-style="tokamak"] .ss .display .ss-form > .label { justify-content: flex-start; color: var(--tk-a-muted); padding-left: 16px; }
+[data-style="tokamak"] .ss .display .ss-form > .field { padding-right: 12px; }
+[data-style="tokamak"] .ss .display .ss-form > .sep { height: 0; margin: 0; background: none; grid-column: 1 / -1; padding-top: 22px; }
+[data-style="tokamak"] .ss .display .ss-form::before { content: ""; grid-row: 1 / 5; }
+[data-style="tokamak"] .ss .display .ss-form::after { content: ""; grid-row: 6 / 7; }
+[data-style="tokamak"] .ss .display .k-spinbox { top: 0; margin-right: 0; }
+[data-style="tokamak"] .ss .display .scale { gap: 12px; }
+[data-style="tokamak"] .ss .display .scale .slider { padding-top: 6px; }
+[data-style="tokamak"] .ss .display .orient { gap: 6px; }
+[data-style="tokamak"] .ss .display .orient .k-toolbutton { margin: 0; width: 60px; height: 36px; }
+[data-style="tokamak"] .ss .help-btn k-icon { --icon-fg: var(--tk-a-muted); }
+
+/* ---- Colors: scheme previews are cards, the current one set in the accent ---------------------------------- */
+[data-style="tokamak"] .ss .accent-row .swatches { gap: 9px; }
+[data-style="tokamak"] .ss .accent-row .swatches span { box-shadow: inset 0 0 0 1px rgb(var(--tk-ink) / .12); }
+[data-style="tokamak"] .ss .accent-row .swatches span.custom { background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border); }
+[data-style="tokamak"] .ss .grid-view { border-top: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .ss .gd-thumb { background: var(--tk-well); box-shadow: inset 0 0 0 1px var(--tk-well-border); border-radius: var(--tk-r-card); padding: 4px; }
+[data-style="tokamak"] .ss .gd-thumb.current { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .ss .gd-thumb .scheme { border-radius: 4px; box-shadow: 0 0 0 1px rgb(15 25 42 / .10); }
+[data-style="tokamak"] .ss .gd-label { margin-top: 9px; color: var(--tk-a-muted); }
+[data-style="tokamak"] .ss .gd-label.current { color: var(--tk-a-fg); font-weight: 600; }
+[data-style="tokamak"] .ss .gd-actions { right: 12px; bottom: 12px; }
+/* the previews show each scheme's own colors, buttons included */
+[data-style="tokamak"] .scheme .row1 .k-button { background: var(--s-button); color: var(--s-button-fg); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--s-button-fg) 18%, transparent); font-weight: 400; }
+
+/* ---- Quick Settings: section labels on the form's edge, Behavior as a card ------------------------------- */
+[data-style="tokamak"] .ss .landing { padding-top: 16px; }
+[data-style="tokamak"] .ss .landing .ss-form { --label-w: 196px; width: 560px; }
+[data-style="tokamak"] .ss .landing .ss-form > .group,
+[data-style="tokamak"] .ss .landing .ss-form > .group:is(.new, .mid) { margin: 18px 0 9px; }
+[data-style="tokamak"] .ss .landing .ss-form > .group:first-child { margin-top: 0; }
+[data-style="tokamak"] .ss .landing .themes { gap: 14px; margin: 0; }
+[data-style="tokamak"] .ss .lnf { gap: 8px; }
+[data-style="tokamak"] .ss .lnf .box { background: var(--tk-well); border-radius: var(--tk-r-card); box-shadow: inset 0 0 0 1px var(--tk-well-border); }
+[data-style="tokamak"] .ss .lnf .box .shot { border-radius: var(--tk-r-card) 0 0 var(--tk-r-card); }
+[data-style="tokamak"] .ss .lnf .box.noindicator .shot { border-radius: var(--tk-r-card); }
+[data-style="tokamak"] .ss .lnf .box .shot img { border-radius: 4px; }
+[data-style="tokamak"][data-scheme="light"] .ss .lnf.light .box, [data-style="tokamak"][data-scheme="dark"] .ss .lnf.dark .box { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); --icon-fg: #fff; }
+[data-style="tokamak"][data-scheme="light"] .ss .lnf.light .box .shot, [data-style="tokamak"][data-scheme="dark"] .ss .lnf.dark .box .shot { background: transparent; }
+[data-style="tokamak"] .ss .lnf .box .indicator k-icon { --icon-fg: currentColor; }
+[data-style="tokamak"][data-scheme="light"] .ss .lnf.light > span, [data-style="tokamak"][data-scheme="dark"] .ss .lnf.dark > span { font-weight: 600; }
+[data-style="tokamak"] .ss .landing .ss-form > .wide:has(.kcm-button) { margin-left: 0; gap: 8px; }
+[data-style="tokamak"] .ss .kcm-button { margin: 0; }
+/* Behavior: Animation speed, Clicking files or folders (rows 6-10) on a card */
+[data-style="tokamak"] .ss .landing .ss-form::before { content: ""; grid-row: 6 / 11; inset: -4px 0; }
+[data-style="tokamak"] .ss .landing .ss-form > .label { justify-content: flex-start; text-align: left; color: var(--tk-a-muted); padding-left: 16px; margin-top: 0 !important; }
+[data-style="tokamak"] .ss .landing .ss-form > .label.top { padding-top: 11px; }
+[data-style="tokamak"] .ss .landing .slider-col { padding: 10px 16px 9px 0; }
+[data-style="tokamak"] .ss .landing .slider-col .k-slider { width: 100%; }
+[data-style="tokamak"] .ss .landing .slider-col .ends { color: var(--tk-a-muted); font-size: 12px; margin-top: 2px; }
+[data-style="tokamak"] .ss .landing .ss-form > .field { min-height: 30px; margin-top: 0 !important; }
+[data-style="tokamak"] .ss .landing .ss-form > .label:not(.top) { min-height: 30px; padding-top: 4px; }
+[data-style="tokamak"] .ss .landing .ss-form > .label:not(.top) + .field { padding-top: 4px; }
+[data-style="tokamak"] .ss .landing .ss-form > .sub { color: var(--tk-a-muted); font-size: 12px; margin: -4px 0 2px; padding-right: 16px; }
+[data-style="tokamak"] .ss .landing .ss-form > .sub:nth-child(12) { margin-bottom: 7px; }
+[data-style="tokamak"] .ss .landing .ss-form > .wide[style] { margin-top: 12px !important; }
+
+/* ===== System Monitor ======================================================================================== */
+/* drawer: list rows, the current page in the accent */
+[data-style="tokamak"] .sm .act { border-radius: var(--tk-r-item); position: relative; }
+[data-style="tokamak"] .sm .act.selected { background: var(--tk-accent-fill); color: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .sm .act.selected.hover { background: radial-gradient(160px circle at var(--mx) var(--my), rgb(255 255 255 / .14), rgb(255 255 255 / 0) 70%), var(--tk-accent-fill); }
+/* faces: grouped cards, their titles section labels */
+[data-style="tokamak"] .sm .card { background: var(--tk-well); color: var(--tk-a-fg); border-radius: var(--tk-r-card); box-shadow: inset 0 0 0 1px var(--tk-well-border); }
+[data-style="tokamak"] .sm .card > .k-separator.v { margin: 14px 0; }
+[data-style="tokamak"] .sm .face { padding: 12px 14px 10px; }
+[data-style="tokamak"] .sm .ftitle {
+  font-size: 10.5px !important; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted);
+  line-height: 14px !important; height: auto !important;
+}
+[data-style="tokamak"] .sm .face > .ftitle { margin-bottom: 4px; }
+[data-style="tokamak"] .sm .pie { margin-top: 10px; }
+[data-style="tokamak"] .sm .pie circle.bg, [data-style="tokamak"] .sm .hbar { stroke: rgb(var(--tk-ink) / .08); }
+[data-style="tokamak"] .sm .hbar { background: rgb(var(--tk-ink) / .08); margin-top: 34px; }
+[data-style="tokamak"] .sm .hbar::after { background: var(--tk-accent-fill); }
+[data-style="tokamak"] .sm .pie .label { font-variant-numeric: tabular-nums; }
+[data-style="tokamak"] .sm .pie .label .s { color: var(--tk-a-muted); opacity: 1; }
+[data-style="tokamak"] .sm .kv > span:first-child { color: var(--tk-a-muted); }
+[data-style="tokamak"] .sm .group { font-weight: 600; margin-top: 16px; }
+[data-style="tokamak"] .sm .legend { row-gap: 6px; margin-top: 6px; }
+[data-style="tokamak"] .sm .legend > span::before { width: 4px; height: 14px; border-radius: 2px; }
+[data-style="tokamak"] .sm .legend > span { color: var(--tk-a-muted); }
+[data-style="tokamak"] .sm .legend > span b { color: var(--tk-a-fg); font-variant-numeric: tabular-nums; }
+/* tables: a quiet header on A, striped rows across the whole width */
+[data-style="tokamak"] .sm .ttool { background: transparent; border-bottom: 1px solid var(--tk-divider); padding-left: 14px; }
+[data-style="tokamak"] .sm .ttool .ftitle { padding-left: 0; }
+[data-style="tokamak"] .sm .thead { background: transparent; border-bottom: 1px solid var(--tk-divider); color: var(--tk-a-muted); }
+[data-style="tokamak"] .sm .thead > span { border-right: 0; }
+[data-style="tokamak"] .sm .thead > span + span { box-shadow: -1px 0 0 0 var(--tk-divider); }
+[data-style="tokamak"] .sm .thead > span.sorted { color: var(--tk-a-fg); font-weight: 600; }
+[data-style="tokamak"] .sm .thead > span.sorted k-icon { --icon-fg: var(--tk-a-muted); }
+[data-style="tokamak"] .sm .tbody { background: transparent; color: var(--tk-a-fg); }
+[data-style="tokamak"] .sm .trow:nth-child(even) > span { background: transparent; }
+[data-style="tokamak"] .sm .trow:nth-child(even) { background: rgb(var(--tk-ink) / .03); }
+[data-style="tokamak"] .sm .trow > span:not(.name) { font-variant-numeric: tabular-nums; }
+
+/* ===== KCalc: the display is a card ========================================================================== */
+[data-style="tokamak"] .kcalc .display {
+  height: 96px; margin: 12px 11px 0 9px; border: 1px solid var(--tk-well-border); border-radius: var(--tk-r-card);
+  background: var(--tk-well) !important;
+}
+[data-style="tokamak"] .kcalc .display .input {
+  height: 50px; margin: 0 12px; padding: 0 2px 6px; border-bottom-color: var(--tk-divider);
+  font-size: 26px; font-weight: 500; font-variant-numeric: tabular-nums; line-height: 1;
+}
+[data-style="tokamak"] .kcalc .pads { padding-top: 12px; }
+[data-style="tokamak"] .kcalc .pad .k-button { font-size: 14px; }
+[data-style="tokamak"] .kcalc .k-statusbar { color: var(--tk-a-muted); font-size: 12px; font-weight: 600; letter-spacing: .04em; }
+
+/* ===== KDE Connect =========================================================================================== */
+[data-style="tokamak"] .kdeconnect .drawer .list, [data-style="tokamak"] .kdeconnect .drawer .footer { border-right-color: var(--tk-divider); }
+[data-style="tokamak"] .kdeconnect .k-section-header { padding-top: 11px; padding-bottom: 6px; }
+[data-style="tokamak"] .kdeconnect .k-titlesubtitle > .subtitle { color: var(--tk-a-muted); opacity: 1; }
+[data-style="tokamak"] .kdeconnect .k-delegate.selected .k-titlesubtitle > .subtitle { color: rgb(255 255 255 / .8); }
+/* the host's name and settings: the drawer's footer, on B */
+[data-style="tokamak"] .kdeconnect .drawer .footer { background: var(--tk-b-strong); border-top-color: var(--tk-divider); color: var(--tk-a-fg); }
+[data-style="tokamak"] .kdeconnect .drawer .footer .label { font-weight: 600; }
+/* plugins are actions: neutral glaze; the information rows below them are quiet */
+[data-style="tokamak"] .kdeconnect .plugins .k-delegate.hover { background: var(--tk-glaze-fill-n); }
+[data-style="tokamak"] .kdeconnect .plugins .k-delegate.hover::before { background: var(--tk-glaze-rim-n); }
+[data-style="tokamak"] .kdeconnect .plugins .segments .dot { color: var(--tk-a-muted); }
+/* no device: the page's own heading, the app links as cards */
+[data-style="tokamak"] .kdeconnect .formpage > p { color: var(--tk-a-muted); }
+[data-style="tokamak"] .kdeconnect .formpage .k-heading { font-weight: 600; }
+[data-style="tokamak"] .kdeconnect .k-formheader { padding-bottom: 8px; }
+[data-style="tokamak"] .kdeconnect .k-formheader.tight { margin-top: 18px; }
+
+/* ===== DrKonqi: two equal actions =========================================================================== */
+[data-style="tokamak"] .drkonqi .page .k-heading { font-weight: 600; }
+[data-style="tokamak"] .drkonqi .page p { color: var(--tk-a-muted); line-height: 1.5; }
+[data-style="tokamak"] .drkonqi .buttons { grid-template-columns: 290px; gap: 8px; }
+[data-style="tokamak"] .drkonqi .buttons .k-button { height: 54px; justify-content: flex-start; padding: 0 16px; gap: 14px; }
+
+/* ===== Print Queue: jobs are grouped cards =================================================================== */
+[data-style="tokamak"] .printqueue .drawer { border-right-color: var(--tk-divider); }
+[data-style="tokamak"] .printqueue .printers .k-delegate .sub { color: var(--tk-a-muted); }
+[data-style="tokamak"] .printqueue .printers .k-delegate.selected .sub { color: rgb(255 255 255 / .8); }
+[data-style="tokamak"] .printqueue .printers .k-delegate.selected .k-toolbutton k-icon { --icon-fg: #fff; }
+[data-style="tokamak"] .printqueue .jobs { gap: 10px; padding: 12px 22px; }
+[data-style="tokamak"] .printqueue .job {
+  background: var(--tk-well); color: var(--tk-a-fg); border: 1px solid var(--tk-well-border); box-shadow: none;
+  border-radius: var(--tk-r-card); padding: 10px 12px 8px;
+}
+[data-style="tokamak"] .printqueue .jobhead { top: 0; gap: 8px; }
+[data-style="tokamak"] .printqueue .jobhead k-icon { --icon-fg: var(--tk-a-muted); }
+[data-style="tokamak"] .printqueue .jobhead .name { font-weight: 650; }
+[data-style="tokamak"] .printqueue .jobinfo { font-size: var(--font-size); padding: 6px 0 8px 40px; row-gap: 2px; }
+[data-style="tokamak"] .printqueue .jobinfo .faded { opacity: 1; color: var(--tk-a-muted); }
+[data-style="tokamak"] .printqueue .jobinfo .right { color: var(--tk-a-muted); font-variant-numeric: tabular-nums; }
+[data-style="tokamak"] .printqueue .jobactions { gap: 2px; margin-left: 34px; padding-top: 6px; border-top: 1px solid var(--tk-divider); }
+
+/* ===== Icon Explorer ========================================================================================= */
+[data-style="tokamak"] .iconexplorer .grid-pane { border-right-color: var(--tk-divider); }
+[data-style="tokamak"] .iconexplorer .tools .pixel-size { color: var(--tk-a-muted); font-variant-numeric: tabular-nums; }
+[data-style="tokamak"] .iconexplorer .tools > span:not([class]) { color: var(--tk-a-muted); }
+[data-style="tokamak"] .iconexplorer .cell { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .iconexplorer .cell .name { opacity: 1; color: var(--tk-a-muted); }
+/* the current icon: a tinted tile, its name set in the accent (as Dolphin's icon view) */
+[data-style="tokamak"] .iconexplorer .cell.current { background: hsl(var(--tk-hue) 80% 56% / .12); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 52% / .30); }
+[data-style="tokamak"] .iconexplorer .cell.current .name { align-self: center; margin-left: 0; margin-right: 0; padding: 0 4px; border-radius: 6px; background: var(--tk-accent-fill); color: #fff; box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .iconexplorer .preview .title { font-weight: 650; }
+[data-style="tokamak"] .iconexplorer .preview .k-form .label { color: var(--tk-a-muted); }
+[data-style="tokamak"] .iconexplorer .montage .size > span { color: var(--tk-a-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+[data-style="tokamak"] .iconexplorer .actions { align-items: stretch; padding: 0 34px; gap: 8px; }
+[data-style="tokamak"] .iconexplorer .actions .k-button { justify-content: flex-start; padding: 0 12px; gap: 10px; }
+
+/* ===== Welcome Center ======================================================================================== */
+[data-style="tokamak"] .welcome .page > .desc { color: var(--tk-a-fg); }
+[data-style="tokamak"] .welcome .content .caption { color: var(--tk-a-muted); }
+[data-style="tokamak"] .welcome .k-formdelegate .descr { color: var(--tk-a-muted); }
+[data-style="tokamak"] .welcome .k-formdelegate > .text > span:first-child { font-weight: 600; }
+[data-style="tokamak"] .welcome .unread { width: 7px; height: 7px; background: var(--tk-accent-lo); box-shadow: 0 0 0 3px hsl(var(--tk-hue) 80% 56% / .16); }
+[data-style="tokamak"] .welcome .pwn { justify-content: center; gap: 14px; padding-bottom: 4px; }
+[data-style="tokamak"] .welcome .pwn > .k-urlbutton { align-self: center; }
+[data-style="tokamak"] .welcome .pwn .k-formdelegate { padding-top: 9px; padding-bottom: 9px; }
+
+/* ===== Plasmoid Viewer: the calendar applet as the calendar popup draws it, the SDK bar on frost ============== */
+[data-style="tokamak"] .plasmoidviewer .cal-head { padding-left: 6px; }
+[data-style="tokamak"] .plasmoidviewer .cal-head .month { font-weight: 650; }
+[data-style="tokamak"] .plasmoidviewer .days { grid-auto-rows: 25px; margin-top: 6px; }
+[data-style="tokamak"] .plasmoidviewer .days > span { font-size: 14px; font-variant-numeric: tabular-nums; border: 0; }
+[data-style="tokamak"] .plasmoidviewer .days .dow { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); opacity: 1; }
+[data-style="tokamak"] .plasmoidviewer .days .other { color: var(--tk-a-fg); opacity: .32; }
+[data-style="tokamak"] .plasmoidviewer .days .today { margin: 0 9px; border-radius: 12px; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); color: #fff; font-weight: 600; }
+[data-style="tokamak"] .plasmoidviewer .sdk-buttons { background: var(--tk-b); backdrop-filter: var(--tk-b-filter); border-radius: 12px; padding: 5px; gap: 4px; }
+[data-style="tokamak"] .plasmoidviewer .sdk-buttons .k-button { border-radius: 8px; }

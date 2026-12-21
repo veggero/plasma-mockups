@@ -8,8 +8,12 @@
 <link rel="stylesheet" href="app.css">
 <script type="module" src="../../../kit/kit.js"></script>
 <script type="module">
+import "../../../kit/kit.js";   // waits for kit.js (and a style layer's stylesheet) first
 import { drawRings } from "./rings.js";
-drawRings(document.querySelector("svg.rings"));
+const rings = document.querySelector("svg.rings");
+drawRings(rings);
+// a style layer's layout can still resize the map: draw again once the page has settled
+window.kitReady?.then(() => drawRings(rings));
 </script>
 </head><body>
 <div class="k-stage">

@@ -1,0 +1,269 @@
+/* Tokamak: files apps, streamlined for the four materials (see tokamak.css).
+ * Dolphin, Ark, Filelight, Gwenview, Okular, Partition Manager, Kate, Konsole, KMenuEdit.
+ * Shared vocabulary: section labels 10.5px/650 uppercase muted; grouped cards are wells (radius 8, no shadow);
+ * list rows radius 8, hover neutral glaze, current accent fill; dividers only where structure needs one. */
+
+/* ===== Dolphin ================================================================================================ */
+/* the location bar is a well like every field */
+[data-style="tokamak"] .dolphin .urlnav {
+  background: var(--tk-well); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow);
+  border-radius: var(--tk-r); color: var(--tk-a-fg); padding-left: 6px; margin-left: 8px;
+}
+[data-style="tokamak"] .dolphin .urlnav .dim-crumb { color: var(--tk-a-muted); }
+[data-style="tokamak"] .dolphin .body { border-top: 0; }
+
+/* places: rows inset like every side bar, labels aligned with the icons */
+[data-style="tokamak"] .dolphin .places { width: 158px; padding: 4px 0 6px; border-right: 0; box-shadow: 1px 0 0 var(--tk-divider); }
+[data-style="tokamak"] .dolphin .places .k-item { margin: 0 6px; padding: 0 5px; gap: 6px; border-block: 0; background-clip: border-box; }
+[data-style="tokamak"] .dolphin .places .section { padding: 10px 11px 5px; height: 30px; }
+[data-style="tokamak"] .dolphin .places .section:first-child { height: 24px; padding-top: 4px; }
+[data-style="tokamak"] .dolphin .places .k-item.selected { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .dolphin .places .cap { margin: -8px 12px 0 39px; background: rgb(var(--tk-ink) / .1); }
+[data-style="tokamak"] .dolphin .places .cap::after { background: var(--tk-accent-fill); }
+
+/* view items: radius 8; a selected tile is tinted, its name set in the accent */
+[data-style="tokamak"] .dolphin .view .k-item { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .dolphin .view .k-item.selected {
+  color: var(--tk-a-fg); --icon-fg: currentColor;
+  background: hsl(var(--tk-hue) 80% 56% / .12); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 52% / .30);
+}
+[data-style="tokamak"] .dolphin .icons .k-item.selected .name {
+  background: var(--tk-accent-fill); color: #fff; border-radius: 6px; padding: 0 6px; margin: 0 -2px;
+  box-shadow: var(--tk-accent-set);
+}
+[data-style="tokamak"] .dolphin .view .k-item.current:not(.selected) { box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55); background: hsl(var(--tk-hue) 82% 58% / .06); }
+[data-style="tokamak"] .dolphin .icons { padding: 12px 8px 14px; grid-template-columns: repeat(auto-fill, minmax(144px, 1fr)); }
+
+/* details: a quiet header, soft rounded bands instead of stripes */
+[data-style="tokamak"] .dolphin .details .k-header { background: transparent; --bg: transparent; color: var(--tk-a-muted); --fg: var(--tk-a-muted); border-bottom: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .dolphin .details { --lead: 16px; }
+[data-style="tokamak"] .dolphin .details .rows { isolation: isolate; padding-top: 2px; }
+[data-style="tokamak"] .dolphin .details .r:nth-child(even) { background: transparent; }
+[data-style="tokamak"] .dolphin .details .r:nth-child(even)::before { content: ""; position: absolute; inset: 1px 6px; border-radius: var(--tk-r-item); background: rgb(var(--tk-ink) / .025); z-index: -1; }
+[data-style="tokamak"] .dolphin .details .r .exp { --tree: rgb(var(--tk-ink) / .18); }
+[data-style="tokamak"] .dolphin .details .r .cell-main { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .dolphin .details .r .cell-main.current { border: 0; padding-left: 2px; box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55); background: hsl(var(--tk-hue) 82% 58% / .06); }
+[data-style="tokamak"] .dolphin .details .r .cell-main.current .md { width: calc(var(--c-mod) + 2px); }
+[data-style="tokamak"] .dolphin .view { --info-fg: var(--tk-a-muted); }
+
+/* ===== Ark ==================================================================================================== */
+[data-style="tokamak"] .ark .k-toolbar { border-bottom: 0; }
+[data-style="tokamak"] .ark .k-header { background: transparent; --bg: transparent; color: var(--tk-a-muted); --fg: var(--tk-a-muted); border-bottom: 1px solid var(--tk-divider); }
+/* the archive: soft rounded bands instead of stripes, like Dolphin's details */
+[data-style="tokamak"] .ark .rows { background: transparent; isolation: isolate; padding-top: 3px; }
+[data-style="tokamak"] .ark .row { position: relative; }
+[data-style="tokamak"] .ark .row:nth-child(even) { background: transparent; }
+[data-style="tokamak"] .ark .row:nth-child(even)::before { content: ""; position: absolute; inset: 0 6px; border-radius: 7px; background: rgb(var(--tk-ink) / .03); z-index: -1; }
+[data-style="tokamak"] .ark .row > span:not(.name) { color: var(--tk-a-muted); }
+[data-style="tokamak"] .ark .row > .c1 { padding-left: 4px; color: var(--tk-a-fg); }
+[data-style="tokamak"] .ark .info { width: 168px; border-left: 0; box-shadow: -1px 0 0 var(--tk-divider); padding-top: 22px; }
+[data-style="tokamak"] .ark .info .fname { margin-top: 10px; font-weight: 650; }
+
+/* the extract dialog: one tool bar across the window (the header, its view modes cut from A), places | files |
+   Ark's options on one A, and the Extract / Cancel row as the footer */
+[data-style="tokamak"] .ark-extract .dlg { display: grid; grid-template-columns: 170px minmax(0, 1fr) 326px; grid-template-rows: auto auto minmax(0, 1fr) auto auto; }
+[data-style="tokamak"] .ark-extract .ops { display: contents; }
+[data-style="tokamak"] .ark-extract .ops .k-toolbar { grid-column: 1 / -1; grid-row: 1; min-height: 45px; padding: 0 8px; gap: 2px; }
+[data-style="tokamak"] .ark-extract .ops .k-toolbar .k-separator.v { height: 24px; margin: 0 5px; }
+[data-style="tokamak"] .ark-extract .navrow { grid-column: 2; grid-row: 2; padding: 10px 10px 4px; }
+[data-style="tokamak"] .ark-extract .files { grid-column: 2; grid-row: 3; border: 0; padding: 8px 6px; }
+[data-style="tokamak"] .ark-extract .form { grid-column: 2; grid-row: 4; padding: 8px 10px 12px; column-gap: 8px; row-gap: 8px; }
+[data-style="tokamak"] .ark-extract .form > .label { color: var(--tk-a-muted); }
+[data-style="tokamak"] .ark-extract .buttons { grid-column: 1 / -1; grid-row: 5; padding: 8px 10px; gap: 8px; }
+[data-style="tokamak"] .ark-extract .places { grid-column: 1; grid-row: 2 / 5; width: auto; padding: 6px 0; box-shadow: 1px 0 0 var(--tk-divider); }
+[data-style="tokamak"] .ark-extract .places .section { padding: 9px 12px 4px; }
+[data-style="tokamak"] .ark-extract .places .section:first-child { padding-top: 4px; }
+[data-style="tokamak"] .ark-extract .places .k-item { margin: 0 6px; padding: 0 6px; gap: 8px; height: 27px; }
+[data-style="tokamak"] .ark-extract .places .k-item.selected { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .ark-extract .places .cap { margin: -6px 12px 0 36px; background: rgb(var(--tk-ink) / .1); }
+[data-style="tokamak"] .ark-extract .places .cap::after { background: var(--tk-accent-fill); }
+[data-style="tokamak"] .ark-extract .urlnav { background: var(--tk-well); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow); border-radius: var(--tk-r); color: var(--tk-a-fg); }
+[data-style="tokamak"] .ark-extract .arkpanel { grid-column: 3; grid-row: 2 / 5; width: auto; border-left: 0; box-shadow: -1px 0 0 var(--tk-divider); padding: 10px 12px 12px; gap: 10px; }
+[data-style="tokamak"] .ark-extract .arkpanel > .title { height: 52px; gap: 10px; }
+[data-style="tokamak"] .ark-extract .arkpanel > .title .label { font-weight: 600; }
+[data-style="tokamak"] .ark-extract .arkpanel .k-groupbox { box-shadow: none; padding: 10px 12px 12px 10px; gap: 8px; }
+[data-style="tokamak"] .ark-extract .arkpanel .k-groupbox > .title { align-self: flex-start; margin: 0 0 2px; }
+[data-style="tokamak"] .ark-extract .arkpanel .k-groupbox > .title:not(.k-check) { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); }
+[data-style="tokamak"] .ark-extract .arkpanel .k-groupbox > .title.k-check { font-weight: 600; }
+[data-style="tokamak"] .ark-extract .arkpanel .k-groupbox .k-textfield { width: 100%; }
+
+/* ===== Filelight ============================================================================================== */
+/* the folders: rows inset like every list, name and size as title and muted subtitle */
+[data-style="tokamak"] .filelight .folders { padding: 6px 0; }
+[data-style="tokamak"] .filelight .folders .k-delegate { margin: 0 6px 2px; padding: 6px 12px; gap: 12px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .filelight .folders .k-titlesubtitle .subtitle { color: var(--tk-a-muted); opacity: 1; margin-top: 1px; }
+[data-style="tokamak"] .filelight .body > .k-separator.v { width: 1px; background: var(--tk-divider); }
+[data-style="tokamak"] .filelight .map .center { fill: var(--tk-a); }
+[data-style="tokamak"] .filelight .map .seg, [data-style="tokamak"] .filelight .map .center { stroke: rgb(var(--tk-ink) / .45); }
+[data-style="tokamak"] .filelight .map .total { font-weight: 600; }
+[data-style="tokamak"] .filelight .footer { height: 30px; padding: 0 12px; border-top: 0; color: var(--tk-a-muted); }
+[data-style="tokamak"] .filelight .k-pageheader { padding-right: 8px; gap: 2px; }
+/* the overview: an empty state, the three places to scan as quiet tiles */
+[data-style="tokamak"] .filelight .k-pageheader .title { font-weight: 600; padding-left: 4px; }
+[data-style="tokamak"] .filelight .welcome { gap: 20px; }
+[data-style="tokamak"] .filelight .intro p { color: var(--tk-a-muted); }
+[data-style="tokamak"] .filelight .choices { gap: 10px; margin-top: 4px; }
+[data-style="tokamak"] .filelight .k-toolbutton.big { width: 120px; padding: 14px 8px 10px; gap: 8px; border-radius: var(--tk-r-card); background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border); }
+
+/* ===== Gwenview =============================================================================================== */
+[data-style="tokamak"] .gwenview .k-toolbar { border-bottom: 0; }
+/* browse: the location bar is a well on A (no Mid strip), the thumbnails tiles like Dolphin's icons */
+[data-style="tokamak"] .gwenview .urlstrip { background: transparent; padding: 10px 10px 4px; }
+[data-style="tokamak"] .gwenview .urlnav { background: var(--tk-well); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow); border-radius: var(--tk-r); color: var(--tk-a-fg); }
+[data-style="tokamak"] .gwenview .urlnav > span:not(.home):not(.crumb-arrow):not(:last-child) { color: var(--tk-a-muted); }
+[data-style="tokamak"] .gwenview .thumbs { background: transparent; padding: 6px 8px; gap: 4px 2px; }
+[data-style="tokamak"] .gwenview .thumb { height: 122px; }
+[data-style="tokamak"] .gwenview .thumb .frame { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .gwenview .thumb .img { border-radius: 3px; box-shadow: 0 0 0 1px rgb(var(--tk-ink) / .08), 0 1px 4px rgb(10 16 28 / .22); }
+[data-style="tokamak"] .gwenview .thumb.selected .frame { background: hsl(var(--tk-hue) 80% 56% / .14); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 52% / .32); }
+[data-style="tokamak"] .gwenview .thumb.selected .img { box-shadow: 0 0 0 1px rgb(var(--tk-ink) / .08), 0 1px 4px rgb(10 16 28 / .22); }
+[data-style="tokamak"] .gwenview .thumb .name { margin-top: 3px; }
+[data-style="tokamak"] .gwenview .thumb.selected .name { width: auto; align-self: center; margin-left: -8px; padding: 0 7px; border-radius: 6px; background: var(--tk-accent-fill); color: #fff; box-shadow: var(--tk-accent-set); }
+/* both pages: one footer, same height under the side bar's tabs and the view */
+[data-style="tokamak"] .gwenview .gw-status { background: transparent; height: 46px; padding: 0 8px; gap: 4px; }
+[data-style="tokamak"] .gwenview .gw-status .count { color: var(--tk-a-muted); }
+[data-style="tokamak"] .gwenview .gw-status .fit.k-toolbutton.checked { border: 0; background: hsl(var(--tk-hue) 80% 56% / .14); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .28); border-radius: var(--tk-r); }
+[data-style="tokamak"] .gwenview .gw-status .k-combobox { background: var(--tk-well); color: var(--tk-a-fg); border-color: var(--tk-well-border); box-shadow: var(--tk-well-shadow); }
+/* view: the image on A, the side bar a calm column of labelled facts */
+[data-style="tokamak"] .gwenview .docview { background: transparent; }
+[data-style="tokamak"] .gwenview .gw-sidebar { width: 240px; border-right: 0; }
+[data-style="tokamak"] .gwenview .gw-sidebar .page { padding: 12px; box-shadow: 1px 0 0 var(--tk-divider); }
+[data-style="tokamak"] .gwenview .gw-sidebar .group-title { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); margin-bottom: 8px; }
+[data-style="tokamak"] .gwenview .gw-sidebar .key { color: var(--tk-a-muted); }
+[data-style="tokamak"] .gwenview .gw-sidebar .value { padding-left: 0; margin-bottom: 6px; }
+[data-style="tokamak"] .gwenview .gw-sidebar .more { margin-top: 2px; }
+[data-style="tokamak"] .gwenview .gw-sidebar .bar { height: 1px; margin: 60px 0 12px; background: var(--tk-divider); }
+[data-style="tokamak"] .gwenview .gw-sidebar .rating { color: var(--tk-a-muted); gap: 8px; }
+[data-style="tokamak"] .gwenview .gw-sidebar .tags { padding-left: 0; gap: 8px; color: var(--tk-a-muted); margin-top: 6px; }
+[data-style="tokamak"] .gwenview .gw-sidebar .desc { margin-top: 10px; background: var(--tk-well); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow); border-radius: var(--tk-r-card); color: var(--tk-a-muted); padding: 7px 9px; }
+[data-style="tokamak"] .gwenview .gw-tabs { height: 46px; padding: 0 8px; gap: 4px; background: transparent; }
+[data-style="tokamak"] .gwenview .gw-tabs > span { margin: 6px 0; }
+
+/* ===== Okular ================================================================================================= */
+[data-style="tokamak"] .okular .hdr { background: transparent; }
+[data-style="tokamak"] .okular .tools { border-bottom: 0; }
+[data-style="tokamak"] .okular .tools .sep { height: 24px; background: var(--tk-divider); }
+/* the side bar: its tabs on a strip of B, a labelled panel, the list straight on A (no frame) */
+[data-style="tokamak"] .okular .side { width: 202px; border-right: 0; box-shadow: 1px 0 0 var(--tk-divider); position: relative; z-index: 1; }
+[data-style="tokamak"] .okular .ptitle { text-align: left; height: auto; line-height: 1; padding: 14px 12px 9px; font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); }
+[data-style="tokamak"] .okular .psearch { margin: 0 8px; gap: 4px; }
+[data-style="tokamak"] .okular .psearch .filter { width: 30px; height: 30px; align-items: center; border-radius: var(--tk-r); color: var(--tk-a-muted); }
+[data-style="tokamak"] .okular .plist { margin: 8px 0 0; border: 0; border-radius: 0; background: transparent; color: var(--tk-a-fg); }
+/* contents: inset rows, the current section set in the accent; the branch lines stay left of the rows */
+[data-style="tokamak"] .okular .toc { left: 0; right: 0; --branch: rgb(var(--tk-ink) / .18); }
+[data-style="tokamak"] .okular .toc > div { height: 28px; padding: 0 10px; margin: 0 8px 0 26px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .okular .toc > div:nth-child(even) { background: transparent; }
+[data-style="tokamak"] .okular .toc > div::before { left: -14px; }
+[data-style="tokamak"] .okular .toc > div::after { left: -14px; width: 10px; }
+[data-style="tokamak"] .okular .toc > div > span:last-child { color: var(--tk-a-muted); }
+[data-style="tokamak"] .okular .toc > div.cur { font-weight: 600; background: var(--tk-accent-fill); color: #fff; box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .okular .toc > div.cur > span:last-child { color: rgb(255 255 255 / .85); }
+/* thumbnails: rounded tiles, the current page in the accent, soft paper shadows */
+[data-style="tokamak"] .okular .thumbs { left: 8px; top: 0; right: 20px; }
+[data-style="tokamak"] .okular .thumb { padding-top: 8px; height: 244px; border-radius: var(--tk-r-item); margin-bottom: 4px; }
+[data-style="tokamak"] .okular .thumb.cur { background: var(--tk-accent-fill); color: #fff; box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .okular .thumb .tp { margin-left: 7px; border: 0; border-radius: 2px; box-shadow: 0 0 0 1px rgb(10 16 28 / .14), 0 1px 4px rgb(10 16 28 / .2); }
+[data-style="tokamak"] .okular .thumb .num { width: 165px; margin-top: 6px; }
+[data-style="tokamak"] .okular .thumb:not(.cur) .num { color: var(--tk-a-muted); }
+[data-style="tokamak"] .okular .plist .vsb { right: 6px; top: 6px; width: 6px; border-radius: 3px; background: rgb(var(--tk-ink) / .22); }
+/* the page view: pages on the well, a soft shadow instead of the black frame */
+[data-style="tokamak"] .okular .pview { background: var(--tk-well); }
+[data-style="tokamak"] .okular .pview > .page { border: 0; left: 6px; top: 6px; box-shadow: 0 0 0 1px rgb(10 16 28 / .08), 0 2px 10px rgb(10 16 28 / .16); }
+[data-style="tokamak"] .okular .pview .vsb { width: 14px; background: transparent; border-left: 0; }
+[data-style="tokamak"] .okular .pview .vsb > i { left: 4px; top: 6px; width: 6px; border-radius: 3px; background: rgb(var(--tk-ink) / .26); }
+
+/* ===== KDE Partition Manager ================================================================================== */
+[data-style="tokamak"] .pm .tools { background: transparent; border-bottom: 0; }
+/* dock titles are section labels; their float / close buttons stay, quiet */
+[data-style="tokamak"] .pm .k-docktitle { height: 34px; padding: 4px 6px 0 12px; border-bottom: 0; font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); }
+[data-style="tokamak"] .pm .k-docktitle .k-dockbutton { opacity: .7; }
+[data-style="tokamak"] .pm .list { background: transparent; padding: 0 6px; }
+[data-style="tokamak"] .pm .devices { width: 260px; border-right: 0; box-shadow: 1px 0 0 var(--tk-divider); position: relative; z-index: 1; }
+[data-style="tokamak"] .pm .devices .dev { gap: 8px; height: 42px; padding: 0 8px; margin-bottom: 2px; }
+/* the disk: partitions as rounded blocks in their file system colors, the current one ringed in the accent */
+[data-style="tokamak"] .pm .graph { height: 80px; gap: 3px; padding: 8px 8px 6px; }
+[data-style="tokamak"] .pm .part { border-radius: var(--tk-r-item); border-color: rgb(10 16 28 / .16); box-shadow: none; }
+[data-style="tokamak"] .pm .part::before { border-radius: var(--tk-r-item); border-color: rgb(10 16 28 / .16); }
+[data-style="tokamak"] .pm .part.unalloc { border-color: rgb(10 16 28 / .16); }
+[data-style="tokamak"] .pm .part.active { border-color: transparent; box-shadow: 0 0 0 2px var(--tk-accent), 0 2px 8px hsl(var(--tk-hue) 70% 45% / .25); }
+[data-style="tokamak"] .pm .part.active::before { border-color: transparent; }
+/* the partition table: a quiet header, rounded rows, the selected one in the accent */
+[data-style="tokamak"] .pm .tree { background: transparent; border-top: 0; }
+[data-style="tokamak"] .pm .tree .k-header { background: transparent; color: var(--tk-a-muted); border-bottom: 1px solid var(--tk-divider); padding-left: 6px; }
+[data-style="tokamak"] .pm .rows { padding: 4px 6px 0; }
+[data-style="tokamak"] .pm .rows > .row { height: 34px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .pm .rows > .row:nth-child(even) { background: rgb(var(--tk-ink) / .025); }
+[data-style="tokamak"] .pm .rows > .row.selected.solid { background: var(--tk-accent-fill); }
+[data-style="tokamak"] .pm .rows > .row:not(.selected) > span.r { color: var(--tk-a-muted); }
+[data-style="tokamak"] .pm .rows > .row > span.el { line-height: 34px; }
+[data-style="tokamak"] .pm .rows > .row.dev { height: 42px; }
+[data-style="tokamak"] .pm .rows > .row.dev > span { font-weight: 650; }
+[data-style="tokamak"] .pm .fs { border: 0; border-radius: 4px; box-shadow: inset 0 0 0 1px rgb(10 16 28 / .25); }
+[data-style="tokamak"] .pm .ops { border-top: 0; box-shadow: 0 -1px 0 var(--tk-divider); position: relative; z-index: 1; }
+[data-style="tokamak"] .pm .ops .op { height: 30px; padding: 0 8px; gap: 8px; }
+[data-style="tokamak"] .pm .k-statusbar { border-top: 0; min-height: 30px; padding-left: 12px; color: var(--tk-a-muted); }
+
+/* ===== Kate =================================================================================================== */
+[data-style="tokamak"] .kate .hdr { background: transparent; }
+[data-style="tokamak"] .kate .tools { border-bottom: 0; }
+[data-style="tokamak"] .kate .tools .sep { height: 24px; background: var(--tk-divider); margin: 0 4px; }
+/* the editor sits on A like the rest of the body: the icon border and the minimap are part of it */
+[data-style="tokamak"] .kate .kte { --kte-bg: var(--tk-a); --kte-icon-border: transparent; --kte-separator: var(--tk-divider); --kte-current-line: rgb(var(--tk-ink) / .04); --kte-line-numbers: var(--tk-a-muted); }
+[data-style="tokamak"] .kate .kte > .minimap { border-left-color: var(--tk-divider); }
+[data-style="tokamak"] .kate .kte > .minimap > .slider { border: 0; border-radius: 4px; background: hsl(var(--tk-hue) 80% 56% / .14); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 52% / .4); }
+[data-style="tokamak"] .kate .urlbar { height: 24px; padding-left: 10px; color: var(--tk-a-muted); }
+[data-style="tokamak"] .kate .urlbar .crumb.file { color: var(--tk-a-fg); }
+/* side bars: the strips draw their own hairlines */
+[data-style="tokamak"] .kate .lsb { border-right: 0; }
+[data-style="tokamak"] .kate .lsb .k-toolbutton { border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .kate .panel { border-right: 0; box-shadow: 1px 0 0 var(--tk-divider); position: relative; z-index: 1; }
+[data-style="tokamak"] .kate .panel .ptools { height: 30px; border-bottom: 0; box-shadow: 0 1px 0 var(--tk-divider); padding: 0 4px; }
+[data-style="tokamak"] .kate .panel .ptools .sep { background: linear-gradient(var(--tk-divider), var(--tk-divider)) center / 1px 16px no-repeat; }
+[data-style="tokamak"] .kate .tree { --branch: rgb(var(--tk-ink) / .18); background: transparent; padding-top: 4px; }
+[data-style="tokamak"] .kate .tree .row { padding-left: 6px; }
+[data-style="tokamak"] .kate .tree .row.leaf { padding-left: 33px; }
+[data-style="tokamak"] .kate .tree .row.leaf::before, [data-style="tokamak"] .kate .tree .row.leaf::after { left: 19px; }
+[data-style="tokamak"] .kate .tree .row > .exp::after { left: 5px; }
+[data-style="tokamak"] .kate .tree .row.sel > .k-item-sel { inset: 1px 6px 1px 27px; background: var(--tk-accent-fill); border-radius: var(--tk-r-item); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .kate .tree .row.sel .name { color: #fff; }
+[data-style="tokamak"] .kate .panel .filter { height: auto; margin: 6px; padding: 0 9px; min-height: 30px; border: 1px solid var(--tk-well-border); border-radius: var(--tk-r); background: var(--tk-well); box-shadow: var(--tk-well-shadow); color: var(--tk-a-muted); }
+/* the terminal tool view: an inset card of its own colors */
+[data-style="tokamak"] .kate .term { margin: 6px; height: 196px; border-radius: var(--tk-r-card); padding: 6px 0 0 8px; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .06); }
+[data-style="tokamak"] .kate .term::before { display: none; }
+[data-style="tokamak"] .kate .term .sb { width: 6px; right: 6px; top: 8px; bottom: 8px; border-radius: 3px; box-shadow: none; background: rgb(255 255 255 / .22); }
+[data-style="tokamak"] .kate .split-v > .kte { border-bottom: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .kate .bottom { border-top: 0; padding: 0 4px; }
+[data-style="tokamak"] .kate .kte-status > span { color: var(--tk-a-muted); }
+/* the close dialog: message, then the buttons on the footer */
+[data-style="tokamak"] .kmb .msg { flex: 1; padding: 18px 20px 14px; gap: 16px; }
+[data-style="tokamak"] .kmb .bottom { padding: 10px 12px; gap: 8px; }
+
+/* ===== Konsole ================================================================================================ */
+[data-style="tokamak"] .konsole .k-toolbar { border-bottom: 0; }
+/* terminal scroll bars: a thin pill in the terminal's own colors */
+[data-style="tokamak"] .konsole .term .sb > i { left: auto; right: 4px; width: 6px; border-radius: 3px; box-shadow: none; background: rgb(255 255 255 / .22); }
+/* split headers: on A, the focused pane's title set, the other one quieter (instead of a dark shade) */
+[data-style="tokamak"] .konsole .hbar { height: 30px; background: transparent; padding: 0 4px; gap: 2px; }
+[data-style="tokamak"] .konsole .hbar > .ttl { font-weight: 600; }
+[data-style="tokamak"] .konsole .hbar .k-toolbutton { height: 26px; min-width: 26px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .konsole .hbar.unfocused::after { display: none; }
+[data-style="tokamak"] .konsole .hbar.unfocused { color: var(--tk-a-muted); --icon-fg: var(--tk-a-muted); }
+[data-style="tokamak"] .konsole .hbar.unfocused > .ttl { font-weight: 400; }
+[data-style="tokamak"] .konsole .hbar.unfocused > :is(.ico, .k-toolbutton) { opacity: .6; }
+[data-style="tokamak"] .konsole .split > .pane + .pane { border-left: 1px solid var(--tk-divider); }
+
+/* ===== KMenuEdit ============================================================================================== */
+[data-style="tokamak"] .kme .bars { background: transparent; }
+[data-style="tokamak"] .kme .k-toolbar { border-bottom: 0; }
+[data-style="tokamak"] .kme .k-toolbar .k-separator.v { height: 24px; }
+[data-style="tokamak"] .kme .left { border-right: 0; box-shadow: 1px 0 0 var(--tk-divider); position: relative; z-index: 1; }
+[data-style="tokamak"] .kme .left .search { padding: 8px 8px 6px; border-bottom: 0; }
+[data-style="tokamak"] .kme .tree { background: transparent; padding: 0 6px; }
+[data-style="tokamak"] .kme .k-treerow { border-radius: var(--tk-r-item); padding-left: 2px; }
+[data-style="tokamak"] .kme .k-treerow .k-branch { --line: rgb(var(--tk-ink) / .2); }
+/* the tab's form: wells on A, labels muted, the same 8px rhythm as every form */
+[data-style="tokamak"] .kme .page { padding: 12px 10px 10px; column-gap: 6px; row-gap: 6px; grid-template-columns: 166px 88px 1fr 30px; }
+[data-style="tokamak"] .kme .page > .iconbtn { right: 10px; top: 43px; }
+[data-style="tokamak"] .kme .page.off .k-textfield { background: var(--tk-subtle); border-color: var(--tk-well-border); box-shadow: none; }
+[data-style="tokamak"] .kme .page.off .k-button { background: var(--tk-subtle); box-shadow: inset 0 0 0 1px var(--tk-well-border); border-color: transparent; --icon-fg: var(--fg-disabled); }
+[data-style="tokamak"] .kme .page.off .k-check::before { background: var(--tk-subtle); box-shadow: inset 0 0 0 1px var(--tk-well-border); border-color: transparent; }

@@ -1,0 +1,453 @@
+/* Tokamak: media apps, streamlined for the four materials (see tokamak.css).
+ * Discover, Elisa, Kdenlive, Plasma Studio, Spectacle, Merkuro, KTorrent.
+ * Shared vocabulary: section labels (10.5px caps, muted), grouped cards (A-well, hairline, radius 8), list rows
+ * (radius 8, neutral glaze, accent fill when current), dividers only where structure needs one. */
+
+/* ============================================================================================================
+   Discover
+   ============================================================================================================ */
+/* the drawer and the page are one A body, split by a hairline */
+[data-style="tokamak"] .dsc :is(.drawer, .page) { background: transparent; }
+[data-style="tokamak"] .dsc.apppage .page { background: transparent; color: var(--tk-a-fg); }
+[data-style="tokamak"] .dsc .main { border-left-color: var(--tk-divider); }
+[data-style="tokamak"] .dsc .hdr { border-bottom-color: transparent; }
+[data-style="tokamak"] .dsc .main > .hdr::before { display: none; }
+[data-style="tokamak"] .dsc .main > .hdr .title { font-size: 17px; font-weight: 650; padding-left: 20px; }
+
+/* drawer: one row rhythm, labels on one line, the current page set in accent */
+[data-style="tokamak"] .dsc .dlist { padding-top: 6px; }
+[data-style="tokamak"] .dsc .act { height: 32px; margin: 0 8px 4px; padding: 0 10px; gap: 12px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .dsc .act.cat { gap: 12px; }
+[data-style="tokamak"] .dsc .act.selected { background: var(--tk-accent-fill); color: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .dsc .act .chev { --icon-fg: var(--tk-a-muted); }
+[data-style="tokamak"] .dsc .dlist .k-separator.h { margin: 6px 18px 10px; background: var(--tk-divider); }
+[data-style="tokamak"] .dsc .badge { height: 20px; min-width: 30px; padding: 0 8px; border: 0; background: hsl(var(--tk-hue) 80% 56% / .14); color: var(--tk-a-fg); font-size: 11px; font-weight: 650; }
+
+/* home: section labels over two columns of grouped cards */
+[data-style="tokamak"] .dsc .cards { gap: 12px; padding: 18px 20px 20px; }
+[data-style="tokamak"] .dsc .cards > .k-heading {
+  font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted);
+  line-height: 16px; margin: 0 0 -4px 2px;
+}
+[data-style="tokamak"] .dsc .cards > .k-heading.next { margin-top: 14px; }
+[data-style="tokamak"] .dsc .k-card.app { padding: 12px 14px; gap: 14px; min-height: 86px; box-sizing: border-box; align-items: center; }
+[data-style="tokamak"] .dsc .k-card.app.two { min-height: 86px; }
+[data-style="tokamak"] .dsc .k-card.app .ic { align-self: center; width: 56px; aspect-ratio: auto; }
+[data-style="tokamak"] .dsc .k-card.app .txt { justify-content: center; gap: 2px; }
+[data-style="tokamak"] .dsc .k-card.app .txt > :is(.name, .desc, .l2, .name.l2) { flex: none; display: block; }
+[data-style="tokamak"] .dsc .k-card.app .name { font-size: 14px; font-weight: 650; line-height: 19px; }
+[data-style="tokamak"] .dsc .k-card.app .desc { opacity: 1; color: var(--tk-a-muted); font-size: 12px; line-height: 17px; }
+[data-style="tokamak"] .dsc .cards > .k-button { margin-top: -2px; }
+
+/* application page: the sticky header is a grouped card tinted with the app's colour; the screenshot's
+   arrow is a small frost button */
+[data-style="tokamak"] .dsc .apphdr {
+  margin: 16px 20px 0; padding: 18px 20px; border: 1px solid var(--tk-well-border); border-radius: var(--tk-r-card);
+  background: color-mix(in srgb, var(--tk-well), var(--dominant) 9%); box-shadow: var(--tk-well-shadow);
+}
+[data-style="tokamak"][data-scheme="dark"] .dsc .apphdr { background: color-mix(in srgb, var(--tk-well), var(--dominant) 6%); }
+[data-style="tokamak"] .dsc .apphdr .appname { font-size: 20px; font-weight: 650; }
+[data-style="tokamak"] .dsc .apphdr .author { color: var(--tk-a-muted); }
+[data-style="tokamak"] .dsc .apphdr .rating { color: var(--tk-a-muted); font-size: 12px; }
+[data-style="tokamak"] .dsc .apphdr .meta { row-gap: 2px; column-gap: 8px; font-size: 12px; line-height: 20px; }
+[data-style="tokamak"] .dsc .apphdr .meta > :nth-child(odd) { color: var(--tk-a-muted); }
+[data-style="tokamak"] .dsc .carousel { margin: 20px 0 24px; }
+[data-style="tokamak"] .dsc .carousel .shot { border-radius: var(--tk-r-card); box-shadow: 0 0 0 1px var(--tk-well-border), 0 8px 24px rgb(10 16 28 / .22); }
+[data-style="tokamak"] .dsc .carousel .navbtn {
+  width: 44px; height: 44px; top: 149px; right: 28px; border: 0;
+  background: var(--tk-b); backdrop-filter: var(--tk-b-filter); color: var(--tk-a-fg);
+  box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), 0 4px 14px rgb(10 16 28 / .14);
+}
+[data-style="tokamak"] .dsc .carousel .navbtn k-icon { width: 22px; height: 22px; }
+[data-style="tokamak"] .dsc .carousel .dots span { width: 7px; height: 7px; background: rgb(var(--tk-ink) / .18); }
+[data-style="tokamak"] .dsc .carousel .dots span.on { background: var(--tk-accent); width: 18px; border-radius: 4px; }
+[data-style="tokamak"] .dsc .carousel .dots { align-items: center; gap: 6px; }
+[data-style="tokamak"] .dsc .desc-block { padding: 0 20px; gap: 6px; }
+[data-style="tokamak"] .dsc .desc-block .summary { font-size: 17px; font-weight: 650; }
+
+/* ============================================================================================================
+   Elisa
+   ============================================================================================================ */
+/* a wider playlist, so its tracks keep their titles (the content view gives the room) */
+[data-style="tokamak"] .elisa { --playlist-w: 252px; }
+[data-style="tokamak"] .elisa .split { background: var(--tk-divider); }
+/* header: the cover's blur, then the player on frost along its foot */
+[data-style="tokamak"] .elisa .player::before { background: var(--tk-b); opacity: 1; border-top: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .elisa .headerbar.idle .player::before { background: transparent; }
+[data-style="tokamak"] .elisa .headerbar .info { gap: 4px; justify-content: center; }
+[data-style="tokamak"] .elisa .headerbar .info .title { font-size: 20px; font-weight: 650; }
+[data-style="tokamak"] .elisa .headerbar .info .sub { font-size: 14px; opacity: .82; }
+[data-style="tokamak"] .elisa .headerbar .content .cover { border-radius: var(--tk-r-card); box-shadow: 0 6px 18px rgb(0 0 0 / .3); }
+[data-style="tokamak"] .elisa .player .time { color: var(--tk-a-muted); font-size: 12px; }
+[data-style="tokamak"] .elisa .player .k-slider > .handle { background: var(--tk-accent-lo); border-color: #fff; }
+
+/* view selector: list rows like every side bar */
+[data-style="tokamak"] .elisa .views { padding: 8px 0 0; }
+[data-style="tokamak"] .elisa .views .k-delegate { height: 32px; margin: 0 8px; padding: 0 10px; gap: 10px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .elisa .views .k-delegate + .k-delegate { margin-top: 4px; }
+[data-style="tokamak"] .elisa .views .k-delegate.selected { background: var(--tk-accent-fill); color: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
+
+/* page and playlist headers: one title style, the divider under them only */
+[data-style="tokamak"] .elisa .navbar { background: transparent; padding-left: 16px; }
+[data-style="tokamak"] .elisa .navbar .title { font-size: 17px; font-weight: 650; }
+[data-style="tokamak"] .elisa :is(.main, .playlist) > .k-separator.h { background: var(--tk-divider); }
+
+/* album grid: rounded covers with a soft shadow, muted artist line */
+[data-style="tokamak"] .elisa .grid { padding: 6px 8px 0; }
+[data-style="tokamak"] .elisa .album .cover { border-radius: var(--tk-r-card); box-shadow: 0 0 0 1px rgb(0 0 0 / .06), 0 6px 16px rgb(10 16 28 / .18); }
+[data-style="tokamak"] .elisa .album .name { font-size: 13px; font-weight: 600; margin-top: 12px; }
+[data-style="tokamak"] .elisa .album .artist { opacity: 1; color: var(--tk-a-muted); font-size: 12px; }
+
+/* playlist: album heads as quiet group headers, rows with one rhythm, the playing one in accent */
+[data-style="tokamak"] .elisa .albumhead { background: transparent; height: 52px; padding: 0 12px; gap: 10px; }
+[data-style="tokamak"] .elisa .albumhead .cover { border-radius: 6px; }
+[data-style="tokamak"] .elisa .albumhead .t { font-size: 13px; font-weight: 650; }
+[data-style="tokamak"] .elisa .albumhead .a { opacity: 1; color: var(--tk-a-muted); font-size: 12px; margin-top: 0; }
+[data-style="tokamak"] .elisa .entry { height: 34px; margin: 0 6px 2px; padding: 0 2px 0 4px; gap: 4px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .elisa .entry .handle { opacity: .45; }
+[data-style="tokamak"] .elisa .entry .num { width: 26px; justify-content: center; color: var(--tk-a-muted); font-size: 12px; }
+[data-style="tokamak"] .elisa .entry .d { color: var(--tk-a-muted); font-size: 12px; }
+[data-style="tokamak"] .elisa .entry .k-toolbutton { width: 28px; height: 28px; }
+[data-style="tokamak"] .elisa .entry.playing { background: hsl(var(--tk-hue) 80% 56% / .12); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .22); }
+[data-style="tokamak"] .elisa .entry.playing :is(.t, .d) { font-weight: 650; color: var(--tk-a-fg); }
+[data-style="tokamak"] .elisa .entry.playing .num { --icon-fg: var(--tk-accent); }
+
+/* footers: frost strips at the foot of their panes */
+[data-style="tokamak"] .elisa .barfooter {
+  height: 36px; padding: 0 6px 0 14px; border-top: 1px solid var(--tk-divider);
+  background: var(--tk-b-strong) !important; color: var(--tk-a-muted); font-size: 12px;
+}
+[data-style="tokamak"] .elisa .barfooter .k-toolbutton { color: var(--tk-a-fg); font-size: 13px; height: 28px; }
+
+/* Now Playing: metadata as a quiet two-column list, the lyrics placeholder muted */
+[data-style="tokamak"] .elisa .context .meta .k-form { row-gap: 6px; column-gap: 14px; }
+[data-style="tokamak"] .elisa .context .meta .k-form .label { font-weight: 400; color: var(--tk-a-muted); }
+[data-style="tokamak"] .elisa .context .lyrics .k-placeholder { color: var(--tk-a-muted); --icon-fg: var(--tk-a-muted); }
+[data-style="tokamak"] .elisa .context .lyrics .k-heading { font-size: 17px; font-weight: 650; }
+[data-style="tokamak"] .elisa .k-placeholder .k-heading { font-size: 17px; font-weight: 650; }
+[data-style="tokamak"] .elisa .k-placeholder .explanation { opacity: 1; color: var(--tk-a-muted); }
+[data-style="tokamak"] .elisa .playlist .k-placeholder { color: var(--tk-a-fg); --icon-fg: var(--tk-a-muted); }
+[data-style="tokamak"] .elisa .playlist .navbar { padding-left: 12px; }
+
+/* ============================================================================================================
+   Spectacle
+   ============================================================================================================ */
+/* capture dialog: two labelled columns on A; Configure and Help move down into a frost button row */
+[data-style="tokamak"] .spectacle-dialog .page { padding: 14px 24px 0; gap: 28px; }
+[data-style="tokamak"] .spectacle-dialog .column:first-child { width: 152px; flex: none; }
+[data-style="tokamak"] .spectacle-dialog .column:last-child { flex: 1; min-width: 0; }
+[data-style="tokamak"] .spectacle-dialog .k-heading.l3 {
+  font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted);
+  line-height: 16px; margin: 0 0 8px;
+}
+[data-style="tokamak"] .spectacle-dialog .modes { gap: 6px; margin-top: 0; }
+[data-style="tokamak"] .spectacle-dialog .modes .k-button { height: 32px; justify-content: flex-start; padding: 0 12px; }
+[data-style="tokamak"] .spectacle-dialog .settings { gap: 4px; }
+[data-style="tokamak"] .spectacle-dialog .settings .k-check { height: 24px; margin-left: 0; }
+[data-style="tokamak"] .spectacle-dialog .settings > .row:first-of-type { margin-top: 4px; }
+[data-style="tokamak"] .spectacle-dialog .delay { height: 30px; width: 140px; border-color: var(--tk-well-border); }
+[data-style="tokamak"] .spectacle-dialog .settings > .row:last-child {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 50px; padding: 0 12px; justify-content: flex-end; gap: 6px;
+}
+[data-style="tokamak"] .spectacle-dialog .settings > .row:last-child .k-button { height: 30px; padding: 0 12px; }
+
+/* editor: the capture lies on a deeper well, the tool column is a quiet strip of tool buttons */
+[data-style="tokamak"] .spectacle-viewer .header { border-bottom-color: transparent; padding: 6px 8px; gap: 4px; }
+[data-style="tokamak"] .spectacle-viewer .header .k-separator.v { margin: 6px 4px; background: var(--tk-divider); }
+[data-style="tokamak"] .spectacle-viewer .tools { padding: 8px 6px; gap: 4px; border-right-color: var(--tk-divider); background: transparent; }
+[data-style="tokamak"] .spectacle-viewer .tools .k-toolbutton { width: 34px; height: 34px; }
+[data-style="tokamak"] .spectacle-viewer .canvas { background: var(--tk-well); box-shadow: var(--tk-well-shadow); }
+[data-style="tokamak"] .spectacle-viewer .capture { box-shadow: 0 0 0 1px rgb(0 0 0 / .08), 0 10px 30px rgb(10 16 28 / .22); }
+[data-style="tokamak"] .spectacle-viewer .footer { border-top-color: transparent; padding: 6px 12px; gap: 8px; }
+[data-style="tokamak"] .spectacle-viewer .footer .k-separator.v { margin: 6px 4px; background: var(--tk-divider); }
+[data-style="tokamak"] .spectacle-viewer .k-spinbox { border-color: var(--tk-well-border); }
+[data-style="tokamak"] .spectacle-viewer .swatch { border-color: rgb(var(--tk-ink) / .25); box-shadow: 0 0 0 2px var(--tk-well); }
+
+/* ============================================================================================================
+   Merkuro (Contact and Calendar)
+   ============================================================================================================ */
+/* the drawers' tool bars are as tall as the page headers, so the header ends in one line across the window */
+[data-style="tokamak"] :is(.contacts, .mkcal) .dhead { height: 46px; padding-top: 0; border-bottom-color: transparent; background: transparent; }
+[data-style="tokamak"] :is(.contacts, .mkcal) :is(.drawer, .plist, .page, .body) { background: transparent; }
+[data-style="tokamak"] .contacts { --mk-colsep: var(--tk-divider); }
+[data-style="tokamak"] .contacts .drawer::after { top: 0; }
+[data-style="tokamak"] .contacts .listcol::after { top: 0; }
+[data-style="tokamak"] .contacts .listcol .k-pageheader::after { display: none; }
+[data-style="tokamak"] :is(.contacts, .mkcal) .k-pageheader { border-bottom-color: transparent; }
+[data-style="tokamak"] :is(.contacts, .mkcal) .k-pageheader .title,
+[data-style="tokamak"] .mkcal .mtitle { font-size: 17px; font-weight: 650; }
+[data-style="tokamak"] .mkcal .mtitle b { font-weight: 650; }
+[data-style="tokamak"] .mkcal .mtitle { font-weight: 400; }
+[data-style="tokamak"] .mkcal .dhead .k-heading { font-size: 17px; font-weight: 650; }
+
+/* drawers: section labels, list rows, collection checks */
+[data-style="tokamak"] .contacts .drawer .k-delegate { margin: 0 8px; padding: 0 10px; height: 32px; gap: 10px; }
+[data-style="tokamak"] .contacts .drawer .head {
+  margin-top: 10px; height: 26px; --icon-fg: var(--tk-a-muted); color: var(--tk-a-muted);
+  font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase;
+}
+[data-style="tokamak"] .contacts .drawer .head k-icon { width: 16px; height: 16px; }
+[data-style="tokamak"] .mkcal .views { padding: 8px 0 0; gap: 4px; }
+[data-style="tokamak"] .mkcal .item { margin: 0 8px; height: 32px; padding: 0 10px; gap: 10px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .mkcal .item.checked { background: var(--tk-accent-fill); color: #fff; --icon-fg: #fff; box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .mkcal .sep { margin: 10px 18px 4px; background: var(--tk-divider); }
+[data-style="tokamak"] .mkcal .foot { background: transparent; }
+[data-style="tokamak"] .mkcal .cols .item { gap: 10px; padding: 0 10px; }
+[data-style="tokamak"] .mkcal .cols .item + .item { margin-top: 4px; }
+[data-style="tokamak"] .mkcal .cols .head {
+  margin-top: 6px; margin-bottom: 0; height: 28px; color: var(--tk-a-muted); --icon-fg: var(--tk-a-muted);
+  font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase;
+}
+[data-style="tokamak"] .mkcal .cols .head > k-icon:first-child { width: 16px; height: 16px; }
+[data-style="tokamak"] .mkcal .cols .head .chev { --icon-fg: var(--tk-a-muted); margin-right: 0; }
+[data-style="tokamak"] .mkcal .cols .leaf { padding: 0 10px; }
+[data-style="tokamak"] .mkcal .cols .leaf > k-icon:first-child { margin-left: 0; }
+[data-style="tokamak"] :is(.contacts, .mkcal) .ccheck { border-radius: 5px; border-width: 1.5px; }
+[data-style="tokamak"] :is(.contacts, .mkcal) .ccheck.on::after { inset: 3px; border-radius: 2px; }
+
+/* contact list: letters as section labels, rows with one rhythm */
+[data-style="tokamak"] .contacts .plist { padding-top: 4px; }
+[data-style="tokamak"] .contacts .plist .k-section-header { height: 30px; padding: 12px 14px 0; }
+[data-style="tokamak"] .contacts .plist .k-section-header > .label { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; color: var(--tk-a-muted); line-height: 16px; }
+[data-style="tokamak"] .contacts .plist .k-section-header::after { display: none; }
+[data-style="tokamak"] .contacts .person { height: 44px; margin: 2px 8px; padding: 0 8px; gap: 12px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .contacts .name { font-size: 14px; }
+
+/* contact page: the hero on A (no grey band), form cards like every grouped card */
+[data-style="tokamak"] .contacts .hero { background: transparent; padding: 10px 6px 4px; }
+[data-style="tokamak"] .contacts .k-avatar.big { margin: 16px 20px 16px 16px; box-shadow: 0 6px 18px rgb(10 16 28 / .14); }
+[data-style="tokamak"] .contacts .hero-text .k-heading { font-size: 20px; font-weight: 650; }
+[data-style="tokamak"] .contacts .acts { gap: 4px; margin-left: -6px; }
+[data-style="tokamak"] .contacts .k-formheader { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; padding-left: 2px; }
+[data-style="tokamak"] .contacts .k-formcard { background: var(--tk-well); }
+[data-style="tokamak"] .contacts .k-formdelegate .descr { color: var(--tk-a-muted); }
+
+/* month: weekday labels quiet, hairline grid, today and holidays tinted, today's number set in accent */
+[data-style="tokamak"] .mkcal .page .k-pageheader { border-bottom-color: transparent; }
+[data-style="tokamak"] .mkcal .page::before, [data-style="tokamak"] .mkcal .drawer::after { display: none; }
+[data-style="tokamak"] .mkcal .drawer { border-right: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .mkcal .labels { height: 32px; }
+[data-style="tokamak"] .mkcal .labels span { font-size: 12px; font-weight: 600; color: var(--tk-a-muted); line-height: 32px; padding: 0 12px; }
+[data-style="tokamak"] .mkcal .grid { background: var(--tk-divider); padding-top: 1px; }
+[data-style="tokamak"] .mkcal .day { background: var(--tk-a); }
+[data-style="tokamak"] .mkcal .day.other { background: color-mix(in srgb, var(--tk-a), var(--tk-well) 70%); }
+[data-style="tokamak"] .mkcal .day.today { background: color-mix(in srgb, var(--tk-a), var(--tk-accent) 9%); }
+[data-style="tokamak"] .mkcal .day.holiday { background: color-mix(in srgb, var(--tk-a), var(--window-foreground-negative) 9%); }
+[data-style="tokamak"] .mkcal .num { align-items: center; padding: 5px 6px 0; gap: 4px; }
+[data-style="tokamak"] .mkcal .num > * { padding: 0; }
+[data-style="tokamak"] .mkcal .num .dn { min-width: 22px; height: 22px; line-height: 22px; padding: 0 5px; text-align: right; border-radius: 11px; box-sizing: border-box; }
+[data-style="tokamak"] .mkcal .num .tl, [data-style="tokamak"] .mkcal .hl { padding-left: 2px; font-size: 12px; }
+[data-style="tokamak"] .mkcal .tl { color: var(--tk-accent); flex: 1; }
+[data-style="tokamak"] .mkcal .day.today .dn { background: var(--tk-accent-fill); color: #fff; text-align: center; box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .mkcal .day.out .dn { color: var(--tk-a-muted); }
+[data-style="tokamak"] .mkcal .evs { top: 32px; row-gap: 3px; }
+[data-style="tokamak"] .mkcal .ev { margin: 0 4px; padding: 0 4px; gap: 6px; }
+[data-style="tokamak"] .mkcal .ev .dot, [data-style="tokamak"][data-scheme="dark"] .mkcal .ev .dot { width: 7px; height: 7px; background: rgb(var(--tk-ink) / .7); }
+[data-style="tokamak"] .mkcal .ev .tm { color: var(--tk-a-muted); font-size: 12px; }
+[data-style="tokamak"] .mkcal .dhead { padding-left: 20px; }
+
+/* ============================================================================================================
+   KTorrent
+   ============================================================================================================ */
+[data-style="tokamak"] .kt .tools { border-bottom-color: transparent; }
+[data-style="tokamak"] .kt .sep { background: var(--tk-divider); margin: 8px 4px; }
+[data-style="tokamak"] .kt .k-toolbutton.off { color: var(--tk-a-muted); opacity: .7; }
+/* group tree: a side bar of rows with quiet branch lines */
+[data-style="tokamak"] .kt .groups { border-right-color: var(--tk-divider); padding: 6px 0 0; --line: var(--tk-divider); }
+[data-style="tokamak"] .kt .groups .g { height: 26px; margin: 0 6px 0 4px; border-radius: var(--tk-r-item); }
+[data-style="tokamak"] .kt .groups .g > k-icon { margin: 0 8px 0 6px; }
+[data-style="tokamak"] .kt .groups .g:first-child { font-weight: 600; }
+/* group switcher: a strip of frost with the current group cut from the view */
+[data-style="tokamak"] .kt .switcher { border-bottom-color: transparent; padding: 6px 8px; gap: 2px; }
+[data-style="tokamak"] .kt .switcher .k-button.icon-only { width: 28px; height: 28px; }
+[data-style="tokamak"] .kt .switcher .k-button + .k-button { margin-left: 4px; }
+[data-style="tokamak"] .kt .switcher .k-button + .k-toolbutton { margin-left: 10px; }
+[data-style="tokamak"] .kt .switcher .k-button.disabled { background: var(--tk-subtle); border-color: transparent; }
+[data-style="tokamak"] .kt .view { background: transparent; }
+[data-style="tokamak"] .kt .view .k-header { height: 30px; }
+[data-style="tokamak"] .kt .hscroll { border-top-color: transparent; }
+[data-style="tokamak"] .kt .hscroll .handle { height: 6px; top: calc(50% - 3px); border: 0; background: rgb(var(--tk-ink) / .22); }
+/* tool view tabs and the status bar: one frost footer */
+[data-style="tokamak"] .kt .tabs { padding: 0 8px; gap: 2px; }
+[data-style="tokamak"] .kt .k-statusbar { border-top-color: transparent; color: var(--tk-a-muted); font-size: 12px; min-height: 28px; gap: 22px; }
+
+/* ============================================================================================================
+   Kdenlive
+   ============================================================================================================ */
+[data-style="tokamak"] .kdenlive {
+  --kd-lane: var(--tk-a);
+  --kd-head: color-mix(in srgb, var(--tk-a), var(--tk-well) 60%);
+  --kd-active: color-mix(in srgb, var(--tk-a), var(--tk-accent) 8%);
+  --kd-trackline: var(--tk-divider);
+}
+[data-style="tokamak"] .kdenlive .k-toolbar.main { border-bottom-color: transparent; }
+[data-style="tokamak"] .kdenlive .k-toolbar.main .handle { background: var(--tk-divider); }
+[data-style="tokamak"] .kdenlive .sep, [data-style="tokamak"] .kdenlive .vsep { background: var(--tk-divider); }
+[data-style="tokamak"] .kdenlive .k-toolbutton.off { color: var(--tk-a-muted); opacity: .7; }
+/* docks: one A body, split by hairlines; their tab bars are strips of frost (kit.js) */
+[data-style="tokamak"] .kdenlive :is(.top, .bottom) { gap: 0; }
+[data-style="tokamak"] .kdenlive .docks { gap: 0; }
+[data-style="tokamak"] .kdenlive :is(.top, .bottom) > .dock + .dock { border-left: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .kdenlive .dtabs .k-tab { font-size: 12.5px; }
+/* the tab scroll arrows sit on their own frost over tabs that run under them */
+[data-style="tokamak"] .kdenlive .dtabs .tscroll {
+  background: linear-gradient(90deg, transparent, var(--tk-b-strong) 14px); padding-left: 16px; color: var(--tk-a-muted); z-index: 1;
+}
+/* project bin */
+[data-style="tokamak"] .kdenlive .btools { padding: 0 8px 0 6px; }
+[data-style="tokamak"] .kdenlive .btools .search { width: 124px; }
+[data-style="tokamak"] .kdenlive .bview .k-header { border-bottom: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .kdenlive .binhint { color: var(--tk-a-muted); font-size: 15px; line-height: 26px; }
+/* monitors: the picture on a quiet well, a muted ruler */
+[data-style="tokamak"] .kdenlive .mruler { background-color: transparent; }
+[data-style="tokamak"] .kdenlive .mtools .res { color: var(--tk-a-fg); }
+/* timeline: dock title as a section label, head column a step deeper, lanes on A, hairlines between tracks */
+[data-style="tokamak"] .kdenlive .dtitle {
+  border-bottom-color: var(--tk-divider); padding: 0 8px 0 12px;
+  font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted);
+}
+[data-style="tokamak"] .kdenlive .dbtn { border-color: rgb(var(--tk-ink) / .3); border-radius: 3px; }
+[data-style="tokamak"] .kdenlive .ttools { border-bottom-color: var(--tk-divider); padding-left: 8px; }
+[data-style="tokamak"] .kdenlive .corner { background: transparent; color: var(--tk-a-muted); border-bottom: 1px solid var(--tk-divider); box-sizing: border-box; }
+[data-style="tokamak"] .kdenlive .head { border-right: 1px solid var(--tk-divider); }
+[data-style="tokamak"] .kdenlive .head.active { background: color-mix(in srgb, var(--kd-head), var(--tk-accent) 12%); }
+[data-style="tokamak"] .kdenlive .head .ttag { border-radius: 4px; }
+[data-style="tokamak"] .kdenlive .ruler { background: transparent; border-bottom: 1px solid var(--tk-divider); box-sizing: border-box; }
+[data-style="tokamak"] .kdenlive .ruler .tick, [data-style="tokamak"] .kdenlive .ruler .tick.major { background: var(--tk-a-muted); }
+[data-style="tokamak"] .kdenlive .ruler .tlabel { color: var(--tk-a-muted); }
+[data-style="tokamak"] .kdenlive .ruler .rzone { background: hsl(var(--tk-hue) 80% 56% / .45); border-radius: 2px; }
+[data-style="tokamak"] .kdenlive .vscroll { background: transparent; }
+[data-style="tokamak"] .kdenlive .hscroll { background: transparent; }
+[data-style="tokamak"] .kdenlive .hscroll span { height: 6px; top: 2px; border-radius: 3px; background: rgb(var(--tk-ink) / .22); }
+/* audio mixer: each strip a grouped card, quiet meters and faders */
+[data-style="tokamak"] .kdenlive .strips { padding: 6px 6px 0; gap: 6px; }
+[data-style="tokamak"] .kdenlive :is(.strip, .strip.s-a2), [data-style="tokamak"][data-scheme="dark"] .kdenlive .strip {
+  background: var(--tk-well); border: 1px solid var(--tk-well-border); border-radius: var(--tk-r-card); box-shadow: var(--tk-well-shadow);
+}
+[data-style="tokamak"] .kdenlive .strip.s-a1 { border-right: 1px solid var(--tk-well-border); }
+[data-style="tokamak"] .kdenlive .strip { width: auto; flex: 1 1 0; min-width: 0; padding: 0 5px 7px; }
+[data-style="tokamak"] .kdenlive .strips > .grow { display: none; }
+[data-style="tokamak"] .kdenlive .sname {
+  border: 0; border-bottom: 2px solid hsl(var(--tk-hue) 80% 56% / .7); border-radius: 6px 6px 2px 2px;
+  background: var(--tk-a); font-weight: 600; font-size: 12px; margin-top: 5px;
+}
+[data-style="tokamak"] .kdenlive .pan::before, [data-style="tokamak"] .kdenlive .fader::before { background: var(--tk-a); border-color: var(--tk-well-border); }
+[data-style="tokamak"] .kdenlive .pan span { background: var(--tk-a); border-color: rgb(var(--tk-ink) / .3); border-radius: 3px; }
+[data-style="tokamak"] .kdenlive .meter::before { border-color: rgb(var(--tk-ink) / .2); background: var(--tk-a); border-radius: 2px; }
+[data-style="tokamak"] .kdenlive .vmeter { background: var(--tk-a); border-color: rgb(var(--tk-ink) / .2); border-radius: 2px; }
+[data-style="tokamak"] .kdenlive .mscale { color: var(--tk-a-muted); }
+[data-style="tokamak"] .kdenlive .fader b { background: rgb(var(--tk-ink) / .3); }
+[data-style="tokamak"] .kdenlive .fader .knob { background: var(--tk-a); border-color: rgb(var(--tk-ink) / .3); border-radius: 4px; box-shadow: var(--tk-knob-shadow); }
+[data-style="tokamak"] .kdenlive .lr .k-spinbox, [data-style="tokamak"] .kdenlive .dbv .k-spinbox { height: 28px; background: var(--tk-a); }
+[data-style="tokamak"] .kdenlive .lr { color: var(--tk-a-muted); font-size: 12px; }
+[data-style="tokamak"] .kdenlive .dbv { color: var(--tk-a-muted); font-size: 12px; }
+/* status bar: the toggle group is one quiet segment */
+[data-style="tokamak"] .kdenlive .k-statusbar { border-top-color: transparent; }
+[data-style="tokamak"] .kdenlive .k-statusbar .group { background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border); border-radius: var(--tk-r); }
+[data-style="tokamak"] .kdenlive .mixer .strips { padding-bottom: 6px; }
+
+/* ============================================================================================================
+   Plasma Studio: welcome
+   ============================================================================================================ */
+[data-style="tokamak"] .ps .welcome { background: transparent; }
+[data-style="tokamak"] .ps .rail { background: transparent; padding: 22px 8px 16px; }
+[data-style="tokamak"] .ps .rail::after { background: var(--tk-divider); }
+[data-style="tokamak"] .ps .rail .brand { margin: 0 0 22px 10px; }
+[data-style="tokamak"] .ps .rail .brand .name { font-weight: 650; }
+[data-style="tokamak"] .ps .rail .brand .ver { color: var(--tk-a-muted); }
+/* rail entries: the same list rows as every side bar */
+[data-style="tokamak"] .ps .rail .ri { height: 36px; padding: 0; align-items: center; }
+[data-style="tokamak"] .ps .rail .ri > span { height: 32px; margin: 0; padding: 0 10px; gap: 10px; border-radius: var(--tk-r-item); }
+/* section labels over the two galleries; Open… and the search stay on their rows */
+[data-style="tokamak"] .ps .page { padding: 30px 40px; }
+[data-style="tokamak"] .ps .page .titlerow { align-items: center; }
+[data-style="tokamak"] .ps .page .titlerow h1,
+[data-style="tokamak"] .ps .recent .head h2 {
+  font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); line-height: 16px;
+}
+[data-style="tokamak"] .ps .page .k-button { height: 30px; }
+/* cards: grouped cards (A-well), their pictures on A */
+[data-style="tokamak"] .ps .wcard { background: var(--tk-well); color: var(--tk-a-fg); border-color: var(--tk-well-border); border-radius: var(--tk-r-card); box-shadow: var(--tk-well-shadow); --fg-inactive: var(--tk-a-muted); }
+[data-style="tokamak"] .ps .templates { margin-top: 12px; gap: 10px; }
+[data-style="tokamak"] .ps .templates .art { background: var(--tk-a); border-bottom-color: var(--tk-well-border); }
+[data-style="tokamak"] .ps .templates .texts { padding: 9px 10px 10px; }
+[data-style="tokamak"] .ps .templates .tname { font-weight: 600; }
+[data-style="tokamak"] .ps .templates .tline { color: var(--tk-a-muted); }
+[data-style="tokamak"] .ps .dropzone { margin-top: 14px; height: 56px; color: var(--tk-a-muted); --icon-fg: var(--tk-a-muted); }
+[data-style="tokamak"] .ps .dropzone svg.dash rect { stroke: rgb(var(--tk-ink) / .22); rx: 8px; }
+[data-style="tokamak"] .ps .recent { margin-top: 30px; }
+[data-style="tokamak"] .ps .recent .head { height: 32px; }
+[data-style="tokamak"] .ps .recent .head .k-textfield { height: 30px; }
+[data-style="tokamak"] .ps .recent .head .k-textfield k-icon { --icon-fg: var(--tk-a-muted); color: var(--tk-a-muted); }
+[data-style="tokamak"] .ps .recent .grid { margin-top: 12px; }
+[data-style="tokamak"] .ps .recent .pic { background: var(--tk-a); border-radius: 7px 7px 0 0; border-bottom: 1px solid var(--tk-well-border); }
+[data-style="tokamak"] .ps .recent .redit { color: var(--tk-a-muted); }
+[data-style="tokamak"] .ps .recent .rdir { color: var(--tk-a-muted); opacity: .8; }
+[data-style="tokamak"] .ps .pill { background: color-mix(in srgb, var(--tk-a), var(--view-foreground-neutral) 10%); border-color: color-mix(in srgb, var(--view-foreground-neutral) 40%, transparent); }
+/* the grid / list switch is a selector: a little strip of frost, the current view cut from A */
+[data-style="tokamak"] .ps .joined { background: transparent; border: 0; box-shadow: none; padding: 0; height: 30px; gap: 2px; }
+[data-style="tokamak"] .ps .joined > span { width: 32px; padding: 0; }
+[data-style="tokamak"] .ps .joined > span.on::before { display: none; }
+/* (the row is a little taller than the switch, so the switch's strip stops above the cards and its current
+   view reaches down into their A) */
+[data-style="tokamak"] .ps .recent .head { height: 46px; align-items: flex-start; margin-bottom: -14px; }
+[data-style="tokamak"] .ps .recent .head h2 { line-height: 30px; }
+
+/* ============================================================================================================
+   Plasma Studio: editor
+   ============================================================================================================ */
+[data-style="tokamak"] .ps .ed {
+  --ps-hdiv: var(--tk-divider); --ps-mid: var(--tk-divider); --ps-tlsep: var(--tk-divider); --ps-rsep: var(--tk-divider);
+  --ps-dtc: var(--tk-a-muted); --ps-muted: var(--tk-a-muted);
+  --ps-lsep-even: var(--tk-divider); --ps-lsep-odd: var(--tk-divider); --ps-cellsep: var(--tk-divider);
+  --ps-scroll-line: transparent;
+}
+[data-style="tokamak"] .ps .ed .hdr { border-bottom-color: transparent; }
+/* the current view (Preview) is a selector, cut from A into the header (kit.js); the other checked buttons (the
+   handle mode, Snapping, Rulers, Snap) are set in accent, like every checked tool button */
+[data-style="tokamak"] .ps .ed .hchecked { background: transparent; border: 0; }
+[data-style="tokamak"] .ps .ed :is(.cchecked, .tchecked) {
+  background: hsl(var(--tk-hue) 80% 56% / .14); border: 0; box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .28); border-radius: var(--tk-r);
+}
+/* the desk is a deeper well under the page; rulers on A */
+[data-style="tokamak"] .ps .ed .desk { background: var(--tk-well); box-shadow: var(--tk-well-shadow); }
+[data-style="tokamak"] .ps .ed .rulers .rbg { fill: var(--tk-a); }
+[data-style="tokamak"] .ps .ed .rulers .redge { fill: var(--tk-divider); }
+[data-style="tokamak"] .ps .ed .rulers .rtick { fill: rgb(var(--tk-ink) / .28); }
+[data-style="tokamak"] .ps .ed .pspage { box-shadow: 0 10px 30px rgb(10 16 28 / .2), 0 0 0 1px rgb(0 0 0 / .12); }
+[data-style="tokamak"] .ps .ed .selbox { border-color: var(--tk-accent); }
+[data-style="tokamak"] .ps .ed .hnd { border-color: var(--tk-accent); border-radius: 3px; }
+/* the floating chips over the canvas are volatile: frost */
+[data-style="tokamak"] .ps .ed .chip {
+  background: var(--tk-b); backdrop-filter: var(--tk-b-filter); border: 0; border-radius: var(--tk-r);
+  box-shadow: 0 0 0 1px var(--tk-b-border), inset 0 1px 0 var(--tk-b-rim), var(--tk-shadow-popup);
+}
+[data-style="tokamak"] .ps .ed .chipsep { background: var(--tk-divider); }
+/* timeline */
+[data-style="tokamak"] .ps .ed .tl { background: transparent; }
+[data-style="tokamak"] .ps .ed .tjoined { background: var(--tk-rest); border: 0; box-shadow: inset 0 0 0 1px var(--tk-rest-border); border-radius: var(--tk-r); }
+[data-style="tokamak"] .ps .ed .tjoined > span.on::before { background: hsl(var(--tk-hue) 80% 56% / .16); border: 0; box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 50% / .3); border-radius: 6px; }
+[data-style="tokamak"] .ps .ed .tjdiv { background: var(--tk-rest-border); }
+[data-style="tokamak"] .ps .ed .zgroove { background: var(--tk-well); border-color: var(--tk-well-border); }
+[data-style="tokamak"] .ps .ed .zgroove > i { background: var(--tk-accent-fill); border-color: transparent; }
+[data-style="tokamak"] .ps .ed .zhandle { background: #fff; border: 0; box-shadow: var(--tk-knob-shadow); }
+[data-style="tokamak"] .ps .ed .truler rect { fill: rgb(var(--tk-ink) / .28); }
+[data-style="tokamak"] .ps .ed .truler .tredge { fill: var(--tk-divider); }
+[data-style="tokamak"] .ps .ed .lane.even { background: transparent; }
+[data-style="tokamak"] .ps .ed .lane.odd { background: var(--tk-subtle); }
+[data-style="tokamak"] .ps .ed .lanecell { border-left-width: 3px; }
+[data-style="tokamak"] .ps .ed .clip { border-color: rgb(0 0 0 / .25); border-radius: 6px; }
+[data-style="tokamak"] .ps .ed .clip.sel::after { border-color: var(--tk-accent); }
+[data-style="tokamak"] .ps .ed .vscroll { background: transparent; }
+[data-style="tokamak"] .ps .ed .vscroll > i { width: 6px; left: 7px; background: rgb(var(--tk-ink) / .22); }
+/* inspector: section labels, field wells, the export row on A with its divider */
+[data-style="tokamak"] .ps .ed .rpane { background: transparent; }
+[data-style="tokamak"] .ps .ed .bhead { background: transparent; }
+[data-style="tokamak"] .ps .ed .btitle { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; color: var(--tk-a-muted); }
+[data-style="tokamak"] .ps .ed .sect { font-weight: 650; }
+[data-style="tokamak"] .ps .ed .numbox { background: var(--tk-well); border-color: var(--tk-well-border); box-shadow: var(--tk-well-shadow); border-radius: var(--tk-r); }
+[data-style="tokamak"] .ps .ed .exportrow { background: transparent; border-top-color: var(--tk-divider); }
+[data-style="tokamak"] .ps .ed .addfx svg.dash rect { stroke: rgb(var(--tk-ink) / .22); rx: 8px; }
+[data-style="tokamak"] .ps .ed .kcap { background: var(--tk-well); border-color: var(--tk-well-border); border-radius: 4px; }
+/* footer: opaque frost (the last lane runs under it), dock tabs cut from A (apps.css) */
+[data-style="tokamak"] .ps .ed .ftr { background: rgb(var(--tk-b-rgb)); }

@@ -37,6 +37,9 @@ item(1117, 38, 32, "node", "Nodes")
 A(1171, 38, 91, 32, "hchecked")
 item(1205, 38, 32, "view-preview", "Preview")
 item(1302, 38, 32, "code-context", "Code")
+# the view switcher is a selector of its own (Tokamak cuts the current view from A; inert elsewhere)
+for i, on in ((-4, ""), (-3, '="on"'), (-1, "")):
+    out[i] = out[i].replace('<div class="a', '<div data-select%s data-select-group="view" class="a' % on, 1)
 A(1366, 43, 22, 22, "ic", icon("configure", 22))
 A(1404, 43, 22, 22, "ic", icon("help-contents", 22))
 

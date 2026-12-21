@@ -15,7 +15,9 @@
 [data-style="tokamak"] .tk-layer svg { position: absolute; left: 0; top: 0; }
 /* a card with a footer of its own (Info Center's chart and its view buttons) is a small surface: the card stays
    a well, its content A */
-[data-style="tokamak"] :is(.k-card:has(> .card-footer), [data-tk-surface]) { position: relative; isolation: isolate; }
+[data-style="tokamak"] :is(.k-card:has(> .card-footer), [data-tk-surface]) { isolation: isolate; }
+/* (relative only where the page doesn't place it itself: no specificity, so any page rule wins) */
+:where([data-style="tokamak"]) :where(.k-card:has(> .card-footer), [data-tk-surface]) { position: relative; }
 
 /* ---- The frame: B; --tk-head / --tk-foot are measured by kit.js -------------------------------------------- */
 [data-style="tokamak"] .k-window {

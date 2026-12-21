@@ -20,6 +20,7 @@
  *   controls.css buttons, fields, checks, sliders, tabs, menus: D and A-well
  *   shell.css    Plasma: panel (A), popups and Kickoff (B), the veil (C)
  *   apps.css     app pages, where an app paints its areas itself
+ *   apps/*.css   per-app streamlining: files, media, system
  */
 @import url(scheme.css);
 @import url(tokens.css);
@@ -27,3 +28,6 @@
 @import url(controls.css);
 @import url(shell.css);
 @import url(apps.css);
+@import url(apps/files.css);
+@import url(apps/media.css);
+@import url(apps/system.css);

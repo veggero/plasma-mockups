@@ -28,7 +28,7 @@
 [data-style="tokamak"] .kdenlive .switcher { position: absolute; right: 6px; bottom: 4px; height: 32px; margin: 0; padding: 0; gap: 2px; background: transparent; }
 [data-style="tokamak"] .kdenlive .switcher > span { width: 72px; }
 /* its footer is an opaque bar over the last timeline lane: frost of its own, the notches above it */
-[data-style="tokamak"] .ps { --tk-notch-z: 2; }
+[data-style="tokamak"] .ps:has(> .ed) { --tk-notch-z: 2; }
 [data-style="tokamak"] .ps .ed .ftr { background: var(--tk-b-strong); border-top: 1px solid var(--tk-divider); }
 
 /* ---- Plasmoidviewer: the calendar applet is a surface of its own, like the calendar popup ------------------- */
