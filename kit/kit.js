@@ -572,12 +572,29 @@ function tokamakVeils() {
     for (const w of wins) {
       if (w === dialog) continue;
       if (!dialog && w.getAttribute("active") === "false") continue;
-      tokamakHalo(stage, dialog ?? w, w.getBoundingClientRect(), 200, { radius: radiusOf(w) || 9, z: dialog ? 1 : 0 });
+      // windows tiled beside the active one stay sharp: together they fill the screen, nothing is behind
+      const sr = stage.getBoundingClientRect();
+      const hole = w.hasAttribute("tiled") && !dialog ? wins.filter(o => o !== w && o.hasAttribute("tiled")).map(o => {
+        const r = o.getBoundingClientRect();
+        return roundRect(r.left - sr.left, r.top - sr.top, r.right - sr.left, r.bottom - sr.top, 0);
+      }).join("") || null : null;
+      tokamakHalo(stage, dialog ?? w, w.getBoundingClientRect(), 200, { radius: radiusOf(w) || 9, z: dialog ? 1 : 0, hole });
     }
   }
   // an open popup or menu (KRunner too); the panel, which opened it, stays sharp over its veil
-  for (const pop of document.querySelectorAll(".p-screen > :is(.p-popup:not(.notification, .osd), .k-menu)"))
-    tokamakHalo(pop.parentElement, pop, pop.getBoundingClientRect(), 200, { radius: radiusOf(pop) });
+  for (const pop of document.querySelectorAll(".p-screen > .p-popup:not(.notification, .osd), .k-menu")) {
+    if (!pop.getClientRects().length) continue;
+    const top = pop.parentElement.classList.contains("p-screen");
+    // a menu drawn inside a window is a window of its own over it: it moves to the stage (same place on screen),
+    // so its veil reaches over the whole window and the desktop around it
+    const stage = !top && pop.closest(".k-stage");
+    if (stage && pop.parentElement !== stage) {
+      const r = pop.getBoundingClientRect(), sr = stage.getBoundingClientRect(), w = r.width;
+      stage.append(pop);
+      Object.assign(pop.style, { left: r.left - sr.left - stage.clientLeft + "px", top: r.top - sr.top - stage.clientTop + "px", width: w + "px", zIndex: 3 });
+    }
+    tokamakHalo(pop.parentElement, pop, pop.getBoundingClientRect(), 200, { radius: radiusOf(pop), z: top ? 0 : stage ? 3 : "auto" });
+  }
   // a tooltip: not over what it belongs to
   for (const tip of document.querySelectorAll("[anchor]")) {
     const a = document.querySelector(tip.getAttribute("anchor")), host = tip.parentElement;
