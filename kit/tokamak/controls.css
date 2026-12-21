@@ -65,6 +65,8 @@
   border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow);
   border-radius: var(--tk-r);
 }
+/* a combo box's text starts where a push button's does (8px from the outer edge) */
+[data-style="tokamak"] .k-combobox { padding-left: 7px; }
 [data-style="tokamak"] .k-textfield .placeholder { color: var(--tk-a-muted); }
 [data-style="tokamak"] :is(.k-textfield, .k-spinbox, .k-combobox).focus { border-color: hsl(var(--tk-hue) 80% 55% / .65); box-shadow: 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .35), var(--tk-well-shadow); }
 [data-style="tokamak"] .k-combobox.hover { box-shadow: inset 0 0 0 1px var(--tk-rim-mid), var(--tk-well-shadow); }
@@ -143,6 +145,10 @@
   color: var(--tk-a-muted); --fg: var(--tk-a-muted); --icon-fg: var(--tk-a-muted); border-radius: var(--tk-r-item);
 }
 [data-style="tokamak"] .tk-sel::before, [data-style="tokamak"] .tk-sel::after { content: none !important; }
+/* room around a selector's content: the current one becomes a tab, and a tab hugging its icon looks squeezed */
+/* (important: apps' own stylesheets pad their buttons tighter, and a selector must win over them) */
+[data-style="tokamak"] .tk-sel:is(.k-toolbutton, .k-button) { padding-inline: 12px !important; margin-inline: 2px; }
+[data-style="tokamak"] .tk-sel.icon-only:is(.k-toolbutton, .k-button) { width: auto !important; min-width: 46px; justify-content: center; }
 [data-style="tokamak"] .tk-sel.hover { background: var(--tk-glaze-fill-n) !important; box-shadow: inset 0 0 0 1px var(--tk-rim-mid) !important; color: var(--tk-a-fg); --fg: var(--tk-a-fg); }
 [data-style="tokamak"] .tk-sel.tk-sel-on { color: var(--tk-a-fg); --fg: var(--tk-a-fg); --icon-fg: currentColor; font-weight: 600; }
 [data-style="tokamak"] .tk-sel.tk-sel-on.hover { background: transparent !important; box-shadow: none !important; }
@@ -163,7 +169,7 @@
 [data-style="tokamak"] .k-menuitem { margin: 0 6px; border-radius: var(--tk-r-item); }
 [data-style="tokamak"] .k-menuitem.hover { background: var(--tk-glaze-fill-n); box-shadow: none; }
 [data-style="tokamak"] .k-menuitem.hover::before { background: var(--tk-glaze-rim-n); }
-[data-style="tokamak"] .k-menuitem .shortcut { color: var(--tk-a-muted); font-family: var(--font-family); font-size: 11.5px; }
+[data-style="tokamak"] .k-menuitem .shortcut { color: var(--tk-a-muted); font-family: var(--font-family); font-size: 11.5px; position: relative; top: 1px; }   /* smaller, so down onto the label's baseline */
 [data-style="tokamak"] .k-menu-separator { margin: 5px 14px; background: var(--tk-divider); }
 [data-style="tokamak"] .k-menu-section { color: var(--tk-a-muted); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; }
 [data-style="tokamak"] .k-tooltip {

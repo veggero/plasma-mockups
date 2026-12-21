@@ -28,15 +28,17 @@
   background: hsl(var(--tk-hue) 80% 56% / .12); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 52% / .30);
 }
 [data-style="tokamak"] .dolphin .icons .k-item.selected .name {
-  background: var(--tk-accent-fill); color: #fff; border-radius: 6px; padding: 0 6px; margin: 0 -2px;
+  background: var(--tk-accent-fill); color: #fff; border-radius: 6px; padding: 0 6px; margin: 0;
   box-shadow: var(--tk-accent-set);
 }
 [data-style="tokamak"] .dolphin .view .k-item.current:not(.selected) { box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 82% 55% / .55); background: hsl(var(--tk-hue) 82% 58% / .06); }
 [data-style="tokamak"] .dolphin .icons { padding: 12px 8px 14px; grid-template-columns: repeat(auto-fill, minmax(144px, 1fr)); }
+/* room inside a tile: the selected name's pill keeps 6px from the tile's ring on every side */
+[data-style="tokamak"] .dolphin .icons .k-item { padding: 4px 6px 6px; gap: 4px; }
 
 /* details: a quiet header, soft rounded bands instead of stripes */
 [data-style="tokamak"] .dolphin .details .k-header { background: transparent; --bg: transparent; color: var(--tk-a-muted); --fg: var(--tk-a-muted); border-bottom: 1px solid var(--tk-divider); }
-[data-style="tokamak"] .dolphin .details { --lead: 16px; }
+[data-style="tokamak"] .dolphin .details { --lead: 16px; --c-name: 345px; }  /* the dates keep room before the band's end */
 [data-style="tokamak"] .dolphin .details .rows { isolation: isolate; padding-top: 2px; }
 [data-style="tokamak"] .dolphin .details .r:nth-child(even) { background: transparent; }
 [data-style="tokamak"] .dolphin .details .r:nth-child(even)::before { content: ""; position: absolute; inset: 1px 6px; border-radius: var(--tk-r-item); background: rgb(var(--tk-ink) / .025); z-index: -1; }
@@ -50,10 +52,13 @@
 [data-style="tokamak"] .ark .k-toolbar { border-bottom: 0; }
 [data-style="tokamak"] .ark .k-header { background: transparent; --bg: transparent; color: var(--tk-a-muted); --fg: var(--tk-a-muted); border-bottom: 1px solid var(--tk-divider); }
 /* the archive: soft rounded bands instead of stripes, like Dolphin's details */
-[data-style="tokamak"] .ark .rows { background: transparent; isolation: isolate; padding-top: 3px; }
+[data-style="tokamak"] .ark .k-header { padding: 0 6px; }
+[data-style="tokamak"] .ark .rows { background: transparent; isolation: isolate; padding: 3px 6px 0; }
 [data-style="tokamak"] .ark .row { position: relative; }
+/* the root item has nothing above it: no stem poking up into the rows' top padding */
+[data-style="tokamak"] .ark .row:first-child > .c1 > .k-branch.item:first-child { background-size: 0 0, calc(100% - var(--cx) - var(--gap)) 1px; }
 [data-style="tokamak"] .ark .row:nth-child(even) { background: transparent; }
-[data-style="tokamak"] .ark .row:nth-child(even)::before { content: ""; position: absolute; inset: 0 6px; border-radius: 7px; background: rgb(var(--tk-ink) / .03); z-index: -1; }
+[data-style="tokamak"] .ark .row:nth-child(even)::before { content: ""; position: absolute; inset: 0; border-radius: var(--tk-r-item); background: rgb(var(--tk-ink) / .03); z-index: -1; }
 [data-style="tokamak"] .ark .row > span:not(.name) { color: var(--tk-a-muted); }
 [data-style="tokamak"] .ark .row > .c1 { padding-left: 4px; color: var(--tk-a-fg); }
 [data-style="tokamak"] .ark .info { width: 168px; border-left: 1px solid var(--tk-divider); padding-top: 22px; }
@@ -61,15 +66,15 @@
 
 /* the extract dialog: one tool bar across the window (the header, its view modes cut from A), places | files |
    Ark's options on one A, and the Extract / Cancel row as the footer */
-[data-style="tokamak"] .ark-extract .dlg { display: grid; grid-template-columns: 170px minmax(0, 1fr) 326px; grid-template-rows: auto auto minmax(0, 1fr) auto auto; }
+[data-style="tokamak"] .ark-extract .dlg { display: grid; grid-template-columns: 202px minmax(0, 1fr) 326px; grid-template-rows: auto auto minmax(0, 1fr) auto auto; }
 [data-style="tokamak"] .ark-extract .ops { display: contents; }
 [data-style="tokamak"] .ark-extract .ops .k-toolbar { grid-column: 1 / -1; grid-row: 1; min-height: 45px; padding: 0 8px; gap: 2px; }
 [data-style="tokamak"] .ark-extract .ops .k-toolbar .k-separator.v { height: 24px; margin: 0 5px; }
 [data-style="tokamak"] .ark-extract .navrow { grid-column: 2; grid-row: 2; padding: 10px 10px 4px; }
-[data-style="tokamak"] .ark-extract .files { grid-column: 2; grid-row: 3; border: 0; padding: 8px 6px; }
+[data-style="tokamak"] .ark-extract .files { grid-column: 2; grid-row: 3; border: 0; padding: 8px 4px; }
 [data-style="tokamak"] .ark-extract .form { grid-column: 2; grid-row: 4; padding: 8px 10px 12px; column-gap: 8px; row-gap: 8px; }
 [data-style="tokamak"] .ark-extract .form > .label { color: var(--tk-a-muted); }
-[data-style="tokamak"] .ark-extract .buttons { grid-column: 1 / -1; grid-row: 5; padding: 8px 10px; gap: 8px; }
+[data-style="tokamak"] .ark-extract .buttons { grid-column: 1 / -1; grid-row: 5; padding: 10px 12px; gap: 8px; }
 [data-style="tokamak"] .ark-extract .places { grid-column: 1; grid-row: 2 / 5; width: auto; padding: 6px 0; border-right: 1px solid var(--tk-divider); }
 [data-style="tokamak"] .ark-extract .places .section { padding: 9px 12px 4px; }
 [data-style="tokamak"] .ark-extract .places .section:first-child { padding-top: 4px; }
@@ -81,7 +86,7 @@
 [data-style="tokamak"] .ark-extract .arkpanel { grid-column: 3; grid-row: 2 / 5; width: auto; border-left: 1px solid var(--tk-divider); padding: 10px 12px 12px; gap: 10px; }
 [data-style="tokamak"] .ark-extract .arkpanel > .title { height: 52px; gap: 10px; }
 [data-style="tokamak"] .ark-extract .arkpanel > .title .label { font-weight: 600; }
-[data-style="tokamak"] .ark-extract .arkpanel .k-groupbox { box-shadow: none; padding: 10px 12px 12px 10px; gap: 8px; }
+[data-style="tokamak"] .ark-extract .arkpanel .k-groupbox { box-shadow: none; padding: 12px; gap: 8px; }
 [data-style="tokamak"] .ark-extract .arkpanel .k-groupbox > .title { align-self: flex-start; margin: 0 0 2px; }
 [data-style="tokamak"] .ark-extract .arkpanel .k-groupbox > .title:not(.k-check) { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); }
 [data-style="tokamak"] .ark-extract .arkpanel .k-groupbox > .title.k-check { font-weight: 600; }
@@ -135,7 +140,7 @@
 [data-style="tokamak"] .gwenview .gw-sidebar .bar { height: 1px; margin: 60px 0 12px; background: var(--tk-divider); }
 [data-style="tokamak"] .gwenview .gw-sidebar .rating { color: var(--tk-a-muted); gap: 8px; }
 [data-style="tokamak"] .gwenview .gw-sidebar .tags { padding-left: 0; gap: 8px; color: var(--tk-a-muted); margin-top: 6px; }
-[data-style="tokamak"] .gwenview .gw-sidebar .desc { margin-top: 10px; background: var(--tk-well); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow); border-radius: var(--tk-r-card); color: var(--tk-a-muted); padding: 7px 9px; }
+[data-style="tokamak"] .gwenview .gw-sidebar .desc { margin-top: 10px; background: var(--tk-well); border: 1px solid var(--tk-well-border); box-shadow: var(--tk-well-shadow); border-radius: var(--tk-r-card); color: var(--tk-a-muted); padding: 8px 10px; }
 [data-style="tokamak"] .gwenview .gw-tabs { height: 46px; padding: 0 8px; gap: 4px; background: transparent; }
 [data-style="tokamak"] .gwenview .gw-tabs > span { margin: 6px 0; }
 
@@ -145,6 +150,7 @@
 [data-style="tokamak"] .okular .tools .sep { height: 24px; background: var(--tk-divider); }
 /* the side bar: its tabs on a strip of B, a labelled panel, the list straight on A (no frame) */
 [data-style="tokamak"] .okular .side { width: 202px; border-right: 1px solid var(--tk-divider); position: relative; z-index: 1; }
+[data-style="tokamak"] .okular .side > .k-tabbar { padding-inline: 6px; }  /* the first tab off the window edge */
 [data-style="tokamak"] .okular .ptitle { text-align: left; height: auto; line-height: 1; padding: 14px 12px 9px; font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); }
 [data-style="tokamak"] .okular .psearch { margin: 0 8px; gap: 4px; }
 [data-style="tokamak"] .okular .psearch .filter { width: 30px; height: 30px; align-items: center; border-radius: var(--tk-r); color: var(--tk-a-muted); }
@@ -162,8 +168,8 @@
 [data-style="tokamak"] .okular .thumbs { left: 8px; top: 0; right: 20px; }
 [data-style="tokamak"] .okular .thumb { padding-top: 8px; height: 244px; border-radius: var(--tk-r-item); margin-bottom: 4px; }
 [data-style="tokamak"] .okular .thumb.cur { background: var(--tk-accent-fill); color: #fff; box-shadow: var(--tk-accent-set); }
-[data-style="tokamak"] .okular .thumb .tp { margin-left: 7px; border: 0; border-radius: 2px; box-shadow: 0 0 0 1px rgb(10 16 28 / .14), 0 1px 4px rgb(10 16 28 / .2); }
-[data-style="tokamak"] .okular .thumb .num { width: 165px; margin-top: 6px; }
+[data-style="tokamak"] .okular .thumb .tp { margin-left: 12px; border: 0; border-radius: 2px; box-shadow: 0 0 0 1px rgb(10 16 28 / .14), 0 1px 4px rgb(10 16 28 / .2); }
+[data-style="tokamak"] .okular .thumb .num { width: 173px; margin-top: 6px; }
 [data-style="tokamak"] .okular .thumb:not(.cur) .num { color: var(--tk-a-muted); }
 [data-style="tokamak"] .okular .plist .vsb { right: 6px; top: 6px; width: 6px; border-radius: 3px; background: rgb(var(--tk-ink) / .22); }
 /* the page view: pages on the well, a soft shadow instead of the black frame */
@@ -196,6 +202,9 @@
 [data-style="tokamak"] .pm .rows > .row.selected.solid { background: var(--tk-accent-fill); }
 [data-style="tokamak"] .pm .rows > .row:not(.selected) > span.r { color: var(--tk-a-muted); }
 [data-style="tokamak"] .pm .rows > .row > span.el { line-height: 34px; }
+/* Type is wider than its values need; Partition Name gets those 30px so the names fit */
+[data-style="tokamak"] .pm :is(.tree .k-header, .rows > .row:not(.dev)) > span:nth-child(2) { width: 120px !important; }
+[data-style="tokamak"] .pm :is(.tree .k-header, .rows > .row:not(.dev)) > span:nth-child(5) { width: 140px !important; }
 [data-style="tokamak"] .pm .rows > .row.dev { height: 42px; }
 [data-style="tokamak"] .pm .rows > .row.dev > span { font-weight: 650; }
 [data-style="tokamak"] .pm .fs { border: 0; border-radius: 4px; box-shadow: inset 0 0 0 1px rgb(10 16 28 / .25); }
@@ -209,6 +218,7 @@
 [data-style="tokamak"] .kate .tools .sep { height: 24px; background: var(--tk-divider); margin: 0 4px; }
 /* the editor sits on A like the rest of the body: the icon border and the minimap are part of it */
 [data-style="tokamak"] .kate .kte { --kte-bg: var(--tk-a); --kte-icon-border: transparent; --kte-separator: var(--tk-divider); --kte-current-line: rgb(var(--tk-ink) / .04); --kte-line-numbers: var(--tk-a-muted); }
+[data-style="tokamak"] .kate .kte > .text > div { padding-left: 8px; }  /* code off the icon border's line */
 [data-style="tokamak"] .kate .kte > .minimap { border-left-color: var(--tk-divider); }
 [data-style="tokamak"] .kate .kte > .minimap > .slider { border: 0; border-radius: 4px; background: hsl(var(--tk-hue) 80% 56% / .14); box-shadow: inset 0 0 0 1px hsl(var(--tk-hue) 80% 52% / .4); }
 [data-style="tokamak"] .kate .urlbar { height: 24px; padding-left: 10px; color: var(--tk-a-muted); }
@@ -228,18 +238,21 @@
 [data-style="tokamak"] .kate .tree .row.sel .name { color: #fff; }
 [data-style="tokamak"] .kate .panel .filter { height: auto; margin: 6px; padding: 0 9px; min-height: 30px; border: 1px solid var(--tk-well-border); border-radius: var(--tk-r); background: var(--tk-well); box-shadow: var(--tk-well-shadow); color: var(--tk-a-muted); }
 /* the terminal tool view: an inset card of its own colors */
-[data-style="tokamak"] .kate .term { margin: 6px; height: 196px; border-radius: var(--tk-r-card); padding: 6px 0 0 8px; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .06); }
+[data-style="tokamak"] .kate .term { margin: 6px; height: 196px; border-radius: var(--tk-r-card); padding: 8px 0 0 12px; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .06); }
 [data-style="tokamak"] .kate .term::before { display: none; }
 [data-style="tokamak"] .kate .term .sb { width: 6px; right: 6px; top: 8px; bottom: 8px; border-radius: 3px; box-shadow: none; background: rgb(255 255 255 / .22); }
 [data-style="tokamak"] .kate .split-v > .kte { border-bottom: 1px solid var(--tk-divider); }
 [data-style="tokamak"] .kate .bottom { border-top: 0; padding: 0 4px; }
 [data-style="tokamak"] .kate .kte-status > span { color: var(--tk-a-muted); }
 /* the close dialog: message, then the buttons on the footer */
-[data-style="tokamak"] .kmb .msg { flex: 1; padding: 18px 20px 14px; gap: 16px; }
+[data-style="tokamak"] .kmb .msg { flex: 1; padding: 20px 24px 16px; gap: 16px; }
 [data-style="tokamak"] .kmb .bottom { padding: 10px 12px; gap: 8px; }
 
 /* ===== Konsole ================================================================================================ */
 [data-style="tokamak"] .konsole .k-toolbar { border-bottom: 0; }
+/* the screen keeps 6px of its own color under the header and 12px from the window edge (a border, so the
+   page's row count, measured on the content box, stays whole) */
+[data-style="tokamak"] .konsole .term { border-top: 6px solid var(--term-bg); padding-left: 12px; }
 /* terminal scroll bars: a thin pill in the terminal's own colors */
 [data-style="tokamak"] .konsole .term .sb > i { left: auto; right: 4px; width: 6px; border-radius: 3px; box-shadow: none; background: rgb(255 255 255 / .22); }
 /* split headers: on A, the focused pane's title set, the other one quieter (instead of a dark shade) */
@@ -262,8 +275,10 @@
 [data-style="tokamak"] .kme .k-treerow { border-radius: var(--tk-r-item); padding-left: 2px; }
 [data-style="tokamak"] .kme .k-treerow .k-branch { --line: rgb(var(--tk-ink) / .2); }
 /* the tab's form: wells on A, labels muted, the same 8px rhythm as every form */
-[data-style="tokamak"] .kme .page { padding: 12px 10px 10px; column-gap: 6px; row-gap: 6px; grid-template-columns: 166px 88px 1fr 30px; }
-[data-style="tokamak"] .kme .page > .iconbtn { right: 10px; top: 43px; }
+[data-style="tokamak"] .kme .right > .k-tabbar { padding-inline: 6px; }  /* the first tab off the pane's divider */
+[data-style="tokamak"] .kme .page { padding: 12px; column-gap: 6px; row-gap: 6px; grid-template-columns: 164px 88px 1fr 30px; }
+/* the icon button centred on the Name and Generic name rows it belongs to */
+[data-style="tokamak"] .kme .page > .iconbtn { right: 12px; top: 32px; }
 [data-style="tokamak"] .kme .page.off .k-textfield { background: var(--tk-subtle); border-color: var(--tk-well-border); box-shadow: none; }
 [data-style="tokamak"] .kme .page.off .k-button { background: var(--tk-subtle); box-shadow: inset 0 0 0 1px var(--tk-well-border); border-color: transparent; --icon-fg: var(--fg-disabled); }
 [data-style="tokamak"] .kme .page.off .k-check::before { background: var(--tk-subtle); box-shadow: inset 0 0 0 1px var(--tk-well-border); border-color: transparent; }

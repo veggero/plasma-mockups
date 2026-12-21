@@ -44,6 +44,7 @@
   height: auto; background: hsl(var(--tk-hue) 80% 56% / .12); box-shadow: inset 0 0 0 1.5px hsl(var(--tk-hue) 80% 52% / .5);
 }
 [data-style="tokamak"] .p-panel.editing .p-applet.edit-hover::after { content: none; }
+[data-style="tokamak"] .p-panel.editing .p-edit-config { margin-right: 0; }
 
 /* ---- Applet buttons: D. Each paints a rounded glaze cell 6px in from the panel's long edges -------------- */
 [data-style="tokamak"] .p-panel :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop) { position: relative; isolation: isolate; }
@@ -51,9 +52,15 @@
   content: ""; position: absolute; inset: 6px 1px; z-index: -1; border-radius: var(--tk-r); pointer-events: none;
 }
 [data-style="tokamak"] .p-panel:is(.left, .right) :is(.p-kickoff, .p-task, .p-tray .item, .p-clock, .p-showdesktop)::before { inset: 1px 6px; }
-[data-style="tokamak"] .p-panel .p-tray .item::before { inset: 9px 0; border-radius: 7px; }
-[data-style="tokamak"] .p-panel:is(.left, .right) .p-tray .item::before { inset: 0 9px; }
-[data-style="tokamak"] .p-panel .p-clock::before { inset: 6px -2px 6px 2px; }
+[data-style="tokamak"] .p-panel .p-tray .item::before { inset: 8px 0; border-radius: 8px; }
+[data-style="tokamak"] .p-panel:is(.left, .right) .p-tray .item::before { inset: 0 8px; }
+[data-style="tokamak"] .p-panel .p-clock::before { inset: 5px 0; }
+/* the cells hold their icons with room on every side: app icons 28px in the 34px cells, tray icons 22px in 30px
+   squares (the expander as wide as the rest), the clock's two lines centred with 10px either side */
+[data-style="tokamak"] .p-panel :is(.p-kickoff, .p-task) > k-icon[size="32"] { transform: scale(.875); }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) .p-tray .item.arrow { width: calc(var(--tray-icon) + 8px); }
+[data-style="tokamak"] .p-panel:is(.left, .right) .p-tray .item.arrow { height: calc(var(--tray-icon) + 8px); }
+[data-style="tokamak"] .p-panel:is(.bottom, .top) .p-clock { padding: 0 10px 2px; }
 /* the expanded applet is set: no edge line, the accent fill instead */
 [data-style="tokamak"] :is(.p-applet.expanded, .p-tray .item.expanded)::after { content: none; }
 [data-style="tokamak"] .p-panel :is(.p-kickoff, .p-tray .item, .p-clock).expanded { color: #fff; --fg: #fff; --icon-fg: #fff; }
@@ -87,7 +94,7 @@
 /* a group of windows: the dash splits in two */
 [data-style="tokamak"] .p-task.group::after { width: 16px; background: linear-gradient(90deg, var(--line) 0 42%, transparent 42% 58%, var(--line) 58%); }
 /* with labels: the dash sits under the icon */
-[data-style="tokamak"] .p-task.labeled::after { left: 14px; transform: none; }
+[data-style="tokamak"] .p-task.labeled::after { left: 26px; }
 
 /* ---- Pager ---------------------------------------------------------------------------------------------- */
 [data-style="tokamak"] .p-pager .desk { border-radius: 4px; border-color: rgb(var(--tk-ink) / .16); background: var(--tk-well); }
@@ -176,8 +183,8 @@
 [data-style="tokamak"] .kickoff .sidebar .sep { background: var(--tk-divider); margin: 4px 8px 6px; }
 [data-style="tokamak"] .kickoff .sidebar .newdot { margin-right: 6px; }
 /* favorites grid */
-[data-style="tokamak"] .kickoff .grid { padding: var(--tk-pop-in); gap: 0; grid-template-columns: repeat(4, 102px); }
-[data-style="tokamak"] .kickoff .cell { margin: 2px; padding-top: 9px; }
+[data-style="tokamak"] .kickoff .grid { padding: var(--tk-pop-in); gap: 0; grid-template-columns: repeat(4, 102px); grid-auto-rows: 106px; }
+[data-style="tokamak"] .kickoff .cell { margin: 2px; padding-top: 9px; gap: 5px; }
 [data-style="tokamak"] .kickoff .cell .label { width: 88px; }
 /* lists (all apps, a category, places, search): rows 6px in, section labels over their icons */
 [data-style="tokamak"] .kickoff .list { padding: 0 20px var(--tk-pop-in) var(--tk-pop-in); }
@@ -186,8 +193,10 @@
 [data-style="tokamak"] .kickoff .body.searching .list { padding-left: var(--tk-pop-in); }
 [data-style="tokamak"] .kickoff .list .p-scrollbar { top: 6px; bottom: 6px; }
 /* footer: the Applications / Places selector on the frost, power actions at the end */
-[data-style="tokamak"] .kickoff .footer { background: transparent; border-top-color: transparent; padding: 0 var(--tk-pop-in); }
+[data-style="tokamak"] .kickoff .footer { background: transparent; border-top-color: transparent; padding: 0 var(--tk-pop-in); height: 46px; }
 [data-style="tokamak"] .kickoff .footer .tabs { column-gap: 4px; margin: 0 0 6px; }
+/* the power actions share the tabs' band, so their labels sit on the tabs' line */
+[data-style="tokamak"] .kickoff .footer .power { margin-bottom: 6px; }
 [data-style="tokamak"] .kickoff .footer .p-tab { padding: 0 14px; }
 [data-style="tokamak"] .kickoff .footer .p-tab > * { top: 0; }
 [data-style="tokamak"] .kickoff .footer .power { top: 0; gap: 2px; }
@@ -232,7 +241,7 @@
 
 /* Networks */
 [data-style="tokamak"] .tray-popup .network { padding: 0 var(--tk-pop-in) var(--tk-pop-in); }
-[data-style="tokamak"] .tray-popup .network .p-section-header { height: 32px; padding-top: 8px; margin: 0; }
+[data-style="tokamak"] .tray-popup .network .p-section-header { height: 32px; padding: 8px 0 0 8px; margin: 0; }
 [data-style="tokamak"] .tray-popup .network .conn { padding: 0 4px 0 8px; gap: 10px; }
 [data-style="tokamak"] .tray-popup .network .conn > .col { top: 0; }
 [data-style="tokamak"] .tray-popup .network .conn .sub { color: var(--tk-a-muted); opacity: 1; font-variant-numeric: tabular-nums; }
@@ -249,7 +258,7 @@
 
 /* Audio Volume: device rows, the icon in the content column; the footer's switch too */
 [data-style="tokamak"] .tray-popup .volume { padding: 0 var(--tk-pop-in) var(--tk-pop-in); }
-[data-style="tokamak"] .tray-popup .volume .p-section-header { height: 32px; padding-top: 8px; }
+[data-style="tokamak"] .tray-popup .volume .p-section-header { height: 32px; padding: 8px 0 0 8px; }
 [data-style="tokamak"] .tray-popup .volume .vitem { padding: 4px 4px 4px 8px; gap: 8px; }
 [data-style="tokamak"] .tray-popup .volume .vitem > k-icon { margin-top: -1px; }
 [data-style="tokamak"] .tray-popup .volume .vitem .k-radio { margin: 0 6px 0 7px; }
@@ -264,34 +273,34 @@
 [data-style="tokamak"] .calendar-popup .cal .row2 { height: 36px; gap: 2px; }
 [data-style="tokamak"] .calendar-popup .cal .row2 .p-toolbutton { margin-bottom: 3px; }
 [data-style="tokamak"] .calendar-popup .cal .tabs { gap: 4px; margin-right: 8px; }
-[data-style="tokamak"] .calendar-popup .days { padding: 2px 8px 0; margin-top: 0; grid-template-rows: 40px repeat(6, 50px); }
+[data-style="tokamak"] .calendar-popup .days { padding: 6px 8px 0; margin-top: 0; grid-template-rows: 40px repeat(6, 54px); }
 [data-style="tokamak"] .calendar-popup .days .dow { font-size: 10.5px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--tk-a-muted); opacity: 1; padding-top: 4px; }
-[data-style="tokamak"] .calendar-popup .days .d { font-variant-numeric: tabular-nums; }
+[data-style="tokamak"] .calendar-popup .days .d { font-variant-numeric: tabular-nums; height: 52px; }
 [data-style="tokamak"] .calendar-popup .days .d.other { opacity: .32; }
 [data-style="tokamak"] .calendar-popup .days .d.today { color: #fff; font-weight: 600; }
-[data-style="tokamak"] .calendar-popup .days .d.today::before { inset: 4px 14px; border-radius: 12px; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
+[data-style="tokamak"] .calendar-popup .days .d.today::before { inset: 5px 14px; border-radius: 12px; background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
 
 /* ===== Notifications: a frost head (app, close, the timeout along its foot) over the A message ================= */
 [data-style="tokamak"] .notification { padding-bottom: 0; }
-[data-style="tokamak"] .notification .head { background: transparent; border-bottom: 0; height: 34px; padding: 0 5px 0 var(--tk-pop-text); }
+[data-style="tokamak"] .notification .head { background: transparent; border-bottom: 0; height: 34px; padding: 0 8px 0 var(--tk-pop-text); }
 [data-style="tokamak"] .notification .head .app { color: var(--tk-a-muted); opacity: 1; font-size: 12px; font-weight: 600; }
 [data-style="tokamak"] .notification .head .p-toolbutton { width: 26px; height: 26px; }
 [data-style="tokamak"] .notification .head .timeout { left: var(--tk-pop-text); right: var(--tk-pop-text); width: auto !important; max-width: calc(100% - 2 * var(--tk-pop-text)); bottom: 0; height: 2px; border-radius: 1px; background: linear-gradient(90deg, hsl(var(--tk-hue) 80% 56%) var(--t, 60%), rgb(var(--tk-ink) / .08) var(--t, 60%)); }
-[data-style="tokamak"] .notification .content { padding: 10px 10px 12px var(--tk-pop-text); gap: 8px; }
+[data-style="tokamak"] .notification .content { padding: 12px 12px 14px var(--tk-pop-text); gap: 6px; }
 [data-style="tokamak"] .notification .content > k-icon { margin: 0; }
 [data-style="tokamak"] .notification .summary { font-weight: 650; margin-top: 0; }
 [data-style="tokamak"] .notification .body { color: var(--tk-a-muted); }
 [data-style="tokamak"] .notification .actions { padding: 0 var(--tk-pop-text) 12px; }
 
 /* ===== OSD: a frost pill ======================================================================================= */
-[data-style="tokamak"] .osd { border-radius: 99px; height: 44px; padding: 0 6px 0 14px; width: 292px; left: calc(50% - 146px); }
+[data-style="tokamak"] .osd { border-radius: 99px; height: 44px; padding: 0 7px 0 13px; width: 292px; left: calc(50% - 146px); }
 [data-style="tokamak"] .osd .p-progress { height: 6px; }
 [data-style="tokamak"] .osd .value { font-variant-numeric: tabular-nums; font-weight: 600; }
 
 /* ===== KRunner: a frost sheet hanging from the top edge, results in rows like Kickoff's ======================== */
 [data-style="tokamak"] .krunner { top: 10px; border-radius: var(--tk-r-popup); }
 [data-style="tokamak"] .krunner .bar { padding: var(--tk-pop-in); gap: 4px; }
-[data-style="tokamak"] .krunner .p-textfield { height: 32px; width: 455px; }
+[data-style="tokamak"] .krunner .p-textfield { height: 32px; width: auto; flex: 1; min-width: 0; }
 [data-style="tokamak"] .krunner .bar .p-toolbutton { height: 32px; min-width: 32px; }
 [data-style="tokamak"] .krunner .results { padding: 0 var(--tk-pop-in) var(--tk-pop-in); }
 [data-style="tokamak"] .krunner .kr-row { padding: 0 10px 0 6px; }
@@ -301,7 +310,7 @@
 [data-style="tokamak"] .krunner .kr-row .sub { text-overflow: ellipsis; }
 
 /* ===== Task tooltip: all frost, the title set like a heading ====================================================== */
-[data-style="tokamak"] .task-tooltip { padding: 12px 12px 14px var(--tk-pop-text); }
+[data-style="tokamak"] .task-tooltip { padding: 12px 12px 14px var(--tk-pop-text); margin: 0 0 6px 6px; }
 [data-style="tokamak"] .task-tooltip .head .k-heading { font-weight: 600; }
 [data-style="tokamak"] .task-tooltip .sub { color: var(--tk-a-muted); opacity: 1; }
 [data-style="tokamak"] .task-tooltip .head .p-toolbutton { margin: -4px 0 0; width: 28px; height: 28px; min-width: 28px; }
@@ -359,12 +368,14 @@
 [data-style="tokamak"] .overview::after { background: rgb(var(--tk-b-rgb)); opacity: .62; }
 [data-style="tokamak"] .overview .desktop .thumb { border-radius: var(--tk-r-card); box-shadow: 0 0 0 1px var(--tk-b-border), 0 4px 14px rgb(10 16 28 / .14); }
 [data-style="tokamak"] .overview .desktop.current .thumb { box-shadow: 0 0 0 2px hsl(var(--tk-hue) 80% 56%), 0 0 0 5px hsl(var(--tk-hue) 80% 56% / .22), 0 4px 14px rgb(10 16 28 / .14); }
+[data-style="tokamak"] .overview .desktops { top: 14px; }
+[data-style="tokamak"] .overview .desktop { gap: 10px; }
 [data-style="tokamak"] .overview .desktop .label { font-weight: 600; }
 [data-style="tokamak"] .overview .add-desktop { border-radius: var(--tk-r-card); background: var(--tk-rest); box-shadow: inset 0 0 0 1px var(--tk-rest-border); color: var(--tk-a-muted); --icon-fg: var(--tk-a-muted); }
 [data-style="tokamak"] .overview .add-desktop k-icon { transform: scale(.55); opacity: .8; }
-[data-style="tokamak"] .overview .search { height: 32px; }
+[data-style="tokamak"] .overview .search { height: 32px; top: 144px; }
 [data-style="tokamak"] .overview .area { border-radius: var(--tk-r-window); box-shadow: 0 0 0 1px var(--tk-b-border), 0 18px 46px rgb(10 16 28 / .22); }
-[data-style="tokamak"] .overview .caption span { background: var(--tk-b); backdrop-filter: var(--tk-b-filter); border-radius: 99px; padding: 1px 10px; box-shadow: 0 0 0 1px var(--tk-b-border); }
+[data-style="tokamak"] .overview .caption span { background: var(--tk-b); backdrop-filter: var(--tk-b-filter); border-radius: 99px; padding: 3px 12px; box-shadow: 0 0 0 1px var(--tk-b-border); }
 
 /* ===== Lock and logout: frost over the blurred wallpaper; actions are round glaze buttons ====================== */
 [data-style="tokamak"] .lock .clock .t { font-weight: 300; letter-spacing: -4px; }
@@ -384,13 +395,16 @@
 [data-style="tokamak"] :is(.lock, .logout) .face::after { border-width: 2px; border-color: rgb(255 255 255 / .8); }
 /* the lock screen's actions wear the logout screen's circle (smaller: their icons are 48px) */
 [data-style="tokamak"] .lock .actions { top: 650px; }
-[data-style="tokamak"] .lock .action { position: relative; isolation: isolate; gap: 18px; opacity: .9; }
+[data-style="tokamak"] .lock .action { position: relative; isolation: isolate; gap: 20px; opacity: .9; }
 [data-style="tokamak"] .lock .action::before {
   content: ""; position: absolute; z-index: -1; left: 50%; top: -10px; width: 68px; height: 68px; transform: translateX(-50%);
   border-radius: 50%; background: rgb(255 255 255 / .08); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .14);
 }
-[data-style="tokamak"] .lock .corner { opacity: .9; }
+[data-style="tokamak"] .lock .corner { opacity: .9; bottom: 8px; }
+[data-style="tokamak"] .lock .corner.left { left: 12px; }
+[data-style="tokamak"] .lock .corner.right { right: 16px; }
 [data-style="tokamak"] .logout { background: rgb(8 12 22 / .62); backdrop-filter: blur(40px) saturate(160%); }
+[data-style="tokamak"] .logout .action { gap: 10px; }
 [data-style="tokamak"] .logout .action .circle { background: rgb(255 255 255 / .08); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .14); }
 [data-style="tokamak"] .logout .action.focus .circle { background: var(--tk-accent-fill); box-shadow: var(--tk-accent-set); }
 

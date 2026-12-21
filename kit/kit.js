@@ -454,9 +454,13 @@ function tokamakSurfaces() {
       const r = rel(on), vert = sel.side === "left" || sel.side === "right";
       const P = (u, v) => vert ? `${n2(v)} ${n2(u)}` : `${n2(u)} ${n2(v)}`;
       let [a, b] = vert ? [r.t, r.b] : [r.l, r.r];
-      const F = { down: r.t, up: r.b, right: r.l, left: r.r }[sel.side], A = sel.edge, s = Math.sign(A - F) || 1;
+      // the tab reaches a few pixels past its item, so its content doesn't touch the tab's end
+      const A = sel.edge, F0 = { down: r.t, up: r.b, right: r.l, left: r.r }[sel.side], s = Math.sign(A - F0) || 1;
+      const F = Math.max(0, Math.min(vert ? W : H, F0 - s * 3));
       const span = vert ? H : W, c = Math.min(8, (b - a) / 2, Math.abs(A - F) / 2);
-      const fa = a - 8 < 1 ? 0 : 8, fb = b + 8 > span - 1 ? 0 : 8;
+      // no fillet past the end of the surface, or of the strip the selector sits in
+      const [lo, hi] = sel.hole ? (vert ? [sel.hole.t, sel.hole.b] : [sel.hole.l, sel.hole.r]) : [0, span];
+      const fa = a - 8 < lo + 1 ? 0 : 8, fb = b + 8 > hi - 1 ? 0 : 8;
       const arc = (p0, k, p3) => `C${P(p0[0] + (k[0] - p0[0]) * K, p0[1] + (k[1] - p0[1]) * K)} ${P(p3[0] + (k[0] - p3[0]) * K, p3[1] + (k[1] - p3[1]) * K)} ${P(...p3)}`;
       const outline = `M${P(a - fa, A)}${fa ? arc([a - fa, A], [a, A], [a, A - s * fa]) : ""}L${P(a, F + s * c)}${arc([a, F + s * c], [a, F], [a + c, F])}`
         + `L${P(b - c, F)}${arc([b - c, F], [b, F], [b, F + s * c])}L${P(b, A - s * fb)}${fb ? arc([b, A - s * fb], [b, A], [b + fb, A]) : ""}`;
