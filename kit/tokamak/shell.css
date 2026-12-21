@@ -239,6 +239,11 @@
 [data-style="tokamak"] .kickoff .footer :is(.tabs, .power) { display: contents; }
 [data-style="tokamak"] .kickoff .footer .p-tab { padding: 0 15px 0 12px; }
 [data-style="tokamak"] .kickoff .footer .p-tab > * { top: 0; }
+/* a tab that isn't current hovers in the tool buttons' 30px box, as wide as its tab would be (3px past the item), not its whole cell */
+[data-style="tokamak"] :is(.kickoff .footer, .tray-popup.page-volume .p-heading) .p-tab:not(.tk-sel-on).hover::before {
+  content: "" !important; position: absolute; inset: 4px -3px; border-radius: var(--tk-r); pointer-events: none;   /* (controls.css empties a selector item's pseudos) */
+  background: var(--tk-glaze-fill); box-shadow: none;
+}
 [data-style="tokamak"] .kickoff .footer .tk-sel { align-self: stretch; margin: 3px 0; }   /* its notch runs from the divider to the edge: the label on the footer's centre line */
 [data-style="tokamak"] .kickoff .footer .p-toolbutton { height: 30px; margin: 0; padding: 0 14px; }
 
