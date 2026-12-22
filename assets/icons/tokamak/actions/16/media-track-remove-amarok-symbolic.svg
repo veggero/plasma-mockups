@@ -2,13 +2,12 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <path class="ColorScheme-Text" d="M4 3V4H2V3H4Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M14 3V4H7V3H14Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M4 6V7H2V6H4Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M14 6V7H7V6H14Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M4 9V10H2V9H4Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M14 9V10H7V9H14ZM14 9V10H7V9H14Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M4 12V13H2V12H4Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M14 12V13H7V12H14ZM14 12V13H7V12H14Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M2 3H4V4H2V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M7 3H14V4H7V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 6H4V7H2V6Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M7 6H14V7H7V6Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 9H4V10H2V9Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 12H4V13H2V12Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M7 12H14V13H7V12Z" fill="currentColor"/>
  <path class="ColorScheme-NegativeText" d="M7.5 10H13.5H14V11H13.5H7.5H7V10H7.5Z" fill="currentColor"/>
 </svg>

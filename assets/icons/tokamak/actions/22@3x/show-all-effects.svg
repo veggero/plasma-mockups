@@ -2,11 +2,11 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path class="ColorScheme-Text" d="M6 3V6H3V3H6Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M19 4V5H8V4H19Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M6 9V12H3V9H6Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M19 10V11H8V10H19ZM19 10V11H9C9 10.636 9.097 10.294 9.268 10H19Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M6 15V18H3V15H6Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M19 16V17H8V16H19ZM19 16V17H9V16H19Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M3 3H6V6H3V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M8 4H19V5H8V4Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 9H6V12H3V9Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M8 11H13.306L13.348 10.833L13.446 10.369L13.507 10H8V11Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M3 15H6V18H3V15Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M8 17H12.929L12.853 16.868L12.701 16.651L12.621 16.555L12.445 16.379L12.245 16.221L12.132 16.147L12.01 16.076L11.862 16H8V17Z" fill="currentColor" fill-rule="evenodd"/>
  <path class="ColorScheme-Highlight" d="M14.5 10C14.95 13.06 15.94 14.05 19 14.5C15.94 14.95 14.95 15.94 14.5 19C14.05 15.94 13.06 14.95 10 14.5C13.06 14.05 14.05 13.06 14.5 10Z" fill="currentColor"/>
 </svg>

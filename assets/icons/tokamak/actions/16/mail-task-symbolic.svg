@@ -2,11 +2,11 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-PositiveText { color:#27ae60; }</style>
  </defs>
- <path class="ColorScheme-Text" d="M4 2V3H2V2H4Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M14 2V3H5V2H14Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M4 5V6H2V5H4Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M14 5V6H5V5H14Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M4 8V9H2V8H4Z" fill="currentColor" fill-rule="evenodd"/>
- <path class="ColorScheme-Text" d="M4 11V12H2V11H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M2 2H4V3H2V2Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 2H14V3H5V2Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 5H4V6H2V5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 5H14V6H5V5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 8H4V9H2V8Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 11H4V12H2V11Z" fill="currentColor"/>
  <path class="ColorScheme-PositiveText" d="M7.854 10.146L9.854 12.146L9.5 12.5L9.146 12.146L13.146 8.146C13.342 7.951 13.658 7.951 13.854 8.146C14.049 8.342 14.049 8.658 13.854 8.854L9.854 12.854C9.763 12.944 9.638 13 9.5 13C9.362 13 9.237 12.944 9.146 12.854L7.146 10.854C6.951 10.658 6.951 10.342 7.146 10.146C7.342 9.951 7.658 9.951 7.854 10.146Z" fill="currentColor"/>
 </svg>
