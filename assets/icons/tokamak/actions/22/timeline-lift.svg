@@ -2,8 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <path d="M5.5 4.5L3.5 4.5L3.5 17.5L5.5 17.5M16.5 4.5L18.5 4.5L18.5 17.5L16.5 17.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.5 6.5L13.5 6.5C14.052 6.5 14.5 6.948 14.5 7.5L14.5 14.5C14.5 15.052 14.052 15.5 13.5 15.5L8.5 15.5C7.948 15.5 7.5 15.052 7.5 14.5L7.5 7.5C7.5 6.948 7.948 6.5 8.5 6.5Z" class="ColorScheme-NegativeText" fill="currentColor" opacity="0.25"/>
- <path d="M7.5 8.5L7.5 6.5L9.5 6.5M12.5 6.5L14.5 6.5L14.5 8.5M14.5 13.5L14.5 15.5L12.5 15.5M9.5 15.5L7.5 15.5L7.5 13.5M10.5 6.5L11.5 6.5M10.5 15.5L11.5 15.5M7.5 10.5L7.5 11.5M14.5 10.5L14.5 11.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.5 9.5L12.5 12.5M12.5 9.5L9.5 12.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M3 8H6V14H3V8Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M3 7H6.5C6.776 7 7 7.224 7 7.5C7 7.776 6.776 8 6.5 8C6.224 8 6 7.776 6 7.5H7V14.5C7 14.776 6.776 15 6.5 15H3V14H6.5V14.5H6V7.5H6.5V8H3V7Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M19 8H16V14H19V8Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M19 7H15.5C15.224 7 15 7.224 15 7.5C15 7.776 15.224 8 15.5 8C15.776 8 16 7.776 16 7.5H15V14.5C15 14.776 15.224 15 15.5 15H19V14H15.5V14.5H16V7.5H15.5V8H19V7Z" fill="currentColor"/>
+ <path class="ColorScheme-NegativeText" d="M8.854 8.146L13.854 13.146C14.049 13.342 14.049 13.658 13.854 13.854C13.658 14.049 13.342 14.049 13.146 13.854L8.146 8.854C7.951 8.658 7.951 8.342 8.146 8.146C8.342 7.951 8.658 7.951 8.854 8.146ZM13.854 8.854L8.854 13.854C8.658 14.049 8.342 14.049 8.146 13.854C7.951 13.658 7.951 13.342 8.146 13.146L13.146 8.146C13.342 7.951 13.658 7.951 13.854 8.146C14.049 8.342 14.049 8.658 13.854 8.854Z" fill="currentColor"/>
 </svg>

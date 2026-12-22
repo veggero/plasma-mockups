@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
-  <clipPath id="cut1"><path d="M0 0H16V16H0ZM8 6H14.5A2 2 0 0 1 16.5 8V14.5A2 2 0 0 1 14.5 16.5H8A2 2 0 0 1 6 14.5V8A2 2 0 0 1 8 6Z" clip-rule="evenodd"/></clipPath>
  </defs>
- <g clip-path="url(#cut1)">
-  <path d="M2.5 5.5L8 2.5L13.5 5.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
-  <path d="M2.5 5.5L8 2.5L13.5 5.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M4.5 7V11.5M6.5 7V11.5M9.5 7V11.5M11.5 7V11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M2.5 13.5H13.5M3.5 11.5H12.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- </g>
- <path d="M10.5 7.5V13.5M7.5 10.5H13.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M2.7 6.5L8 2.6L12.621 6H7.5L7.461 6.001L7.422 6.002L7.383 6.005L7.344 6.008L7.306 6.012L7.268 6.018L7.23 6.024L7.193 6.031L7.156 6.04L7.119 6.049L7.083 6.059L7.047 6.07L7.012 6.081L6.977 6.094L6.942 6.107L6.908 6.122L6.874 6.137L6.84 6.152L6.807 6.169L6.775 6.187L6.743 6.205L6.711 6.224L6.68 6.243L6.65 6.264L6.62 6.285L6.591 6.307L6.562 6.33L6.534 6.353L6.506 6.377L6.479 6.401L6.452 6.426L6.426 6.452L6.401 6.479L6.382 6.5H2.7Z" fill="currentColor" fill-rule="evenodd" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M2.404 6.097L7.704 2.197L7.718 2.187L7.732 2.178L7.747 2.169L7.762 2.16L7.777 2.152L7.793 2.145L7.809 2.138L7.825 2.132L7.841 2.126L7.858 2.12L7.875 2.116L7.892 2.112L7.91 2.108L7.927 2.105L7.945 2.103L7.963 2.101L7.982 2.1H8L8.026 2.101L8.051 2.103L8.076 2.106L8.101 2.11L8.125 2.116L8.149 2.122L8.172 2.13L8.195 2.139L8.217 2.149L8.238 2.16L8.259 2.172L8.28 2.185L8.296 2.197L8.298 2.199H8.299L8.3 2.2L13.464 6H11.777L8 3.221L4.223 6H7.5L7.461 6.001L7.422 6.002L7.383 6.005L7.344 6.008L7.306 6.012L7.268 6.018L7.23 6.024L7.193 6.031L7.156 6.04L7.119 6.049L7.083 6.059L7.047 6.07L7.012 6.081L6.977 6.094L6.942 6.107L6.908 6.122L6.874 6.137L6.84 6.152L6.807 6.169L6.775 6.187L6.743 6.205L6.711 6.224L6.68 6.243L6.65 6.264L6.62 6.285L6.591 6.307L6.562 6.33L6.534 6.353L6.506 6.377L6.479 6.401L6.452 6.426L6.426 6.452L6.401 6.479L6.377 6.506L6.353 6.534L6.33 6.562L6.307 6.591L6.285 6.62L6.264 6.65L6.243 6.68L6.224 6.711L6.205 6.743L6.187 6.775L6.169 6.807L6.152 6.84L6.137 6.874L6.122 6.908L6.107 6.942L6.094 6.977L6.085 7H2.7L2.674 6.999L2.649 6.997L2.624 6.994L2.599 6.99L2.575 6.984L2.551 6.978L2.528 6.97L2.505 6.961L2.483 6.951L2.462 6.94L2.441 6.928L2.42 6.915L2.401 6.901L2.382 6.886L2.364 6.87L2.346 6.854L2.33 6.836L2.314 6.818L2.299 6.799L2.285 6.78L2.272 6.759L2.26 6.738L2.249 6.717L2.239 6.695L2.23 6.672L2.222 6.649L2.216 6.625L2.21 6.601L2.206 6.576L2.203 6.551L2.201 6.526L2.2 6.5V6.48L2.202 6.461L2.203 6.441L2.206 6.422L2.209 6.403L2.213 6.385L2.218 6.366L2.223 6.348L2.229 6.331L2.236 6.313L2.243 6.296L2.251 6.279L2.26 6.263L2.269 6.247L2.279 6.231L2.289 6.215L2.3 6.2L2.311 6.186L2.323 6.172L2.335 6.158L2.348 6.145L2.361 6.132L2.375 6.12L2.389 6.108L2.404 6.097Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M14 13V14H2V13H14ZM14 13V14H6V13H14Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M4 7V13H3V7H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M7 7V13H6V7H7ZM6 13V7.5C6 7.325 6.03 7.156 6.085 7H7V13" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M10 7V13H9V7H10ZM10 7V13H9V7H10Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M13 7V13H12V7H13ZM13 7V13H12V7H13Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Highlight" d="M7.5 10H13.5H14V11H13.5H7.5H7V10H7.5ZM11 7.5V13.5V14H10V13.5V7.5V7H11V7.5Z" fill="currentColor"/>
 </svg>

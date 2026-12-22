@@ -2,6 +2,6 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M11 3.5L17.5 7.25V14.75L11 18.5L4.5 14.75V7.25Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M11 3.5L17.5 7.25V14.75L11 18.5L4.5 14.75V7.25Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M11 3.5L17.5 7.25V14.75L11 18.5L4.5 14.75V7.25L11 3.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M11.25 3.067L17.75 6.817C17.899 6.903 18 7.065 18 7.25V14.75C18 14.935 17.899 15.097 17.75 15.183L11.25 18.933C11.176 18.976 11.091 19 11 19C10.909 19 10.824 18.976 10.75 18.933L4.25 15.183C4.101 15.097 4 14.935 4 14.75V7.25C4 7.065 4.101 6.903 4.25 6.817L10.75 3.067C10.824 3.024 10.909 3 11 3C11.276 3 11.5 3.224 11.5 3.5C11.5 3.776 11.276 4 11 4C10.724 4 10.5 3.776 10.5 3.5C10.5 3.5 10.5 3.5 10.5 3.5L11.25 3.067ZM11.25 3.933L4.75 7.683L4.5 7.25H5V14.75H4.5L4.75 14.317L11.25 18.067L11 18.5L10.75 18.067L17.25 14.317L17.5 14.75H17V7.25H17.5L17.25 7.683L10.75 3.933L11 3.5L11.25 3.933Z" fill="currentColor"/>
 </svg>

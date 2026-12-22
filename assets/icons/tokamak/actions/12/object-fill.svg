@@ -1,14 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
-  <linearGradient id="gradient" x1="2" y1="10" x2="10" y2="2" gradientUnits="userSpaceOnUse">
-   <stop class="ColorScheme-Text" stop-color="currentColor" stop-opacity=".05"/>
-   <stop class="ColorScheme-Text" offset="1" stop-color="currentColor" stop-opacity=".4"/>
-  </linearGradient>
  </defs>
- <path d="M2 3Q2 2 3 2H10V9Q10 10 9 10H2Z" fill="url(#gradient)"/>
- <path d="M1.5 7.5V2.5Q1.5 1.5 2.5 1.5H7.5M10.5 4.5V9.5Q10.5 10.5 9.5 10.5H4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
- <path d="M3 9L9 3" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M1.25 9.5A1.25 1.25 0 1 0 3.75 9.5A1.25 1.25 0 1 0 1.25 9.5Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M8.25 2.5A1.25 1.25 0 1 0 10.75 2.5A1.25 1.25 0 1 0 8.25 2.5Z" class="ColorScheme-Highlight" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2.5 1.5H9.5C10.052 1.5 10.5 1.948 10.5 2.5V9.5C10.5 10.052 10.052 10.5 9.5 10.5H2.5C1.948 10.5 1.5 10.052 1.5 9.5V2.5C1.5 1.948 1.948 1.5 2.5 1.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M10.5 1.5V10.5H1.5L10.5 1.5Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Text" d="M2.5 1H9.5C9.691 1 9.92 1.049 10.084 1.118C10.249 1.188 10.437 1.315 10.561 1.439C10.685 1.563 10.812 1.751 10.882 1.916C10.951 2.08 11 2.309 11 2.5V9.5C11 9.691 10.951 9.92 10.882 10.084C10.812 10.249 10.685 10.437 10.561 10.561C10.437 10.685 10.249 10.812 10.084 10.882C9.92 10.951 9.691 11 9.5 11H2.5C2.309 11 2.08 10.951 1.916 10.882C1.751 10.812 1.563 10.685 1.439 10.561C1.315 10.437 1.188 10.249 1.118 10.084C1.049 9.92 1 9.691 1 9.5V2.5C1 2.309 1.049 2.08 1.118 1.916C1.188 1.751 1.315 1.563 1.439 1.439C1.563 1.315 1.751 1.188 1.916 1.118C2.08 1.049 2.309 1 2.5 1ZM2.5 2C2.415 2 2.381 2.007 2.306 2.039C2.231 2.07 2.204 2.089 2.146 2.146C2.089 2.204 2.07 2.231 2.039 2.306C2.007 2.381 2 2.415 2 2.5V9.5C2 9.585 2.007 9.619 2.039 9.694C2.07 9.769 2.089 9.796 2.146 9.854C2.204 9.911 2.231 9.93 2.306 9.961C2.381 9.993 2.415 10 2.5 10H9.5C9.585 10 9.619 9.993 9.694 9.961C9.769 9.93 9.796 9.911 9.854 9.854C9.911 9.796 9.93 9.769 9.961 9.694C9.993 9.619 10 9.585 10 9.5V2.5C10 2.415 9.993 2.381 9.961 2.306C9.93 2.231 9.911 2.204 9.854 2.146C9.796 2.089 9.769 2.07 9.694 2.039C9.619 2.007 9.585 2 9.5 2H2.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M3.646 7.646L7.646 3.646C7.842 3.451 8.158 3.451 8.354 3.646C8.549 3.842 8.549 4.158 8.354 4.354L4.354 8.354C4.158 8.549 3.842 8.549 3.646 8.354C3.451 8.158 3.451 7.842 3.646 7.646Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M3 7H5V9H3V7Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M7 3H9V5H7V3Z" fill="currentColor"/>
 </svg>

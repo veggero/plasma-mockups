@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-NegativeText { color:#da4453; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <path d="M2.5 8A5.5 5.5 0 1 0 13.5 8A5.5 5.5 0 1 0 2.5 8Z" class="ColorScheme-NegativeText" fill="currentColor" opacity="0.25"/>
- <path d="M2.5 8A5.5 5.5 0 1 0 13.5 8A5.5 5.5 0 1 0 2.5 8Z" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5 7h6v2h-6z" class="ColorScheme-NegativeText" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M6 2V5H10V2H11V5H14V6H6V14H5V11H2V10H5V6H2V5H5V2H6Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-NegativeText" d="M7.854 7.146L13.854 13.146C14.049 13.342 14.049 13.658 13.854 13.854C13.658 14.049 13.342 14.049 13.146 13.854L7.146 7.854C6.951 7.658 6.951 7.342 7.146 7.146C7.342 6.951 7.658 6.951 7.854 7.146ZM13.854 7.854L7.854 13.854C7.658 14.049 7.342 14.049 7.146 13.854C6.951 13.658 6.951 13.342 7.146 13.146L13.146 7.146C13.342 6.951 13.658 6.951 13.854 7.146C14.049 7.342 14.049 7.658 13.854 7.854Z" fill="currentColor"/>
 </svg>

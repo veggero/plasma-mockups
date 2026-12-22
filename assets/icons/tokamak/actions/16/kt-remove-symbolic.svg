@@ -1,7 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-NegativeText { color:#da4453; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <path d="M3.5 6.5H12.5V9.5H3.5Z" class="ColorScheme-NegativeText" fill="currentColor" opacity="0.25"/>
- <path d="M3.5 6.5H12.5V9.5H3.5Z" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M4 3V4H2V3H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M14 3V4H7V3H14Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M4 6V7H2V6H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M14 6V7H7V6H14Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M4 9V10H2V9H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M14 9V10H7V9H14ZM14 9V10H7V9H14Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M4 12V13H2V12H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M14 12V13H7V12H14ZM14 12V13H7V12H14Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-NegativeText" d="M7.5 10H13.5H14V11H13.5H7.5H7V10H7.5Z" fill="currentColor"/>
 </svg>

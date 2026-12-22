@@ -2,10 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M4.5 2.5H13.5L11.5 4.5H2.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M4.5 2.5H13.5L11.5 4.5H2.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M4.5 6.5H9.5L7.5 8.5H2.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M4.5 6.5H9.5L7.5 8.5H2.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M10.5 8.5H12.5V10.5H14.5V12.5H12.5V14.5H10.5V12.5H8.5V10.5H10.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
- <path d="M10.5 8.5H12.5V10.5H14.5V12.5H12.5V14.5H10.5V12.5H8.5V10.5H10.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M4 2H14V3H13V4H12V5H2V4H3V3H4V2Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M4 6H7.5L7.461 6.001L7.422 6.002L7.383 6.005L7.344 6.008L7.306 6.012L7.268 6.018L7.23 6.024L7.193 6.031L7.156 6.04L7.119 6.049L7.083 6.059L7.047 6.07L7.012 6.081L6.977 6.094L6.942 6.107L6.908 6.122L6.874 6.137L6.84 6.152L6.807 6.169L6.775 6.187L6.743 6.205L6.711 6.224L6.68 6.243L6.65 6.264L6.62 6.285L6.591 6.307L6.562 6.33L6.534 6.353L6.506 6.377L6.479 6.401L6.452 6.426L6.426 6.452L6.401 6.479L6.377 6.506L6.353 6.534L6.33 6.562L6.307 6.591L6.285 6.62L6.264 6.65L6.243 6.68L6.224 6.711L6.205 6.743L6.187 6.775L6.169 6.807L6.152 6.84L6.137 6.874L6.122 6.908L6.107 6.942L6.094 6.977L6.081 7.012L6.07 7.047L6.059 7.083L6.049 7.119L6.04 7.156L6.031 7.193L6.024 7.23L6.018 7.268L6.012 7.306L6.008 7.344L6.005 7.383L6.002 7.422L6.001 7.461L6 7.5V9H2V8H3V7H4V6Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M4 10H6V13H2V12H3V11H4V10Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Highlight" d="M7.5 10H13.5H14V11H13.5H7.5H7V10H7.5ZM11 7.5V13.5V14H10V13.5V7.5V7H11V7.5Z" fill="currentColor"/>
 </svg>

@@ -2,5 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M2 3h1v10h-1zM4 3h2v10h-2zM7 3h1v10h-1zM9 3h1v10h-1zM11 3h3v10h-3z" class="ColorScheme-Text" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 3H3V13H2V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M4 3H6V11H4V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M7 3H9V13H7V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M10 3H12V11H10V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M13 3H14V13H13V3Z" fill="currentColor"/>
 </svg>

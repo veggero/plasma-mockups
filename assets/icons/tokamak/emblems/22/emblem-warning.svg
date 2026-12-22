@@ -2,11 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Background { color:#eff0f1; } .ColorScheme-NeutralText { color:#f67400; }</style>
  </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Background" d="M11.5 1.5L21.5 21.5H1.5Z" fill="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M11.5 1.5L21.5 21.5H1.5Z" fill="currentColor" fill-opacity=".25"/>
-  <path class="ColorScheme-NeutralText" d="M11.5 1.5L21.5 21.5H1.5Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M11.5 9V15" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-NeutralText" d="M10.6 18A.9 .9 0 0 1 12.4 18A.9 .9 0 0 1 10.6 18Z" fill="currentColor"/>
- </g>
+ <path class="ColorScheme-Background" d="M10.945 0.772L20.945 20.272C20.98 20.34 21 20.418 21 20.5C21 20.776 20.776 21 20.5 21H0.5C0.224 21 0 20.776 0 20.5C0 20.418 0.02 20.34 0.055 20.272L10.055 0.772C10.138 0.61 10.306 0.5 10.5 0.5C10.776 0.5 11 0.724 11 1C11 1.251 10.815 1.459 10.575 1.494L10.945 0.772ZM10.945 1.228L0.945 20.728L0.5 20.5V20H20.5V20.5L20.055 20.728L10.055 1.228L10.5 1L10.945 1.228Z" fill="currentColor"/>
+ <path class="ColorScheme-Background" d="M10.5 1L20.5 20.5H0.5L10.5 1Z" fill="currentColor"/>
+ <path class="ColorScheme-NeutralText" d="M10.5 1L20.5 20.5H0.5L10.5 1Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-NeutralText" d="M10.945 0.772L20.945 20.272C20.98 20.34 21 20.418 21 20.5C21 20.776 20.776 21 20.5 21H0.5C0.224 21 0 20.776 0 20.5C0 20.418 0.02 20.34 0.055 20.272L10.055 0.772C10.138 0.61 10.306 0.5 10.5 0.5C10.776 0.5 11 0.724 11 1C11 1.251 10.815 1.459 10.575 1.494L10.945 0.772ZM10.945 1.228L0.945 20.728L0.5 20.5V20H20.5V20.5L20.055 20.728L10.055 1.228L10.5 1L10.945 1.228Z" fill="currentColor"/>
+ <path class="ColorScheme-NeutralText" d="M10 7H11V14H10V7Z" fill="currentColor"/>
+ <path class="ColorScheme-NeutralText" d="M10 16H11V18H10V16Z" fill="currentColor"/>
 </svg>

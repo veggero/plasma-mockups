@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M3.5 8.5L3.5 14.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5.5 11.5L11.5 11.5M9 9L11.5 11.5L9 14" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M15.5 3.5L15.5 18.5M13.5 3.5L17.5 3.5M13.5 18.5L17.5 18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M4 7.5V13.5C4 13.776 3.776 14 3.5 14C3.224 14 3 13.776 3 13.5V7.5C3 7.224 3.224 7 3.5 7C3.776 7 4 7.224 4 7.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M3.5 10H12.5V11H3.5V10Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M4 7.5V13.5C4 13.776 3.776 14 3.5 14C3.224 14 3 13.776 3 13.5V7.5C3 7.224 3.224 7 3.5 7C3.776 7 4 7.224 4 7.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M9.854 7.146L12.854 10.146C12.944 10.237 13 10.362 13 10.5C13 10.638 12.944 10.763 12.854 10.854L9.854 13.854C9.658 14.049 9.342 14.049 9.146 13.854C8.951 13.658 8.951 13.342 9.146 13.146L12.146 10.146L12.5 10.5L12.146 10.854L9.146 7.854C8.951 7.658 8.951 7.342 9.146 7.146C9.342 6.951 9.658 6.951 9.854 7.146Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M14.5 3H18.5C18.776 3 19 3.224 19 3.5C19 3.776 18.776 4 18.5 4H14.5C14.224 4 14 3.776 14 3.5C14 3.224 14.224 3 14.5 3ZM17 3.5V17.5C17 17.776 16.776 18 16.5 18C16.224 18 16 17.776 16 17.5V3.5C16 3.224 16.224 3 16.5 3C16.776 3 17 3.224 17 3.5ZM14.5 17H18.5C18.776 17 19 17.224 19 17.5C19 17.776 18.776 18 18.5 18H14.5C14.224 18 14 17.776 14 17.5C14 17.224 14.224 17 14.5 17Z" fill="currentColor"/>
 </svg>

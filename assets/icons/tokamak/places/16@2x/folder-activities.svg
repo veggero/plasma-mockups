@@ -2,9 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M10 2.707L13.293 6L10 9.293L9.207 8.5L11.707 6L9.207 3.5Z" class="ColorScheme-Text" fill="currentColor" />
- <path d="M10 2.707L13.293 6L10 9.293L9.207 8.5L11.707 6L9.207 3.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linejoin="round"/>
- <path d="M4 3A1 1 0 1 0 6 3A1 1 0 1 0 4 3Z" class="ColorScheme-Text" fill="currentColor"/>
- <path d="M2 7.75A1.25 1.25 0 1 0 4.5 7.75A1.25 1.25 0 1 0 2 7.75Z" class="ColorScheme-Text" fill="currentColor"/>
- <path d="M5 12.5A1.5 1.5 0 1 0 8 12.5A1.5 1.5 0 1 0 5 12.5Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M10 2.707L13.293 6L10 9.293L9.207 8.5L11.707 6L9.207 3.5L10 2.707Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M10.354 2.353L13.647 5.646C13.737 5.737 13.793 5.862 13.793 6C13.793 6.138 13.737 6.263 13.647 6.354L10.354 9.647C10.263 9.737 10.138 9.793 10 9.793C9.862 9.793 9.737 9.737 9.646 9.647L8.853 8.854C8.763 8.763 8.707 8.638 8.707 8.5C8.707 8.362 8.763 8.237 8.853 8.146L11.353 5.646L11.707 6L11.353 6.354L8.853 3.854C8.763 3.763 8.707 3.638 8.707 3.5C8.707 3.362 8.763 3.237 8.853 3.146L9.646 2.353C9.737 2.263 9.862 2.207 10 2.207C10.276 2.207 10.5 2.431 10.5 2.707C10.5 2.983 10.276 3.207 10 3.207C9.862 3.207 9.737 3.151 9.646 3.061L10.354 2.353ZM10.354 3.061L9.561 3.854L9.207 3.5L9.561 3.146L12.061 5.646C12.151 5.737 12.207 5.862 12.207 6C12.207 6.138 12.151 6.263 12.061 6.354L9.561 8.854L9.207 8.5L9.561 8.146L10.354 8.939L10 9.293L9.646 8.939L12.939 5.646L13.293 6L12.939 6.354L9.646 3.061L10 2.707L10.354 3.061Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M4 3C4 3.552 4.448 4 5 4C5.552 4 6 3.552 6 3C6 2.448 5.552 2 5 2C4.448 2 4 2.448 4 3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 7.75C2 8.44 2.56 9 3.25 9C3.94 9 4.5 8.44 4.5 7.75C4.5 7.06 3.94 6.5 3.25 6.5C2.56 6.5 2 7.06 2 7.75Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 12.5C5 13.328 5.672 14 6.5 14C7.328 14 8 13.328 8 12.5C8 11.672 7.328 11 6.5 11C5.672 11 5 11.672 5 12.5Z" fill="currentColor"/>
 </svg>

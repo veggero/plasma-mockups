@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M4.5 10.5L7.071 10.5C11.357 10.5 11.357 4.5 15.643 4.5L16.5 4.5M6.5 10.5C10.591 10.5 10.591 16.5 14.682 16.5L15.5 16.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M16.5 3.5L18.167 5.167L16.5 6.833M16.5 14.5L18.167 16.167L16.5 17.833" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M18.854 3.854L11.854 10.854L11.5 10.5L11.854 10.146L18.854 17.146C19.049 17.342 19.049 17.658 18.854 17.854C18.658 18.049 18.342 18.049 18.146 17.854L11.146 10.854C11.056 10.763 11 10.638 11 10.5C11 10.362 11.056 10.237 11.146 10.146L18.146 3.146C18.342 2.951 18.658 2.951 18.854 3.146C19.049 3.342 19.049 3.658 18.854 3.854ZM3.5 10H11.5C11.776 10 12 10.224 12 10.5C12 10.776 11.776 11 11.5 11H3.5C3.224 11 3 10.776 3 10.5C3 10.224 3.224 10 3.5 10Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M14.5 3H18.5C18.776 3 19 3.224 19 3.5C19 3.776 18.776 4 18.5 4C18.224 4 18 3.776 18 3.5H19V7.5C19 7.776 18.776 8 18.5 8C18.224 8 18 7.776 18 7.5V3.5H18.5V4H14.5C14.224 4 14 3.776 14 3.5C14 3.224 14.224 3 14.5 3ZM14.5 17H18.5V17.5H18V13.5C18 13.224 18.224 13 18.5 13C18.776 13 19 13.224 19 13.5V17.5C19 17.776 18.776 18 18.5 18H14.5C14.224 18 14 17.776 14 17.5C14 17.224 14.224 17 14.5 17Z" fill="currentColor"/>
 </svg>

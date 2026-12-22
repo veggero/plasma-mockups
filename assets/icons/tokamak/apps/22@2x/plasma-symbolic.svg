@@ -2,9 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M14 3.707L18.293 8L14 12.293L12.707 11L15.707 8L12.707 5Z" class="ColorScheme-Text" fill="currentColor" />
- <path d="M14 3.707L18.293 8L14 12.293L12.707 11L15.707 8L12.707 5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linejoin="round"/>
- <path d="M6 4A1 1 0 1 0 8 4A1 1 0 1 0 6 4Z" class="ColorScheme-Text" fill="currentColor"/>
- <path d="M3 10.5A1.5 1.5 0 1 0 6 10.5A1.5 1.5 0 1 0 3 10.5Z" class="ColorScheme-Text" fill="currentColor"/>
- <path d="M7 17A2 2 0 1 0 11 17A2 2 0 1 0 7 17Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M14 3.707L18.293 8L14 12.293L12.707 11L15.707 8L12.707 5L14 3.707Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M14.354 3.353L18.647 7.646C18.737 7.737 18.793 7.862 18.793 8C18.793 8.138 18.737 8.263 18.647 8.354L14.354 12.647C14.263 12.737 14.138 12.793 14 12.793C13.862 12.793 13.737 12.737 13.646 12.647L12.353 11.354C12.263 11.263 12.207 11.138 12.207 11C12.207 10.862 12.263 10.737 12.353 10.646L15.353 7.646L15.707 8L15.353 8.354L12.353 5.354C12.263 5.263 12.207 5.138 12.207 5C12.207 4.862 12.263 4.737 12.353 4.646L13.646 3.353C13.737 3.263 13.862 3.207 14 3.207C14.276 3.207 14.5 3.431 14.5 3.707C14.5 3.983 14.276 4.207 14 4.207C13.862 4.207 13.737 4.151 13.646 4.061L14.354 3.353ZM14.354 4.061L13.061 5.354L12.707 5L13.061 4.646L16.061 7.646C16.151 7.737 16.207 7.862 16.207 8C16.207 8.138 16.151 8.263 16.061 8.354L13.061 11.354L12.707 11L13.061 10.646L14.354 11.939L14 12.293L13.646 11.939L17.939 7.646L18.293 8L17.939 8.354L13.646 4.061L14 3.707L14.354 4.061Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M6 4C6 4.552 6.448 5 7 5C7.552 5 8 4.552 8 4C8 3.448 7.552 3 7 3C6.448 3 6 3.448 6 4Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 10.5C3 11.328 3.672 12 4.5 12C5.328 12 6 11.328 6 10.5C6 9.672 5.328 9 4.5 9C3.672 9 3 9.672 3 10.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M7 17C7 18.105 7.895 19 9 19C10.105 19 11 18.105 11 17C11 15.895 10.105 15 9 15C7.895 15 7 15.895 7 17Z" fill="currentColor"/>
 </svg>

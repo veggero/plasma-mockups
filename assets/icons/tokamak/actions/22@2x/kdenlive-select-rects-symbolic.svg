@@ -1,7 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M3 3L5.128 3L5.128 4.296L3 4.296L3 3ZM6 3L8.128 3L8.128 4.296L6 4.296L6 3ZM9 3L11.128 3L11.128 4.296L9 4.296L9 3ZM13 3L15.128 3L15.128 4.296L13 4.296L13 3ZM16 3L18.128 3L18.128 4.296L16 4.296L16 3ZM3 13L5.128 13L5.128 14.296L3 14.296L3 13ZM6 13L8.128 13L8.128 14.296L6 14.296L6 13ZM9 13L11.128 13L11.128 14.296L9 14.296L9 13ZM3 3L4.296 3L4.296 5.128L3 5.128L3 3ZM3 6L4.296 6L4.296 8.128L3 8.128L3 6ZM3 9L4.296 9L4.296 11.128L3 11.128L3 9ZM3 13L4.296 13L4.296 14.296L3 14.296L3 13ZM17 3L18.296 3L18.296 5.128L17 5.128L17 3ZM17 6L18.296 6L18.296 8.128L17 8.128L17 6ZM17 3L18.296 3L18.296 4.296L17 4.296L17 3ZM3 13L4.296 13L4.296 14.296L3 14.296L3 13Z" class="ColorScheme-Text" fill="currentColor"/>
- <path d="M16.638 17.022L16.939 17.318C17.363 17.733 18.503 17.421 18.5 16.829L18.5 16.598C18.498 16.229 17.777 15.5 17.407 15.5L14.947 15.5L14.5 15.484L14.5 10.674L14.804 10.549L18.357 13.718C18.524 13.867 18.555 14.265 18.406 14.431L17.755 15.128" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M4.5 4.5H17.5V17.5H4.5V4.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M4.5 4H17.5C17.776 4 18 4.224 18 4.5C18 4.776 17.776 5 17.5 5C17.224 5 17 4.776 17 4.5H18V17.5C18 17.776 17.776 18 17.5 18H4.5C4.224 18 4 17.776 4 17.5V4.5C4 4.224 4.224 4 4.5 4ZM5 4.5V17.5H4.5V17H17.5V17.5H17V4.5H17.5V5H4.5V4.5H5Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M3 3H6V6H3V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M3 16H6V19H3V16Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M16 3H19V6H16V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M16 16H19V19H16V16Z" fill="currentColor"/>
 </svg>

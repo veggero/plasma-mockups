@@ -2,8 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M4 3L18 3C18.276 3 18.5 3.224 18.5 3.5L18.5 3.5C18.5 3.776 18.276 4 18 4L4 4C3.724 4 3.5 3.776 3.5 3.5L3.5 3.5C3.5 3.224 3.724 3 4 3Z" class="ColorScheme-Text" fill="currentColor"/>
- <path d="M4.5 6L17.5 6C18.052 6 18.5 6.448 18.5 7L18.5 7C18.5 7.552 18.052 8 17.5 8L4.5 8C3.948 8 3.5 7.552 3.5 7L3.5 7C3.5 6.448 3.948 6 4.5 6Z" class="ColorScheme-Text" fill="currentColor"/>
- <path d="M5 10L17 10C17.828 10 18.5 10.672 18.5 11.5L18.5 11.5C18.5 12.328 17.828 13 17 13L5 13C4.172 13 3.5 12.328 3.5 11.5L3.5 11.5C3.5 10.672 4.172 10 5 10Z" class="ColorScheme-Text" fill="currentColor"/>
- <path d="M5.5 15L16.5 15C17.605 15 18.5 15.895 18.5 17L18.5 17C18.5 18.105 17.605 19 16.5 19L5.5 19C4.395 19 3.5 18.105 3.5 17L3.5 17C3.5 15.895 4.395 15 5.5 15Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 3H19V4H3V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 6H19V8H3V6Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 10H19V13H3V10Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 15H19V19H3V15Z" fill="currentColor"/>
 </svg>

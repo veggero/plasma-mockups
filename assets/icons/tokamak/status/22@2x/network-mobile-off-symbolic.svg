@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M5 15L5 15A1 1 0 0 1 6 16L6 18A1 1 0 0 1 5 19L5 19A1 1 0 0 1 4 18L4 16A1 1 0 0 1 5 15Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M8 12L8 12A1 1 0 0 1 9 13L9 18A1 1 0 0 1 8 19L8 19A1 1 0 0 1 7 18L7 13A1 1 0 0 1 8 12Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M11 9L11 9A1 1 0 0 1 12 10L12 18A1 1 0 0 1 11 19L11 19A1 1 0 0 1 10 18L10 10A1 1 0 0 1 11 9Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M14 6L14 6A1 1 0 0 1 15 7L15 11A1 1 0 0 1 14 12L14 12A1 1 0 0 1 13 11L13 7A1 1 0 0 1 14 6Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M17 3L17 3A1 1 0 0 1 18 4L18 11A1 1 0 0 1 17 12L17 12A1 1 0 0 1 16 11L16 4A1 1 0 0 1 17 3Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M13.5 13.5L18.5 18.5M18.5 13.5L13.5 18.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M4 15V19H6V15H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M7 12V19H9V12H7Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M10 9V19H12V9H10ZM12 9.879L11.121 9H10V12.121L12 14.121V9.879Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M13 6V19H15V6H13ZM15 12.879L13 10.879V15.121L15 17.121" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M16 3V19H18V3H16ZM18 15.879L16 13.879V18.121L16.879 19H18V15.879Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M18.854 18.146L3.854 3.146C3.658 2.951 3.342 2.951 3.146 3.146C2.951 3.342 2.951 3.658 3.146 3.854L18.146 18.854C18.342 19.049 18.658 19.049 18.854 18.854C19.049 18.658 19.049 18.342 18.854 18.146Z" fill="currentColor"/>
 </svg>

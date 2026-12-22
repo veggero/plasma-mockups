@@ -2,8 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M2 3L10 3" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
- <path d="M2 6L10 6" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-dasharray="2, 3" stroke-width="2"/>
- <path d="M1.5 8.5L10.5 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M1.5 10.5L10.5 10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-dasharray="0.001, 2" stroke-dashoffset="0"/>
+ <path class="ColorScheme-Text" d="M1 1H11V3H1V1Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M1 5H5V7H1V5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M7 5H11V7H7V5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M1 9H3V11H1V9Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 9H7V11H5V9Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M9 9H11V11H9V9Z" fill="currentColor"/>
 </svg>

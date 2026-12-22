@@ -2,9 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NeutralText { color:#f67400; }</style>
  </defs>
- <path d="M5.5 3.5L10.5 8.5L5.5 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M16.75 14.5L18.608 17.803C18.824 18.188 18.642 18.5 18.2 18.5L10.8 18.5C10.358 18.5 10.176 18.188 10.392 17.803L14.108 11.197C14.324 10.812 14.676 10.812 14.892 11.197Z" class="ColorScheme-NeutralText" fill="currentColor" opacity="0.25"/>
- <path d="M16.75 14.5L18.608 17.803C18.824 18.188 18.642 18.5 18.2 18.5L10.8 18.5C10.358 18.5 10.176 18.188 10.392 17.803L14.108 11.197C14.324 10.812 14.676 10.812 14.892 11.197Z" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M14.5 13.5L14.5 15" class="ColorScheme-NeutralText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M13.9 16.75A0.6 0.6 0 1 0 15.1 16.75A0.6 0.6 0 1 0 13.9 16.75Z" class="ColorScheme-NeutralText" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3.854 4.146L9.854 10.146C9.944 10.237 10 10.362 10 10.5C10 10.638 9.944 10.763 9.854 10.854L3.854 16.854C3.658 17.049 3.342 17.049 3.146 16.854C2.951 16.658 2.951 16.342 3.146 16.146L9.146 10.146L9.5 10.5L9.146 10.854L3.146 4.854C2.951 4.658 2.951 4.342 3.146 4.146C3.342 3.951 3.658 3.951 3.854 4.146Z" fill="currentColor"/>
+ <path class="ColorScheme-NeutralText" d="M14.947 7.276L18.947 15.276C18.981 15.344 19 15.42 19 15.5C19 15.776 18.776 16 18.5 16H10.5C10.224 16 10 15.776 10 15.5C10 15.42 10.019 15.344 10.053 15.276L14.053 7.276C14.135 7.112 14.304 7 14.5 7C14.776 7 15 7.224 15 7.5C15 7.746 14.823 7.95 14.59 7.992L14.947 7.276ZM14.947 7.724L10.947 15.724L10.5 15.5V15H18.5V15.5L18.053 15.724L14.053 7.724L14.5 7.5L14.947 7.724Z" fill="currentColor"/>
+ <path class="ColorScheme-NeutralText" d="M14 11H15V13H14V11Z" fill="currentColor"/>
+ <path class="ColorScheme-NeutralText" d="M14 14H15V15H14V14Z" fill="currentColor"/>
 </svg>

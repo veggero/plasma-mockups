@@ -1,11 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M3.5 14.5A7 7 0 0 1 17.5 14.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M3.5 14.5A7 7 0 0 1 17.5 14.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M10 13.5L11 13.5C11.276 13.5 11.5 13.724 11.5 14L11.5 15C11.5 15.276 11.276 15.5 11 15.5L10 15.5C9.724 15.5 9.5 15.276 9.5 15L9.5 14C9.5 13.724 9.724 13.5 10 13.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
- <path d="M10 13.5L11 13.5C11.276 13.5 11.5 13.724 11.5 14L11.5 15C11.5 15.276 11.276 15.5 11 15.5L10 15.5C9.724 15.5 9.5 15.276 9.5 15L9.5 14C9.5 13.724 9.724 13.5 10 13.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M16.5 13L18.5 13C18.776 13 19 13.224 19 13.5L19 15.5C19 15.776 18.776 16 18.5 16L16.5 16C16.224 16 16 15.776 16 15.5L16 13.5C16 13.224 16.224 13 16.5 13Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
- <path d="M16.5 13L18.5 13C18.776 13 19 13.224 19 13.5L19 15.5C19 15.776 18.776 16 18.5 16L16.5 16C16.224 16 16 15.776 16 15.5L16 13.5C16 13.224 16.224 13 16.5 13Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M2.5 14.5C2.5 10.082 6.082 6.5 10.5 6.5C14.918 6.5 18.5 10.082 18.5 14.5H2.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M2 14.5C2 13.343 2.245 12.192 2.668 11.191C3.092 10.189 3.732 9.247 4.49 8.49C5.247 7.732 6.189 7.092 7.191 6.668C8.192 6.245 9.343 6 10.5 6C11.657 6 12.808 6.245 13.809 6.668C14.811 7.092 15.753 7.732 16.51 8.49C17.268 9.247 17.908 10.189 18.332 11.191C18.755 12.192 19 13.343 19 14.5C19 14.776 18.776 15 18.5 15H2.5C2.224 15 2 14.776 2 14.5ZM2.5 14H18.5V14.5H18C18 13.448 17.797 12.494 17.411 11.581C17.025 10.669 16.494 9.887 15.803 9.197C15.113 8.506 14.331 7.975 13.419 7.589C12.506 7.203 11.552 7 10.5 7C9.448 7 8.494 7.203 7.581 7.589C6.669 7.975 5.887 8.506 5.197 9.197C4.506 9.887 3.975 10.669 3.589 11.581C3.203 12.494 3 13.448 3 14.5H2.5V14Z" fill="currentColor"/>
 </svg>

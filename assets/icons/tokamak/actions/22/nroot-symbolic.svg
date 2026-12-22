@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M3.5 9.5V4.5M3.5 6C3.5 5 4.2 4.5 5 4.5S6.5 5 6.5 6V9.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M4.5 12.5H6.5L10.5 18.5L14.5 3.5H18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M3.5 11H5.5C5.776 11 6 11.224 6 11.5C6 11.776 5.776 12 5.5 12C5.224 12 5 11.776 5 11.5C5 11.43 5.014 11.363 5.04 11.303H5.96L8.96 18.303L8.5 18.5L8.017 18.371L12.017 3.371C12.074 3.157 12.268 3 12.5 3H18.5C18.776 3 19 3.224 19 3.5C19 3.776 18.776 4 18.5 4H12.5V3.5L12.983 3.629L8.983 18.629C8.926 18.843 8.732 19 8.5 19C8.294 19 8.117 18.875 8.04 18.697L5.04 11.697L5.5 11.5V12H3.5C3.224 12 3 11.776 3 11.5C3 11.224 3.224 11 3.5 11Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M4 5H7V6H4V5ZM4 6H5V7H4V6ZM7 6H8V7H7V6ZM4 7H5V8H4V7ZM7 7H8V8H7V7ZM4 8H5V9H4V8ZM7 8H8V9H7V8Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M14 12H15V13H14V12ZM18 12H19V13H18V12ZM15 13H16V14H15V13ZM17 13H18V14H17V13ZM16 14H17V15H16V14ZM15 15H16V16H15V15ZM17 15H18V16H17V15ZM14 16H15V17H14V16ZM18 16H19V17H18V16Z" fill="currentColor"/>
 </svg>

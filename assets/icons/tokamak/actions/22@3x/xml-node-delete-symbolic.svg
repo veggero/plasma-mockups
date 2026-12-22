@@ -2,8 +2,6 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
  </defs>
- <path d="M6.5 4.5L3.5 7.5L6.5 10.5M12.5 4.5L15.5 7.5L12.5 10.5M10.5 3.5L8.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M10.5 14.5A4 4 0 1 0 18.5 14.5A4 4 0 1 0 10.5 14.5Z" class="ColorScheme-NegativeText" fill="currentColor" opacity="0.25"/>
- <path d="M10.5 14.5A4 4 0 1 0 18.5 14.5A4 4 0 1 0 10.5 14.5Z" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.75 12.75L16.25 16.25M16.25 12.75L12.75 16.25" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M6.854 2.854L3.854 5.854L3.5 5.5L3.854 5.146L6.854 8.146C7.049 8.342 7.049 8.658 6.854 8.854C6.658 9.049 6.342 9.049 6.146 8.854L3.146 5.854C3.056 5.763 3 5.638 3 5.5C3 5.362 3.056 5.237 3.146 5.146L6.146 2.146C6.342 1.951 6.658 1.951 6.854 2.146C7.049 2.342 7.049 2.658 6.854 2.854ZM15.854 2.146L18.854 5.146C18.944 5.237 19 5.362 19 5.5C19 5.638 18.944 5.763 18.854 5.854L15.854 8.854C15.658 9.049 15.342 9.049 15.146 8.854C14.951 8.658 14.951 8.342 15.146 8.146L18.146 5.146L18.5 5.5L18.146 5.854L15.146 2.854C14.951 2.658 14.951 2.342 15.146 2.146C15.342 1.951 15.658 1.951 15.854 2.146ZM12.474 2.658L10.474 8.658C10.387 8.92 10.104 9.062 9.842 8.974C9.58 8.887 9.438 8.604 9.526 8.342L11.526 2.342C11.613 2.08 11.896 1.938 12.158 2.026C12.42 2.113 12.562 2.396 12.474 2.658Z" fill="currentColor"/>
+ <path class="ColorScheme-NegativeText" d="M10.854 10.146L18.854 18.146C19.049 18.342 19.049 18.658 18.854 18.854C18.658 19.049 18.342 19.049 18.146 18.854L10.146 10.854C9.951 10.658 9.951 10.342 10.146 10.146C10.342 9.951 10.658 9.951 10.854 10.146ZM18.854 10.854L10.854 18.854C10.658 19.049 10.342 19.049 10.146 18.854C9.951 18.658 9.951 18.342 10.146 18.146L18.146 10.146C18.342 9.951 18.658 9.951 18.854 10.146C19.049 10.342 19.049 10.658 18.854 10.854Z" fill="currentColor"/>
 </svg>

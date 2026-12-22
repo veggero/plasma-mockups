@@ -2,7 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M7.5 18.5L7.5 17C7.5 15.5 10 14.5 11 13.5C12 14.5 14.5 15.5 14.5 17L14.5 18.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M6.5 3.5L6.5 5.5C6.5 8 10 9.5 10 11C10 12.5 6.5 14 6.5 16.5L6.5 18.5M15.5 3.5L15.5 5.5C15.5 8 12 9.5 12 11C12 12.5 15.5 14 15.5 16.5L15.5 18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M4.5 3.5L17.5 3.5M4.5 18.5L17.5 18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M6.5 3.5V7L10.5 11H11.5L15.5 7V3.5H6.5ZM6.5 18.5V15L10.5 11H11.5L15.5 15V18.5H6.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M6.5 18.5V15L7.5 14H14.5L15.5 15V18.5H6.5Z" fill="currentColor" opacity="0.5"/>
+ <path class="ColorScheme-Text" d="M7 3.5V7H6.5L6.854 6.646L10.854 10.646L10.5 11V10.5H11.5V11L11.146 10.646L15.146 6.646L15.5 7H15V3.5C15 3.224 15.224 3 15.5 3C15.776 3 16 3.224 16 3.5V7C16 7.138 15.944 7.263 15.854 7.354L11.854 11.354C11.763 11.444 11.638 11.5 11.5 11.5H10.5C10.362 11.5 10.237 11.444 10.146 11.354L6.146 7.354C6.056 7.263 6 7.138 6 7V3.5C6 3.224 6.224 3 6.5 3C6.776 3 7 3.224 7 3.5ZM6 18.5V15C6 14.862 6.056 14.737 6.146 14.646L10.146 10.646C10.237 10.556 10.362 10.5 10.5 10.5H11.5C11.776 10.5 12 10.724 12 11C12 11.276 11.776 11.5 11.5 11.5C11.224 11.5 11 11.276 11 11C11 10.862 11.056 10.737 11.146 10.646H11.854L15.854 14.646C15.944 14.737 16 14.862 16 15V18.5C16 18.776 15.776 19 15.5 19C15.224 19 15 18.776 15 18.5V15H15.5L15.146 15.354L11.146 11.354L11.5 11V11.5H10.5V11L10.854 11.354L6.854 15.354L6.5 15H7V18.5C7 18.776 6.776 19 6.5 19C6.224 19 6 18.776 6 18.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5.5 3H16.5C16.776 3 17 3.224 17 3.5C17 3.776 16.776 4 16.5 4H5.5C5.224 4 5 3.776 5 3.5C5 3.224 5.224 3 5.5 3ZM5.5 18H16.5C16.776 18 17 18.224 17 18.5C17 18.776 16.776 19 16.5 19H5.5C5.224 19 5 18.776 5 18.5C5 18.224 5.224 18 5.5 18Z" fill="currentColor"/>
 </svg>

@@ -2,8 +2,36 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M9 11A2 2 0 1 0 13 11A2 2 0 1 0 9 11Z" class="ColorScheme-Text" fill="currentColor" opacity="0.6"/>
- <path d="M9 11A2 2 0 1 0 13 11A2 2 0 1 0 9 11Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.5 11A4.5 4.5 0 1 0 15.5 11A4.5 4.5 0 1 0 6.5 11Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
- <path d="M11.979 3.564A7.5 7.5 0 0 1 13.688 3.998M15.566 5.05A7.5 7.5 0 0 1 16.829 6.28M17.929 8.13A7.5 7.5 0 0 1 18.408 9.827M18.436 11.979A7.5 7.5 0 0 1 18.002 13.688M16.95 15.566A7.5 7.5 0 0 1 15.72 16.829M13.87 17.929A7.5 7.5 0 0 1 12.173 18.408M10.021 18.436A7.5 7.5 0 0 1 8.312 18.002M6.434 16.95A7.5 7.5 0 0 1 5.171 15.72M4.071 13.87A7.5 7.5 0 0 1 3.592 12.173M3.564 10.021A7.5 7.5 0 0 1 3.998 8.312M5.05 6.434A7.5 7.5 0 0 1 6.28 5.171M8.13 4.071A7.5 7.5 0 0 1 9.827 3.592" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+ <path class="ColorScheme-Text" d="M2 5H4V7H2V5Z" fill="currentColor" opacity="0.22"/>
+ <path class="ColorScheme-Text" d="M2 8H4V10H2V8Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Text" d="M2 11H4V13H2V11Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Text" d="M2 14H4V16H2V14Z" fill="currentColor" opacity="0.22"/>
+ <path class="ColorScheme-Text" d="M5 2H7V4H5V2Z" fill="currentColor" opacity="0.22"/>
+ <path class="ColorScheme-Text" d="M5 5H7V7H5V5Z" fill="currentColor" opacity="0.4"/>
+ <path class="ColorScheme-Text" d="M5 8H7V10H5V8Z" fill="currentColor" opacity="0.58"/>
+ <path class="ColorScheme-Text" d="M5 11H7V13H5V11Z" fill="currentColor" opacity="0.58"/>
+ <path class="ColorScheme-Text" d="M5 14H7V16H5V14Z" fill="currentColor" opacity="0.4"/>
+ <path class="ColorScheme-Text" d="M5 17H7V19H5V17Z" fill="currentColor" opacity="0.22"/>
+ <path class="ColorScheme-Text" d="M8 2H10V4H8V2Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Text" d="M8 5H10V7H8V5Z" fill="currentColor" opacity="0.58"/>
+ <path class="ColorScheme-Text" d="M8 8H10V10H8V8Z" fill="currentColor" opacity="0.84"/>
+ <path class="ColorScheme-Text" d="M8 11H10V13H8V11Z" fill="currentColor" opacity="0.84"/>
+ <path class="ColorScheme-Text" d="M8 14H10V16H8V14Z" fill="currentColor" opacity="0.58"/>
+ <path class="ColorScheme-Text" d="M8 17H10V19H8V17Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Text" d="M11 2H13V4H11V2Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Text" d="M11 5H13V7H11V5Z" fill="currentColor" opacity="0.58"/>
+ <path class="ColorScheme-Text" d="M11 8H13V10H11V8Z" fill="currentColor" opacity="0.84"/>
+ <path class="ColorScheme-Text" d="M11 11H13V13H11V11Z" fill="currentColor" opacity="0.84"/>
+ <path class="ColorScheme-Text" d="M11 14H13V16H11V14Z" fill="currentColor" opacity="0.58"/>
+ <path class="ColorScheme-Text" d="M11 17H13V19H11V17Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Text" d="M14 2H16V4H14V2Z" fill="currentColor" opacity="0.22"/>
+ <path class="ColorScheme-Text" d="M14 5H16V7H14V5Z" fill="currentColor" opacity="0.4"/>
+ <path class="ColorScheme-Text" d="M14 8H16V10H14V8Z" fill="currentColor" opacity="0.58"/>
+ <path class="ColorScheme-Text" d="M14 11H16V13H14V11Z" fill="currentColor" opacity="0.58"/>
+ <path class="ColorScheme-Text" d="M14 14H16V16H14V14Z" fill="currentColor" opacity="0.4"/>
+ <path class="ColorScheme-Text" d="M14 17H16V19H14V17Z" fill="currentColor" opacity="0.22"/>
+ <path class="ColorScheme-Text" d="M17 5H19V7H17V5Z" fill="currentColor" opacity="0.22"/>
+ <path class="ColorScheme-Text" d="M17 8H19V10H17V8Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Text" d="M17 11H19V13H17V11Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Text" d="M17 14H19V16H17V14Z" fill="currentColor" opacity="0.22"/>
 </svg>

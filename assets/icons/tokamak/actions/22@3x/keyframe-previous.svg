@@ -1,16 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <clipPath id="cut36">
-  <path d="M0 0H22V22H0ZM2 6H9V18H2Z" clip-rule="evenodd"/>
- </clipPath>
- <g clip-path="url(#cut36)">
-  <path d="M12.5 5.5A6.5 6.5 0 0 1 12.5 18.5A6.5 6.5 0 0 1 12.5 5.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- </g>
- <path d="M9.5 6.234A6.5 6.5 0 0 1 12.5 5.5A6.5 6.5 0 1 1 9.5 17.766" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M11.5 3.5H13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.5 3.5V5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12.5 12V8" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8 8L3 12L8 16Z" class="ColorScheme-Text" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M13.5 5.5L8.5 10.5L13.5 15.5L18.5 10.5L13.5 5.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M13.146 5.146L8.146 10.146C8.056 10.237 8 10.362 8 10.5C8 10.638 8.056 10.763 8.146 10.854L13.146 15.854C13.237 15.944 13.362 16 13.5 16C13.638 16 13.763 15.944 13.854 15.854L18.854 10.854C18.944 10.763 19 10.638 19 10.5C19 10.362 18.944 10.237 18.854 10.146L13.854 5.146C13.763 5.056 13.638 5 13.5 5C13.224 5 13 5.224 13 5.5C13 5.776 13.224 6 13.5 6C13.638 6 13.763 5.944 13.854 5.854L13.146 5.146ZM13.146 5.854L18.146 10.854L18.5 10.5L18.146 10.146L13.146 15.146L13.5 15.5L13.854 15.146L8.854 10.146L8.5 10.5L8.854 10.854L13.854 5.854L13.5 5.5L13.146 5.854Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M9.146 4.146L3.146 10.146C3.056 10.237 3 10.362 3 10.5C3 10.638 3.056 10.763 3.146 10.854L9.146 16.854C9.342 17.049 9.658 17.049 9.854 16.854C10.049 16.658 10.049 16.342 9.854 16.146L3.854 10.146L3.5 10.5L3.854 10.854L9.854 4.854C10.049 4.658 10.049 4.342 9.854 4.146C9.658 3.951 9.342 3.951 9.146 4.146Z" fill="currentColor"/>
 </svg>

@@ -2,14 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Background { color:#eff0f1; } .ColorScheme-PositiveText { color:#27ae60; }</style>
  </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Background" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="currentColor"/>
-  <path class="ColorScheme-PositiveText" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="currentColor" fill-opacity=".25"/>
-  <path class="ColorScheme-PositiveText" d="M1.5 8.5A7 7 0 0 1 15.5 8.5A7 7 0 0 1 1.5 8.5Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-PositiveText" d="M3 8.5H4.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-PositiveText" d="M5 6.5H8A.5 .5 0 0 1 8.5 7V10A.5 .5 0 0 1 8 10.5H5A.5 .5 0 0 1 4.5 10V7A.5 .5 0 0 1 5 6.5Z" fill="currentColor" fill-opacity=".25"/>
-  <path class="ColorScheme-PositiveText" d="M5 6.5H8A.5 .5 0 0 1 8.5 7V10A.5 .5 0 0 1 8 10.5H5A.5 .5 0 0 1 4.5 10V7A.5 .5 0 0 1 5 6.5Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-PositiveText" d="M8.5 7.5H11.5M8.5 9.5H11.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-PositiveText" d="M12.5 5.5V11.5" fill="none" stroke="currentColor"/>
- </g>
+ <path class="ColorScheme-Background" d="M0 7.5C0 3.358 3.358 0 7.5 0C11.642 0 15 3.358 15 7.5C15 11.642 11.642 15 7.5 15C3.358 15 0 11.642 0 7.5Z" fill="currentColor"/>
+ <path class="ColorScheme-PositiveText" d="M0.5 7.5C0.5 3.634 3.634 0.5 7.5 0.5C11.366 0.5 14.5 3.634 14.5 7.5C14.5 11.366 11.366 14.5 7.5 14.5C3.634 14.5 0.5 11.366 0.5 7.5Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-PositiveText" d="M0 7.5C0 6.481 0.217 5.462 0.59 4.581C0.963 3.698 1.53 2.863 2.197 2.197C2.863 1.53 3.698 0.963 4.581 0.59C5.462 0.217 6.481 0 7.5 0C8.519 0 9.538 0.217 10.419 0.59C11.302 0.963 12.137 1.53 12.803 2.197C13.47 2.863 14.037 3.698 14.41 4.581C14.783 5.462 15 6.481 15 7.5C15 8.519 14.783 9.538 14.41 10.419C14.037 11.302 13.47 12.137 12.803 12.803C12.137 13.47 11.302 14.037 10.419 14.41C9.538 14.783 8.519 15 7.5 15C6.481 15 5.462 14.783 4.581 14.41C3.698 14.037 2.863 13.47 2.197 12.803C1.53 12.137 0.963 11.302 0.59 10.419C0.217 9.538 0 8.519 0 7.5ZM1 7.5C1 8.414 1.175 9.236 1.511 10.03C1.846 10.822 2.304 11.496 2.904 12.096C3.504 12.696 4.178 13.154 4.97 13.489C5.764 13.825 6.586 14 7.5 14C8.414 14 9.236 13.825 10.03 13.489C10.822 13.154 11.496 12.696 12.096 12.096C12.696 11.496 13.154 10.822 13.489 10.03C13.825 9.236 14 8.414 14 7.5C14 6.586 13.825 5.764 13.489 4.97C13.154 4.178 12.696 3.504 12.096 2.904C11.496 2.304 10.822 1.846 10.03 1.511C9.236 1.175 8.414 1 7.5 1C6.586 1 5.764 1.175 4.97 1.511C4.178 1.846 3.504 2.304 2.904 2.904C2.304 3.504 1.846 4.178 1.511 4.97C1.175 5.764 1 6.586 1 7.5Z" fill="currentColor"/>
+ <path class="ColorScheme-PositiveText" d="M4.5 6.5H10.5C10.5 7.881 9.157 9 7.5 9C5.843 9 4.5 7.881 4.5 6.5Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-PositiveText" d="M4.5 6H10.5C10.776 6 11 6.224 11 6.5C11 6.776 10.776 7 10.5 7C10.224 7 10 6.776 10 6.5H11C11 6.908 10.887 7.351 10.71 7.699C10.534 8.047 10.25 8.395 9.941 8.652C9.635 8.907 9.235 9.134 8.834 9.275C8.436 9.415 7.958 9.5 7.5 9.5C7.042 9.5 6.564 9.415 6.166 9.275C5.765 9.134 5.365 8.907 5.059 8.652C4.75 8.395 4.466 8.047 4.29 7.699C4.113 7.351 4 6.908 4 6.5C4 6.224 4.224 6 4.5 6ZM5 6.5C5 6.782 5.055 6.997 5.182 7.247C5.309 7.498 5.464 7.688 5.699 7.884C5.936 8.081 6.181 8.22 6.498 8.332C6.819 8.445 7.13 8.5 7.5 8.5C7.87 8.5 8.181 8.445 8.502 8.332C8.819 8.22 9.064 8.081 9.301 7.884C9.536 7.688 9.691 7.498 9.818 7.247C9.945 6.997 10 6.782 10 6.5H10.5V7H4.5V6.5H5Z" fill="currentColor"/>
+ <path class="ColorScheme-PositiveText" d="M6 3.5V6.5C6 6.776 5.776 7 5.5 7C5.224 7 5 6.776 5 6.5V3.5C5 3.224 5.224 3 5.5 3C5.776 3 6 3.224 6 3.5ZM10 3.5V6.5C10 6.776 9.776 7 9.5 7C9.224 7 9 6.776 9 6.5V3.5C9 3.224 9.224 3 9.5 3C9.776 3 10 3.224 10 3.5ZM8 9V11.5C8 11.776 7.776 12 7.5 12C7.224 12 7 11.776 7 11.5V9C7 8.724 7.224 8.5 7.5 8.5C7.776 8.5 8 8.724 8 9Z" fill="currentColor"/>
 </svg>

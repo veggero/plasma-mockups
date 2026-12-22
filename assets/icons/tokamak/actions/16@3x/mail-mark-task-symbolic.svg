@@ -1,14 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
-  <clipPath id="cut1"><path d="M0 0H16V16H0ZM8 6H14.5A2 2 0 0 1 16.5 8V14.5A2 2 0 0 1 14.5 16.5H8A2 2 0 0 1 6 14.5V8A2 2 0 0 1 8 6Z" clip-rule="evenodd"/></clipPath>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-PositiveText { color:#27ae60; }</style>
  </defs>
- <g clip-path="url(#cut1)">
-  <path d="M3.5 3.5H12.5A1 1 0 0 1 13.5 4.5V11.5A1 1 0 0 1 12.5 12.5H3.5A1 1 0 0 1 2.5 11.5V4.5A1 1 0 0 1 3.5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
-  <path d="M3.5 3.5H12.5A1 1 0 0 1 13.5 4.5V11.5A1 1 0 0 1 12.5 12.5H3.5A1 1 0 0 1 2.5 11.5V4.5A1 1 0 0 1 3.5 3.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M3 4.5L8 8.5L13 4.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- </g>
- <path d="M8 9.5L9 10.5L10.5 8.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8 12.5L9 13.5L10.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12 9.5H13.5M12 12.5H13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+ <path class="ColorScheme-Text" d="M4 2V3H2V2H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M14 2V3H5V2H14Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M4 5V6H2V5H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M14 5V6H5V5H14Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M4 8V9H2V8H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M4 11V12H2V11H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-PositiveText" d="M7.854 10.146L9.854 12.146L9.5 12.5L9.146 12.146L13.146 8.146C13.342 7.951 13.658 7.951 13.854 8.146C14.049 8.342 14.049 8.658 13.854 8.854L9.854 12.854C9.763 12.944 9.638 13 9.5 13C9.362 13 9.237 12.944 9.146 12.854L7.146 10.854C6.951 10.658 6.951 10.342 7.146 10.146C7.342 9.951 7.658 9.951 7.854 10.146Z" fill="currentColor"/>
 </svg>

@@ -2,6 +2,13 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M3.5 11.5L4.214 11.5L4.5 11L4.5 10.312C4.5 9.933 5.248 9.625 5.643 9.625C6.037 9.625 6.5 9.933 6.5 10.312L6.5 13.062C6.5 13.442 6.677 13.75 7.071 13.75C7.466 13.75 7.5 13.442 7.5 13.062L7.5 8.25C7.5 7.87 8.106 7.562 8.5 7.562C8.894 7.562 9.5 7.87 9.5 8.25L9.5 15.125C9.5 15.505 9.534 15.812 9.929 15.812C10.323 15.812 10.5 15.505 10.5 15.125L10.5 6.187C10.5 5.808 10.963 5.5 11.357 5.5C11.752 5.5 12.5 5.808 12.5 6.187L12.5 15.812C12.5 16.192 12.391 16.5 12.786 16.5C13.18 16.5 13.5 16.192 13.5 15.812L13.5 8.938C13.5 8.558 13.82 8.25 14.214 8.25C14.609 8.25 14.5 8.558 14.5 8.938L14.5 13.062C14.5 13.442 15.248 13.75 15.643 13.75C16.037 13.75 16.5 13.442 16.5 13.062L16.5 12.375C16.5 11.995 16.677 11.5 17.071 11.5L18.5 11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
- <path d="M5.5 17.5L17.5 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M4 8V13H3V8H4Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M6 6V15H5V6H6ZM5 14.879L6 13.879V15H5V14.879Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M8 2V19H7V2H8ZM7 12.879L8 11.879V16.121L7 17.121V12.879Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M10 5V16H9V5H10ZM9 10.879L10 9.879V14.121L9 15.121V10.879Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M12 3V18H11V3H12ZM11 8.879L12 7.879V12.121L11 13.121V8.879Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M14 4V17H13V4H14ZM13 6.879L14 5.879V10.121L13 11.121V6.879Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M16 7V14H15V7H16ZM16 7V8.121L15 9.121V7" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M18 9V12H17V9H18Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M3.146 18.146L18.146 3.146C18.342 2.951 18.658 2.951 18.854 3.146C19.049 3.342 19.049 3.658 18.854 3.854L3.854 18.854C3.658 19.049 3.342 19.049 3.146 18.854C2.951 18.658 2.951 18.342 3.146 18.146Z" fill="currentColor"/>
 </svg>

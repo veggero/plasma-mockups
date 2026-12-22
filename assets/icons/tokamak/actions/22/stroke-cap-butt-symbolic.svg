@@ -2,10 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M6.5 6.5L16.5 6.5L16.5 18.5L6.5 18.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M6.5 18.5L6.5 6.5M16.5 18.5L16.5 6.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.5 6.5L16.5 6.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M11.5 8L11.5 18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
- <path d="M10 5L13 5L13 8L10 8Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
- <path d="M10 5L13 5L13 8L10 8Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M4.5 19V5.5H9V7H12V5.5H16.5V19H4.5Z" fill="currentColor" fill-rule="evenodd" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M4 19V5.5L4.001 5.474L4.003 5.449L4.006 5.424L4.01 5.399L4.016 5.375L4.022 5.351L4.03 5.328L4.039 5.305L4.049 5.283L4.06 5.262L4.072 5.241L4.085 5.22L4.099 5.201L4.114 5.182L4.13 5.164L4.146 5.146L4.164 5.13L4.182 5.114L4.201 5.099L4.22 5.085L4.241 5.072L4.262 5.06L4.283 5.049L4.305 5.039L4.328 5.03L4.351 5.022L4.375 5.016L4.399 5.01L4.424 5.006L4.449 5.003L4.474 5.001L4.5 5H9V6H5V19H4ZM12 5H16.5L16.526 5.001L16.551 5.003L16.576 5.006L16.601 5.01L16.625 5.016L16.649 5.022L16.672 5.03L16.695 5.039L16.717 5.049L16.738 5.06L16.759 5.072L16.78 5.085L16.799 5.099L16.818 5.114L16.836 5.13L16.854 5.146L16.87 5.164L16.886 5.182L16.901 5.201L16.915 5.22L16.928 5.241L16.94 5.262L16.951 5.283L16.961 5.305L16.97 5.328L16.978 5.351L16.984 5.375L16.99 5.399L16.994 5.424L16.997 5.449L16.999 5.474L17 5.5V19H16V6H12V5Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Highlight" d="M11 7V19H10V7H11Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Highlight" d="M9.5 4.5H11.5V6.5H9.5V4.5Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Highlight" d="M9.5 4H11.5C11.776 4 12 4.224 12 4.5C12 4.776 11.776 5 11.5 5C11.224 5 11 4.776 11 4.5H12V6.5C12 6.776 11.776 7 11.5 7H9.5C9.224 7 9 6.776 9 6.5V4.5C9 4.224 9.224 4 9.5 4ZM10 4.5V6.5H9.5V6H11.5V6.5H11V4.5H11.5V5H9.5V4.5H10Z" fill="currentColor"/>
 </svg>

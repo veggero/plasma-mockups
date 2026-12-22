@@ -2,12 +2,6 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M17 4.5L17.388 4.551L17.75 4.701L18.061 4.939L18.299 5.25L18.449 5.612L18.5 6L18.5 8L18.449 8.388L18.299 8.75L18.061 9.061L17.75 9.299L17.388 9.449L17 9.5L5 9.5L4.612 9.449L4.25 9.299L3.939 9.061L3.701 8.75L3.551 8.388L3.5 8L3.5 6L3.551 5.612L3.701 5.25L3.939 4.939L4.25 4.701L4.612 4.551L5 4.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M4.5 4.5L17.5 4.5L18.5 5.5L18.5 7.5L3.5 7.5L3.5 5.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.15"/>
- <path d="M17 4.5L17.388 4.551L17.75 4.701L18.061 4.939L18.299 5.25L18.449 5.612L18.5 6L18.5 8L18.449 8.388L18.299 8.75L18.061 9.061L17.75 9.299L17.388 9.449L17 9.5L5 9.5L4.612 9.449L4.25 9.299L3.939 9.061L3.701 8.75L3.551 8.388L3.5 8L3.5 6L3.551 5.612L3.701 5.25L3.939 4.939L4.25 4.701L4.612 4.551L5 4.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M3.5 7.5L18.5 7.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M12 5.5L13 5.5L13 6.5L12 6.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.6"/>
- <path d="M14 5.5L15 5.5L15 6.5L14 6.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.6"/>
- <path d="M16 5.5L17 5.5L17 6.5L16 6.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.6"/>
- <path d="M7.5 16.5L11 13L14.5 16.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M3.5 5H18.5C18.776 5 19 5.224 19 5.5C19 5.776 18.776 6 18.5 6H3.5C3.224 6 3 5.776 3 5.5C3 5.224 3.224 5 3.5 5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3.146 16.146L10.646 8.646C10.737 8.556 10.862 8.5 11 8.5C11.138 8.5 11.263 8.556 11.354 8.646L18.854 16.146C19.049 16.342 19.049 16.658 18.854 16.854C18.658 17.049 18.342 17.049 18.146 16.854L10.646 9.354L11 9L11.354 9.354L3.854 16.854C3.658 17.049 3.342 17.049 3.146 16.854C2.951 16.658 2.951 16.342 3.146 16.146Z" fill="currentColor"/>
 </svg>

@@ -2,9 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M11.5 3.5H17.5A1 1 0 0 1 18.5 4.5V9.5A1 1 0 0 1 17.5 10.5H11.5A1 1 0 0 1 10.5 9.5V4.5A1 1 0 0 1 11.5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M11.5 3.5H17.5A1 1 0 0 1 18.5 4.5V9.5A1 1 0 0 1 17.5 10.5H11.5A1 1 0 0 1 10.5 9.5V4.5A1 1 0 0 1 11.5 3.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M11 13.5H18.5M7.5 3.5V10M7.5 17V18.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6 13.5A1.5 1.5 0 1 0 9 13.5A1.5 1.5 0 1 0 6 13.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M6 13.5A1.5 1.5 0 1 0 9 13.5A1.5 1.5 0 1 0 6 13.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M8 7.5H18C18.276 7.5 18.5 7.724 18.5 8V18C18.5 18.276 18.276 18.5 18 18.5H8C7.724 18.5 7.5 18.276 7.5 18V8C7.5 7.724 7.724 7.5 8 7.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M8 7H18C18.122 7 18.286 7.035 18.389 7.079C18.495 7.123 18.628 7.214 18.707 7.293C18.786 7.372 18.877 7.505 18.921 7.611C18.965 7.714 19 7.878 19 8V18C19 18.122 18.965 18.286 18.921 18.389C18.877 18.495 18.786 18.628 18.707 18.707C18.628 18.786 18.495 18.877 18.389 18.921C18.286 18.965 18.122 19 18 19H8C7.878 19 7.714 18.965 7.611 18.921C7.505 18.877 7.372 18.786 7.293 18.707C7.214 18.628 7.123 18.495 7.079 18.389C7.035 18.286 7 18.122 7 18V8C7 7.878 7.035 7.714 7.079 7.611C7.123 7.505 7.214 7.372 7.293 7.293C7.372 7.214 7.505 7.123 7.611 7.079C7.714 7.035 7.878 7 8 7ZM8 8C7.984 8 8.016 7.993 8 8C7.986 8.006 8.012 7.988 8 8C7.988 8.012 8.006 7.986 8 8C7.993 8.016 8 7.984 8 8V18C8 18.016 7.993 17.984 8 18C8.006 18.014 7.988 17.988 8 18C8.012 18.012 7.986 17.994 8 18C8.016 18.007 7.984 18 8 18H18C18.016 18 17.984 18.007 18 18C18.014 17.994 17.988 18.012 18 18C18.012 17.988 17.994 18.014 18 18C18.007 17.984 18 18.016 18 18V8C18 7.984 18.007 8.016 18 8C17.994 7.986 18.012 8.012 18 8C17.988 7.988 18.014 8.006 18 8C17.984 7.993 18.016 8 18 8H8Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M5 3H6V19H5V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M3 5H19V6H3V5Z" fill="currentColor"/>
 </svg>

@@ -2,7 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M2.5 5.5V2.5H5.5M10.5 2.5H13.5V5.5M13.5 10.5V13.5H10.5M5.5 13.5H2.5V10.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6 5.5H10A0.5 0.5 0 0 1 10.5 6V10A0.5 0.5 0 0 1 10 10.5H6A0.5 0.5 0 0 1 5.5 10V6A0.5 0.5 0 0 1 6 5.5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
- <path d="M6 5.5H10A0.5 0.5 0 0 1 10.5 6V10A0.5 0.5 0 0 1 10 10.5H6A0.5 0.5 0 0 1 5.5 10V6A0.5 0.5 0 0 1 6 5.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M2 5.5V2.5C2 2.224 2.224 2 2.5 2H5.5H6V3H5.5H2.5V2.5H3V5.5V6H2V5.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M14 5.5V2.5C14 2.224 13.776 2 13.5 2H10.5H10V3H10.5H13.5V2.5H13V5.5V6H14V5.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 10.5V13.5C2 13.776 2.224 14 2.5 14H5.5H6V13H5.5H2.5V13.5H3V10.5V10H2V10.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M14 10.5V13.5C14 13.776 13.776 14 13.5 14H10.5H10V13H10.5H13.5V13.5H13V10.5V10H14V10.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M6 5.5H10C10.276 5.5 10.5 5.724 10.5 6V10C10.5 10.276 10.276 10.5 10 10.5H6C5.724 10.5 5.5 10.276 5.5 10V6C5.5 5.724 5.724 5.5 6 5.5Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Highlight" d="M6 5H10C10.122 5 10.286 5.035 10.389 5.079C10.495 5.123 10.628 5.214 10.707 5.293C10.786 5.372 10.877 5.505 10.921 5.611C10.965 5.714 11 5.878 11 6V10C11 10.122 10.965 10.286 10.921 10.389C10.877 10.495 10.786 10.628 10.707 10.707C10.628 10.786 10.495 10.877 10.389 10.921C10.286 10.965 10.122 11 10 11H6C5.878 11 5.714 10.965 5.611 10.921C5.505 10.877 5.372 10.786 5.293 10.707C5.214 10.628 5.123 10.495 5.079 10.389C5.035 10.286 5 10.122 5 10V6C5 5.878 5.035 5.714 5.079 5.611C5.123 5.505 5.214 5.372 5.293 5.293C5.372 5.214 5.505 5.123 5.611 5.079C5.714 5.035 5.878 5 6 5ZM6 6C5.984 6 6.016 5.993 6 6C5.986 6.006 6.012 5.988 6 6C5.988 6.012 6.006 5.986 6 6C5.993 6.016 6 5.984 6 6V10C6 10.016 5.993 9.984 6 10C6.006 10.014 5.988 9.988 6 10C6.012 10.012 5.986 9.994 6 10C6.016 10.007 5.984 10 6 10H10C10.016 10 9.984 10.007 10 10C10.014 9.994 9.988 10.012 10 10C10.012 9.988 9.994 10.014 10 10C10.007 9.984 10 10.016 10 10V6C10 5.984 10.007 6.016 10 6C9.994 5.986 10.012 6.012 10 6C9.988 5.988 10.014 6.006 10 6C9.984 5.993 10.016 6 10 6H6Z" fill="currentColor"/>
 </svg>

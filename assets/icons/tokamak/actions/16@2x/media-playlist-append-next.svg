@@ -2,10 +2,11 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M2.5 3.5H13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M2.5 7.5H5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M2.5 11.5H5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M8.5 8.5L11.5 10.5L8.5 12.5Z" class="ColorScheme-Highlight" fill="currentColor"/>
- <path d="M8.5 8.5L11.5 10.5L8.5 12.5Z" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M13.5 8.5V12.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M2 14H4V13H2V14Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 14H14V13H5V14Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 11H4V10H2V11Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 11H14V10H5V11Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 8H4V7H2V8Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2 5H4V4H2V5Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M7.5 5H13.5H14V6H13.5H7.5H7V5H7.5ZM11 2.5V8.5V9H10V8.5V2.5V2H11V2.5Z" fill="currentColor"/>
 </svg>

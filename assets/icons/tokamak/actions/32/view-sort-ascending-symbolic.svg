@@ -2,6 +2,12 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M4.5 8.5L11.5 8.5M4.5 15.5L15.5 15.5M4.5 22.5L18.5 22.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M24.5 23.5L24.5 12.5M21.5 10.5L24.5 7.5L27.5 10.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M3 3H8V4H3V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 8H10V9H3V8Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 13H12V14H3V13Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 18H14V19H3V18Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 23H16V24H3V23Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 28H18V29H3V28Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M23 3.5V28.5C23 28.776 22.776 29 22.5 29C22.224 29 22 28.776 22 28.5V3.5C22 3.224 22.224 3 22.5 3C22.776 3 23 3.224 23 3.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M16.146 9.146L22.146 3.146C22.237 3.056 22.362 3 22.5 3C22.776 3 23 3.224 23 3.5C23 3.776 22.776 4 22.5 4C22.362 4 22.237 3.944 22.146 3.854L22.854 3.146L28.854 9.146C29.049 9.342 29.049 9.658 28.854 9.854C28.658 10.049 28.342 10.049 28.146 9.854L22.146 3.854L22.5 3.5L22.854 3.854L16.854 9.854C16.658 10.049 16.342 10.049 16.146 9.854C15.951 9.658 15.951 9.342 16.146 9.146Z" fill="currentColor"/>
 </svg>

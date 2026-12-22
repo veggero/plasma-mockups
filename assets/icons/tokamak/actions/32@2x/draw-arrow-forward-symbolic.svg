@@ -2,6 +2,5 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M24.5 16.5L17.5 9.5L17.5 13.5L7.5 13.5L7.5 19.5L17.5 19.5L17.5 23.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.15"/>
- <path d="M24.5 16.5L17.5 9.5L17.5 13.5L7.5 13.5L7.5 19.5L17.5 19.5L17.5 23.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M9.854 3.146L22.354 15.646C22.444 15.737 22.5 15.862 22.5 16C22.5 16.138 22.444 16.263 22.354 16.354L9.854 28.854C9.658 29.049 9.342 29.049 9.146 28.854C8.951 28.658 8.951 28.342 9.146 28.146L21.646 15.646L22 16L21.646 16.354L9.146 3.854C8.951 3.658 8.951 3.342 9.146 3.146C9.342 2.951 9.658 2.951 9.854 3.146Z" fill="currentColor"/>
 </svg>

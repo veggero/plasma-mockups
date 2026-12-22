@@ -1,10 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M5 3.5H17A1.5 1.5 0 0 1 18.5 5V17A1.5 1.5 0 0 1 17 18.5H5A1.5 1.5 0 0 1 3.5 17V5A1.5 1.5 0 0 1 5 3.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M5 3.5H17A1.5 1.5 0 0 1 18.5 5V17A1.5 1.5 0 0 1 17 18.5H5A1.5 1.5 0 0 1 3.5 17V5A1.5 1.5 0 0 1 5 3.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M14.5 3.5V18.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.5 7.5H11.5M6.5 11.5H11.5M6.5 15.5H11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
- <path d="M15 8.5L16.5 7L18 8.5M15 13.5L16.5 15L18 13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M5 3.5H17C17.828 3.5 18.5 4.172 18.5 5V17C18.5 17.828 17.828 18.5 17 18.5H5C4.172 18.5 3.5 17.828 3.5 17V5C3.5 4.172 4.172 3.5 5 3.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M5 3H17C17.26 3 17.555 3.063 17.779 3.157C18.004 3.253 18.245 3.417 18.414 3.586C18.583 3.755 18.747 3.996 18.843 4.221C18.937 4.445 19 4.74 19 5V17C19 17.26 18.937 17.555 18.843 17.779C18.747 18.004 18.583 18.245 18.414 18.414C18.245 18.583 18.004 18.747 17.779 18.843C17.555 18.937 17.26 19 17 19H5C4.74 19 4.445 18.937 4.221 18.843C3.996 18.747 3.755 18.583 3.586 18.414C3.417 18.245 3.253 18.004 3.157 17.779C3.063 17.555 3 17.26 3 17V5C3 4.74 3.063 4.445 3.157 4.221C3.253 3.996 3.417 3.755 3.586 3.586C3.755 3.417 3.996 3.253 4.221 3.157C4.445 3.063 4.74 3 5 3ZM5 4C4.845 4 4.746 4.021 4.611 4.078C4.477 4.135 4.395 4.191 4.293 4.293C4.191 4.395 4.135 4.477 4.078 4.611C4.021 4.746 4 4.845 4 5V17C4 17.155 4.021 17.254 4.078 17.389C4.135 17.523 4.191 17.605 4.293 17.707C4.395 17.809 4.477 17.865 4.611 17.922C4.746 17.979 4.845 18 5 18H17C17.155 18 17.254 17.979 17.389 17.922C17.523 17.865 17.605 17.809 17.707 17.707C17.809 17.605 17.865 17.523 17.922 17.389C17.979 17.254 18 17.155 18 17V5C18 4.845 17.979 4.746 17.922 4.611C17.865 4.477 17.809 4.395 17.707 4.293C17.605 4.191 17.523 4.135 17.389 4.078C17.254 4.021 17.155 4 17 4H5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M13 3.5V18.5H12V3.5H13Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M13.146 8.146L15.146 6.146C15.237 6.056 15.362 6 15.5 6C15.776 6 16 6.224 16 6.5C16 6.776 15.776 7 15.5 7C15.362 7 15.237 6.944 15.146 6.854L15.854 6.146L17.854 8.146C18.049 8.342 18.049 8.658 17.854 8.854C17.658 9.049 17.342 9.049 17.146 8.854L15.146 6.854L15.5 6.5L15.854 6.854L13.854 8.854C13.658 9.049 13.342 9.049 13.146 8.854C12.951 8.658 12.951 8.342 13.146 8.146Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M13.854 13.146L15.854 15.146L15.5 15.5L15.146 15.146L17.146 13.146C17.342 12.951 17.658 12.951 17.854 13.146C18.049 13.342 18.049 13.658 17.854 13.854L15.854 15.854C15.763 15.944 15.638 16 15.5 16C15.362 16 15.237 15.944 15.146 15.854L13.146 13.854C12.951 13.658 12.951 13.342 13.146 13.146C13.342 12.951 13.658 12.951 13.854 13.146Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M6 6H10V7H6V6Z" fill="currentColor" opacity="0.6"/>
+ <path class="ColorScheme-Highlight" d="M6 9H10V10H6V9Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M6 12H10V13H6V12Z" fill="currentColor" opacity="0.6"/>
+ <path class="ColorScheme-Text" d="M6 15H10V16H6V15Z" fill="currentColor" opacity="0.6"/>
 </svg>

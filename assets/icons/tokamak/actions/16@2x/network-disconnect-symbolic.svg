@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
-  <clipPath id="cut1"><path d="M0 0H16V16H0ZM-1.389 0.732L15.268 17.389L17.389 15.268L0.732 -1.389Z" clip-rule="evenodd"/></clipPath>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <g clip-path="url(#cut1)">
-  <g transform="rotate(45 8 8)">
-  <path d="M4.5 4.5H11.5V7.5A3 3 0 0 1 8.5 10.5H7.5A3 3 0 0 1 4.5 7.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
-  <path d="M6.5 1.5V4.5M9.5 1.5V4.5M4.5 4.5H11.5V7.5A3 3 0 0 1 8.5 10.5H7.5A3 3 0 0 1 4.5 7.5ZM8 10.5V14.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
- </g>
- <path d="M2.5 2.5L13.5 13.5" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M2 7H3V8H2V7Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M13 7H14V8H13V7Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 4.5H5.5V10.5H5C4.172 10.5 3.5 9.828 3.5 9V6C3.5 5.172 4.172 4.5 5 4.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M5 4H5.5C5.776 4 6 4.224 6 4.5C6 4.776 5.776 5 5.5 5C5.224 5 5 4.776 5 4.5H6V10.5C6 10.776 5.776 11 5.5 11H5C4.74 11 4.445 10.937 4.221 10.843C3.996 10.747 3.755 10.583 3.586 10.414C3.417 10.245 3.253 10.004 3.157 9.779C3.063 9.555 3 9.26 3 9V6C3 5.74 3.063 5.445 3.157 5.221C3.253 4.996 3.417 4.755 3.586 4.586C3.755 4.417 3.996 4.253 4.221 4.157C4.445 4.063 4.74 4 5 4ZM5 5C4.845 5 4.746 5.021 4.611 5.078C4.477 5.135 4.395 5.191 4.293 5.293C4.191 5.395 4.135 5.477 4.078 5.611C4.021 5.746 4 5.845 4 6V9C4 9.155 4.021 9.254 4.078 9.389C4.135 9.523 4.191 9.605 4.293 9.707C4.395 9.809 4.477 9.865 4.611 9.922C4.746 9.979 4.845 10 5 10H5.5V10.5H5V4.5C5 4.224 5.224 4 5.5 4V5H5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M10.5 4.5H11C11.828 4.5 12.5 5.172 12.5 6V9C12.5 9.828 11.828 10.5 11 10.5H10.5V4.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M10.5 4H11C11.26 4 11.555 4.063 11.779 4.157C12.004 4.253 12.245 4.417 12.414 4.586C12.583 4.755 12.747 4.996 12.843 5.221C12.937 5.445 13 5.74 13 6V9C13 9.26 12.937 9.555 12.843 9.779C12.747 10.004 12.583 10.245 12.414 10.414C12.245 10.583 12.004 10.747 11.779 10.843C11.555 10.937 11.26 11 11 11H10.5C10.224 11 10 10.776 10 10.5V4.5C10 4.224 10.224 4 10.5 4ZM11 4.5V10.5C11 10.776 10.776 11 10.5 11C10.224 11 10 10.776 10 10.5C10 10.224 10.224 10 10.5 10H11C11.155 10 11.254 9.979 11.389 9.922C11.523 9.865 11.605 9.809 11.707 9.707C11.809 9.605 11.865 9.523 11.922 9.389C11.979 9.254 12 9.155 12 9V6C12 5.845 11.979 5.746 11.922 5.611C11.865 5.477 11.809 5.395 11.707 5.293C11.605 5.191 11.523 5.135 11.389 5.078C11.254 5.021 11.155 5 11 5H10.5V4.5H11Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M8 5H10V6H8V5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M8 9H10V10H8V9Z" fill="currentColor"/>
 </svg>

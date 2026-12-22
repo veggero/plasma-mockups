@@ -2,7 +2,30 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M3.5 5L5 3.5L5 8.5M3.5 11C3.7 10.2 4.3 9.5 5 9.5C5.8 9.5 6.5 10.1 6.5 10.9C6.5 12.2 3.5 13 3.5 14.5L6.5 14.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M3.5 16L6 16L4.8 17.2C5.7 17.2 6.3 17.7 6.3 18.3C6.3 18.9 5.6 19.3 4.8 19.3C4.2 19.3 3.8 19 3.5 18.7" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M9.5 6L18.5 6M9.5 12L18.5 12M9.5 17.5L18.5 17.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M5 3H6V4H5V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M4 4H5V5H4V4Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 4H6V5H5V4Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 5H6V6H5V5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 6H6V7H5V6Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 7H6V8H5V7Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 8H6V9H5V8Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M4 9H5V10H4V9Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 9H6V10H5V9Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M6 9H7V10H6V9Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M9 4H19V5H9V4Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M9 8H15V9H9V8Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M4 12H5V13H4V12Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 12H6V13H5V12Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 13H4V14H3V13Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M6 13H7V14H6V13Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M6 14H7V15H6V14Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 15H6V16H5V15Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M4 16H5V17H4V16Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 17H4V18H3V17Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3 18H4V19H3V18Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M4 18H5V19H4V18Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5 18H6V19H5V18Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M6 18H7V19H6V18Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M9 13H19V14H9V13Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M9 17H15V18H9V17Z" fill="currentColor"/>
 </svg>

@@ -2,10 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M5 15L5 15A1 1 0 0 1 6 16L6 18A1 1 0 0 1 5 19L5 19A1 1 0 0 1 4 18L4 16A1 1 0 0 1 5 15Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M8 12L8 12A1 1 0 0 1 9 13L9 18A1 1 0 0 1 8 19L8 19A1 1 0 0 1 7 18L7 13A1 1 0 0 1 8 12Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M11 9L11 9A1 1 0 0 1 12 10L12 18A1 1 0 0 1 11 19L11 19A1 1 0 0 1 10 18L10 10A1 1 0 0 1 11 9Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M14 6L14 6A1 1 0 0 1 15 7L15 18A1 1 0 0 1 14 19L14 19A1 1 0 0 1 13 18L13 7A1 1 0 0 1 14 6Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M17 3L17 3A1 1 0 0 1 18 4L18 18A1 1 0 0 1 17 19L17 19A1 1 0 0 1 16 18L16 4A1 1 0 0 1 17 3Z" class="ColorScheme-Text" fill="currentColor" opacity="0.3"/>
- <path d="M5.5 3.5L3.5 3.5L3.5 7.5L5.5 7.5M3.5 5.5L4.5 5.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M4 15H6V19H4V15Z" fill="currentColor" opacity="0.4"/>
+ <path class="ColorScheme-Text" d="M7 12H9V19H7V12Z" fill="currentColor" opacity="0.4"/>
+ <path class="ColorScheme-Text" d="M10 9H12V19H10V9Z" fill="currentColor" opacity="0.4"/>
+ <path class="ColorScheme-Text" d="M13 6H15V19H13V6Z" fill="currentColor" opacity="0.4"/>
+ <path class="ColorScheme-Text" d="M16 3H18V19H16V3Z" fill="currentColor" opacity="0.4"/>
+ <path class="ColorScheme-Text" d="M3 3H6V4H3V3ZM3 4H4V5H3V4ZM3 5H6V6H3V5ZM3 6H4V7H3V6ZM3 7H6V8H3V7Z" fill="currentColor"/>
 </svg>

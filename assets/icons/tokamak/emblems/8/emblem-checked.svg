@@ -2,8 +2,10 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Background { color:#eff0f1; } .ColorScheme-PositiveText { color:#27ae60; }</style>
  </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-PositiveText" d="M0 4A4 4 0 0 1 8 4A4 4 0 0 1 0 4Z" fill="currentColor"/>
-  <path class="ColorScheme-Background" d="M1.5 3.5L3.5 5.5L6.5 2.5" fill="none" stroke="currentColor"/>
- </g>
+ <path class="ColorScheme-PositiveText" d="M0 4C0 1.791 1.791 0 4 0C6.209 0 8 1.791 8 4C8 6.209 6.209 8 4 8C1.791 8 0 6.209 0 4Z" fill="currentColor"/>
+ <path class="ColorScheme-Background" d="M5 2H6V3H5V2Z" fill="currentColor"/>
+ <path class="ColorScheme-Background" d="M1 3H2V4H1V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Background" d="M4 3H6V4H4V3Z" fill="currentColor"/>
+ <path class="ColorScheme-Background" d="M1 4H5V5H1V4Z" fill="currentColor"/>
+ <path class="ColorScheme-Background" d="M2 5H4V6H2V5Z" fill="currentColor"/>
 </svg>

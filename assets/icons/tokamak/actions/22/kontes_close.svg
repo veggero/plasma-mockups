@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-NegativeText { color:#da4453; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M16.303 3.575L18.425 5.697L13.121 11L18.425 16.303L16.303 18.425L11 13.121L5.697 18.425L3.575 16.303L8.879 11L3.575 5.697L5.697 3.575L11 8.879Z" class="ColorScheme-NegativeText" fill="currentColor" opacity="0.25"/>
- <path d="M16.303 3.575L18.425 5.697L13.121 11L18.425 16.303L16.303 18.425L11 13.121L5.697 18.425L3.575 16.303L8.879 11L3.575 5.697L5.697 3.575L11 8.879Z" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M5.854 5.146L16.854 16.146C17.049 16.342 17.049 16.658 16.854 16.854C16.658 17.049 16.342 17.049 16.146 16.854L5.146 5.854C4.951 5.658 4.951 5.342 5.146 5.146C5.342 4.951 5.658 4.951 5.854 5.146ZM16.854 5.854L5.854 16.854C5.658 17.049 5.342 17.049 5.146 16.854C4.951 16.658 4.951 16.342 5.146 16.146L16.146 5.146C16.342 4.951 16.658 4.951 16.854 5.146C17.049 5.342 17.049 5.658 16.854 5.854Z" fill="currentColor"/>
 </svg>

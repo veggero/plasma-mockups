@@ -2,9 +2,13 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Background { color:#eff0f1; } .ColorScheme-PositiveText { color:#27ae60; }</style>
  </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-PositiveText" d="M0 4A4 4 0 0 1 8 4A4 4 0 0 1 0 4Z" fill="currentColor"/>
-  <path class="ColorScheme-Background" d="M2.5 4.5V3.5A1.5 1.5 0 0 1 5.5 3.5V4.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Background" d="M2 4H6V7H2Z" fill="currentColor"/>
- </g>
+ <path class="ColorScheme-Background" d="M2 1H6V3H2V1Z" fill="currentColor"/>
+ <path class="ColorScheme-Background" d="M3 5H5V6H3V5Z" fill="currentColor"/>
+ <path class="ColorScheme-PositiveText" d="M2 0H6V1H2V0Z" fill="currentColor"/>
+ <path class="ColorScheme-PositiveText" d="M1 1H2V3H1V1Z" fill="currentColor"/>
+ <path class="ColorScheme-PositiveText" d="M6 1H7V3H6V1Z" fill="currentColor"/>
+ <path class="ColorScheme-PositiveText" d="M1 3H7V5H1V3Z" fill="currentColor"/>
+ <path class="ColorScheme-PositiveText" d="M1 5H3V6H1V5Z" fill="currentColor"/>
+ <path class="ColorScheme-PositiveText" d="M5 5H7V6H5V5Z" fill="currentColor"/>
+ <path class="ColorScheme-PositiveText" d="M1 6H7V8H1V6Z" fill="currentColor"/>
 </svg>

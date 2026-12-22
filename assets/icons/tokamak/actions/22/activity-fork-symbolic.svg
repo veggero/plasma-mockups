@@ -1,12 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <path d="M6.5 6.5L6.5 15.5M6.5 13C6.5 10.5 8 9.5 10 9.5L13 9.5C14.4 9.5 15.5 8.4 15.5 7" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5 5A1.5 1.5 0 1 0 8 5A1.5 1.5 0 1 0 5 5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M5 5A1.5 1.5 0 1 0 8 5A1.5 1.5 0 1 0 5 5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5 17A1.5 1.5 0 1 0 8 17A1.5 1.5 0 1 0 5 17Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M5 17A1.5 1.5 0 1 0 8 17A1.5 1.5 0 1 0 5 17Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M14 5A1.5 1.5 0 1 0 17 5A1.5 1.5 0 1 0 14 5Z" class="ColorScheme-Highlight" fill="currentColor" opacity="0.25"/>
- <path d="M14 5A1.5 1.5 0 1 0 17 5A1.5 1.5 0 1 0 14 5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M2 9H19V11H2V9Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M11 3V9H10V3H11Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M6 11V18.5H5V11H6Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M2.854 15.146L5.854 18.146L5.5 18.5L5.146 18.146L8.146 15.146C8.342 14.951 8.658 14.951 8.854 15.146C9.049 15.342 9.049 15.658 8.854 15.854L5.854 18.854C5.763 18.944 5.638 19 5.5 19C5.362 19 5.237 18.944 5.146 18.854L2.146 15.854C1.951 15.658 1.951 15.342 2.146 15.146C2.342 14.951 2.658 14.951 2.854 15.146Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M16 11V18.5H15V11H16Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M12.854 15.146L15.854 18.146L15.5 18.5L15.146 18.146L18.146 15.146C18.342 14.951 18.658 14.951 18.854 15.146C19.049 15.342 19.049 15.658 18.854 15.854L15.854 18.854C15.763 18.944 15.638 19 15.5 19C15.362 19 15.237 18.944 15.146 18.854L12.146 15.854C11.951 15.658 11.951 15.342 12.146 15.146C12.342 14.951 12.658 14.951 12.854 15.146Z" fill="currentColor"/>
 </svg>

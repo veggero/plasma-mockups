@@ -1,10 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-NegativeText { color:#da4453; }</style>
-  <clipPath id="cut1"><path d="M0 0H16V16H0ZM8 6H14.5A2 2 0 0 1 16.5 8V14.5A2 2 0 0 1 14.5 16.5H8A2 2 0 0 1 6 14.5V8A2 2 0 0 1 8 6Z" clip-rule="evenodd"/></clipPath>
  </defs>
- <g clip-path="url(#cut1)">
-  <path d="M2.5 2.5V11.5H6.5M5.5 2.5H11.5M8.5 2.5V11.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- </g>
- <path d="M8 8L13 13M13 8L8 13" class="ColorScheme-NegativeText" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M3 2.5V13.5H2.5V13H5.5C5.776 13 6 13.224 6 13.5C6 13.776 5.776 14 5.5 14H2.5C2.224 14 2 13.776 2 13.5V2.5C2 2.224 2.224 2 2.5 2C2.776 2 3 2.224 3 2.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M5.5 2H13.5V3H5.5V2ZM10 2.5V5H9V2.5H10Z" fill="currentColor"/>
+ <path class="ColorScheme-NegativeText" d="M7.854 7.146L13.854 13.146C14.049 13.342 14.049 13.658 13.854 13.854C13.658 14.049 13.342 14.049 13.146 13.854L7.146 7.854C6.951 7.658 6.951 7.342 7.146 7.146C7.342 6.951 7.658 6.951 7.854 7.146ZM13.854 7.854L7.854 13.854C7.658 14.049 7.342 14.049 7.146 13.854C6.951 13.658 6.951 13.342 7.146 13.146L13.146 7.146C13.342 6.951 13.658 6.951 13.854 7.146C14.049 7.342 14.049 7.658 13.854 7.854Z" fill="currentColor"/>
 </svg>

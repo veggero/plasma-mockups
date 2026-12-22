@@ -2,8 +2,8 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M4.5 3.5V13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M4.5 4.5H10.5L9 6.5L10.5 8.5H4.5Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M4.5 4.5H10.5L9 6.5L10.5 8.5H4.5Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M6.5 18.5H16.5C17.6 18.5 18.5 17.6 18.5 16.5V9.5C18.5 8.4 17.6 7.5 16.5 7.5H14.5M16.5 5.5L14.5 7.5L16.5 9.5" class="ColorScheme-Highlight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M4 3.5V18.5C4 18.776 3.776 19 3.5 19C3.224 19 3 18.776 3 18.5V3.5C3 3.224 3.224 3 3.5 3C3.776 3 4 3.224 4 3.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M3.5 3.5H12.5L9.5 6.5L12.5 9.5H3.5V3.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M3.5 3H12.5C12.776 3 13 3.224 13 3.5C13 3.776 12.776 4 12.5 4C12.362 4 12.237 3.944 12.146 3.854H12.854L9.854 6.854L9.5 6.5L9.854 6.146L12.854 9.146C12.944 9.237 13 9.362 13 9.5C13 9.776 12.776 10 12.5 10H3.5C3.224 10 3 9.776 3 9.5V3.5C3 3.224 3.224 3 3.5 3ZM4 3.5V9.5H3.5V9H12.5V9.5L12.146 9.854L9.146 6.854C9.056 6.763 9 6.638 9 6.5C9 6.362 9.056 6.237 9.146 6.146L12.146 3.146L12.5 3.5V4H3.5V3.5H4Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M10.5 14H18.5C18.776 14 19 14.224 19 14.5C19 14.776 18.776 15 18.5 15H10.5C10.224 15 10 14.776 10 14.5C10 14.224 10.224 14 10.5 14ZM14.146 18.146L18.146 14.146L18.5 14.5L18.146 14.854L14.146 10.854C13.951 10.658 13.951 10.342 14.146 10.146C14.342 9.951 14.658 9.951 14.854 10.146L18.854 14.146C18.944 14.237 19 14.362 19 14.5C19 14.638 18.944 14.763 18.854 14.854L14.854 18.854C14.658 19.049 14.342 19.049 14.146 18.854C13.951 18.658 13.951 18.342 14.146 18.146Z" fill="currentColor"/>
 </svg>

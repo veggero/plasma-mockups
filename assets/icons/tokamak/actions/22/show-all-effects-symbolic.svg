@@ -2,9 +2,11 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M7.5 6.5L17.5 6.5M7.5 10.5L10.184 10.5M7.5 15.5L10.184 15.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round"/>
- <path d="M4.932 6.216C4.932 6.611 4.611 6.932 4.216 6.932C3.82 6.932 3.5 6.611 3.5 6.216C3.5 5.82 3.82 5.5 4.216 5.5C4.611 5.5 4.932 5.82 4.932 6.216Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" fill-opacity=".1"/>
- <path d="M4.932 11.216C4.932 11.611 4.611 11.932 4.216 11.932C3.82 11.932 3.5 11.611 3.5 11.216C3.5 10.82 3.82 10.5 4.216 10.5C4.611 10.5 4.932 10.82 4.932 11.216Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" fill-opacity=".1"/>
- <path d="M4.932 15.216C4.932 15.611 4.611 15.932 4.216 15.932C3.82 15.932 3.5 15.611 3.5 15.216C3.5 14.82 3.82 14.5 4.216 14.5C4.611 14.5 4.932 14.82 4.932 15.216Z" class="ColorScheme-Text" fill="currentColor" stroke="currentColor" fill-opacity=".1"/>
- <path d="M14.445 15.35L14.175 14.953C14.038 14.752 13.803 14.483 13.558 14.5L11.862 14.5L11.539 14.597L11.57 14.231L12.858 12.586L12.04 10.578L12.103 10.256L12.424 10.182L14.1 10.785C14.33 10.868 14.587 10.822 14.775 10.665L16.076 9.577L16.443 9.531L16.5 9.846L16.5 11.537C16.492 11.78 16.692 12.009 16.9 12.138L18.343 13.033L18.5 13.366L18.258 13.644L16.624 14.113C16.389 14.181 16.208 14.368 16.149 14.604L15.739 16.246L15.469 16.497L15.129 16.354L14.894 16.009" class="ColorScheme-Highlight" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".15"/>
+ <path class="ColorScheme-Text" d="M6 3V6H3V3H6Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M19 4V5H8V4H19Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M6 9V12H3V9H6Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M19 10V11H8V10H19ZM19 10V11H9C9 10.636 9.097 10.294 9.268 10H19Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M6 15V18H3V15H6Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Text" d="M19 16V17H8V16H19ZM19 16V17H9V16H19Z" fill="currentColor" fill-rule="evenodd"/>
+ <path class="ColorScheme-Highlight" d="M14.5 10C14.95 13.06 15.94 14.05 19 14.5C15.94 14.95 14.95 15.94 14.5 19C14.05 15.94 13.06 14.95 10 14.5C13.06 14.05 14.05 13.06 14.5 10Z" fill="currentColor"/>
 </svg>

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
  <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; } .ColorScheme-Highlight { color:#3daee9; }</style>
  </defs>
- <path d="M7.5 2.5V5.5M7.5 10.5V13.5" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M5 8A2.5 2.5 0 1 0 10 8A2.5 2.5 0 1 0 5 8Z" class="ColorScheme-Text" fill="currentColor" opacity="0.1"/>
- <path d="M5 8A2.5 2.5 0 1 0 10 8A2.5 2.5 0 1 0 5 8Z" class="ColorScheme-Text" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+ <path class="ColorScheme-Text" d="M8 2V5.5H7V2H8ZM8 9.5V13H7V9.5H8Z" fill="currentColor"/>
+ <path class="ColorScheme-Highlight" d="M5.5 7.5C5.5 6.395 6.395 5.5 7.5 5.5C8.605 5.5 9.5 6.395 9.5 7.5C9.5 8.605 8.605 9.5 7.5 9.5C6.395 9.5 5.5 8.605 5.5 7.5Z" fill="currentColor" opacity="0.25"/>
+ <path class="ColorScheme-Highlight" d="M5 7.5C5 7.171 5.077 6.81 5.197 6.527C5.317 6.242 5.518 5.947 5.732 5.732C5.947 5.518 6.242 5.317 6.527 5.197C6.81 5.077 7.171 5 7.5 5C7.829 5 8.19 5.077 8.473 5.197C8.758 5.317 9.053 5.518 9.268 5.732C9.482 5.947 9.683 6.242 9.803 6.527C9.923 6.81 10 7.171 10 7.5C10 7.829 9.923 8.19 9.803 8.473C9.683 8.758 9.482 9.053 9.268 9.268C9.053 9.482 8.758 9.683 8.473 9.803C8.19 9.923 7.829 10 7.5 10C7.171 10 6.81 9.923 6.527 9.803C6.242 9.683 5.947 9.482 5.732 9.268C5.518 9.053 5.317 8.758 5.197 8.473C5.077 8.19 5 7.829 5 7.5ZM6 7.5C6 7.724 6.035 7.888 6.118 8.084C6.2 8.278 6.292 8.413 6.439 8.561C6.587 8.708 6.722 8.8 6.916 8.882C7.112 8.965 7.276 9 7.5 9C7.724 9 7.888 8.965 8.084 8.882C8.278 8.8 8.413 8.708 8.561 8.561C8.708 8.413 8.8 8.278 8.882 8.084C8.965 7.888 9 7.724 9 7.5C9 7.276 8.965 7.112 8.882 6.916C8.8 6.722 8.708 6.587 8.561 6.439C8.413 6.292 8.278 6.2 8.084 6.118C7.888 6.035 7.724 6 7.5 6C7.276 6 7.112 6.035 6.916 6.118C6.722 6.2 6.587 6.292 6.439 6.439C6.292 6.587 6.2 6.722 6.118 6.916C6.035 7.112 6 7.276 6 7.5Z" fill="currentColor"/>
 </svg>

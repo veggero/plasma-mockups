@@ -2,15 +2,9 @@
  <defs>
   <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#232629; }</style>
  </defs>
- <g stroke-linecap="round" stroke-linejoin="round">
-  <path class="ColorScheme-Text" d="M12.5 10.5V4.5H19.5V10.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M14 7H15V8H14ZM17 7H18V8H17Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M12.5 10.5H19.5A3 3 0 0 1 22.5 13.5V24.5A3 3 0 0 1 19.5 27.5H12.5A3 3 0 0 1 9.5 24.5V13.5A3 3 0 0 1 12.5 10.5Z" fill="currentColor" fill-opacity=".1"/>
-  <path class="ColorScheme-Text" d="M12.5 10.5H19.5A3 3 0 0 1 22.5 13.5V24.5A3 3 0 0 1 19.5 27.5H12.5A3 3 0 0 1 9.5 24.5V13.5A3 3 0 0 1 12.5 10.5Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M16 14.5V24M16 21L13 19V17.5M16 22L19 20V18.5" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M15 15L16 13L17 15Z" fill="none" stroke="currentColor"/>
-  <path class="ColorScheme-Text" d="M12 16.5A1 1 0 0 1 14 16.5A1 1 0 0 1 12 16.5Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M18 16.5H20V18.5H18Z" fill="currentColor"/>
-  <path class="ColorScheme-Text" d="M14.75 24A1.25 1.25 0 0 1 17.25 24A1.25 1.25 0 0 1 14.75 24Z" fill="currentColor"/>
- </g>
+ <path class="ColorScheme-Text" d="M9.5 11.5H22.5C23.052 11.5 23.5 11.948 23.5 12.5V26.5C23.5 27.605 22.605 28.5 21.5 28.5H10.5C9.395 28.5 8.5 27.605 8.5 26.5V12.5C8.5 11.948 8.948 11.5 9.5 11.5Z" fill="currentColor" opacity="0.1"/>
+ <path class="ColorScheme-Text" d="M9.5 11H22.5C22.691 11 22.92 11.049 23.084 11.118C23.249 11.188 23.437 11.315 23.561 11.439C23.685 11.563 23.812 11.751 23.882 11.916C23.951 12.08 24 12.309 24 12.5V26.5C24 26.829 23.923 27.19 23.803 27.473C23.683 27.758 23.482 28.053 23.268 28.268C23.053 28.482 22.758 28.683 22.473 28.803C22.19 28.923 21.829 29 21.5 29H10.5C10.171 29 9.81 28.923 9.527 28.803C9.242 28.683 8.947 28.482 8.732 28.268C8.518 28.053 8.317 27.758 8.197 27.473C8.077 27.19 8 26.829 8 26.5V12.5C8 12.309 8.049 12.08 8.118 11.916C8.188 11.751 8.315 11.563 8.439 11.439C8.563 11.315 8.751 11.188 8.916 11.118C9.08 11.049 9.309 11 9.5 11ZM9.5 12C9.415 12 9.381 12.007 9.306 12.039C9.231 12.07 9.204 12.089 9.146 12.146C9.089 12.204 9.07 12.231 9.039 12.306C9.007 12.381 9 12.415 9 12.5V26.5C9 26.724 9.035 26.888 9.118 27.084C9.2 27.278 9.292 27.413 9.439 27.561C9.587 27.708 9.722 27.8 9.916 27.882C10.112 27.965 10.276 28 10.5 28H21.5C21.724 28 21.888 27.965 22.084 27.882C22.278 27.8 22.413 27.708 22.561 27.561C22.708 27.413 22.8 27.278 22.882 27.084C22.965 26.888 23 26.724 23 26.5V12.5C23 12.415 22.993 12.381 22.961 12.306C22.93 12.231 22.911 12.204 22.854 12.146C22.796 12.089 22.769 12.07 22.694 12.039C22.619 12.007 22.585 12 22.5 12H9.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M10 11.5V3.5C10 3.224 10.224 3 10.5 3H21.5C21.776 3 22 3.224 22 3.5C22 3.776 21.776 4 21.5 4C21.224 4 21 3.776 21 3.5H22V11.5C22 11.776 21.776 12 21.5 12C21.224 12 21 11.776 21 11.5V3.5H21.5V4H10.5V3.5H11V11.5C11 11.776 10.776 12 10.5 12C10.224 12 10 11.776 10 11.5Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M13 6H15V8H13V6Z" fill="currentColor"/>
+ <path class="ColorScheme-Text" d="M17 6H19V8H17V6Z" fill="currentColor"/>
 </svg>
