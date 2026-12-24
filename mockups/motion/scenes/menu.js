@@ -1,5 +1,5 @@
 // The desktop's context menu: it grows out of the place that was clicked.
-import { bezier, clamp, morph, pointer } from "../motion.js?v=1798125208";
+import { bezier, clamp, morph, pointer } from "../motion.js?v=1798127249";
 const OPEN = 900, CLOSE = 2600, AT = [300, 170];
 const ITEMS = [["document-new", "Create New", ">"], ["edit-paste", "Paste One Folder", "Ctrl+V"], ["edit-undo", "Undo", "Ctrl+Z", "disabled"], ["view-list-icons", "Icons", ">"], null, ["edit-entry", "Enter Edit Mode"], null, ["preferences-desktop-wallpaper", "Desktop and Wallpaper", "Ctrl+Shift+D"], ["preferences-desktop-display", "Display Configuration"]];
 export default {

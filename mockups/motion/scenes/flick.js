@@ -1,6 +1,6 @@
 // A quick, short three-finger swipe to the next desktop, then another one: the release speed decides too, not only the
 // distance, and the spring starts with it.
-import { spring, linear, clamp, wallpapers, touchpad } from "../motion.js?v=1798125208";
+import { spring, linear, clamp, wallpapers, touchpad } from "../motion.js?v=1798127249";
 const W = 880, GAP = 45, STEP = W + GAP;
 // fingers: [start, end, how far as a part of a desktop]: a flick of 90ms over 20%
 const FLICKS = [[700, 790, .2], [2300, 2390, .2]];

@@ -10,8 +10,8 @@
     if (p.get("style") !== "tokamak") { p.set("style", "tokamak"); location.replace("?" + p + location.hash); }
   })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1798125208">
-<script type="module" src="kit/plasma.js?v=1798125208"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1798127249">
+<script type="module" src="kit/plasma.js?v=1798127249"></script>
 <style>
   html, body { margin: 0; }
   html { background: var(--tk-a); }
@@ -179,90 +179,90 @@
     </div>
 
     <h2 id="motion">Motion</h2>
-    <p>Motion shows where something comes from, where it goes and what changed. Everything that moves or changes size uses a spring; changes of color and opacity alone use a fade.</p>
+    <p>Motion shows where elements come from, where they go, and what changed. Anything that moves or changes size uses a spring, while changes that only affect color or opacity use a fade.</p>
 
     <h3 id="timing">Timing</h3>
-    <p>The time depends on how far something goes, not on what it is. Times are in milliseconds and follow the animation speed setting; the time of a spring is how long it takes to cover 99% of the way.</p>
+    <p>Animation durations are in milliseconds and follow the user's animation speed setting. For springs, the duration depends on how far an element travels rather than what kind of element it is, and indicates how long it takes to cover 99% of the distance.</p>
     <table class="times">
       <tr><th></th><td>In</td><td>Out</td></tr>
       <tr><th>Reacting to a press (fade)</th><td>60</td><td>200</td></tr>
       <tr><th>Changing state (fade)</th><td>150</td><td>200</td></tr>
       <tr><th>Appearing in place, without an origin (fade)</th><td>120</td><td>80</td></tr>
-      <tr><th>Moving within a part of the screen (spring)</th><td>240</td><td>160</td></tr>
+      <tr><th>Moving within part of the screen (spring)</th><td>240</td><td>160</td></tr>
       <tr><th>Moving across the screen (spring)</th><td>300</td><td>240</td></tr>
       <tr><th>Moving the whole screen (spring)</th><td>350</td><td>350</td></tr>
     </table>
-    <p class="next">A fade changes the colors, the border and the shadow together.</p>
+    <p class="next">A fade transitions an element's colors, border, and shadow together, for example when a button reacts to hover or a press.</p>
     <div class="fig clip" data-clip="motion-hover">
       <img class="l" src="renders-tokamak/materials/motion-hover.jpg" width="880" height="640" loading="lazy" alt="The buttons of a dialog fade as the pointer hovers and presses them">
       <img class="d" src="renders-tokamak/materials/motion-hover-dark.jpg" width="880" height="640" loading="lazy" alt="The buttons of a dialog fade as the pointer hovers and presses them">
     </div>
-    <p class="next">Springs are critically damped, so they never bounce. If the target changes midway, they go on from the current position and speed.</p>
+    <p class="next">Springs are critically damped, so they never overshoot or bounce. If the target changes midway, such as when a launcher is clicked again while it is still opening, the spring continues from its current position and speed.</p>
     <div class="fig clip" data-clip="motion-turn">
       <img class="l" src="renders-tokamak/materials/motion-turn.jpg" width="880" height="640" loading="lazy" alt="Kickoff, clicked again while it opens, turns around">
       <img class="d" src="renders-tokamak/materials/motion-turn-dark.jpg" width="880" height="640" loading="lazy" alt="Kickoff, clicked again while it opens, turns around">
     </div>
 
     <h3 id="motion-arcs">Arcs</h3>
-    <p>What moves or grows on two axes never goes in a straight line: one axis leads and takes 60% of the time, so the path is an arc. The vertical axis leads; when something starts from the left or right edge of the screen, the horizontal one does.</p>
+    <p>When an element moves or grows along both axes, one axis moves faster than the other so its path forms a curve rather than a straight line. By default, the vertical axis leads and takes 60% of the duration; if the element starts from the left or right edge of the screen, the horizontal axis leads instead. On the way back, such as when a window is minimized to the panel, the leading axis swaps so the element traces the same arc.</p>
     <div class="fig clip" data-clip="motion-window">
       <img class="l" src="renders-tokamak/materials/motion-window.jpg" width="880" height="640" loading="lazy" alt="Dolphin opened from the task manager, then minimized">
       <img class="d" src="renders-tokamak/materials/motion-window-dark.jpg" width="880" height="640" loading="lazy" alt="Dolphin opened from the task manager, then minimized">
     </div>
-    <p class="next">On the way back the other axis leads, along the same arc. This also applies to each edge of something that changes size in place.</p>
+    <p class="next">The same rule applies to the edges of an element that resizes in place. When a window maximizes, its top and bottom edges arrive before the sides, and when it restores, the sides lead along the same path.</p>
     <div class="fig clip" data-clip="motion-maximize">
       <img class="l" src="renders-tokamak/materials/motion-maximize.jpg" width="880" height="640" loading="lazy" alt="A window grows to the whole screen and back">
       <img class="d" src="renders-tokamak/materials/motion-maximize-dark.jpg" width="880" height="640" loading="lazy" alt="A window grows to the whole screen and back">
     </div>
 
     <h3 id="motion-origin">Origin</h3>
-    <p>What opens grows out of what opened it, and goes back into it when it closes. It starts next to it, as a small copy as wide as it, and it's opaque from halfway on. While its box has other proportions than its content, half of the difference is squeezed and half is cropped, on the side away from the origin. What has no origin only fades in place.</p>
+    <p>A surface opened from another element, such as a popup triggered from the panel, grows out of that element and closes back into it. It starts right next to its origin as a small copy of itself as wide as the origin, and becomes fully opaque halfway through the transition. While its shape differs from its final proportions, half of the difference is made up by squeezing the content and half by cropping it on the side away from the origin. Elements that have no origin fade in place instead.</p>
     <div class="fig clip" data-clip="motion-popup">
       <img class="l" src="renders-tokamak/materials/motion-popup.jpg" width="880" height="640" loading="lazy" alt="The volume popup opened from the panel, then the calendar">
       <img class="d" src="renders-tokamak/materials/motion-popup-dark.jpg" width="880" height="640" loading="lazy" alt="The volume popup opened from the panel, then the calendar">
     </div>
-    <p class="next">What opens at the pointer grows out of the point that was clicked.</p>
+    <p class="next">When a surface opens at the pointer, such as a context menu, it grows out of the clicked point.</p>
     <div class="fig clip" data-clip="motion-menu">
       <img class="l" src="renders-tokamak/materials/motion-menu.jpg" width="880" height="640" loading="lazy" alt="A context menu growing out of the place that was clicked">
       <img class="d" src="renders-tokamak/materials/motion-menu-dark.jpg" width="880" height="640" loading="lazy" alt="A context menu growing out of the place that was clicked">
     </div>
-    <p class="next">What describes something grows out of it.</p>
+    <p class="next">A surface that describes another element, such as a tooltip, grows out of the element it describes.</p>
     <div class="fig clip" data-clip="motion-tooltip">
       <img class="l" src="renders-tokamak/materials/motion-tooltip.jpg" width="880" height="640" loading="lazy" alt="Tooltips growing out of the tasks they describe">
       <img class="d" src="renders-tokamak/materials/motion-tooltip-dark.jpg" width="880" height="640" loading="lazy" alt="Tooltips growing out of the tasks they describe">
     </div>
 
     <h3 id="motion-direction">Direction</h3>
-    <p>Content that replaces other content moves in the direction of the navigation: going deeper, it comes in from the right; going back, from the left. Both move by 72px. The old one fades out in the first two thirds of the way, the new one fades in during the last two.</p>
+    <p>When one view replaces another, such as when opening a folder and going back, the content moves in the direction of navigation: going deeper brings the new view in from the right, while going back brings it in from the left. Both the old and new views move by 72px; the old view fades out during the first two thirds of the transition, and the new view fades in during the last two thirds.</p>
     <div class="fig clip" data-clip="motion-folder">
       <img class="l" src="renders-tokamak/materials/motion-folder.jpg" width="880" height="640" loading="lazy" alt="Opening the Documents folder in Dolphin, then going back">
       <img class="d" src="renders-tokamak/materials/motion-folder-dark.jpg" width="880" height="640" loading="lazy" alt="Opening the Documents folder in Dolphin, then going back">
     </div>
-    <p class="next">What is the same before and after stays still; what changes around the content only fades.</p>
+    <p class="next">Elements that appear on both pages stay still, while surrounding titles and buttons that change, such as in the header of a multi-page popup, only fade.</p>
     <div class="fig clip" data-clip="motion-tray">
       <img class="l" src="renders-tokamak/materials/motion-tray.jpg" width="880" height="640" loading="lazy" alt="Pages moving in the system tray's popup">
       <img class="d" src="renders-tokamak/materials/motion-tray-dark.jpg" width="880" height="640" loading="lazy" alt="Pages moving in the system tray's popup">
     </div>
 
     <h3 id="motion-room">Making room</h3>
-    <p>What changes place travels above the rest, on pastel with a hairline and a soft shadow, while the others make room.</p>
+    <p>When an item changes position in a list or grid, such as an application being reordered in a launcher, it travels above the other items on a pastel surface with a hairline and a soft shadow while the others shift to make room.</p>
     <div class="fig clip" data-clip="motion-reorder">
       <img class="l" src="renders-tokamak/materials/motion-reorder.jpg" width="880" height="640" loading="lazy" alt="An application dragged to another place in Kickoff, the others making room">
       <img class="d" src="renders-tokamak/materials/motion-reorder-dark.jpg" width="880" height="640" loading="lazy" alt="An application dragged to another place in Kickoff, the others making room">
     </div>
-    <p class="next">What leaves fades out and shrinks to 94%; the others close the gap 90ms later.</p>
+    <p class="next">When an item leaves a list, such as a network going out of range, it fades out and shrinks to 94%; the remaining items close the gap 90ms later.</p>
     <div class="fig clip" data-clip="motion-list">
       <img class="l" src="renders-tokamak/materials/motion-list.jpg" width="880" height="640" loading="lazy" alt="Connecting to another network, then one going out of range">
       <img class="d" src="renders-tokamak/materials/motion-list-dark.jpg" width="880" height="640" loading="lazy" alt="Connecting to another network, then one going out of range">
     </div>
 
     <h3 id="motion-gestures">Gestures</h3>
-    <p>The content follows the fingers. When they lift, a spring takes over at their speed: it completes the movement if it's past 25% of the way, and goes back otherwise.</p>
+    <p>During a gesture, such as swiping to open the overview, the content follows the fingers directly. When the fingers lift, a spring continues at their speed: it completes the transition if it is past 25% of the way, and goes back otherwise.</p>
     <div class="fig clip" data-clip="motion-overview">
       <img class="l" src="renders-tokamak/materials/motion-overview.jpg" width="880" height="640" loading="lazy" alt="Four fingers on the touchpad open the Overview">
       <img class="d" src="renders-tokamak/materials/motion-overview-dark.jpg" width="880" height="640" loading="lazy" alt="Four fingers on the touchpad open the Overview">
     </div>
-    <p class="next">A quick flick completes it at any distance, if the fingers were fast enough to cover the whole way in a second.</p>
+    <p class="next">A quick flick, such as switching to the next desktop, completes the transition at any distance if the fingers were moving fast enough to cover the whole way in one second.</p>
     <div class="fig clip" data-clip="motion-flick">
       <img class="l" src="renders-tokamak/materials/motion-flick.jpg" width="880" height="640" loading="lazy" alt="Two short three-finger flicks to the next desktop">
       <img class="d" src="renders-tokamak/materials/motion-flick-dark.jpg" width="880" height="640" loading="lazy" alt="Two short three-finger flicks to the next desktop">

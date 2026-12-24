@@ -1,6 +1,6 @@
 // Connecting to another Wi-Fi network; a moment later one of the networks goes out of range. The network travels to its new
 // place and the others make room; one that leaves fades out, then the gap closes.
-import { spring, clamp, pointer } from "../motion.js?v=1798125208";
+import { spring, clamp, pointer } from "../motion.js?v=1798127249";
 const PRESS = 900, DONE = 2000, GONE = 2900, ROW = 54, HEAD = 32;
 const NETS = { home: ["Home", "↓ 1.2 MiB/s, ↑ 96 KiB/s"], guest: ["Home Guests", "WPA2-Personal"], library: ["Library", "WPA2-Personal"], studio: ["Studio", "WPA2-Personal"], hall: ["Town Hall", "Insecure"] };
 // [from when, connected, available]

@@ -1,5 +1,5 @@
 // From the system tray's overview to one of its applets and back: the pages move in the popup, its header area stays.
-import { spring, clamp, pointer } from "../motion.js?v=1798125208";
+import { spring, clamp, pointer } from "../motion.js?v=1798127249";
 const IN = 900, BACK = 2500, SHIFT = 72;
 const DRIVES = [["drive-removable-media-usb", "Backup Stick", "18.2 GiB free of 32 GiB", "media-eject", "Eject"], ["drive-harddisk", "Photos", "210 GiB free of 1 TiB", "media-mount", "Mount"]];
 export default {

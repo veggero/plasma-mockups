@@ -1,6 +1,6 @@
 // Launching Dolphin from the panel, then minimizing it: both use the same path between the task and the window; opening is
 // the way out, minimizing the way back.
-import { morph, pointer } from "../motion.js?v=1798125208";
+import { morph, pointer } from "../motion.js?v=1798127249";
 const CLICK = 800, SHOWN = 1000, MIN = 2600;
 export default {
   title: "Opening and minimizing a window", length: 3700, slow: [960, 1340],

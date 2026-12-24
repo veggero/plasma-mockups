@@ -1,6 +1,6 @@
 // Opening Audio Volume, then the calendar, then closing it: a popup grows out of its button and goes back into it,
 // and it leaves faster than it came.
-import { morph, pointer } from "../motion.js?v=1798125208";
+import { morph, pointer } from "../motion.js?v=1798127249";
 const EVENTS = { volume: [[800, 1], [2300, 0]], calendar: [[2300, 1], [3900, 0]] };
 export default {
   title: "Opening popups from the panel", length: 4600, slow: [760, 1200],
