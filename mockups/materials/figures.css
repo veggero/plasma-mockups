@@ -1,4 +1,4 @@
-/* shared by the figures of materials.html */
+/* shared by the figures of nicco.love/tokamak/design/ */
 html { overflow: hidden; } body { margin: 0; }
 body { background: var(--tk-a); font: round(var(--font-size), 1px) / var(--line-height) var(--font-family); color: var(--window-foreground-normal); }
 :root { --page-wall: url(../../assets/wallpapers/next-light.jpg); }

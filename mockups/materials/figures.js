@@ -1,4 +1,4 @@
-// Figures for materials.html, rendered by tools/render.py --style tokamak into renders-tokamak/materials/.
+// Figures for nicco.love/tokamak/design/, rendered by tools/design.py.
 // Dolphin as mockups/apps/dolphin/icons.html draws it, and its context menu (as plasma/desktop-context-menu.html).
 
 // The renderer screenshots once window.kitReady resolves; a figure finishes its own work after the kit has settled,

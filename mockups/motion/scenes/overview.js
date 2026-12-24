@@ -1,5 +1,5 @@
 // Four fingers into the Overview: a short, slow swipe goes back when the fingers lift, a longer one completes.
-import { LEAD, spring, linear, mix, clamp, veils, wallpapers, touchpad } from "../motion.js?v=1798127249";
+import { LEAD, spring, linear, mix, clamp, veils, wallpapers, touchpad } from "../motion.js?v=1798128060";
 const W = 880, H = 640, S = .7, CARD = { x: (W - W * S) / 2, y: 150 }, K = 120 / W;
 // fingers: [start, end, how far as a part of the whole way, where it goes after them]
 const SWIPES = [[700, 1250, .2, 0], [2300, 2800, .4, 1]];

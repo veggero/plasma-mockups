@@ -3,9 +3,9 @@
 <title>Materials: the layers taken apart</title>
 <meta name="mockup-size" content="790x530">
 <meta name="mockup-schemes" content="light dark">
-<link rel="stylesheet" href="../../kit/kit.css?v=1798127249">
-<link rel="stylesheet" href="../apps/dolphin/app.css?v=1798127249">
-<link rel="stylesheet" href="figures.css?v=1798127249">
+<link rel="stylesheet" href="../../kit/kit.css?v=1798128060">
+<link rel="stylesheet" href="../apps/dolphin/app.css?v=1798128060">
+<link rel="stylesheet" href="figures.css?v=1798128060">
 <style>
   /* Real pieces of one Dolphin window on flat 2D projections (backdrops don't work in a 3D scene). The kit lays
      everything out flat first; the projection is applied once it has settled. */
@@ -36,7 +36,7 @@
   #stack .lbl b { font-weight: 600; } #stack .lbl span { display: block; color: var(--tk-a-muted); font-size: 14px; line-height: 19px; }
 </style>
 <script type="module">
-import { dolphin, menu, settled, done } from "./figures.js?v=1798127249";
+import { dolphin, menu, settled, done } from "./figures.js?v=1798128060";
 const st = document.getElementById("stack");
 const Y = [12, 84, 156, 228, 300];   // tops: D, B, A, C, wallpaper
 const win = dolphin({ x: 80, y: 60, w: 600, h: 360, places: 128 }), m = hover => menu(406, 190, hover);
@@ -57,7 +57,7 @@ for (const xx of [x, x + h.offsetWidth]) st.insertAdjacentHTML("beforeend", `<i 
 await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
 done();
 </script>
-<script type="module" src="../../kit/plasma.js?v=1798127249"></script>
+<script type="module" src="../../kit/plasma.js?v=1798128060"></script>
 </head><body>
 <div id="stack"></div>
 </body></html>

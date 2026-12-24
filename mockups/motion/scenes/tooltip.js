@@ -1,5 +1,5 @@
 // Tooltips of two tasks: each grows out of the task it describes and goes back into it.
-import { morph, pointer } from "../motion.js?v=1798127249";
+import { morph, pointer } from "../motion.js?v=1798128060";
 const HOVER = 760, NEXT = 2040, LEAVE = 3100, DELAY = 240;
 const TIPS = [["Dolphin", "Home", "../apps/dolphin/icons.html", 2, 2], ["Konsole", "~ : bash", "../apps/konsole/ls.html", 3, 40]];
 export default {

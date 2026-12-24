@@ -1,5 +1,5 @@
 // The buttons of a dialog under the pointer: hovering and pressing fade between the button's states.
-import { bezier, mix, clamp, pointer } from "../motion.js?v=1798127249";
+import { bezier, mix, clamp, pointer } from "../motion.js?v=1798128060";
 const EASE = bezier(.33, 0, .33, 1), QUICK = bezier(.215, .61, .355, 1), W = 460, H = 182, ZOOM = 1.5;
 export default {
   title: "Hovering and pressing", length: 4200, slow: [2220, 3000],

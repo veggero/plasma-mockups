@@ -1,5 +1,5 @@
 // Maximizing a window and restoring it: the edges travel, the vertical ones first, and what is in it is laid out at every step.
-import { arc, mix, clamp, pointer, veils } from "../motion.js?v=1798127249";
+import { arc, mix, clamp, pointer, veils } from "../motion.js?v=1798128060";
 const MAX = 900, BACK = 2500, W = 880, H = 640, PANEL = 46;
 export default {
   title: "Maximizing and restoring a window", length: 3500, slow: [880, 1300],
