@@ -1,5 +1,5 @@
 // Opening a folder in Dolphin, then going back: deeper comes in from the right and back from the left; the path does the same.
-import { spring, pointer, clamp } from "../motion.js?v=1798124500";
+import { spring, pointer, clamp } from "../motion.js?v=1798125208";
 const IN = 900, BACK = 2500, SHIFT = 72;
 const FILES = [["folder", "Invoices"], ["folder", "Taxes 2026"], ["x-office-document", "Cover letter.odt"], ["application-vnd.oasis.opendocument.spreadsheet", "Budget 2027.ods"], ["application-zip", "Website backup.zip"], ["text-plain", "Meeting notes.txt"]];
 export default {

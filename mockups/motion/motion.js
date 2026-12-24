@@ -66,17 +66,17 @@ export function arc(steps) {
 // Something that grows out of what opens it, as in KWin MR 10458: it starts next to it as a small copy as wide as it, and its
 // edges go to their places, each at the speed of its axis. When this box has other proportions than the content, half of the
 // difference is squeezed and half is cropped, on the side away from the origin.
-// margin: around the thing in its element (k-embed: 32); shadow: the element that has its shadow; bottom: where it starts
+// origin: an element, or { x, y, w, h } on the screen; margin: around the thing in its element (k-embed: 32); shadow: the element that has its shadow; bottom: where it starts
 export function morph(root, el, origin, steps, { margin = 0, shadow = el, bottom } = {}) {
   const rr = root.getBoundingClientRect(), rel = e => { const r = e.getBoundingClientRect(); return { x: r.left - rr.left, y: r.top - rr.top, w: r.width, h: r.height }; };
-  const e = rel(el), f = { x: e.x + margin, y: e.y + margin, w: e.w - 2 * margin, h: e.h - 2 * margin }, o = rel(origin), around = veils(el), go = arc(steps);
-  const cx = o.x + o.w / 2, w = Math.min(o.w, f.w), h = w * f.h / f.w, x0 = bottom === undefined ? clamp(cx - w / 2, f.x, f.x + f.w - w) : cx - w / 2, y0 = (bottom ?? f.y + f.h) - h;
-  const fx = clamp((cx - f.x) / f.w), fy = 1, look = getComputedStyle(shadow), radius = parseFloat(look.borderTopLeftRadius) || 0;
+  const e = rel(el), f = { x: e.x + margin, y: e.y + margin, w: e.w - 2 * margin, h: e.h - 2 * margin }, o = origin instanceof Element ? rel(origin) : origin, around = veils(el), go = arc(steps);
+  const cx = o.x + o.w / 2, w = Math.min(o.w, f.w), h = w * f.h / f.w, x0 = bottom === undefined ? clamp(cx - w / 2, f.x, f.x + f.w - w) : cx - w / 2, cy = o.y + o.h / 2, y0 = bottom === undefined ? clamp(cy - h / 2, f.y, f.y + f.h - h) : bottom - h;
+  const fx = clamp((cx - f.x) / f.w), fy = clamp((cy - f.y) / f.h), look = getComputedStyle(shadow), radius = parseFloat(look.borderTopLeftRadius) || 0;
   // the shadow lies under the box, not under the cropped content
   const under = html(root, `<div style="position:absolute;pointer-events:none"></div>`); el.before(under);
   under.style.boxShadow = look.boxShadow.split(/,(?![^(]*\))/).filter(s => !s.includes("inset")).join(","); under.style.zIndex = getComputedStyle(el).zIndex;
   el.style.transformOrigin = `${margin}px ${margin}px`;
-  return { center: [cx, o.y + o.h / 2], draw(t) {
+  return { center: [cx, cy], draw(t) {
     const p = go(t), L = mix(x0, f.x, p.x), R = mix(x0 + w, f.x + f.w, p.x), T = mix(y0, f.y, p.y), B = mix(y0 + h, f.y + f.h, p.y), bw = R - L, bh = B - T;
     const s = Math.min(1, Math.max(bw / f.w, bh / f.h)), sx = s * Math.sqrt(Math.min(1, bw / (f.w * s))), sy = s * Math.sqrt(Math.min(1, bh / (f.h * s)));
     const x = L + (bw - f.w * sx) * fx, y = T + (bh - f.h * sy) * fy, r = radius * s, shown = p.y > .01;

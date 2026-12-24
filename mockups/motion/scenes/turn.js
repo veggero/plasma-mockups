@@ -1,6 +1,6 @@
 // The launcher clicked again while it is still opening, and once more while it is closing: each time the popup turns around
 // from where it is, at the speed it has.
-import { morph, pointer } from "../motion.js?v=1798124500";
+import { morph, pointer } from "../motion.js?v=1798125208";
 const CLICKS = [800, 900, 1000, 2700];
 export default {
   title: "A popup that turns around", length: 3400, slow: [780, 1300],

@@ -1,5 +1,5 @@
 // What the figures of the Iconography section share: one board of the given height, with rows of icons.
-import { bento } from "./figures.js?v=1798124500";
+import { bento } from "./figures.js?v=1798125208";
 export const WIDTH = 440;
 const icon = (name, s) => `<k-icon name="${name}" size="${s}"></k-icon>`;
 const one = (html, label) => `<div class="one">${html}${label ? `<span>${label}</span>` : ""}</div>`;
