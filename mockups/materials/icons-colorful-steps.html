@@ -3,11 +3,11 @@
 <title>Iconography: how a colorful icon is built</title>
 <meta name="mockup-size" content="440x288">
 <meta name="mockup-schemes" content="light dark">
-<link rel="stylesheet" href="../../kit/kit.css?v=1798122044">
-<link rel="stylesheet" href="figures.css?v=1798122044">
-<link rel="stylesheet" href="icons.css?v=1798122044">
+<link rel="stylesheet" href="../../kit/kit.css?v=1798124500">
+<link rel="stylesheet" href="figures.css?v=1798124500">
+<link rel="stylesheet" href="icons.css?v=1798124500">
 <script type="module">
-import { board, big } from "./icons.js?v=1798122044";
+import { board, big } from "./icons.js?v=1798124500";
 // Konsole's icon and Ken Vermette's folder-music, with their layers added in the order the text names them
 const STEPS = ["Shape", "Light", "Edges", "Symbol"];
 const row = (n, s, z, labels) => STEPS.map((t, i) => big(n, s, z, labels && t, `data-step="${i}"`));
@@ -27,5 +27,5 @@ board(288, [row("utilities-terminal", 48, 2), row("folder-music", 64, 1.5, true)
   }
 });
 </script>
-<script type="module" src="../../kit/plasma.js?v=1798122044"></script>
+<script type="module" src="../../kit/plasma.js?v=1798124500"></script>
 </head><body><div id="bento"></div></body></html>

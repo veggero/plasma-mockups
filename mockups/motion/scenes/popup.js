@@ -1,6 +1,6 @@
 // Opening Audio Volume, then the calendar, then closing it: a popup grows out of its button and goes back into it,
 // and it leaves faster than it came.
-import { popup, pointer } from "../motion.js?v=1798122044";
+import { morph, pointer } from "../motion.js?v=1798124500";
 const EVENTS = { volume: [[800, 1], [2300, 0]], calendar: [[2300, 1], [3900, 0]] };
 export default {
   title: "Opening popups from the panel", length: 4600, slow: [760, 1200],
@@ -12,7 +12,8 @@ export default {
     const panel = root.querySelector("p-panel"); panel.style.zIndex = 5;
     const [volume, calendar] = [["volume", "p-tray-popup", ".p-tray .item:nth-child(2)"], ["calendar", "p-calendar-popup", ".p-clock"]].map(([k, el, button]) => {
       const [[open], [close]] = EVENTS[k];
-      return popup(root, root.querySelector(el), panel.querySelector(button), [[open, 1, 240], [close, 0, 160]]);
+      const b = panel.querySelector(button), m = morph(root, root.querySelector(el), b, [[open, 1, 240], [close, 0, 160]]);
+      return { center: m.center, draw: t => { const open = m.draw(t); b.classList.toggle("expanded", open); return open; } };
     });
     // the tray's arrow points down while one of its applets is open
     const up = panel.querySelector(".arrow k-icon"), down = up.cloneNode(true); down.setAttribute("name", "arrow-down"); up.after(down);

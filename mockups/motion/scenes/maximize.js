@@ -1,5 +1,5 @@
-// Maximizing a window and restoring it: the edges travel and what is in it is laid out at every step.
-import { spring, mix, clamp, pointer, veils } from "../motion.js?v=1798122044";
+// Maximizing a window and restoring it: the edges travel, the vertical ones first, and what is in it is laid out at every step.
+import { arc, mix, clamp, pointer, veils } from "../motion.js?v=1798124500";
 const MAX = 900, BACK = 2500, W = 880, H = 640, PANEL = 46;
 export default {
   title: "Maximizing and restoring a window", length: 3500, slow: [880, 1300],
@@ -14,9 +14,9 @@ export default {
     const deco = win.querySelector(".k-deco-button.maximize"), b = deco.getBoundingClientRect(), glyph = deco.querySelector("path"), up = glyph.getAttribute("d");
     const button = f => [f.x + f.w - (32 + min.w - b.left - b.width / 2), f.y + b.top - 32 + b.height / 2];
     const move = pointer(root, [[0, 420, 540], [200, 420, 540], [780, ...button(min)], [1500, ...button(min)], [2300, ...button(max)]], [MAX, BACK]);
-    const go = spring([[0, 0], [MAX, 1, 300], [BACK, 0, 240]]), around = veils(embed);
+    const go = arc([[MAX, 1, 300], [BACK, 0, 240]]), around = veils(embed);
     return t => {
-      const a = go(t), f = Object.fromEntries("xywh".split("").map(k => [k, mix(min[k], max[k], a)])), round = r * (1 - a);
+      const p = go(t), a = Math.min(p.x, p.y), f = Object.fromEntries("xywh".split("").map(k => [k, mix(min[k], max[k], "xw".includes(k) ? p.x : p.y)])), round = r * (1 - a);
       page.style.setProperty("--screen-w", f.w + 64 + "px"); page.style.setProperty("--screen-h", f.h + 64 + "px"); page.style.setProperty("--tk-r-window", round + "px");
       win.style.width = f.w + "px"; win.style.height = f.h + "px";
       frame.style.width = f.w + 64 + "px"; frame.style.height = f.h + 64 + "px";

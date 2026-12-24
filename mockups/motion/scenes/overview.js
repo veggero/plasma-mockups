@@ -1,5 +1,5 @@
 // Four fingers into the Overview: a short, slow swipe goes back when the fingers lift, a longer one completes.
-import { spring, linear, mix, clamp, veils, wallpapers, touchpad } from "../motion.js?v=1798122044";
+import { LEAD, spring, linear, mix, clamp, veils, wallpapers, touchpad } from "../motion.js?v=1798124500";
 const W = 880, H = 640, S = .7, CARD = { x: (W - W * S) / 2, y: 150 }, K = 120 / W;
 // fingers: [start, end, how far as a part of the whole way, where it goes after them]
 const SWIPES = [[700, 1250, .2, 0], [2300, 2800, .4, 1]];
@@ -22,12 +22,15 @@ export default {
     const around = veils(embeds[1]), radius = parseFloat(getComputedStyle(root).getPropertyValue("--tk-r-window")) || 9;
     embeds.forEach(e => e.style.transformOrigin = "32px 32px");
     const travel = ([a, b, d, to], t) => { const q = linear((t - a) / (b - a)); return d * (to ? q : 1 - (1 - q) ** 2); };
-    const parts = SWIPES.map(s => ({ s, track: spring([[0, s[2]], [s[1], s[3], 350, s[3] ? s[2] / (s[1] - s[0]) : 0]]) }));
+    // while the fingers move it, the vertical axis is ahead as in the springs that take over
+    const ahead = p => 1 - (1 - p) ** (1 / LEAD), AHEAD = p => (1 - p) ** (1 / LEAD - 1) / LEAD;
+    const parts = SWIPES.map(s => { const [a, b, d, to] = s, v = to ? d / (b - a) : 0, axis = (from, speed, set) => spring([[0, from], [b, to, set, speed]]);
+      return { s, x: axis(d, v, to ? 350 : 350 * LEAD), y: axis(ahead(d), v * AHEAD(d), to ? 350 * LEAD : 350) }; });
     return t => {
-      const cur = parts.findLast(x => t >= x.s[0]), p = cur ? t < cur.s[1] ? travel(cur.s, t) : cur.track(t) : 0;
-      card.style.transform = `translate(${CARD.x * p}px, ${CARD.y * p}px) scale(${mix(1, S, p)})`; card.style.borderRadius = radius * clamp(p * 6) / mix(1, S, p) + "px";
+      const cur = parts.findLast(x => t >= x.s[0]), held = cur && t < cur.s[1], p = cur ? held ? travel(cur.s, t) : cur.x(t) : 0, py = cur ? held ? ahead(p) : cur.y(t) : 0;
+      card.style.transform = `translate(${W * (1 - mix(1, S, p)) / 2}px, ${CARD.y * py}px) scale(${mix(1, S, p)})`; card.style.borderRadius = radius * clamp(p * 6) / mix(1, S, p) + "px";
       card.style.boxShadow = `0 0 0 1px rgb(255 255 255 / ${.3 * p}), 0 18px 46px rgb(10 16 28 / ${.3 * p})`;
-      embeds.forEach((e, i) => { const [, x, y, , , ox, oy, s] = WINDOWS[i]; e.style.transform = `translate(${(ox - x) * p}px, ${(oy - y) * p}px) scale(${mix(1, s, p)})`; });
+      embeds.forEach((e, i) => { const [, x, y, , , ox, oy, s] = WINDOWS[i]; e.style.transform = `translate(${(ox - x) * p}px, ${(oy - y) * py}px) scale(${mix(1, s, p)})`; });
       around(clamp(1 - p * 2)); caps.style.opacity = clamp(p * 2 - 1); root.querySelector(".desktops").style.opacity = clamp(p * 2 - 1);
       panel.style.opacity = clamp(1 - p * 2); panel.style.visibility = p < .5 ? "" : "hidden";
       const s = (SWIPES.findLast(s => t >= s[0] - 220) || SWIPES[0]);

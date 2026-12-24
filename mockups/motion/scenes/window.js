@@ -1,6 +1,6 @@
 // Launching Dolphin from the panel, then minimizing it: both use the same path between the task and the window; opening is
 // the way out, minimizing the way back.
-import { spring, mix, clamp, pointer, veils } from "../motion.js?v=1798122044";
+import { morph, pointer } from "../motion.js?v=1798124500";
 const CLICK = 800, SHOWN = 1000, MIN = 2600;
 export default {
   title: "Opening and minimizing a window", length: 3700, slow: [960, 1340],
@@ -9,18 +9,11 @@ export default {
   setup(root) {
     const rr = root.getBoundingClientRect(), panel = root.querySelector("p-panel"), task = panel.querySelectorAll(".p-task")[1], embed = root.querySelector("k-embed");
     panel.style.zIndex = 5;
-    const w = { x: 150, y: 50, w: 640, h: 450 }, i = task.querySelector("k-icon").getBoundingClientRect(), o = { x: i.left - rr.left, y: i.top - rr.top, w: i.width, h: i.height };
-    const dx = o.x + o.w / 2 - w.x - w.w / 2, dy = o.y + o.h / 2 - w.y - w.h / 2;
-    embed.style.transformOrigin = `${32 + w.w / 2}px ${32 + w.h / 2}px`;
-    const min = [150 + w.w - 78, 50 + 14];
-    const move = pointer(root, [[0, 420, 420], [200, 420, 420], [700, o.x + 16, o.y + 16], [1500, o.x + 16, o.y + 16], [2300, ...min]], [CLICK, MIN]);
-    const go = spring([[0, 0], [SHOWN, 1, 300], [MIN, 0, 240]]), around = veils(embed);
+    const dolphin = morph(root, embed, task.querySelector("k-icon"), [[SHOWN, 1, 300], [MIN, 0, 240]], { margin: 32, shadow: embed.querySelector(".k-embed-backdrop"), bottom: panel.getBoundingClientRect().top - rr.top });
+    const at = dolphin.center, min = [150 + 640 - 78, 50 + 14];
+    const move = pointer(root, [[0, 420, 420], [200, 420, 420], [700, ...at], [1500, ...at], [2300, ...min]], [CLICK, MIN]);
     return t => {
-      const a = go(t), p = clamp(a * 2);
-      const x = dx * (1 - a), y = dy * (1 - a), sx = mix(o.w / w.w, 1, a), sy = mix(o.h / w.h, 1, a);
-      around(a ** 2);
-      embed.style.visibility = p > .004 ? "" : "hidden"; embed.style.opacity = p;
-      embed.style.transform = `translate(${x}px, ${y}px) scale(${sx}, ${sy})`;
+      dolphin.draw(t);
       task.classList.toggle("active", t >= SHOWN && t < MIN); task.classList.toggle("minimized", t >= MIN);
       task.classList.toggle("hover", t > 650 && t < 1700);
       move(t);

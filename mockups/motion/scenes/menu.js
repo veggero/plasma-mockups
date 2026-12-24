@@ -1,5 +1,5 @@
 // The desktop's context menu: it has no button to grow from, so it fades in where it was asked for.
-import { bezier, clamp, pointer, veils } from "../motion.js?v=1798122044";
+import { bezier, clamp, pointer, veils } from "../motion.js?v=1798124500";
 const EASE = bezier(.33, 0, .33, 1), OPEN = 900, CLOSE = 2600, AT = [300, 170];
 const ITEMS = [["document-new", "Create New", ">"], ["edit-paste", "Paste One Folder", "Ctrl+V"], ["edit-undo", "Undo", "Ctrl+Z", "disabled"], ["view-list-icons", "Icons", ">"], null, ["edit-entry", "Enter Edit Mode"], null, ["preferences-desktop-wallpaper", "Desktop and Wallpaper", "Ctrl+Shift+D"], ["preferences-desktop-display", "Display Configuration"]];
 export default {

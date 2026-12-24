@@ -1,12 +1,12 @@
 // Connecting to another Wi-Fi network; a moment later one of the networks goes out of range. The network travels to its new
 // place and the others make room; one that leaves fades out, then the gap closes.
-import { spring, clamp, pointer } from "../motion.js?v=1798122044";
+import { spring, clamp, pointer } from "../motion.js?v=1798124500";
 const PRESS = 900, DONE = 2000, GONE = 2900, ROW = 54, HEAD = 32;
 const NETS = { home: ["Home", "↓ 1.2 MiB/s, ↑ 96 KiB/s"], guest: ["Home Guests", "WPA2-Personal"], library: ["Library", "WPA2-Personal"], studio: ["Studio", "WPA2-Personal"], hall: ["Town Hall", "Insecure"] };
 // [from when, connected, available]
 const ORDER = [[0, "home", ["guest", "library", "studio", "hall"]], [PRESS, "studio", ["home", "guest", "library", "hall"]], [GONE, "studio", ["home", "guest", "hall"]]];
 export default {
-  title: "A list that changes", length: 3900, slow: [860, 1300],
+  title: "A list that changes", length: 3900, slow: [2860, 3340],
   markup: () => `<p-tray-popup page="network"></p-tray-popup>
     <p-panel floating expanded="network-wireless" tasks="org.kde.dolphin, utilities-terminal, kate" clock="3:30 PM|12/24/26"></p-panel>`,
   setup(root) {

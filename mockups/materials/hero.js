@@ -1,6 +1,6 @@
 // The four materials side by side, each on the same piece of the wallpaper, named below.
 // layout "row" (4 x 1) or "grid" (2 x 2, for phones)
-import { dolphin, menu, pointAt, bento, MENU } from "./figures.js?v=1798122044";
+import { dolphin, menu, pointAt, bento, MENU } from "./figures.js?v=1798124500";
 
 const W = 240, H = 300, L = 40, G = 16;
 const wall = "background: var(--page-wall) -747px -190px / 1280px 800px";
