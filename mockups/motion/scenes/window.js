@@ -1,6 +1,6 @@
 // Launching Dolphin from the panel, then minimizing it: both use the same path between the task and the window; opening is
 // the way out, minimizing the way back.
-import { spring, mix, clamp, pointer, veils } from "../motion.js?v=1798119414";
+import { spring, mix, clamp, pointer, veils } from "../motion.js?v=1798122044";
 const CLICK = 800, SHOWN = 1000, MIN = 2600;
 export default {
   title: "Opening and minimizing a window", length: 3700, slow: [960, 1340],
@@ -14,10 +14,10 @@ export default {
     embed.style.transformOrigin = `${32 + w.w / 2}px ${32 + w.h / 2}px`;
     const min = [150 + w.w - 78, 50 + 14];
     const move = pointer(root, [[0, 420, 420], [200, 420, 420], [700, o.x + 16, o.y + 16], [1500, o.x + 16, o.y + 16], [2300, ...min]], [CLICK, MIN]);
-    const go = spring([[0, 0], [SHOWN, 1, 320], [MIN, 0, 260]]), lead = spring([[0, 0], [SHOWN, 1, 270], [MIN, 0, 300]]), around = veils(embed);
+    const go = spring([[0, 0], [SHOWN, 1, 300], [MIN, 0, 240]]), around = veils(embed);
     return t => {
-      const a = go(t), v = lead(t), p = clamp(Math.min(a, v) * 2.2);
-      const x = dx * (1 - a), y = dy * (1 - v), sx = mix(o.w / w.w, 1, a), sy = mix(o.h / w.h, 1, v);
+      const a = go(t), p = clamp(a * 2);
+      const x = dx * (1 - a), y = dy * (1 - a), sx = mix(o.w / w.w, 1, a), sy = mix(o.h / w.h, 1, a);
       around(a ** 2);
       embed.style.visibility = p > .004 ? "" : "hidden"; embed.style.opacity = p;
       embed.style.transform = `translate(${x}px, ${y}px) scale(${sx}, ${sy})`;

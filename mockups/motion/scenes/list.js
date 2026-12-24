@@ -1,6 +1,6 @@
 // Connecting to another Wi-Fi network; a moment later one of the networks goes out of range. The network travels to its new
 // place and the others make room; one that leaves fades out, then the gap closes.
-import { spring, clamp, pointer } from "../motion.js?v=1798119414";
+import { spring, clamp, pointer } from "../motion.js?v=1798122044";
 const PRESS = 900, DONE = 2000, GONE = 2900, ROW = 54, HEAD = 32;
 const NETS = { home: ["Home", "↓ 1.2 MiB/s, ↑ 96 KiB/s"], guest: ["Home Guests", "WPA2-Personal"], library: ["Library", "WPA2-Personal"], studio: ["Studio", "WPA2-Personal"], hall: ["Town Hall", "Insecure"] };
 // [from when, connected, available]
@@ -20,7 +20,7 @@ export default {
       if (k === "hall") el.querySelector("k-icon").setAttribute("name", "network-wireless-100");
       const label = [...btn.querySelectorAll("*")].find(e => !e.children.length && e.textContent.trim() === "Disconnect");
       body.append(el); place(el); Object.assign(el.style, { height: "52px", borderRadius: "8px" });
-      const y = spring([[0, at[0]], [PRESS, at[1], k === "studio" ? 300 : 260], [GONE + 90, at[2] ?? at[1], 240]]);
+      const y = spring([[0, at[0]], [PRESS, at[1], 240], [GONE + 90, at[2] ?? at[1], 240]]);
       return { k, el, at, sub: text[1], text: sub, btn, label, y };
     });
     row0.remove(); place(head0); place(head1);

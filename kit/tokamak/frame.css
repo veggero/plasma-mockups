@@ -35,6 +35,11 @@
 html.embedded[data-style="tokamak"] .k-window { backdrop-filter: none; }
 [data-style="tokamak"] .k-embed-backdrop { backdrop-filter: var(--tk-b-filter); }
 [data-style="tokamak"] .k-window.inactive { box-shadow: 0 0 0 1px var(--tk-b-border), var(--tk-shadow-window-inactive); }
+/* nor draw its whole shadow (the iframe cuts it 32px out): that's on the backdrop too */
+html.embedded[data-style="tokamak"] .k-window { box-shadow: 0 0 0 1px var(--tk-b-border); }
+[data-style="tokamak"] .k-embed-backdrop { box-shadow: var(--tk-shadow-window); }
+[data-style="tokamak"] .k-embed-backdrop.inactive { box-shadow: var(--tk-shadow-window-inactive); }
+[data-style="tokamak"] .preview .k-embed-backdrop { box-shadow: none; }   /* (a task tooltip's has its own) */
 [data-style="tokamak"] .k-window.maximized, [data-style="tokamak"] .k-window.tiled { border-radius: 0; }
 [data-style="tokamak"] .k-window.maximized { box-shadow: none; }
 /* the frost catches light along its top edge */

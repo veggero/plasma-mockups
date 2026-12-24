@@ -10,8 +10,8 @@
     if (p.get("style") !== "tokamak") { p.set("style", "tokamak"); location.replace("?" + p + location.hash); }
   })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1798119414">
-<script type="module" src="kit/plasma.js?v=1798119414"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1798122044">
+<script type="module" src="kit/plasma.js?v=1798122044"></script>
 <style>
   html, body { margin: 0; }
   html { background: var(--tk-a); }
@@ -47,16 +47,14 @@
   .spec th, .spec td { padding: 3px 0; border-top: 1px solid var(--line); font-weight: 400; text-align: right; }
   .spec th { text-align: left; color: var(--muted); }
   .spec tr:first-child > * { border-top: 0; }
+  main > p.next { margin-top: 40px; }
   /* the motion clips: a still, with its video over it once it plays */
   .clip { position: relative; border-radius: 10px; overflow: hidden; }
   .clip video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
-  main > p.next { margin-top: 28px; }
   .times { width: 100%; margin: 20px 0; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
   .times th, .times td { padding: 6px 0; border-top: 1px solid var(--line); font-weight: 400; text-align: left; }
   .times td { width: 72px; text-align: right; }
   .times tr:first-child > * { border-top: 0; color: var(--muted); font-size: 13.5px; }
-  .steps { margin: 0; padding-left: 22px; }
-  .steps li + li { margin-top: 6px; }
   .hero img { max-width: 1008px; }
 
   aside { position: sticky; top: 24px; align-self: start; margin-top: 92px; font-size: 14px; }
@@ -181,64 +179,90 @@
     </div>
 
     <h2 id="motion">Motion</h2>
-    <p>Most animations in Plasma already take 100 to 300ms, but they don't share any rules. These are for all of Plasma, with any style. Each video plays at real speed, then the key moment at ¼ speed.</p>
+    <p>Motion shows where an element comes from, where it goes and what changed. Everything that moves or changes size uses a spring; changes of color and opacity alone use a fade.</p>
 
-    <h3 id="origin">Things come from somewhere and go back there</h3>
-    <p>A window opens from the icon that launched it, and minimizing is the same path backwards.</p>
+    <h3 id="timing">Timing</h3>
+    <p>All times are in milliseconds and follow the animation speed setting. The time of a spring is how long it takes to cover 99% of the way.</p>
+    <table class="times">
+      <tr><th></th><td>In</td><td>Out</td></tr>
+      <tr><th>Hover (fade)</th><td>150</td><td>200</td></tr>
+      <tr><th>Press (fade)</th><td>60</td><td>200</td></tr>
+      <tr><th>Menus, tooltips (fade)</th><td>120</td><td>80</td></tr>
+      <tr><th>Popups, dialogs, list items (spring)</th><td>240</td><td>160</td></tr>
+      <tr><th>Pages (spring)</th><td>240</td><td>240</td></tr>
+      <tr><th>Windows (spring)</th><td>300</td><td>240</td></tr>
+      <tr><th>Desktops, Overview (spring)</th><td>350</td><td>350</td></tr>
+    </table>
+    <p class="next">A fade changes the colors, the border and the shadow together.</p>
+    <div class="fig clip" data-clip="motion-hover">
+      <img class="l" src="renders-tokamak/materials/motion-hover.jpg" width="880" height="640" loading="lazy" alt="The buttons of a dialog fade as the pointer hovers and presses them">
+      <img class="d" src="renders-tokamak/materials/motion-hover-dark.jpg" width="880" height="640" loading="lazy" alt="The buttons of a dialog fade as the pointer hovers and presses them">
+    </div>
+    <p class="next">Springs are critically damped, so they never bounce. If the target changes midway, they go on from the current position and speed.</p>
+    <div class="fig clip" data-clip="motion-turn">
+      <img class="l" src="renders-tokamak/materials/motion-turn.jpg" width="880" height="640" loading="lazy" alt="Kickoff, clicked again while it opens, turns around">
+      <img class="d" src="renders-tokamak/materials/motion-turn-dark.jpg" width="880" height="640" loading="lazy" alt="Kickoff, clicked again while it opens, turns around">
+    </div>
+
+    <h3 id="motion-windows">Windows</h3>
+    <p>A window grows out of its icon in the task manager, from the size and position of the icon, and minimizes back into it along the same path. It's fully opaque from halfway on.</p>
     <div class="fig clip" data-clip="motion-window">
       <img class="l" src="renders-tokamak/materials/motion-window.jpg" width="880" height="640" loading="lazy" alt="Dolphin opened from the task manager, then minimized">
       <img class="d" src="renders-tokamak/materials/motion-window-dark.jpg" width="880" height="640" loading="lazy" alt="Dolphin opened from the task manager, then minimized">
     </div>
-    <p class="next">A popup grows out of its button and goes back into it. This builds on <a href="https://invent.kde.org/plasma/kwin/-/merge_requests/10458">KWin MR 10458</a>, with a spring so that it can turn around midway.</p>
+    <p class="next">When a window is maximized, tiled or restored, its edges move to the new place and its content is laid out at every step, never stretched.</p>
+    <div class="fig clip" data-clip="motion-maximize">
+      <img class="l" src="renders-tokamak/materials/motion-maximize.jpg" width="880" height="640" loading="lazy" alt="A window grows to the whole screen and back">
+      <img class="d" src="renders-tokamak/materials/motion-maximize-dark.jpg" width="880" height="640" loading="lazy" alt="A window grows to the whole screen and back">
+    </div>
+
+    <h3 id="motion-popups">Popups</h3>
+    <p>A popup grows out of the button that opens it: it starts next to the panel, as wide as the button, and keeps its proportions. It's fully opaque from halfway on, and goes back into the button when it closes.</p>
     <div class="fig clip" data-clip="motion-popup">
       <img class="l" src="renders-tokamak/materials/motion-popup.jpg" width="880" height="640" loading="lazy" alt="The volume popup opened from the panel, then the calendar">
       <img class="d" src="renders-tokamak/materials/motion-popup-dark.jpg" width="880" height="640" loading="lazy" alt="The volume popup opened from the panel, then the calendar">
     </div>
+    <p class="next">Menus and tooltips open right where the pointer is, so they only fade.</p>
+    <div class="fig clip" data-clip="motion-menu">
+      <img class="l" src="renders-tokamak/materials/motion-menu.jpg" width="880" height="640" loading="lazy" alt="A context menu fades in at the pointer">
+      <img class="d" src="renders-tokamak/materials/motion-menu-dark.jpg" width="880" height="640" loading="lazy" alt="A context menu fades in at the pointer">
+    </div>
 
-    <h3 id="direction">Direction says where you are</h3>
-    <p>Deeper comes in from the right, back comes in from the left: folders in Dolphin, pages in System Settings, Kickoff and Kirigami.</p>
+    <h3 id="motion-pages">Pages</h3>
+    <p>Pages move in the direction of the navigation: going deeper, the new page comes in from the right; going back, from the left. Both pages move by 72px. The old one fades out in the first two thirds of the way, the new one fades in during the last two.</p>
     <div class="fig clip" data-clip="motion-folder">
       <img class="l" src="renders-tokamak/materials/motion-folder.jpg" width="880" height="640" loading="lazy" alt="Opening the Documents folder in Dolphin, then going back">
       <img class="d" src="renders-tokamak/materials/motion-folder-dark.jpg" width="880" height="640" loading="lazy" alt="Opening the Documents folder in Dolphin, then going back">
     </div>
+    <p class="next">Sidebars and header areas stay still; only the title and the buttons that change fade.</p>
+    <div class="fig clip" data-clip="motion-tray">
+      <img class="l" src="renders-tokamak/materials/motion-tray.jpg" width="880" height="640" loading="lazy" alt="Pages moving in the system tray's popup">
+      <img class="d" src="renders-tokamak/materials/motion-tray-dark.jpg" width="880" height="640" loading="lazy" alt="Pages moving in the system tray's popup">
+    </div>
 
-    <h3 id="lists">Lists move, they don't jump</h3>
-    <p>An item that changes place travels there and the others make room; an item that leaves fades out, then the gap closes. This is for networks, Bluetooth and volume devices, tasks and desktop icons.</p>
+    <h3 id="motion-lists">Lists</h3>
+    <p>An item that changes place travels above the others, on pastel with a hairline and a soft shadow, while they make room.</p>
     <div class="fig clip" data-clip="motion-list">
       <img class="l" src="renders-tokamak/materials/motion-list.jpg" width="880" height="640" loading="lazy" alt="Connecting to another network, then one going out of range">
       <img class="d" src="renders-tokamak/materials/motion-list-dark.jpg" width="880" height="640" loading="lazy" alt="Connecting to another network, then one going out of range">
     </div>
+    <p class="next">An item that leaves fades out and shrinks to 94%; the others close the gap 90ms later. For one that joins, the others make room first; 90ms later it fades in and grows from 94%.</p>
+    <div class="fig clip" data-clip="motion-notifications">
+      <img class="l" src="renders-tokamak/materials/motion-notifications.jpg" width="880" height="640" loading="lazy" alt="A notification leaves and another one joins">
+      <img class="d" src="renders-tokamak/materials/motion-notifications-dark.jpg" width="880" height="640" loading="lazy" alt="A notification leaves and another one joins">
+    </div>
 
-    <h3 id="gestures">Your hand leads</h3>
-    <p>A quick flick counts even if it's short, and the animation goes on at the speed of your fingers. Desktops, Overview and the window view all use the same threshold.</p>
+    <h3 id="motion-gestures">Gestures</h3>
+    <p>The content follows the fingers. When they lift, a spring takes over at their speed: it completes the movement if it's past 25% of the way, and goes back otherwise.</p>
+    <div class="fig clip" data-clip="motion-overview">
+      <img class="l" src="renders-tokamak/materials/motion-overview.jpg" width="880" height="640" loading="lazy" alt="Four fingers on the touchpad open the Overview">
+      <img class="d" src="renders-tokamak/materials/motion-overview-dark.jpg" width="880" height="640" loading="lazy" alt="Four fingers on the touchpad open the Overview">
+    </div>
+    <p class="next">A quick flick completes it at any distance, if the fingers were faster than one desktop per second.</p>
     <div class="fig clip" data-clip="motion-flick">
       <img class="l" src="renders-tokamak/materials/motion-flick.jpg" width="880" height="640" loading="lazy" alt="Two short three-finger flicks to the next desktop">
       <img class="d" src="renders-tokamak/materials/motion-flick-dark.jpg" width="880" height="640" loading="lazy" alt="Two short three-finger flicks to the next desktop">
     </div>
-
-    <h3 id="timing">Timing</h3>
-    <p>What moves uses a spring without bounce, which keeps its position and speed when you change your mind midway. Fades are simple timed fades.</p>
-    <p>Leaving is faster than arriving, except for hover, which fades out a little slower so that it doesn't flicker when the pointer passes over many items.</p>
-    <table class="times">
-      <tr><th></th><td>In</td><td>Out</td></tr>
-      <tr><th>Hover, press, small color changes</th><td>100ms</td><td>150ms</td></tr>
-      <tr><th>Menus and tooltips</th><td>120ms</td><td>80ms</td></tr>
-      <tr><th>Popups, dialogs, lists and pages</th><td>240ms</td><td>160ms</td></tr>
-      <tr><th>Windows</th><td>300ms</td><td>240ms</td></tr>
-      <tr><th>Desktops and Overview</th><td>350ms</td><td>350ms</td></tr>
-    </table>
-    <p>The first two rows are fades, the others are springs, measured until they are 99% there. The animation speed setting scales all of them; with animations off, everything is instant.</p>
-
-    <h3 id="motion-steps">Where to change it</h3>
-    <ol class="steps">
-      <li><b>Small fixes:</b> faster exits for menus and tooltips, a curve for the 67 shell animations that have none, and the ones that ignore the speed setting.</li>
-      <li><b>Shared values:</b> the springs next to Kirigami.Units, the same numbers in KWin and Breeze, and a motion page in the HIG.</li>
-      <li><b>Gestures:</b> KWin passes the release speed to its springs, and all gestures use one threshold.</li>
-      <li><b>Popups:</b> MR 10458, then make it reversible.</li>
-      <li><b>Lists:</b> one set of transitions for all applets. A Qt bug (QTBUG-110366) breaks them when items change size.</li>
-      <li><b>Pages:</b> Dolphin and System Settings, then one shared transition for the rest.</li>
-      <li><b>Windows from their icon:</b> the hardest, as KWin must know the icon before the first frame of the window.</li>
-    </ol>
 
     <footer><a href="./?style=tokamak">All mockups in Tokamak</a></footer>
   </main>

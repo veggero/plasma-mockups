@@ -54,3 +54,19 @@ export function wallpapers(root, selector) {
   root.querySelectorAll(selector).forEach(d => Object.assign(d.style, { backgroundImage, backgroundSize, backgroundPosition }));
   root.style.background = "#0b0d12"; root.style.overflow = "hidden";
 }
+// A popup that grows out of its button: starts next to it, as wide as it, and keeps its proportions; steps as for spring()
+export function popup(root, el, button, steps) {
+  const rr = root.getBoundingClientRect(), rel = e => { const r = e.getBoundingClientRect(); return { x: r.left - rr.left, y: r.top - rr.top, w: r.width, h: r.height }; };
+  const f = rel(el), o = rel(button), w = Math.min(o.w, f.w), s = w / f.w, around = veils(el), grow = spring([[0, 0], ...steps]);
+  const from = { x: clamp(o.x + o.w / 2 - w / 2, f.x, f.x + f.w - w), y: f.y + f.h * (1 - s) };
+  el.style.transformOrigin = "0 0";
+  return { center: [o.x + o.w / 2, o.y + o.h / 2], draw(t) {
+    const p = grow(t), open = steps.findLast(x => t >= x[0])?.[1] === 1;
+    button.classList.toggle("expanded", open); around(p ** 2);
+    el.style.visibility = p > .01 ? "" : "hidden"; el.style.opacity = clamp(p * 2);
+    el.style.transform = `translate(${mix(from.x - f.x, 0, p)}px, ${mix(from.y - f.y, 0, p)}px) scale(${mix(s, 1, p)})`;
+    return open;
+  } };
+}
+// a touchpad with n fingers on it (.pad > .fingers)
+export const touchpad = n => `<div class="pad" style="position:absolute;right:18px;bottom:74px;width:190px;height:112px;border-radius:14px;background:rgb(20 24 34/.86);box-shadow:inset 0 0 0 1px rgb(255 255 255/.16)"><div class="fingers" style="position:absolute;left:0;top:0">${[8, 0, 6, 14].slice(0, n).map((y, i) => `<i style="position:absolute;left:${i * 24}px;top:${y}px;width:18px;height:18px;border-radius:50%;background:#fff"></i>`).join("")}</div></div>`;

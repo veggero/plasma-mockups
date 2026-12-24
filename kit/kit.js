@@ -311,7 +311,7 @@ class KEmbed extends HTMLElement {
         if (win) {
           const r = win.getBoundingClientRect(), at = v => off + (v - off) * scale;
           const back = document.createElement("div");
-          back.className = "k-embed-backdrop";
+          back.className = "k-embed-backdrop" + (win.classList.contains("inactive") ? " inactive" : "");
           Object.assign(back.style, { position: "absolute", left: at(r.left) + "px", top: at(r.top) + "px",
             width: r.width * scale + "px", height: r.height * scale + "px",
             borderRadius: parseFloat(frame.contentWindow.getComputedStyle(win).borderTopLeftRadius) * scale + "px" });
