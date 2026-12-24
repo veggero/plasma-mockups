@@ -10,8 +10,8 @@
     if (p.get("style") !== "tokamak") { p.set("style", "tokamak"); location.replace("?" + p + location.hash); }
   })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1798113714">
-<script type="module" src="kit/plasma.js?v=1798113714"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1798114375">
+<script type="module" src="kit/plasma.js?v=1798114375"></script>
 <style>
   html, body { margin: 0; }
   html { background: var(--tk-a); }
@@ -36,6 +36,17 @@
   .fig img { display: block; width: 100%; height: auto; }
   .fig .d, [data-scheme="dark"] .fig .l { display: none; }
   [data-scheme="dark"] .fig .d { display: block; }
+  /* the icon specs: what to do on the left, its figure on the right (above each other on a phone) */
+  .spec { display: grid; grid-template-columns: minmax(0, 256px) minmax(0, 440px); gap: 24px; align-items: center; margin: 28px 0 0; font-size: 15px; line-height: 1.55; }
+  .spec .fig { margin: 0; }
+  .spec h4 { font-size: 15px; font-weight: 600; margin: 0 0 2px; }
+  .spec p, .spec ol { margin: 0; }
+  .spec ol { padding-left: 20px; }
+  .spec li + li { margin-top: 4px; }
+  .spec table { width: 100%; margin-top: 8px; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+  .spec th, .spec td { padding: 3px 0; border-top: 1px solid var(--line); font-weight: 400; text-align: right; }
+  .spec th { text-align: left; color: var(--muted); }
+  .spec tr:first-child > * { border-top: 0; }
   .hero img { max-width: 1008px; }
 
   aside { position: sticky; top: 24px; align-self: start; margin-top: 92px; font-size: 14px; }
@@ -51,6 +62,7 @@
     h2 { font-size: 24px; margin-top: 48px; }
     html body { font-size: 16px; }
     .fig { margin-top: 22px; }
+    .spec { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 32px; }
   }
 </style>
 </head><body>
@@ -105,26 +117,57 @@
     </div>
 
     <h2 id="iconography">Iconography</h2>
-    <p>Tokamak has two types of icons. Symbolic icons are line drawings for actions, states and small places: menus, tool bars, sidebars and the system tray. Colorful icons are solid objects, such as folders and the trash, and are used from 32px up.</p>
+    <p>Symbolic icons are for actions, states and files, at any size. Colorful icons are for apps, folders, the trash and the desktop, from 32px up. All sizes below are in pixels.</p>
 
     <h3 id="symbolic">Symbolic icons</h3>
-    <p>Symbolic icons are based on the ones <a href="https://invent.kde.org/frameworks/oxygen-icons/-/tree/master/simbolicActions">Nuno Pinheiro draws for Oxygen</a>.</p>
-    <p>Draw the outline of the object with 1px lines, round ends and slightly rounded corners. Lines are 1px at every size: a bigger icon gets more room and more detail, not thicker lines. Keep straight lines on the pixel grid, and center the drawing: its longer side is 12px in a 16px icon, 16px in a 22px one and 26px in a 32px one.</p>
-    <p>Only use the colors of the color scheme, so that the icon works in light and dark. The object uses the text color, and its surfaces are filled with the same color at 10% opacity. The accent color is for the action or the content; the positive, neutral and negative colors are only for states and for destructive actions.</p>
-    <p>An action on an object is a badge in the bottom right corner; use only one, and stop the lines of the object 1px before it. Something that's off has a diagonal line across it. In levels, such as signal and volume, the missing part is still there at 40% opacity.</p>
-    <div class="fig">
-      <img class="l" src="renders-tokamak/materials/icons-symbolic.png" width="960" height="704" loading="lazy" alt="The save icon at 16, 22 and 32px on its pixel grid, and symbolic icons showing the colors, badges, on and off states and levels">
-      <img class="d" src="renders-tokamak/materials/icons-symbolic-dark.png" width="960" height="704" loading="lazy" alt="The save icon at 16, 22 and 32px on its pixel grid, and symbolic icons showing the colors, badges, on and off states and levels">
+    <p>Based on the ones <a href="https://invent.kde.org/frameworks/oxygen-icons/-/tree/master/simbolicActions">Nuno Pinheiro draws for Oxygen</a>.</p>
+    <div class="spec">
+      <div><h4>Size and lines</h4><p>Lines are 1px at every size, on the pixel grid, with round ends. Circles are 1px bigger than the drawing size.</p><table><tr><th>Icon</th><td>16</td><td>22</td><td>32</td><td>48</td></tr><tr><th>Drawing</th><td>12</td><td>16</td><td>26</td><td>40</td></tr><tr><th>Margin</th><td>2</td><td>3</td><td>3</td><td>4</td></tr><tr><th>Corner radius</th><td>1</td><td>1.5</td><td>2</td><td>3</td></tr></table></div>
+      <div class="fig"><img class="l" src="renders-tokamak/materials/icons-symbolic-size.png" width="440" height="236" loading="lazy" alt="The save icon at 16, 22 and 32px on its pixel grid"><img class="d" src="renders-tokamak/materials/icons-symbolic-size-dark.png" width="440" height="236" loading="lazy" alt="The save icon at 16, 22 and 32px on its pixel grid"></div>
+    </div>
+    <div class="spec">
+      <div><h4>Color</h4><p>The object is in the text color, filled at 10%. The action is in the accent color. States and destructive actions are positive, neutral or negative, filled at 25%.</p></div>
+      <div class="fig"><img class="l" src="renders-tokamak/materials/icons-symbolic-color.png" width="440" height="128" loading="lazy" alt="Copy in the text color, New with an accent plus, a shield with a positive check mark, a neutral warning and a negative Delete"><img class="d" src="renders-tokamak/materials/icons-symbolic-color-dark.png" width="440" height="128" loading="lazy" alt="Copy in the text color, New with an accent plus, a shield with a positive check mark, a neutral warning and a negative Delete"></div>
+    </div>
+    <div class="spec">
+      <div><h4>Badges</h4><p>One per icon, in the bottom right corner. The lines of the object stop 1px before it.</p><table><tr><th>Icon</th><td>16</td><td>22</td><td>32</td><td>48</td></tr><tr><th>Badge</th><td>7</td><td>9</td><td>12</td><td>16</td></tr></table></div>
+      <div class="fig"><img class="l" src="renders-tokamak/materials/icons-symbolic-badge.png" width="440" height="188" loading="lazy" alt="New Folder on its pixel grid, then Download, Save As and Properties"><img class="d" src="renders-tokamak/materials/icons-symbolic-badge-dark.png" width="440" height="188" loading="lazy" alt="New Folder on its pixel grid, then Download, Save As and Properties"></div>
+    </div>
+    <div class="spec">
+      <div><h4>Off</h4><p>A 1px line from the bottom left to the top right corner of the drawing, with a 1px gap on both sides.</p></div>
+      <div class="fig"><img class="l" src="renders-tokamak/materials/icons-symbolic-off.png" width="440" height="188" loading="lazy" alt="Disabled notifications on the pixel grid, then a muted microphone, a hidden item and muted volume"><img class="d" src="renders-tokamak/materials/icons-symbolic-off-dark.png" width="440" height="188" loading="lazy" alt="Disabled notifications on the pixel grid, then a muted microphone, a hidden item and muted volume"></div>
+    </div>
+    <div class="spec">
+      <div><h4>Levels</h4><p>The missing part is at 40% opacity.</p></div>
+      <div class="fig"><img class="l" src="renders-tokamak/materials/icons-symbolic-level.png" width="440" height="100" loading="lazy" alt="Weak, good and excellent signal, and low, medium and high volume"><img class="d" src="renders-tokamak/materials/icons-symbolic-level-dark.png" width="440" height="100" loading="lazy" alt="Weak, good and excellent signal, and low, medium and high volume"></div>
     </div>
 
     <h3 id="colorful">Colorful icons</h3>
-    <p>Colorful icons are based on the <a href="https://invent.kde.org/frameworks/breeze-icons/-/merge_requests/297">places icons by Ken Vermette</a>.</p>
-    <p>Start from a flat shape in the accent color, darkened by 10%. The back of the folder is the same color, much darker. Then add a white light from the top at 20% opacity, which fades towards the bottom, and finish the front with thin edges, lighter at the top and darker at the bottom. Edges are 1px at every size, just like the lines of symbolic icons.</p>
-    <p>What's inside the folder is a flat symbol on its front, in dark gray at 60% opacity, so that the accent color is visible through it. It has no light or shadow of its own.</p>
-    <p>Folders follow the accent color of the wallpaper. Other objects can have their own colors and materials, but they use the color scheme where they can: the trash uses the text color, so it's dark in the light theme and light in the dark one.</p>
-    <div class="fig">
-      <img class="l" src="renders-tokamak/materials/icons-colorful.png" width="960" height="636" loading="lazy" alt="The music folder built in five steps, its sizes from 32 to 96px, an open folder, the trash and the desktop, and folders on four wallpapers with their accent colors">
-      <img class="d" src="renders-tokamak/materials/icons-colorful-dark.png" width="960" height="636" loading="lazy" alt="The music folder built in five steps, its sizes from 32 to 96px, an open folder, the trash and the desktop, and folders on four wallpapers with their accent colors">
+    <p>Based on Ken Vermette's <a href="https://invent.kde.org/frameworks/breeze-icons/-/merge_requests/297">places icons</a> and Breeze app icons, such as KDevelop, Konqueror and KolourPaint.</p>
+    <div class="spec">
+      <div><h4>Size</h4><p>Apps are 40×40 in a 48px icon, with a 4px margin; narrow ones keep the height, wide ones the width. Places are 3/4 of the icon high, with 1/8 above and below.</p><table><tr><th>Places icon</th><td>32</td><td>48</td><td>64</td><td>96</td></tr><tr><th>Height</th><td>24</td><td>36</td><td>48</td><td>72</td></tr><tr><th>Folder width</th><td>28</td><td>42</td><td>56</td><td>84</td></tr><tr><th>Folder radius</th><td>2</td><td>2</td><td>3</td><td>4</td></tr></table></div>
+      <div class="fig"><img class="l" src="renders-tokamak/materials/icons-colorful-size.png" width="440" height="204" loading="lazy" alt="The drawing box of Konsole at 48px, and of a folder and the trash at 64px"><img class="d" src="renders-tokamak/materials/icons-colorful-size-dark.png" width="440" height="204" loading="lazy" alt="The drawing box of Konsole at 48px, and of a folder and the trash at 64px"></div>
+    </div>
+    <div class="spec">
+      <div><h4>Drawing</h4><ol>
+        <li><b>Shape:</b> flat, at most 3 layers. The back of a folder is 40% black over its color.</li>
+        <li><b>Light:</b> from above. On folders it's white, from 20% at the top center to 0.</li>
+        <li><b>Edges:</b> 1px, white at the top and black at the bottom. 30% on apps, 10% on folders.</li>
+        <li><b>Symbol:</b> on apps, with a 45° shadow to the bottom right, from 40% to 0. On folders, flat #31363b at 60%, no shadow.</li>
+      </ol></div>
+      <div class="fig"><img class="l" src="renders-tokamak/materials/icons-colorful-steps.png" width="440" height="288" loading="lazy" alt="Konsole and the music folder drawn in four steps: shape, light, edges and symbol"><img class="d" src="renders-tokamak/materials/icons-colorful-steps-dark.png" width="440" height="288" loading="lazy" alt="Konsole and the music folder drawn in four steps: shape, light, edges and symbol"></div>
+    </div>
+    <div class="spec">
+      <div><h4>Apps</h4><p>Apps have their own colors and materials, the same in light and dark; only small parts use the accent color, like the sliders of System Settings. Each needs its own silhouette or main color. Rectangles have a 1px corner radius.</p></div>
+      <div class="fig"><img class="l" src="renders-tokamak/materials/icons-colorful-apps.png" width="440" height="200" loading="lazy" alt="KDevelop, Konqueror and KolourPaint by Ken Vermette, then Elisa, System Settings and Ark"><img class="d" src="renders-tokamak/materials/icons-colorful-apps-dark.png" width="440" height="200" loading="lazy" alt="KDevelop, Konqueror and KolourPaint by Ken Vermette, then Elisa, System Settings and Ark"></div>
+    </div>
+    <div class="spec">
+      <div><h4>Folders</h4><p>The accent color of the wallpaper with 10% black over it.</p></div>
+      <div class="fig"><img class="l" src="renders-tokamak/materials/icons-colorful-folders.png" width="440" height="212" loading="lazy" alt="Folders on four wallpapers, each in the accent color of its wallpaper"><img class="d" src="renders-tokamak/materials/icons-colorful-folders-dark.png" width="440" height="212" loading="lazy" alt="Folders on four wallpapers, each in the accent color of its wallpaper"></div>
+    </div>
+    <div class="spec">
+      <div><h4>Other places</h4><p>The trash is in the text color, so it changes between light and dark, with a metal base from #909c9c to #b0b8b8.</p></div>
+      <div class="fig"><img class="l" src="renders-tokamak/materials/icons-colorful-objects.png" width="440" height="124" loading="lazy" alt="The empty trash, the full trash and the desktop"><img class="d" src="renders-tokamak/materials/icons-colorful-objects-dark.png" width="440" height="124" loading="lazy" alt="The empty trash, the full trash and the desktop"></div>
     </div>
 
     <footer><a href="./?style=tokamak">All mockups in Tokamak</a></footer>

@@ -1,13 +1,13 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
 <title>Iconography: one folder on a wallpaper</title>
-<meta name="mockup-size" content="231x180">
+<meta name="mockup-size" content="214x100">
 <meta name="mockup-schemes" content="light dark">
-<link rel="stylesheet" href="../../kit/kit.css?v=1798113714">
+<link rel="stylesheet" href="../../kit/kit.css?v=1798114375">
 <style>html, body { margin: 0; overflow: hidden; } .k-stage { width: 100vw; height: 100vh; display: grid; place-items: center; }</style>
-<!-- a tile of icons-colorful.html: ?wall= gives the accent color -->
-<script type="module" src="../../kit/plasma.js?v=1798113714"></script>
-</head><body><div class="k-stage"><k-icon size="96"></k-icon></div>
+<!-- a tile of icons-colorful-folders.html: ?wall= gives the accent color -->
+<script type="module" src="../../kit/plasma.js?v=1798114375"></script>
+</head><body><div class="k-stage"><k-icon size="64"></k-icon></div>
 <script>
   const ICON = { next: "folder-documents", scarlettree: "folder-pictures", nuvole: "folder-music", kay: "folder-videos" };
   document.querySelector("k-icon").setAttribute("name", ICON[new URLSearchParams(location.search).get("wall")] || "folder");

@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Iconography: how a colorful icon is built</title>
+<meta name="mockup-size" content="440x288">
+<meta name="mockup-schemes" content="light dark">
+<link rel="stylesheet" href="../../kit/kit.css?v=1798114375">
+<link rel="stylesheet" href="figures.css?v=1798114375">
+<link rel="stylesheet" href="icons.css?v=1798114375">
+<script type="module">
+import { board, big } from "./icons.js?v=1798114375";
+// Konsole's icon and Ken Vermette's folder-music, with their layers added in the order the text names them
+const STEPS = ["Shape", "Light", "Edges", "Symbol"];
+const row = (n, s, z, labels) => STEPS.map((t, i) => big(n, s, z, labels && t, `data-step="${i}"`));
+board(288, [row("utilities-terminal", 48, 2), row("folder-music", 64, 1.5, true)], () => {
+  for (const d of document.querySelectorAll("[data-step]")) {
+    const step = +d.dataset.step, folder = d.querySelector('[id^="content"]');
+    let layers;
+    if (folder) {
+      const c = [...folder.children], k = c.findIndex(e => e.id.startsWith("decal"));
+      layers = c.map((e, i) => [e, i < k ? 0 : i === k ? 3 : i <= k + 2 ? 0 : i === k + 3 ? 1 : 2]);
+    } else {
+      const c = [...d.querySelector("svg").children].filter(e => e.tagName !== "defs");
+      layers = c.map((e, i) => [e, [0, 2, 3, 3, 2][i]]);
+      if (step < 1) c[0].style.fill = "#2a2c2f";   // the base before its gradient
+    }
+    for (const [e, at] of layers) if (at > step) e.remove();
+  }
+});
+</script>
+<script type="module" src="../../kit/plasma.js?v=1798114375"></script>
+</head><body><div id="bento"></div></body></html>

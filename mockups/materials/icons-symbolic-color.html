@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Iconography: colors of the symbolic icons</title>
+<meta name="mockup-size" content="440x128">
+<meta name="mockup-schemes" content="light dark">
+<link rel="stylesheet" href="../../kit/kit.css?v=1798114375">
+<link rel="stylesheet" href="figures.css?v=1798114375">
+<link rel="stylesheet" href="icons.css?v=1798114375">
+<script type="module">
+import { board, big } from "./icons.js?v=1798114375";
+board(128, [[["edit-copy", "Text"], ["document-new", "Accent"], ["security-high", "Positive"], ["dialog-warning", "Neutral"], ["edit-delete", "Negative"]].map(([n, t]) => big(n, 22, 2, t))]);
+</script>
+<script type="module" src="../../kit/plasma.js?v=1798114375"></script>
+</head><body><div id="bento"></div></body></html>
