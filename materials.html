@@ -10,8 +10,8 @@
     if (p.get("style") !== "tokamak") { p.set("style", "tokamak"); location.replace("?" + p + location.hash); }
   })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1797942883">
-<script type="module" src="kit/plasma.js?v=1797942883"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1798113714">
+<script type="module" src="kit/plasma.js?v=1798113714"></script>
 <style>
   html, body { margin: 0; }
   html { background: var(--tk-a); }
@@ -104,6 +104,29 @@
       <img class="d" src="renders-tokamak/materials/veil-dark.png" width="960" height="824" loading="lazy" alt="KRunner with results over Konsole, a task tooltip over the desktop, Kate's Close Document dialog over its window and the desktop menu under desktop icons, each on a different wallpaper">
     </div>
 
+    <h2 id="iconography">Iconography</h2>
+    <p>Tokamak has two types of icons. Symbolic icons are line drawings for actions, states and small places: menus, tool bars, sidebars and the system tray. Colorful icons are solid objects, such as folders and the trash, and are used from 32px up.</p>
+
+    <h3 id="symbolic">Symbolic icons</h3>
+    <p>Symbolic icons are based on the ones <a href="https://invent.kde.org/frameworks/oxygen-icons/-/tree/master/simbolicActions">Nuno Pinheiro draws for Oxygen</a>.</p>
+    <p>Draw the outline of the object with 1px lines, round ends and slightly rounded corners. Lines are 1px at every size: a bigger icon gets more room and more detail, not thicker lines. Keep straight lines on the pixel grid, and center the drawing: its longer side is 12px in a 16px icon, 16px in a 22px one and 26px in a 32px one.</p>
+    <p>Only use the colors of the color scheme, so that the icon works in light and dark. The object uses the text color, and its surfaces are filled with the same color at 10% opacity. The accent color is for the action or the content; the positive, neutral and negative colors are only for states and for destructive actions.</p>
+    <p>An action on an object is a badge in the bottom right corner; use only one, and stop the lines of the object 1px before it. Something that's off has a diagonal line across it. In levels, such as signal and volume, the missing part is still there at 40% opacity.</p>
+    <div class="fig">
+      <img class="l" src="renders-tokamak/materials/icons-symbolic.png" width="960" height="704" loading="lazy" alt="The save icon at 16, 22 and 32px on its pixel grid, and symbolic icons showing the colors, badges, on and off states and levels">
+      <img class="d" src="renders-tokamak/materials/icons-symbolic-dark.png" width="960" height="704" loading="lazy" alt="The save icon at 16, 22 and 32px on its pixel grid, and symbolic icons showing the colors, badges, on and off states and levels">
+    </div>
+
+    <h3 id="colorful">Colorful icons</h3>
+    <p>Colorful icons are based on the <a href="https://invent.kde.org/frameworks/breeze-icons/-/merge_requests/297">places icons by Ken Vermette</a>.</p>
+    <p>Start from a flat shape in the accent color, darkened by 10%. The back of the folder is the same color, much darker. Then add a white light from the top at 20% opacity, which fades towards the bottom, and finish the front with thin edges, lighter at the top and darker at the bottom. Edges are 1px at every size, just like the lines of symbolic icons.</p>
+    <p>What's inside the folder is a flat symbol on its front, in dark gray at 60% opacity, so that the accent color is visible through it. It has no light or shadow of its own.</p>
+    <p>Folders follow the accent color of the wallpaper. Other objects can have their own colors and materials, but they use the color scheme where they can: the trash uses the text color, so it's dark in the light theme and light in the dark one.</p>
+    <div class="fig">
+      <img class="l" src="renders-tokamak/materials/icons-colorful.png" width="960" height="636" loading="lazy" alt="The music folder built in five steps, its sizes from 32 to 96px, an open folder, the trash and the desktop, and folders on four wallpapers with their accent colors">
+      <img class="d" src="renders-tokamak/materials/icons-colorful-dark.png" width="960" height="636" loading="lazy" alt="The music folder built in five steps, its sizes from 32 to 96px, an open folder, the trash and the desktop, and folders on four wallpapers with their accent colors">
+    </div>
+
     <footer><a href="./?style=tokamak">All mockups in Tokamak</a></footer>
   </main>
   <aside>
@@ -112,6 +135,7 @@
     <a href="#frost">Frost</a>
     <a href="#glaze">Glaze</a>
     <a href="#veil">Veil</a>
+    <a href="#iconography">Iconography</a>
   </aside>
 </div>
 </body></html>

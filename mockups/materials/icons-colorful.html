@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Iconography: how a colorful icon is drawn</title>
+<meta name="mockup-size" content="960x636">
+<meta name="mockup-schemes" content="light dark">
+<link rel="stylesheet" href="../../kit/kit.css?v=1798113714">
+<link rel="stylesheet" href="figures.css?v=1798113714">
+<link rel="stylesheet" href="icons.css?v=1798113714">
+<script type="module">
+import { bento } from "./figures.js?v=1798113714";
+// Ken Vermette's folder-music (64px, twice as big) put together layer by layer, then its sizes, other objects, and the accent colors of four wallpapers
+const STEPS = ["Accent color", "Darker back", "Light from the top", "Edges", "Symbol"];
+const icon = (n, s) => `<k-icon name="${n}" size="${s}"></k-icon>`;
+const wall = (x, wall) => ({ x, y: 456, w: 231, h: 180, page: "materials/icon-wall", size: [231, 180], wall });
+bento([
+  { x: 0, y: 0, w: 960, h: 252, cls: "board", html: `<div class="set" style="gap: 48px; padding-top: 38px">${STEPS.map((t, i) => `<div class="one step" data-step="${i}"><k-icon name="folder-music" size="64" style="transform: scale(2); margin: 32px"></k-icon>${t}</div>`).join("")}</div>` },
+  { x: 0, y: 264, w: 474, h: 180, cls: "board", html: `<div class="set" style="gap: 32px; align-items: flex-end; padding-bottom: 24px">${[32, 48, 64, 96].map(s => `<div class="one">${icon("folder-music", s)}${s}px</div>`).join("")}</div>` },
+  { x: 486, y: 264, w: 474, h: 180, cls: "board", html: `<div class="set" style="gap: 32px; align-items: flex-end; padding-bottom: 24px">${[["folder-open", "Open"], ["user-trash", "Trash"], ["user-trash-full", "Full trash"], ["user-desktop", "Desktop"]].map(([n, t]) => `<div class="one">${icon(n, 64)}${t}</div>`).join("")}</div>` },
+  wall(0, "next"), wall(243, "scarlettree"), wall(486, "nuvole"), wall(729, "kay"),
+], async () => {
+  // the drawing's own layers, in the order the caption names them
+  for (const s of document.querySelectorAll(".step")) {
+    const c = [...s.querySelector('[id^="content"]').children], d = c.findIndex(e => e.id.startsWith("decal"));
+    c.forEach((e, i) => { const layer = i < d ? 0 : i === d ? 4 : i <= d + 2 ? 1 : i === d + 3 ? 2 : 3; if (layer > +s.dataset.step) e.remove(); });
+  }
+});
+</script>
+<script type="module" src="../../kit/plasma.js?v=1798113714"></script>
+</head><body><div id="bento"></div></body></html>
