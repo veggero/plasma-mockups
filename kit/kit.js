@@ -574,7 +574,7 @@ const radiusOf = el => parseFloat(getComputedStyle(el).borderTopLeftRadius) || 0
 function tokamakVeils() {
   if (html.classList.contains("embedded")) return;   // (the page that embeds this one veils around it)
   // windows: the active one, or, under a dialog, its whole parent window
-  for (const stage of document.querySelectorAll(".p-screen, .k-stage")) {
+  for (const stage of document.querySelectorAll(".p-screen, .p-desk, .k-stage")) {   // (.p-desk: one of several desktops)
     const wins = [...stage.children].filter(w => /^K-(EMBED|WINDOW)$/.test(w.tagName) && w.getClientRects().length);
     const dialog = wins.find(w => w.classList.contains("dialog"));
     for (const w of wins) {
@@ -956,7 +956,8 @@ async function settle() {
 }
 window.kitReady = new Promise(resolve => {
   const go = () => settle().then(resolve).then(lookSwitcher);
-  if (document.readyState === "complete") go(); else window.addEventListener("load", go);
+  // (imported once the page has loaded: after plasma.js, which imports this one, has defined its elements)
+  if (document.readyState === "complete") setTimeout(go); else window.addEventListener("load", go);
 });
 
 export { resolveIcon };

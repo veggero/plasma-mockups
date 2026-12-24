@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Motion</title>
+<link rel="stylesheet" href="../../kit/kit.css?v=1798119414">
+<style>
+  html, body { margin: 0; overflow: hidden; }
+  *, ::before, ::after { transition: none !important; animation: none !important; }
+  .speed { position: fixed; right: 14px; top: 12px; z-index: 99999; padding: 3px 10px; border-radius: 99px; background: rgb(10 14 24 / .55); color: #fff; font: 600 15px/1.5 "Noto Sans", sans-serif; visibility: hidden; }
+</style>
+</head><body><div id="root"></div><div class="speed">¼ speed</div>
+<script type="module">
+// ?style=tokamak&scene=<name>&w=880&h=640: plays the whole scene at real speed, then the part named by slow: [from, to] at
+// a quarter of it. The scene's markup is on the page before the kit loads, so it gets all of the style (tabs, veil).
+const { default: scene } = await import(`./scenes/${new URLSearchParams(location.search).get("scene")}.js`);
+const root = document.getElementById("root");
+root.innerHTML = `<p-screen>${scene.markup()}</p-screen>`;
+await import("../../kit/plasma.js");
+while (!window.kitReady) await new Promise(r => setTimeout(r, 20));
+await window.kitReady; await new Promise(r => setTimeout(r, 300));
+const draw = await scene.setup(root.firstElementChild);
+const docs = () => [document, ...[...document.querySelectorAll("iframe")].map(f => f.contentDocument)];
+for (const d of docs()) await Promise.all([...d.images].map(i => i.decode().catch(() => {})));
+for (let n = 0; n < 100 && docs().some(d => [...d.querySelectorAll("k-icon")].some(i => !i.firstElementChild)); n++) await new Promise(r => setTimeout(r, 50));
+const { length, slow } = scene, RATE = 4, total = length + (slow[1] - slow[0]) * RATE + 500;
+window.frame = ms => {
+  const s = ms >= length;
+  draw(!s ? ms : Math.min(slow[1], slow[0] + (ms - length) / RATE));
+  document.querySelector(".speed").style.visibility = s ? "visible" : "";
+};
+frame(0);
+window.total = total;
+if (!navigator.webdriver) { const t0 = performance.now(); (function go(n) { frame(Math.max(0, n - t0) % total); requestAnimationFrame(go); })(t0); }
+</script>
+</body></html>

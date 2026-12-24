@@ -2,7 +2,7 @@
 <html lang="en" data-look="scheme"><head><meta charset="utf-8">
 <title>Tokamak Materials</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="The four materials Tokamak draws Plasma with: Pastel, Frost, Veil and Glaze.">
+<meta name="description" content="The four materials Tokamak draws Plasma with: Pastel, Frost, Veil and Glaze, its icons and its motion.">
 <script>
   // this page is Tokamak's: the kit reads ?style when it loads
   (() => {
@@ -10,8 +10,8 @@
     if (p.get("style") !== "tokamak") { p.set("style", "tokamak"); location.replace("?" + p + location.hash); }
   })();
 </script>
-<link rel="stylesheet" href="kit/kit.css?v=1798114375">
-<script type="module" src="kit/plasma.js?v=1798114375"></script>
+<link rel="stylesheet" href="kit/kit.css?v=1798119414">
+<script type="module" src="kit/plasma.js?v=1798119414"></script>
 <style>
   html, body { margin: 0; }
   html { background: var(--tk-a); }
@@ -47,6 +47,16 @@
   .spec th, .spec td { padding: 3px 0; border-top: 1px solid var(--line); font-weight: 400; text-align: right; }
   .spec th { text-align: left; color: var(--muted); }
   .spec tr:first-child > * { border-top: 0; }
+  /* the motion clips: a still, with its video over it once it plays */
+  .clip { position: relative; border-radius: 10px; overflow: hidden; }
+  .clip video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+  main > p.next { margin-top: 28px; }
+  .times { width: 100%; margin: 20px 0; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .times th, .times td { padding: 6px 0; border-top: 1px solid var(--line); font-weight: 400; text-align: left; }
+  .times td { width: 72px; text-align: right; }
+  .times tr:first-child > * { border-top: 0; color: var(--muted); font-size: 13.5px; }
+  .steps { margin: 0; padding-left: 22px; }
+  .steps li + li { margin-top: 6px; }
   .hero img { max-width: 1008px; }
 
   aside { position: sticky; top: 24px; align-self: start; margin-top: 92px; font-size: 14px; }
@@ -170,6 +180,66 @@
       <div class="fig"><img class="l" src="renders-tokamak/materials/icons-colorful-objects.png" width="440" height="124" loading="lazy" alt="The empty trash, the full trash and the desktop"><img class="d" src="renders-tokamak/materials/icons-colorful-objects-dark.png" width="440" height="124" loading="lazy" alt="The empty trash, the full trash and the desktop"></div>
     </div>
 
+    <h2 id="motion">Motion</h2>
+    <p>Most animations in Plasma already take 100 to 300ms, but they don't share any rules. These are for all of Plasma, with any style. Each video plays at real speed, then the key moment at ¼ speed.</p>
+
+    <h3 id="origin">Things come from somewhere and go back there</h3>
+    <p>A window opens from the icon that launched it, and minimizing is the same path backwards.</p>
+    <div class="fig clip" data-clip="motion-window">
+      <img class="l" src="renders-tokamak/materials/motion-window.jpg" width="880" height="640" loading="lazy" alt="Dolphin opened from the task manager, then minimized">
+      <img class="d" src="renders-tokamak/materials/motion-window-dark.jpg" width="880" height="640" loading="lazy" alt="Dolphin opened from the task manager, then minimized">
+    </div>
+    <p class="next">A popup grows out of its button and goes back into it. This builds on <a href="https://invent.kde.org/plasma/kwin/-/merge_requests/10458">KWin MR 10458</a>, with a spring so that it can turn around midway.</p>
+    <div class="fig clip" data-clip="motion-popup">
+      <img class="l" src="renders-tokamak/materials/motion-popup.jpg" width="880" height="640" loading="lazy" alt="The volume popup opened from the panel, then the calendar">
+      <img class="d" src="renders-tokamak/materials/motion-popup-dark.jpg" width="880" height="640" loading="lazy" alt="The volume popup opened from the panel, then the calendar">
+    </div>
+
+    <h3 id="direction">Direction says where you are</h3>
+    <p>Deeper comes in from the right, back comes in from the left: folders in Dolphin, pages in System Settings, Kickoff and Kirigami.</p>
+    <div class="fig clip" data-clip="motion-folder">
+      <img class="l" src="renders-tokamak/materials/motion-folder.jpg" width="880" height="640" loading="lazy" alt="Opening the Documents folder in Dolphin, then going back">
+      <img class="d" src="renders-tokamak/materials/motion-folder-dark.jpg" width="880" height="640" loading="lazy" alt="Opening the Documents folder in Dolphin, then going back">
+    </div>
+
+    <h3 id="lists">Lists move, they don't jump</h3>
+    <p>An item that changes place travels there and the others make room; an item that leaves fades out, then the gap closes. This is for networks, Bluetooth and volume devices, tasks and desktop icons.</p>
+    <div class="fig clip" data-clip="motion-list">
+      <img class="l" src="renders-tokamak/materials/motion-list.jpg" width="880" height="640" loading="lazy" alt="Connecting to another network, then one going out of range">
+      <img class="d" src="renders-tokamak/materials/motion-list-dark.jpg" width="880" height="640" loading="lazy" alt="Connecting to another network, then one going out of range">
+    </div>
+
+    <h3 id="gestures">Your hand leads</h3>
+    <p>A quick flick counts even if it's short, and the animation goes on at the speed of your fingers. Desktops, Overview and the window view all use the same threshold.</p>
+    <div class="fig clip" data-clip="motion-flick">
+      <img class="l" src="renders-tokamak/materials/motion-flick.jpg" width="880" height="640" loading="lazy" alt="Two short three-finger flicks to the next desktop">
+      <img class="d" src="renders-tokamak/materials/motion-flick-dark.jpg" width="880" height="640" loading="lazy" alt="Two short three-finger flicks to the next desktop">
+    </div>
+
+    <h3 id="timing">Timing</h3>
+    <p>What moves uses a spring without bounce, which keeps its position and speed when you change your mind midway. Fades are simple timed fades.</p>
+    <p>Leaving is faster than arriving, except for hover, which fades out a little slower so that it doesn't flicker when the pointer passes over many items.</p>
+    <table class="times">
+      <tr><th></th><td>In</td><td>Out</td></tr>
+      <tr><th>Hover, press, small color changes</th><td>100ms</td><td>150ms</td></tr>
+      <tr><th>Menus and tooltips</th><td>120ms</td><td>80ms</td></tr>
+      <tr><th>Popups, dialogs, lists and pages</th><td>240ms</td><td>160ms</td></tr>
+      <tr><th>Windows</th><td>300ms</td><td>240ms</td></tr>
+      <tr><th>Desktops and Overview</th><td>350ms</td><td>350ms</td></tr>
+    </table>
+    <p>The first two rows are fades, the others are springs, measured until they are 99% there. The animation speed setting scales all of them; with animations off, everything is instant.</p>
+
+    <h3 id="motion-steps">Where to change it</h3>
+    <ol class="steps">
+      <li><b>Small fixes:</b> faster exits for menus and tooltips, a curve for the 67 shell animations that have none, and the ones that ignore the speed setting.</li>
+      <li><b>Shared values:</b> the springs next to Kirigami.Units, the same numbers in KWin and Breeze, and a motion page in the HIG.</li>
+      <li><b>Gestures:</b> KWin passes the release speed to its springs, and all gestures use one threshold.</li>
+      <li><b>Popups:</b> MR 10458, then make it reversible.</li>
+      <li><b>Lists:</b> one set of transitions for all applets. A Qt bug (QTBUG-110366) breaks them when items change size.</li>
+      <li><b>Pages:</b> Dolphin and System Settings, then one shared transition for the rest.</li>
+      <li><b>Windows from their icon:</b> the hardest, as KWin must know the icon before the first frame of the window.</li>
+    </ol>
+
     <footer><a href="./?style=tokamak">All mockups in Tokamak</a></footer>
   </main>
   <aside>
@@ -179,6 +249,27 @@
     <a href="#glaze">Glaze</a>
     <a href="#veil">Veil</a>
     <a href="#iconography">Iconography</a>
+    <a href="#motion">Motion</a>
   </aside>
 </div>
+<script type="module">
+  // the motion clips play while they are on screen and in this page's scheme; a click pauses
+  const still = matchMedia("(prefers-reduced-motion: reduce)"), clips = [...document.querySelectorAll(".clip")], shown = new Set();
+  const src = c => `renders-tokamak/materials/${c.dataset.clip}${document.documentElement.dataset.scheme === "dark" ? "-dark" : ""}.mp4`;
+  const load = c => {
+    let v = c.querySelector("video");
+    if (v?.getAttribute("src") === src(c)) return v;
+    v?.remove();
+    v = Object.assign(document.createElement("video"), { muted: true, loop: true, playsInline: true, preload: "auto", controls: still.matches, src: src(c) });
+    v.setAttribute("aria-label", c.querySelector("img").alt);
+    if (!still.matches) v.onclick = () => { c.paused = !v.paused; v.paused ? v.play() : v.pause(); };
+    // back to the still, and once more: browsers whose graphics card can't decode it then do it themselves
+    v.onerror = () => { v.remove(); if ((c.tries = (c.tries ?? 0) + 1) < 4) setTimeout(() => update(c), 200); };
+    c.append(v); return v;
+  };
+  const update = c => { if (!shown.has(c)) return c.querySelector("video")?.pause(); const v = load(c); if (!still.matches && !c.paused) v.play().catch(() => {}); };
+  const seen = new IntersectionObserver(es => es.forEach(e => { e.isIntersecting ? shown.add(e.target) : shown.delete(e.target); update(e.target); }), { threshold: .35 });
+  clips.forEach(c => seen.observe(c));
+  new MutationObserver(() => clips.forEach(update)).observe(document.documentElement, { attributes: true, attributeFilter: ["data-scheme"] });
+</script>
 </body></html>
